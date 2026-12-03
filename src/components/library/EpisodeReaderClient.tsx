@@ -281,11 +281,11 @@ export function EpisodeReaderClient({
         )}
       </div>
 
-      <h1 className="text-[17.5px] md:text-[18.5px] font-bold font-editorial mt-1 leading-snug">
+      <h1 className="text-[20px] md:text-[19.5px] font-bold font-editorial mt-1.5 leading-snug">
         {episode.title}
       </h1>
 
-      {/* 3. Single-Line Slim 34px Audio & Voice Strip (Hidden completely when isTextOnly) */}
+      {/* 3. Single-Line Slim 38px Audio & Voice Strip (Hidden completely when isTextOnly) */}
       {hasAudio && (
         <div
           ref={audioStripRef}
@@ -293,15 +293,15 @@ export function EpisodeReaderClient({
             backgroundColor: 'var(--bg-surface)',
             border: '1px solid var(--border-hairline)'
           }}
-          className="mt-2 h-[34px] px-2 rounded-[7px] flex items-center justify-between gap-2"
+          className="mt-2.5 h-[38px] px-2.5 rounded-[8px] flex items-center justify-between gap-2"
         >
           <button
             type="button"
             onClick={handlePlayClick}
             style={{ color: 'var(--accent-primary)' }}
-            className="h-7 px-1.5 inline-flex items-center gap-1.5 text-[11.5px] font-semibold tabular-nums shrink-0"
+            className="h-8 px-1.5 inline-flex items-center gap-1.5 text-xs font-semibold tabular-nums shrink-0"
           >
-            {isThisEpisodePlaying ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
+            {isThisEpisodePlaying ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
             <span>
               {isThisEpisodeActive && duration > 0
                 ? `${formatClock(currentTime)} / ${formatClock(duration)}`
@@ -459,9 +459,9 @@ export function EpisodeReaderClient({
       <div
         className={
           hasOwnEpisodeCover && viewMode === 'story'
-            ? 'flex-1 md:grid md:grid-cols-[216px_1fr] lg:grid-cols-[236px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start'
+            ? 'flex-1 md:grid md:grid-cols-[268px_1fr] lg:grid-cols-[296px_1fr] md:gap-7 md:px-6 md:pt-4 md:items-start'
             : `flex-1 flex flex-col w-full ${
-                viewMode === 'gallery' ? 'md:max-w-[780px]' : 'md:max-w-[640px]'
+                viewMode === 'gallery' ? 'md:max-w-[820px]' : 'md:max-w-[650px]'
               } md:mx-auto`
         }
       >
@@ -472,9 +472,9 @@ export function EpisodeReaderClient({
               alt={episode.title}
               focalPoint={book.coverFocalPoint}
               washBg={heroWashBg}
-              variant="bookplate"
-              roundedClass="rounded-[8px]"
-              paddingXClass="px-3.5"
+              variant="bookplate-expanded"
+              roundedClass="rounded-[9px]"
+              paddingXClass="px-4"
             >
               <div>{episodeHeaderContent}</div>
             </StorybookHeroStage>
@@ -519,7 +519,7 @@ export function EpisodeReaderClient({
                     return null;
                   }
                   return (
-                    <div key={idx} className="my-3.5">
+                    <div key={idx} className="my-5 w-full">
                       <button
                         type="button"
                         onClick={() => openIllustrationByUrl(block.url)}
@@ -528,7 +528,7 @@ export function EpisodeReaderClient({
                           border: '1px solid var(--border-hairline)',
                           backgroundColor: 'var(--bg-surface)'
                         }}
-                        className="w-[min(70%,calc(44dvh*0.75))] sm:w-[min(62%,calc(46dvh*0.75))] md:max-w-[272px] mx-auto rounded-[8px] overflow-hidden block shadow-sm transition active:scale-[0.995]"
+                        className="w-full rounded-[8px] overflow-hidden block shadow-sm transition active:scale-[0.995]"
                       >
                         <img
                           src={block.url}
@@ -551,7 +551,7 @@ export function EpisodeReaderClient({
             /* 4B. Gallery Mode when an episode has multiple uploaded illustrations */
             <section
               aria-label="Bộ tranh minh họa của tập truyện"
-              className="px-4 md:px-6 pt-3 pb-8 grid grid-cols-2 sm:grid-cols-3 gap-3.5 flex-1 items-start"
+              className="px-4 md:px-6 pt-3 pb-8 grid grid-cols-1 md:grid-cols-2 gap-5 flex-1 items-start"
             >
               {illustrations.map((ill, idx) => (
                 <button

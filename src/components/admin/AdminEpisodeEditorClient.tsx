@@ -1847,12 +1847,12 @@ export function AdminEpisodeEditorClient({
                         <div
                           key={i}
                           style={{ border: '1px solid var(--border-hairline)' }}
-                          className="w-full aspect-[3/4] rounded-[8px] overflow-hidden my-3"
+                          className="w-full rounded-[8px] overflow-hidden my-4"
                         >
                           <img
                             src={b.url}
                             alt={b.alt}
-                            className="w-full h-full object-cover block"
+                            className="w-full h-auto block"
                           />
                         </div>
                       );
@@ -1866,12 +1866,12 @@ export function AdminEpisodeEditorClient({
                     <div
                       key={i}
                       style={{ border: '1px solid var(--border-hairline)' }}
-                      className="w-full aspect-[3/4] rounded-[8px] overflow-hidden"
+                      className="w-full rounded-[8px] overflow-hidden"
                     >
                       <img
                         src={url}
                         alt=""
-                        className="w-full h-full object-cover block"
+                        className="w-full h-auto block"
                       />
                     </div>
                   ))}

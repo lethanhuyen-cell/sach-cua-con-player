@@ -6,7 +6,7 @@ import { focalPointClass } from '@/lib/presets';
 import { BookCover } from '@/components/ui/BookCover';
 import { CloseIcon } from '@/components/ui/Icons';
 
-export type HeroStageVariant = 'immersive' | 'bookplate';
+export type HeroStageVariant = 'immersive' | 'bookplate' | 'bookplate-expanded';
 
 interface StorybookHeroStageProps {
   src?: string | null;
@@ -106,6 +106,43 @@ export function StorybookHeroStage({
                 <div className="rounded-[10px] px-3 py-2 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-sm md:rounded-none md:p-0 md:bg-transparent md:border-0 md:shadow-none">
                   {children}
                 </div>
+              </div>
+            )}
+          </div>
+        </section>
+      ) : variant === 'bookplate-expanded' ? (
+        <section className={`relative ${paddingXClass} pt-3 pb-1.5 md:p-0`}>
+          {washBg && (
+            <div
+              aria-hidden="true"
+              style={{
+                background: `linear-gradient(180deg, ${washBg} 0%, var(--bg-canvas) 100%)`
+              }}
+              className="absolute inset-0 pointer-events-none md:hidden"
+            />
+          )}
+          <div className="relative z-10 w-full rounded-[14px] md:rounded-[12px] p-1.5 md:p-2 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-[0_10px_28px_-8px_rgba(20,26,22,0.10)] md:shadow-sm">
+            {hasValidImage ? (
+              <button
+                type="button"
+                onClick={() => setIsZoomOpen(true)}
+                aria-label={`Chạm để xem toàn màn hình: ${alt}`}
+                className={`block w-full aspect-[3/4] ${roundedClass} md:rounded-[8px] overflow-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] transition active:scale-[0.99]`}
+              >
+                <img
+                  src={src!}
+                  alt={alt}
+                  onError={() => setImgError(true)}
+                  className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                />
+              </button>
+            ) : (
+              <BookCover src={src || ''} alt={alt} focalPoint={focalPoint} className={roundedClass} />
+            )}
+
+            {children && (
+              <div className="px-2.5 pt-3 pb-2 md:px-1.5 md:pt-2.5 md:pb-1">
+                {children}
               </div>
             )}
           </div>
