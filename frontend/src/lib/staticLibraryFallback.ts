@@ -21,7 +21,6 @@ function readLibraryDb(): LibraryDatabase {
   }
   return {
     schemaVersion: '2.0',
-    updatedAt: new Date().toISOString(),
     adminSessionVersion: 1,
     voiceProfiles: [],
     books: [],
