@@ -130,22 +130,26 @@ app.onError((err, c) => {
   );
 });
 
-const port = Number(process.env.PORT || 4000);
+export { app };
 
-const server = serve(
-  {
-    fetch: app.fetch,
-    port
-  },
-  (info) => {
-    console.log(
-      `[thu-vien-doi-mo-backend] Running independently on http://localhost:${info.port}`
-    );
-  }
-);
+if (!process.env.VERCEL) {
+  const port = Number(process.env.PORT || 4000);
 
-const shutdown = () => {
-  server.close(() => process.exit(0));
-};
-process.on('SIGINT', shutdown);
-process.on('SIGTERM', shutdown);
+  const server = serve(
+    {
+      fetch: app.fetch,
+      port
+    },
+    (info) => {
+      console.log(
+        `[thu-vien-doi-mo-backend] Running independently on http://localhost:${info.port}`
+      );
+    }
+  );
+
+  const shutdown = () => {
+    server.close(() => process.exit(0));
+  };
+  process.on('SIGINT', shutdown);
+  process.on('SIGTERM', shutdown);
+}
