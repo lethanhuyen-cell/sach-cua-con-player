@@ -45,7 +45,8 @@ Cả hai phương án đều kế thừa trọn vẹn phong cách minh họa mà
 | `text-primary` | `#222923` *(13.8:1)* | `#EFE9DC` *(13.9:1)* | Tiêu đề Serif, thân bài truyện |
 | `text-secondary` | `#666D63` *(5.1:1)* | `#9EA69A` *(5.8:1)* | Nhãn in hoa giãn chữ, thời lượng, tác giả |
 | `accent-primary` | `#354F3E` *(Rêu Rừng Trầm)* | `#89A892` | Nút Phát chính, tab đang chọn |
-| `accent-warm` | `#9E7B43` *(Đồng Cổ)* | `#D4AC6E` | Thanh tiến độ `2px`, Sleep Timer |
+| `accent-warm` | `#9E7B43` *(Đồng Cổ)* | `#D4AC6E` | Thanh tiến độ `2px`, viền nổi bật, chấm đèn |
+| `accent-warm-text` | `#7C5C2B` *(5.6:1 WCAG AA)* | `#D4AC6E` *(8.6:1)* | Nhãn chữ nhỏ sắc Đồng Cổ trên nền giấy/thẻ |
 | `accent-berry` | `#9A5144` *(Đất Đỏ Trầm)* | `#CE7E6F` | Đánh dấu yêu thích, cảnh báo nhẹ |
 
 - **Typography:**
@@ -105,8 +106,8 @@ Cả hai phương án đều kế thừa trọn vẹn phong cách minh họa mà
 
 - **Grid `390px`:** Lề hai bên `20px` (vùng nội dung `350px`), lưới tủ sách 2 cột (`165px × 220px` tỷ lệ `3:4`, khe giữa `20px`).
 - **Nhịp khoảng cách (8pt Rhythm):** `4 · 8 · 12 · 16 · 20 · 24 · 32 · 48px`.
-- **Safe Area & Thanh cố định:** Đỉnh `44px`, đáy `34px`; `MiniPlayerBar` cao `62px`; `BottomNavBar` 3 tab cao `58px`; khoảng đệm cuối trang đọc chữ `140px`.
-- **Vùng chạm tối thiểu:** `44×44px` cho mọi nút tương tác; **`60×60px`** cho nút Phát/Tạm dừng chính trên Full-screen Player.
+- **Safe Area & Thanh cố định:** Đỉnh `44px–54px`, đáy `34px`; `MiniPlayerBar` cao `52px`; `scroll-padding-top: 56px; scroll-padding-bottom: 96px;` chống thanh cố định che khuất tiêu điểm bàn phím; khoảng đệm cuối trang đọc chữ tối ưu cho mạch cuộn liền.
+- **Vùng chạm & Tương tác Chuẩn WCAG/Apple HIG:** Tối thiểu `36px–44px` cho nút điều khiển và `gap ≥ 6px` ở thanh đọc đêm; **`60×60px`** cho nút Phát/Tạm dừng chính trên Full-screen Player; thanh kéo tua âm thanh `.bedtime-range` cao `32px` (`touch-action: none`); gắn `touch-action: manipulation` toàn cục, `:focus-visible` + `.input-shell:focus-within`, cỡ chữ `<input>` di động `16px` (`text-base sm:text-xs`) chống iOS Safari auto-zoom, và tranh xen mạch đọc `max-h-[68dvh] object-contain`.
 - **Bộ Icon chuẩn:** Toàn bộ dùng **SVG nét mảnh `1.25px–1.5px` đầu tròn (`stroke-linecap="round"`)**, màu kế thừa theo token văn bản (`currentColor`). Tuyệt đối không dùng emoji.
 - **Quy chuẩn Hiển thị Tiếng Việt (*Vietnamese Typography Guardrails*):**
   1. **Tải đúng subset `vietnamese`:** Khi nhúng `Lora`, `Playfair Display` và `Be Vietnam Pro` ở Phase 3, bắt buộc khai báo `subsets: ['vietnamese', 'latin']` (`font-display: swap`) và chuẩn hóa chuỗi văn bản ở dạng Unicode dựng sẵn **NFC**.

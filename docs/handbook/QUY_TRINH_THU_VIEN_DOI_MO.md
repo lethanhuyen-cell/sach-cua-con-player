@@ -25,9 +25,8 @@ Quy trình này định hình toàn bộ trải nghiệm của bạn đọc thi�
 ```mermaid
 flowchart TD
     OPEN(["Mở đường dẫn Thư viện Đồi Mơ"]) --> SENSE["Nhận diện Nhịp Sinh học<br/>19:30 - 05:30: Tự bật Đêm ấm #111613"]
-    SENSE --> L1["Lớp 1: Cổng Đồi Mơ (/)<br/>Vòm sồi đại thụ • Đèn lồng ấm • Nút 'Bước vào →'"]
-
-    L1 -->|"Chạm 'Bước vào →'"| L2["Lớp 2: Sảnh sách (/)<br/>Đang đọc / Đang nghe • Mới lên kệ • 6 Cửa vòm Kệ sách"]
+    SENSE --> L2["Lớp 2: Sảnh sách vào thẳng SSR (/)<br/>Đang đọc / Đang nghe • Mới lên kệ • 6 Cửa vòm Kệ sách"]
+    L2 <-->|"Chạm CỔNG / 'Mời vào!'"| L1["Lớp 1: Cổng Đồi Mơ<br/>Vòm sồi đại thụ • Đèn lồng ấm"]
     L2 -->|"Chạm thẻ Đang đọc/nghe"| L6["Lớp 6: Trang đọc & Trình phát (/episodes/[id])"]
 
     L2 -->|"Chạm 1 Cửa vòm"| L3_L4["Lớp 3 & 4: Kệ sách gỗ sồi (/halls/[slug])<br/>Wash màu nước dịu • Kệ gỗ sồi nâng đỡ bìa 3:4"]
@@ -43,11 +42,11 @@ flowchart TD
 
 ### 1.1. Chi tiết 6 Lớp Không Gian Vận Hành
 
-1. **Lớp 1 — Cổng Đồi Mơ (`/` khi chưa bước qua cổng):**
-   - Tự động chào đón khi bắt đầu phiên mới hoặc sau `45 phút` không hoạt động.
+1. **Lớp 1 — Cổng Đồi Mơ (mở theo yêu cầu qua nút `CỔNG` / `Ra Cổng`):**
+   - Mặc định khi mở đường dẫn `/`, người đọc **vào thẳng Không gian chung (Lớp 2)** ngay từ SSR (0ms chờ trắng, đúng Điều 2.1 `GEMINI.md`), không bị chặn bởi cổng chờ hay tự đóng cổng sau 45 phút.
    - Tranh vòm Ngày/Đêm (`doi-mo-day.jpg` / `doi-mo-night.jpg`) vòm sồi sum suê, vầng trăng ngoài tán lá, cột biển gỗ có đèn lồng nhỏ, mẹ con nhà cáo ngủ bên sách mở.
-   - Nút **`Bước vào →`** chuyển êm ái sang Sảnh sách (`480ms`). Bất kỳ lúc nào ở bên trong, người đọc luôn có thể chạm biểu tượng Cổng gỗ (`ArchDoorIcon`) trên Wayfinder để quay lại ngắm Cổng.
-2. **Lớp 2 — Sảnh sách (`/` khi đã qua cổng):**
+   - Bất kỳ lúc nào ở bên trong, người đọc có thể chạm biểu tượng `CỔNG` / `Ra Cổng` trên Wayfinder để ngắm Cổng Đồi Mơ, rồi nhấn **`Mời vào!`** quay lại Sảnh sách (`480ms`).
+2. **Lớp 2 — Sảnh sách (`/` mặc định):**
    - **Thẻ Đang đọc / Đang nghe:** Hiển thị tối đa `2` bộ sách mở dở gần nhất, khôi phục chính xác từng giây âm thanh hoặc đúng vị trí `%` cuộn trang đọc.
    - **Kệ Mới lên kệ:** Tự động gom tối đa `3` tập mới xuất bản trong `14 ngày`, tự ẩn sau khi bạn đọc đã mở xem.
    - **Lối rẽ 6 Kệ sách:** 6 cửa vòm phân loại, kệ đã có sách thắp đèn ấm và ghi rõ số bộ/số tập; kệ trống ghi nhẹ *Sắp có sách*.
@@ -59,9 +58,9 @@ flowchart TD
    - Khung tranh bìa `3:4` lớn kèm thông tin tác giả, họa sĩ và bộ chọn giọng đọc.
    - Danh sách tập hiển thị mạch lạc: chạm tiêu đề để Đọc chữ, chạm nút tròn `▶` để Nghe ngay.
 5. **Lớp 6 — Trang đọc văn học & Trình phát ru ngủ (`/episodes/[id]` & `Sleep Player`):**
-   - **Thanh đỉnh dính `42px`:** Tích hợp trọn vẹn `LibraryWayfinder` 5 nấc, bộ vi điều khiển audio `[⏸ / ▶]` `0px`, nút chỉnh cỡ chữ `A- / A+` và đổi Sáng/Đêm.
-   - **Mạch đọc chữ:** Tranh minh họa cuộn dọc hiển thị gọn trong khung nhìn, không chú thích vụn, không hộp bài học cuối tập.
-   - **Trình phát ru ngủ:** Tính năng *Hết tập dừng êm* hạ dần âm lượng trong `8 giây` cuối qua Web Audio `GainNode`, khóa chạm trẻ em (`Kid Lock` giữ 2s).
+   - **Thanh đỉnh dính `44px–50px`:** Tích hợp `LibraryWayfinder` chế độ `reader` (`← [Tên bộ sách] / Trang chủ / Tập XX`), bộ vi điều khiển audio `[⏸ / ▶]` `0px`, nút chỉnh cỡ chữ `A- / A+` tách khoảng cách an toàn khỏi nút đổi Sáng/Đêm.
+   - **Mạch đọc chữ:** Tranh minh họa cuộn dọc giới hạn `max-h-[68dvh]` gọn trong khung nhìn, không chú thích vụn, không hộp bài học cuối tập.
+   - **Trình phát ru ngủ:** Tính năng *Hết tập dừng êm* hạ dần âm lượng trong `8 giây` cuối, thanh tua `.bedtime-range` cao `32px`, khóa chạm trẻ em (`Kid Lock` giữ 2s bằng cảm ứng hoặc phím `Space`/`Enter`), hỗ trợ đầy đủ `Escape` và giữ tiêu điểm trong hộp thoại.
 
 ---
 

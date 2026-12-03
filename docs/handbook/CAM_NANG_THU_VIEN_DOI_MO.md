@@ -24,12 +24,13 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 | `--text-primary` | `#222923` | `#EFE9DC` | > 13.8:1 | Tiêu đề và văn bản truyện chữ Serif đọc đêm |
 | `--text-secondary` | `#666D63` | `#9EA69A` | > 5.1:1 | Phụ đề, tên tác giả, nhãn thời lượng, số tập |
 | `--accent-primary` | `#354F3E` *(Rêu Rừng)* | `#89A892` | Nhấn chính | Nút hành động chính (`Bước vào`, `Nghe tiếp`, `Đọc tiếp`, nấc hiện hành) |
-| `--accent-warm` | `#9E7B43` *(Đồng Cổ)* | `#D4AC6E` | Điểm xuyết | Thanh tiến độ `2px`, hẹn giờ ru ngủ, chấm đèn kệ sách sáng đèn |
+| `--accent-warm` | `#9E7B43` *(Đồng Cổ)* | `#D4AC6E` | Điểm xuyết | Thanh tiến độ `2px`, viền nổi bật, chấm đèn kệ sách sáng đèn |
+| `--accent-warm-text` | `#7C5C2B` *(> 5.2:1 AA)* | `#D4AC6E` | Chữ Đồng Cổ | Nhãn chữ nhỏ sắc Đồng Cổ (`Mới`, `Đang nghe %`, hẹn giờ ru ngủ) |
 | `--accent-berry` | `#9A5144` *(Đất Đỏ)* | `#CE7E6F` | Cảm xúc | Đánh dấu yêu thích (`Bookmark`), cảnh báo nhẹ nhàng |
 
 ### 1.2. Hệ màu Nhuộm Màu Nước (Wash Presets) & Kệ Gỗ Sồi
 
-- **4 Preset màu nước ([presets.ts](../../src/lib/presets.ts)):**
+- **4 Preset màu nước ([presets.ts](../../frontend/src/lib/presets.ts)):**
   - `Moss`: Ban ngày `#EAEFE8`, Ban đêm `#17211B` (Dành cho Kệ Khoa học & Tự nhiên, Kỹ năng sống).
   - `Ochre`: Ban ngày `#F4ECDD`, Ban đêm `#241E15` (Dành cho Kệ Ẩm thực & Nếp nhà, Lịch sử & Văn hóa).
   - `Rosewood`: Ban ngày `#F2E7E3`, Ban đêm `#261A18` (Dành cho Kệ Văn học & Đồng thoại).
@@ -53,7 +54,7 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 
 ### 1.5. Bộ Kỷ Luật "5 Tuyệt Đối Không"
 
-1. **0 emoji hệ điều hành** trên toàn bộ các trang (thay thế 100% bằng hệ thống SVG nét mảnh `1.4px` đơn sắc trong [Icons.tsx](../../src/components/ui/Icons.tsx)).
+1. **0 emoji hệ điều hành** trên toàn bộ các trang (thay thế 100% bằng hệ thống SVG nét mảnh `1.4px` đơn sắc trong [Icons.tsx](../../frontend/src/components/ui/Icons.tsx)).
 2. **0 tem, nhãn, nút phát đè lên mặt tranh bìa `3:4`**.
 3. **0 chi tiết *"Kỷ vật trong túi da"*, *"Ghi chú cuối tập"*, `EndNoteBox` hay thẻ đúc kết bài học cuối trang đọc**.
 4. **0 hộp chú thích (`caption`) dưới tranh minh họa** trong bài đọc (cuộn hết tranh là nối tiếp ngay sang chữ, tạo cảm giác lật giở trang sách in).
@@ -75,6 +76,7 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 - **Tích hợp bên trong Trình phát Ru ngủ (`AppShell.tsx`):** Khi kéo mở trình phát toàn màn hình (`FullScreenPlayerDrawer`), Wayfinder hiển thị gọn gàng ngay dưới thanh đóng kéo, cho phép người nghe vừa nghe audio vừa chuyển nhanh về Kệ, Bộ sách hoặc Sảnh mà không cần đóng trình phát (tự động khóa khi bật chế độ *Khóa trẻ em*).
 - **Nấc hiện hành & Lối thoát 1 chạm:**
   - Nấc đang đứng hiển thị màu rêu trầm `--accent-primary`, chữ đậm `font-semibold`.
+  - Ở trang đọc tập (`/episodes/[id]`), `LibraryWayfinder` bật chế độ `variant="reader"` hiển thị trực tiếp lối thoát 1 chạm **`← [Tên bộ sách] / Trang chủ / Tập XX`** đúng Điều 1.5 `GEMINI.md` (vẫn giữ nút mở khay chọn tập nhanh ngay tại `Tập XX`).
   - Các nấc trước đó đóng vai trò đường dẫn lùi cấp nhanh (`← Kệ`, `← Bộ sách`).
   - Nút mũi tên mở khay (`ChevronDownIcon`) cho phép mở khay chuyển đổi không gian thông minh.
 
@@ -106,7 +108,7 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 
 ## CHƯƠNG 4. BẢNG QUY HOẠCH 6 KỆ SÁCH & TIÊU CHUẨN MEDIA CHUẨN HÓA
 
-### 4.1. Bảng Tra Cứu 6 Kệ Sách ([halls.ts](../../src/lib/halls.ts))
+### 4.1. Bảng Tra Cứu 6 Kệ Sách ([halls.ts](../../frontend/src/lib/halls.ts))
 
 | `slug` (URL `/halls/[slug]`) | Tên đầy đủ trên Kệ | Tên ngắn tại Wayfinder & Sảnh | Preset màu | Trọng tâm nội dung phù hợp |
 | :--- | :--- | :--- | :--- | :--- |
@@ -129,7 +131,7 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 - **Tranh Minh Họa Trong Mạch Đọc:**
   - Tỷ lệ: Khổ dọc `3:4` theo phong cách *Miền Dâu Dại* (Brambly Hedge), điểm nhìn nhân vật `30–50 cm`, đan nét bút sắt, màu nước thực vật không ám vàng.
   - Vị trí: Chèn xen kẽ giữa các đoạn văn Markdown qua cú pháp `![Mô tả ngắn](url)`.
-  - Hiển thị: Chiều cao tối đa `max-h-[72vh]`, `object-contain`, tự động loại bỏ caption, có nút chuyển chế độ `[Đọc truyện | Xem tranh]` khi tập có `≥ 2` tranh minh họa.
+  - Hiển thị: Chiều cao tối đa `max-h-[68dvh]`, `object-contain`, tự động loại bỏ caption, có nút chuyển chế độ `[Đọc truyện | Xem tranh]` khi tập có `≥ 2` tranh minh họa.
 - **Tệp Âm Thanh Chuẩn Studio:**
   - Định dạng: `MP3` hoặc `M4A` chuẩn âm thanh sạch `48kHz`, tốc độ bit `128kbps – 192kbps`.
   - Dung lượng: `≤ 60MB`/bản thu.
@@ -143,7 +145,7 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 
 | Tên khóa | Phạm vi lưu | Mục đích sử dụng |
 | :--- | :--- | :--- |
-| `litibook_gate_session_v1` | `sessionStorage` | Ghi nhận phiên đã bước qua Cổng; tự động đưa về Cổng sau `45 phút` không hoạt động. |
+| `litibook_gate_session_v1` | `sessionStorage` | Ghi nhận trạng thái mở/đóng Cổng Đồi Mơ trong phiên (mặc định mở thẳng Sảnh SSR `hasPassedGate = true` theo Điều 2.1 `GEMINI.md`, chỉ ra Cổng khi người nghe chủ động bấm `CỔNG` / `Ra Cổng`). |
 | `litibook_theme_window_v3` | `localStorage` | Lưu trữ trạng thái Sáng/Đêm thủ công tương ứng với từng khung giờ sinh học. |
 | `litibook_progress_v1` | `localStorage` | Lưu trữ tiến độ nghe (số giây) theo từng tập và phiên bản tệp âm thanh (`trackUpdatedAt`). |
 | `litibook_reading_progress_v1` | `localStorage` | Lưu trữ tiến độ cuộn trang đọc chữ (tự động đánh dấu hoàn thành khi cuộn đạt `≥ 92%`). |
