@@ -45,3 +45,16 @@ Tài liệu này là **Hiến pháp bất khả xâm phạm** áp dụng cho to�
    - Chỉ sử dụng webfont có subset `vietnamese` đầy đủ (`Lora`, `Playfair Display`, `Be Vietnam Pro`) và chuỗi phông hệ thống dự phòng đủ 134/134 ký tự tiếng Việt (`Georgia`, `"Times New Roman"`, `-apple-system`, `"Helvetica Neue"`).
    - **Cấm dùng** các phông thiếu nguyên âm móc tiếng Việt (`ơ`, `ư`) như `Iowan Old Style`, `Charter`, `Athelas`, `Hoefler Text`, `Palatino`.
    - Tiêu đề tiếng Việt giữ `line-height ≥ 1.45` và dòng cắt `ellipsis` có đệm dọc `1–2px` để không bao giờ mất dấu chồng (`Ấ, Ề, Ổ, Ứ, ệ, ộ, ợ`).
+
+---
+
+## Điều 4. Kiến trúc Tách biệt Frontend – Backend (Cô lập Lỗi Tuyệt đối)
+
+1. **Tách rời hoàn toàn 2 ứng dụng độc lập (`frontend/` và `backend/`):**
+   - **Tuyệt đối không gộp chung** giao diện người dùng và logic xử lý dữ liệu/API vào cùng một ứng dụng hay một tiến trình duy nhất, nhằm tránh rủi ro một bên gặp sự cố làm sập toàn bộ hệ thống.
+   - Mỗi bên sở hữu `package.json`, `tsconfig.json`, biến môi trường (`.env`), cổng chạy (port) và quy trình build/deploy/restart riêng biệt.
+2. **Ranh giới trách nhiệm nghiêm ngặt:**
+   - **`frontend/` (Next.js App Router — mặc định cổng `3000`):** Chỉ đảm nhiệm giao diện đọc, trình phát Audio, định tuyến UI và gọi dữ liệu từ Backend thông qua lớp client duy nhất (`NEXT_PUBLIC_API_URL` / `INTERNAL_API_URL`). **Cấm** chứa route `/api/*`, **cấm** cài SDK cơ sở dữ liệu (`@supabase/supabase-js`) hay lưu trữ (`@aws-sdk/*`), **cấm** đọc/ghi trực tiếp tệp dữ liệu trên đĩa.
+   - **`backend/` (Node.js + Hono TypeScript — mặc định cổng `4000`):** Chỉ đảm nhiệm REST API (`/api/*`), Health Check (`/health`), xác thực phiên quản trị, truy vấn Supabase/JSON local và ký Presigned URL Cloudflare R2. Có xử lý lỗi toàn cục (`onError`) để không làm sập tiến trình khi phát sinh ngoại lệ.
+3. **Khả năng chịu lỗi độc lập (*Graceful Degradation*):**
+   - Mọi lệnh gọi API từ Frontend đều có `timeout` và `try/catch` an toàn: nếu Backend đang bảo trì hoặc tạm thời gián đoạn, Frontend vẫn khởi chạy và hiển thị giao diện bình thường thay vì lỗi trắng trang `500`.

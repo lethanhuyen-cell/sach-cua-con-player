@@ -1,31 +1,18 @@
 {
-  "name": "thu-vien-doi-mo",
-  "version": "1.0.0",
+  "name": "thu-vien-doi-mo-workspace",
+  "version": "2.0.0",
   "private": true,
-  "engines": {
-    "node": "22.x"
-  },
+  "description": "Thư viện Đồi Mơ — Kiến trúc tách biệt độc lập Frontend (frontend/) và Backend (backend/)",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build --webpack",
-    "start": "next start",
-    "typecheck": "tsc --noEmit"
-  },
-  "dependencies": {
-    "@aws-sdk/client-s3": "^3.750.0",
-    "@aws-sdk/s3-request-presigner": "^3.750.0",
-    "@supabase/supabase-js": "^2.48.1",
-    "next": "^16.4.6",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "devDependencies": {
-    "@types/node": "^20.17.19",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.5.33",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.3"
+    "install:backend": "pnpm --dir backend install",
+    "install:frontend": "pnpm --dir frontend install",
+    "dev:backend": "pnpm --dir backend run dev",
+    "dev:frontend": "pnpm --dir frontend run dev",
+    "build:backend": "pnpm --dir backend run build",
+    "build:frontend": "pnpm --dir frontend run build",
+    "start:backend": "pnpm --dir backend run start",
+    "start:frontend": "pnpm --dir frontend run start",
+    "typecheck:backend": "pnpm --dir backend run typecheck",
+    "typecheck:frontend": "pnpm --dir frontend run typecheck"
   }
 }

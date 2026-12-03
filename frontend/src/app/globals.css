@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   LITIBOOK DESIGN SYSTEM — PHƯƠNG ÁN A: ẤN BẢN GIẤY COTTON (BOTANICAL PAPER)
+   Strictly aligned with GEMINI.md Constitution & DESIGN_SYSTEM.md
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #F8F5EE;
+  --bg-surface: #F1ECE1;
+  --bg-elevated: #FDFBF6;
+  --border-hairline: #DED7C8;
+  --text-primary: #222923;
+  --text-secondary: #666D63;
+  --accent-primary: #354F3E;
+  --accent-primary-fg: #F8F5EE;
+  --accent-warm: #9E7B43;
+  --accent-warm-text: #7C5C2B;
+  --accent-berry: #9A5144;
+}
+
+html.dark {
+  --bg-canvas: #111613;
+  --bg-surface: #19201C;
+  --bg-elevated: #212A24;
+  --border-hairline: #2D3831;
+  --text-primary: #EFE9DC;
+  --text-secondary: #9EA69A;
+  --accent-primary: #89A892;
+  --accent-primary-fg: #111613;
+  --accent-warm: #D4AC6E;
+  --accent-warm-text: #D4AC6E;
+  --accent-berry: #CE7E6F;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-padding-top: 56px;
+  scroll-padding-bottom: 96px;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-be-vietnam), -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a,
+select,
+input,
+summary,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.input-shell {
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-shell:focus-within {
+  border-color: var(--accent-primary) !important;
+  box-shadow: 0 0 0 2px rgba(53, 79, 62, 0.2);
+}
+
+html.dark .input-shell:focus-within {
+  box-shadow: 0 0 0 2px rgba(137, 168, 146, 0.25);
+}
+
+.input-shell input:focus-visible,
+.input-shell select:focus-visible,
+.input-shell textarea:focus-visible {
+  outline: none;
+}
+
+.bedtime-range {
+  height: 32px;
+  touch-action: none;
+  cursor: pointer;
+}
+
+/* Vietnamese Typography Guardrails (134/134 glyphs, never clip stacked diacritics) */
+.font-editorial {
+  font-family: var(--font-lora), Georgia, "Times New Roman", serif;
+  line-height: 1.48;
+}
+
+h1.font-editorial,
+h2.font-editorial,
+h3.font-editorial {
+  text-wrap: balance;
+}
+
+.story-prose {
+  font-family: var(--font-lora), Georgia, "Times New Roman", serif;
+  line-height: 1.82;
+}
+
+.vn-eyebrow {
+  font-size: 11px;
+  line-height: 1.45;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.truncate,
+.line-clamp-1,
+.line-clamp-2,
+.line-clamp-3 {
+  padding-top: 1px;
+  padding-bottom: 2px;
+  line-height: 1.48;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ==========================================================================
+   FAIRYTALE AMBIENT MICRO-ATMOSPHERE (PA 1 Day & PA 2 Night)
+   Gentle GPU-composited opacity/transform; disabled on prefers-reduced-motion
+   ========================================================================== */
+@keyframes lanternBreathe {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes fireflyFloat {
+  0%, 100% {
+    opacity: 0.18;
+    transform: translate3d(0, 0, 0) scale(0.85);
+  }
+  45% {
+    opacity: 0.92;
+    transform: translate3d(3px, -6px, 0) scale(1.12);
+  }
+  75% {
+    opacity: 0.45;
+    transform: translate3d(-2px, -3px, 0) scale(0.95);
+  }
+}
+
+.lantern-aura {
+  animation: lanternBreathe 5.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.firefly-dot {
+  animation: fireflyFloat 5.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .lantern-aura,
+  .firefly-dot {
+    animation: none !important;
+    opacity: 0.45 !important;
+    transform: none !important;
+  }
+}

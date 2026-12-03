@@ -1,14 +1,14 @@
-# ARCHITECTURE — Litibook (Phiên bản 1.2)
+# ARCHITECTURE — Litibook (Phiên bản 2.0 — Tách biệt Frontend & Backend)
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
-| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) Release 1.0 · Tài liệu v1.3 (Đã phê duyệt chính thức) |
-| **Mục tiêu kiến trúc** | Tối giản vận hành, mở thẳng không cổng mã mời, tương thích tốt iOS Safari/Android Chrome, dữ liệu mở không khóa nền tảng |
-| **Trạng thái** | Đã đồng bộ theo Hiến pháp [GEMINI.md](../../GEMINI.md) & PRD v1.3 |
+| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) Release 1.0 · Kiến trúc v2.0 (Decoupled) |
+| **Mục tiêu kiến trúc** | Cô lập lỗi tuyệt đối giữa Frontend & Backend, triển khai độc lập từng dịch vụ, mở thẳng không cổng mã mời, tương thích tốt iOS Safari/Android Chrome |
+| **Trạng thái** | Đã đồng bộ theo Hiến pháp [GEMINI.md](../../GEMINI.md) Điều 4 |
 
 ---
 
-## 1. Tổng quan Kiến trúc Hệ thống
+## 1. Tổng quan Kiến trúc Hệ thống (Tách biệt Frontend – Backend)
 
 ```text
 ┌────────────────────────────────────────────────────────────────────┐
@@ -19,29 +19,41 @@
 └───────────────────────────────┬────────────────────────────────────┘
                                 │ HTTPS
 ┌───────────────────────────────▼────────────────────────────────────┐
-│              Litibook Web App & API (Next.js App Router)           │
-│                     Triển khai trên Vercel                         │
-│   • Route Người nghe: /, /books/[slug], /episodes/[id]             │
-│   • Route Quản trị:   /admin/* (Xác thực Admin tách biệt)          │
-│   • API Layer:        CRUD nội dung, Upload Media, Backup JSON     │
+│           FRONTEND ĐỘC LẬP (`frontend/` — Next.js App Router)      │
+│             Cổng mặc định: 3000 · Deploy riêng (VD: Vercel)        │
+│   • Chỉ lo giao diện: /, /halls/*, /books/*, /episodes/*, /admin/* │
+│   • 0 kết nối trực tiếp DB / R2 · Gọi API qua `apiClient.ts`       │
+│   • Graceful Degradation: Backend lỗi -> Frontend vẫn sống         │
+└───────────────────────────────┬────────────────────────────────────┘
+                                │ REST API (HTTPS + CORS + Cookie)
+┌───────────────────────────────▼────────────────────────────────────┐
+│           BACKEND API ĐỘC LẬP (`backend/` — Node.js + Hono TS)     │
+│        Cổng mặc định: 4000 · Deploy riêng (Render/Fly/VPS/Docker)  │
+│   • Health Check: GET /health                                      │
+│   • Public API:   GET /api/library, GET /api/episodes/:id          │
+│   • Admin API:    /api/admin/{login,session,books,episodes,...}    │
+│   • Global Error Handler: bắt mọi ngoại lệ, không sập tiến trình   │
 └──────────────┬──────────────────────────────────┬──────────────────┘
                │                                  │
                ▼                                  ▼
 ┌──────────────────────────────┐   ┌─────────────────────────────────┐
 │   Cơ sở dữ liệu & Auth       │   │   Lưu trữ Media (Audio & Ảnh)   │
 │   Supabase (PostgreSQL)      │   │   Cloudflare R2 (10GB · 0đ BW)  │
+│   (hoặc data/library_db.json)│   │   (hoặc backend/storage/uploads)│
 │ • books, parts, episodes     │   │ • Audio MP3/M4A (Range Request) │
 │ • voice_profiles, audio      │   │ • Ảnh bìa 3:4 & Tranh xen kẽ    │
 │ • illustrations              │   │ • Tải trực tiếp Presigned PUT   │
-│ • Supabase Auth (chỉ Admin)  │   │ • Không giới hạn băng thông nghe│
+│ • Admin Session HMAC Cookie  │   │ • Không giới hạn băng thông nghe│
 └──────────────────────────────┘   └─────────────────────────────────┘
 ```
 
 ### Lý do chọn ngăn xếp (Tech Stack Rationale)
-1. **Next.js (App Router + TypeScript + Tailwind CSS) trên Vercel:**
-   - Tận dụng trực tiếp kho GitHub & hạ tầng Vercel hiện có của dự án (`thuviencualiti`).
+1. **Frontend độc lập (`frontend/` — Next.js App Router + TypeScript + Tailwind CSS):**
    - Hỗ trợ Persistent Layout để **Mini-player không bao giờ bị ngắt âm thanh** khi người nghe chuyển trang giữa Trang chủ → Bộ sách → Tập.
-   - Gộp chung giao diện Người nghe, giao diện Quản trị và API trong 1 dự án duy nhất — cực kỳ gọn để bảo trì lâu dài.
+   - Hoàn toàn sạch khỏi phụ thuộc DB/Storage; deploy, rollback và nâng cấp giao diện độc lập không động chạm Backend.
+2. **Backend API độc lập (`backend/` — Node.js + Hono TypeScript):**
+   - Siêu nhẹ, chạy trên chuẩn Web Fetch API, xử lý CORS + Cookie + Multipart Upload + Global Error Handling gọn gàng.
+   - Triển khai trên tiến trình/dịch vụ riêng biệt (VPS, Docker, Render, Railway, Fly.io...); nếu Backend cần khởi động lại hoặc nâng cấp, Frontend không bị sập theo.
 2. **Supabase (PostgreSQL + Auth):**
    - Lưu trữ cấu trúc quan hệ sạch (`books → parts → episodes → audio_tracks / illustrations`, kèm `voice_profiles`).
    - Xác thực tài khoản Chủ thư viện (`ADM-001`) sẵn sàng, an toàn, có Row Level Security (RLS).

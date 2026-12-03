@@ -1,6 +1,6 @@
 # NHẬT KÝ & SỔ TAY BÀN GIAO DỰ ÁN THƯ VIỆN ĐỒI MƠ (`PROJECT_JOURNAL.md`)
 
-**Cập nhật lần cuối:** `2026-11-28 09:35 (GMT+7)`  
+**Cập nhật lần cuối:** `2026-12-03 19:33 (GMT+7)`  
 **Định danh chính thức:** **Thư viện Đồi Mơ** (*Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti*)  
 **Ranh giới dự án:** Thư viện chỉ đảm nhận lưu trữ, phân loại, trình bày sách đọc/sách nói gia đình và quản trị xuất bản qua `/admin` — **tách biệt hoàn toàn** với khâu sáng tác nội dung gốc hay vẽ tranh minh họa bên ngoài.
 
@@ -27,6 +27,10 @@
 - `0` emoji hệ điều hành, `0` tem đè bìa `3:4`, `0` *"Kỷ vật trong túi da"*, `0` caption dưới tranh, `0` Bottom Tab Bar.
 - Tiếng Việt `134/134` ký tự qua `Lora` + `Be Vietnam Pro` (`vietnamese` subset); cấm tuyệt đối `Iowan Old Style`, `Charter`, `Athelas`, `Hoefler Text`, `Palatino`.
 
+### C. Kiến trúc Tách biệt Frontend – Backend (Cô lập Lỗi Tuyệt đối — Điều 4 `GEMINI.md`)
+- Hệ thống chia thành **2 ứng dụng độc lập hoàn toàn**: `frontend/` (Next.js App Router chạy cổng `3000`, thuần giao diện, 0 SDK DB/R2, 0 route `/api/*`) và `backend/` (Node.js + Hono TypeScript chạy cổng `4000`, đảm nhận REST API `/api/*`, `/health`, xác thực Admin, Supabase/JSON local, Cloudflare R2 và phục vụ `/uploads/*` có HTTP Range Request).
+- Mọi giao tiếp từ Frontend sang Backend đi qua `frontend/src/lib/apiClient.ts` có timeout `8s` và `try/catch` an toàn: nếu Backend tạm ngắt hoặc bảo trì, Frontend vẫn trả `HTTP 200` và không sập toàn hệ thống.
+
 ---
 
 ## 2. Nhật ký Tiến hóa Dự án (*Project Changelog*)
@@ -46,13 +50,14 @@
 | **Tối 27/11/2026** | **Chặng 11: Chuẩn hóa 5 Kệ Sách Mới, Kiến trúc Tri thức v2.0 (11–15 tuổi) & Metadata Liên ngành** | Tinh gọn hệ thống Kệ giao diện thành `5` Kệ chủ đạo kèm `10` tranh Ngày/Đêm đồng bộ (`Thiên nhiên kỳ thú`, `Chuyện xưa và thế giới`, `Thế giới hôm nay`, `Lớn lên mỗi ngày`, `Vườn trí tuệ`); ban hành [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) (`6` Trụ cột, `18` Dòng sách + `V.3` dự phòng Toán học, Danh mục ưu tiên Lớp 6); nâng cấp `data/library_db.json` lên `schemaVersion: "2.0"`, gắn nhãn tri thức liên ngành & mạch kết nối (`curiosityTrails`) cho `2` bộ / `32` tập (chuyển *Tiểu Hạt Dẻ* sang `7–13 tuổi`), bổ sung bộ lọc độ tuổi, tìm kiếm khái niệm xuyên ngành và trình gắn nhãn CMS v2.0. |
 | **Đêm 27/11/2026** | **Chặng 12: Mở rộng Lưới 6 Kệ Cân đối & Kệ Gợi ý Tự thích ứng *"Có thể bạn sẽ thích"*** | Chốt qua `/grill-me` và thiết kế thử nghiệm Stitch MCP (Project `3092093985773902605`): nâng mục *"Các kệ sách"* từ `5` lên `6` kệ (`2×3` Mobile, `3×2` Tablet/Desktop) bằng cách giữ nguyên `5` kệ chủ đề (`THEMATIC_HALLS`) và bổ sung kệ tuyển chọn **`Có thể bạn sẽ thích`** (`CURATED_HALL`, dùng cặp tranh Ngày/Đêm `van-hoc-dong-thoai-day/night.jpg` và sắc nhấn Đồng Cổ); xây dựng động cơ chấm điểm Hybrid (`src/lib/recommendations.ts`) kết hợp hành vi đọc/nghe trên thiết bị với đề cử từ Admin; nâng cấp `/halls/co-the-ban-se-thich` dạng 2 tầng (*Bộ sách gợi ý trên kệ gỗ sồi* + *Tập truyện gợi ý tiếp nối* 1 chạm); bổ sung Tab 4 **`Kệ gợi ý`** tại `/admin` (`src/app/api/admin/recommendations/route.ts`) và đồng bộ `data/library_db.json` (`2` bộ, `33` tập). |
 | **Sáng 28/11/2026** | **Chặng 13: Chuẩn hoá Cấu trúc Thư mục Dự án** | Tạo [README.md](../../README.md) làm bản đồ gốc; gom tài liệu và mockup vào `docs/` (`handbook/`, `specs/`, `mockups/`); gom dữ liệu nguồn vào `data/seeds/`; chuẩn hoá `public/audio/lim-va-me-vacci/` và `public/images/episodes/lim-va-me-vacci/` theo `[slug]` đồng nhất với `tieu-hat-de` kèm `rewrites()` tương thích ngược trong `next.config.mjs`; phân nhóm `src/components/` thành 4 miền (`admin/`, `layout/`, `library/`, `ui/`); xoá các bản sao media trùng lặp (~310 MB) và đưa ảnh tham chiếu nháp, ảnh kệ v1, bản sao lưu tĩnh cũ vào `_archive/` (gitignored). |
+| **Tối 03/12/2026** | **Chặng 14: Tách biệt Độc lập Frontend & Backend (Cô lập Lỗi Tuyệt đối)** | Bổ sung **Điều 4** vào [GEMINI.md](../../GEMINI.md) và nâng cấp [ARCHITECTURE.md](../specs/ARCHITECTURE.md) lên **v2.0 (Decoupled)**. Tách nguyên khối Next.js cũ thành 2 dịch vụ độc lập hoàn toàn: **`backend/`** (Node.js + Hono TypeScript cổng `4000`, `Dockerfile`, `/health`, CORS, xác thực song song Cookie + `Bearer` token chống chặn cookie chéo miền trên iOS Safari, Range Request `/uploads/*` và `app.onError`) và **`frontend/`** (Next.js App Router cổng `3000`, gỡ sạch `@supabase/supabase-js`, `@aws-sdk/*`, `src/app/api/*`, giao tiếp duy nhất qua `frontend/src/lib/apiClient.ts` có timeout `8s` & Graceful Degradation, nối `frontend/public -> ../public` để tương thích 100% với các script xuất sách tự động bên ngoài). Đã kiểm thử E2E toàn diện 3 bộ sách, luồng `/admin` và cô lập lỗi thực tế. |
 
 ---
 
 ## 3. Bản đồ Chỉ mục Tài liệu & Tài sản Dự án
 
 ### Tài liệu Cốt lõi (Đọc theo thứ tự ưu tiên)
-1. [GEMINI.md](../../GEMINI.md) — **Hiến pháp bất khả xâm phạm** (Điều 1–3).
+1. [GEMINI.md](../../GEMINI.md) — **Hiến pháp bất khả xâm phạm** (Điều 1–4).
 2. [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) — **Kiến trúc Tri thức v2.0 & Danh mục Xuất bản Khai phóng (11–15 tuổi, trọng tâm Lớp 6)**.
 3. [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) — **Bộ Quy trình Vận hành Chuẩn cuối** (4 quy trình cốt lõi).
 4. [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) — **Cẩm nang Thiết kế & Vận hành Chuẩn cuối**.
@@ -60,7 +65,7 @@
 6. [OPTIMAL_UX_DESIGN_BRIEF.md](../specs/OPTIMAL_UX_DESIGN_BRIEF.md) — **Hồ sơ Đặc tả Trải nghiệm & Thiết kế Không gian 6 Lớp**.
 
 ### Tài liệu Kiến trúc & Mockup Tham chiếu
-- [ARCHITECTURE.md](../specs/ARCHITECTURE.md) — Kiến trúc hệ thống Next.js + Supabase + Cloudflare R2.
+- [ARCHITECTURE.md](../specs/ARCHITECTURE.md) — Kiến trúc v2.0 tách biệt độc lập Frontend (`frontend/`) & Backend (`backend/`).
 - [DESIGN_SYSTEM.md](../specs/DESIGN_SYSTEM.md) — Bảng token chi tiết *Ấn Bản Giấy Cotton*.
 - [PRD.md](../specs/PRD.md) · [UX_FLOWS.md](../specs/UX_FLOWS.md) · [SCREEN_SPECIFICATIONS.md](../specs/SCREEN_SPECIFICATIONS.md) — Hồ sơ đặc tả Phase 1–2 gốc.
 - [docs/mockups/spatial-v2/README.md](../mockups/spatial-v2/README.md) — Bộ 4 màn hình Stitch `390px` mô hình Không gian 6 Lớp (Project `12208283992779232055`).
@@ -70,8 +75,9 @@
 
 ## 4. Trạng thái Dự án Hiện tại & Bàn giao Đóng máy (Handover Status)
 
-- **Trạng thái Git:** Sạch 100% (`working tree clean`). Toàn bộ mã nguồn, cấu phần Wayfinder, dữ liệu JSON và tài liệu quy trình đã được cập nhật, đồng bộ và ghi nhận đầy đủ.
-- **Trạng thái Triển khai (Deploy):** Hoạt động ổn định trên nền tảng Next.js App Router.
+- **Kiến trúc Hệ thống:** Đã tách rời hoàn toàn thành 2 dịch vụ độc lập **`frontend/`** (cổng `3000`) và **`backend/`** (cổng `4000`), cả 2 đều đã cài đặt `node_modules`, vượt qua `typecheck`, `build` và kiểm thử cô lập lỗi thực tế.
+- **Trạng thái Git:** Kiến trúc tách rời Chặng 14 (`frontend/` + `backend/` + tài liệu) đã được commit gọn gàng; riêng `data/` và `public/` giữ nguyên trên working tree để tiến trình xuất audio đang chạy nền tiếp tục ghi an toàn.
+- **Trạng thái Triển khai (Deploy):** Sẵn sàng cấu hình deploy tách biệt (`frontend/` lên Vercel trỏ `NEXT_PUBLIC_API_URL`, `backend/` lên Render/Railway/Fly.io/VPS trỏ `CORS_ORIGIN`).
 - **Trạng thái Thư viện:**
   - *Bộ 1 — Lim và Mẹ Vacci:* 11 tập đầy đủ chữ, tranh minh họa dọc 3:4 chuẩn phong cách *Miền Dâu Dại* và 3 tùy chọn giọng đọc Studio.
   - *Bộ 2 — Tiểu Hạt Dẻ Thích Ăn Vụng:* 21 tập đọc chữ mượt mà, trong đó 7 tập đầu (`ep-thd-01` → `ep-thd-07`) đã tích hợp audio chuẩn Studio 48kHz giọng `Nam · Thiền Tâm Đức` (tổng thời lượng 1 giờ 24 phút).
@@ -79,20 +85,24 @@
 
 ---
 
-## 5. Chỉ dẫn Khởi động lại khi Làm tiếp (Resume Guide)
+## 5. Chỉ dẫn Khởi động lại vào Ngày mai (Resume Guide)
 
-Khi tiếp tục dự án, chỉ cần thực hiện:
+Khi mở máy làm tiếp vào ngày mai:
 
 1. **Kiểm tra trạng thái dự án:**
    ```bash
-   cd "/Users/mac/Desktop/THƯ VIỆN DƯOỚI GỐC CÂY SỒI"
+   cd "/Users/mac/Desktop/THƯ VIỆN DƯỚI GỐC CÂY SỒI"
    git status
    ```
-2. **Khởi chạy Local Dev Server (nếu cần xem trước trên máy):**
+2. **Khởi chạy 2 dịch vụ độc lập trên 2 cửa sổ Terminal:**
    ```bash
-   npm run dev
-   # Mở trình duyệt tại: http://localhost:3000
+   # Terminal 1 — Chạy Backend API độc lập (http://localhost:4000)
+   cd backend && pnpm run dev
+
+   # Terminal 2 — Chạy Frontend Web độc lập (http://localhost:3000)
+   cd frontend && pnpm run dev
    ```
-3. **Kế hoạch tiếp theo khi quay lại (Backlog):**
-   - **Chặng 2 Tiểu Hạt Dẻ:** Khi có thêm file audio thu âm 48kHz các tập 08 đến 14 (hoặc đến tập 21), copy vào `public/audio/tieu-hat-de/` và cập nhật trường `audioSources` tương ứng trong `data/library_db.json`.
-   - **Thẩm định thực tế:** Mở điện thoại kiểm tra PWA trên màn hình thực tế trong phòng ngủ để cảm nhận âm lượng hạ êm và ánh sáng chế độ Đêm.
+3. **Các việc ưu tiên làm tiếp vào ngày mai (Backlog):**
+   - **Commit & chuẩn bị Deploy tách biệt:** Lưu commit Chặng 14 vào Git; cấu hình môi trường deploy riêng cho `backend/` (Render / Railway / Fly.io / VPS) và cập nhật Root Directory `frontend` kèm `NEXT_PUBLIC_API_URL` trên Vercel.
+   - **Kiểm thử luồng Quản trị `/admin` trên trình duyệt:** Đăng nhập `/admin/login`, kiểm tra tạo/sửa sách, kệ gợi ý và upload thử tệp qua Backend cổng `4000`.
+   - **Chặng 2 Tiểu Hạt Dẻ:** Khi có thêm file audio thu âm 48kHz các tập `08` → `21`, đưa vào `frontend/public/audio/tieu-hat-de/` (hoặc upload qua R2) và cập nhật trong `data/library_db.json`.

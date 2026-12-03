@@ -6,47 +6,40 @@ Dự án này là nền tảng thư viện giới thiệu, lưu trữ, trình b�
 
 ---
 
-## Cấu trúc Thư mục Chuẩn
+## Cấu trúc Thư mục Chuẩn (Kiến trúc v2.0 — Tách biệt Frontend & Backend)
 
 ```text
 .
-├── GEMINI.md                     # Hiến pháp bất khả xâm phạm (Điều 1–3)
+├── GEMINI.md                     # Hiến pháp bất khả xâm phạm (Điều 1–4)
 ├── AGENTS.md                     # Chỉ dẫn khung Next.js App Router
 ├── README.md                     # Bản đồ tổng quan dự án
-├── next.config.mjs               # Cấu hình Next.js, headers & rewrites tương thích ngược
-├── package.json                  # Scripts & dependencies (Next.js 16, React 19, Tailwind)
-├── tsconfig.json                 # Cấu hình TypeScript (@/* -> ./src/*)
-├── index.html / 404.html / sw.js # Tệp chuyển hướng liên kết GitHub Pages cũ sang Vercel
+├── package.json                  # Scripts điều phối tiện lợi ở thư mục gốc
 │
-├── src/
-│   ├── app/                      # Next.js App Router pages & API routes (/admin, /api)
-│   ├── components/
-│   │   ├── admin/                # Bảng điều khiển & trình biên tập CMS (/admin)
-│   │   ├── layout/               # AppShell, LibraryWayfinder 5 nấc, SearchAndSavedSheet
-│   │   ├── library/              # Trang Kệ sách, Chi tiết bộ sách, Trang đọc văn học
-│   │   └── ui/                   # BookCover, Icons SVG nét mảnh, StorybookHeroStage
-│   ├── context/                  # LibraryPlayerContext (Web Audio GainNode & tiến độ đọc/nghe)
-│   └── lib/                      # Repository kép (JSON/Supabase), R2, halls, knowledge, presets
+├── frontend/                     # ỨNG DỤNG GIAO DIỆN ĐỘC LẬP (Next.js 16 · Cổng 3000)
+│   ├── package.json              # Thuần UI (Next.js, React 19, Tailwind — 0 SDK DB/R2)
+│   ├── next.config.mjs           # Cấu hình Next.js, headers & rewrites tương thích ngược
+│   ├── src/
+│   │   ├── app/                  # Các trang giao diện (/, /halls, /books, /episodes, /admin)
+│   │   ├── components/           # 4 miền: admin/, layout/, library/, ui/
+│   │   ├── context/              # LibraryPlayerContext (Web Audio GainNode & tiến độ đọc/nghe)
+│   │   └── lib/                  # apiClient.ts (timeout + chịu lỗi), halls, knowledge, presets
+│   └── public/                   # Tài sản tĩnh: audio/, icons/, images/, sw.js
+│
+├── backend/                      # DỊCH VỤ API ĐỘC LẬP (Node.js + Hono TS · Cổng 4000)
+│   ├── package.json              # Hono, Supabase SDK, AWS S3/R2 Presigner
+│   ├── src/
+│   │   ├── index.ts              # Server độc lập, /health, CORS, Range Request /uploads/*, onError
+│   │   ├── routes/               # library.ts (/api/library, /api/episodes/:id) & admin.ts
+│   │   └── lib/                  # repository.ts (JSON/Supabase), auth.ts, r2.ts, knowledge.ts
+│   └── storage/uploads/          # Thư mục lưu tệp tải lên cục bộ (gitignored)
 │
 ├── data/
 │   ├── library_db.json           # Cơ sở dữ liệu thư viện cục bộ hiện hành
-│   └── seeds/                    # Dữ liệu nguồn đồng bộ ban đầu (episodes.json, tieu_hat_de_episodes.json)
-│
-├── public/
-│   ├── audio/                    # Kho âm thanh 48kHz chia theo [slug] bộ sách
-│   │   ├── lim-va-me-vacci/
-│   │   └── tieu-hat-de/
-│   ├── icons/                    # Favicon & biểu tượng PWA (32, 180, 192, 512)
-│   ├── images/
-│   │   ├── books/                # Tranh bìa đại diện bộ sách (3:4)
-│   │   ├── episodes/             # Bìa tập & tranh minh họa chia theo [slug]/[tap]
-│   │   ├── halls/                # Cặp tranh Ngày/Đêm cho các Kệ sách
-│   │   └── home/                 # Cặp tranh Ngày/Đêm Cổng Đồi Mơ & Sảnh sách
-│   └── uploads/                  # Thư mục nhận tệp tải lên cục bộ qua /admin
+│   └── seeds/                    # Dữ liệu nguồn đồng bộ ban đầu
 │
 ├── docs/
 │   ├── handbook/                 # Sổ tay vận hành, nhật ký bàn giao & kiến trúc tri thức
-│   ├── specs/                    # Hồ sơ đặc tả PRD, UX Flows, Design System, Architecture
+│   ├── specs/                    # Hồ sơ đặc tả PRD, UX Flows, Design System, Architecture v2.0
 │   └── mockups/                  # Bộ mockup đối chiếu 390px (package-a, spatial-v2)
 │
 ├── scripts/                      # Công cụ Python đồng bộ và dựng dữ liệu sạch
@@ -74,12 +67,16 @@ Dự án này là nền tảng thư viện giới thiệu, lưu trữ, trình b�
 
 ---
 
-## Khởi chạy & Kiểm tra Cục bộ
+## Khởi chạy & Kiểm tra Cục bộ (2 Dịch vụ Độc lập)
 
 ```bash
-# Chạy môi trường phát triển tại http://localhost:3000
-npm run dev
+# Terminal 1 — Chạy Backend API độc lập tại http://localhost:4000
+cd backend && pnpm run dev
 
-# Kiểm tra toàn vẹn TypeScript và đóng gói sản phẩm Next.js
-npm run typecheck && npm run build
+# Terminal 2 — Chạy Frontend Web độc lập tại http://localhost:3000
+cd frontend && pnpm run dev
+
+# Kiểm tra TypeScript & đóng gói riêng từng bên
+cd backend && pnpm run typecheck && pnpm run build
+cd frontend && pnpm run typecheck && pnpm run build
 ```
