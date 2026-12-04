@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T11:42:28.758Z",
+  "exportedAt": "2026-12-04T11:42:33.967Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -4869,7 +4869,8 @@
       "title": "Lời mở đầu: Nơi sợi dây đàn chạm vào sự tĩnh lặng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "21d1d837-8efb-45be-9db4-43a2ab535228",
