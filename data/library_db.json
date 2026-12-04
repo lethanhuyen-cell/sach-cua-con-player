@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T10:54:28.000Z",
+  "exportedAt": "2026-12-04T11:05:14.453Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -217,6 +217,169 @@
         "isRecommended": true,
         "recommendedOrder": 1
       }
+    },
+    {
+      "id": "2108cb6e-57b1-465e-96f7-bf8822b29240",
+      "slug": "giai-ma-cac-nen-van-minh",
+      "title": "Giải Mã Các Nền Văn Minh",
+      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
+      "description": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Khảo cổ & Công nghệ cổ đại",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover-af60d687.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "chapters",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 3,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:05.743Z",
+      "updatedAt": "2026-12-04T11:05:05.743Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "secondaryLines": [
+          "I.1",
+          "IV.1"
+        ],
+        "narrativeForm": "khao-co-giai-ma",
+        "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại"
+      }
+    },
+    {
+      "id": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
+      "slug": "nhung-khuc-quanh-lich-su",
+      "title": "Những Khúc Quanh Lịch Sử",
+      "subtitle": "Địa chính trị, bước ngoặt đế chế và bản lĩnh tự chủ",
+      "description": "40 hồ sơ phi hư cấu giải mã các bước ngoặt lịch sử thế giới và Việt Nam qua lăng kính địa chính trị, thủy văn, ngoại giao và sức bền văn hóa.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Địa chính trị & Di sản",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/nhung-khuc-quanh-lich-su-cover-4343ef79.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "chapters",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 4,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:07.347Z",
+      "updatedAt": "2026-12-04T11:05:07.347Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.2",
+        "secondaryLines": [
+          "IV.1"
+        ],
+        "narrativeForm": "dia-chinh-tri-lich-su",
+        "recommendedNote": "Bước ngoặt lịch sử qua lăng kính địa chính trị & chiến lược"
+      }
+    },
+    {
+      "id": "2f3d6f73-8371-4194-a4af-bb7f78fb5aeb",
+      "slug": "mat-ma-hanh-tinh-xanh",
+      "title": "Mật Mã Hành Tinh Xanh",
+      "subtitle": "Kiến tạo mảng, đại dương, khí hậu cổ và Trái Đất sống",
+      "description": "25 hồ sơ phi hư cấu khám phá khoa học Trái Đất, thiên văn hành tinh, hải dương học và địa chất Việt Nam.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú + Chuyện xưa và thế giới · Khoa học Trái Đất & Đại dương",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/mat-ma-hanh-tinh-xanh-cover-346c4841.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "chapters",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 5,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:09.021Z",
+      "updatedAt": "2026-12-04T11:05:09.021Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.2",
+        "secondaryLines": [
+          "II.1"
+        ],
+        "narrativeForm": "khoa-hoc-trai-dat",
+        "recommendedNote": "Khám phá cơ chế vận hành của Trái Đất & đại dương"
+      }
+    },
+    {
+      "id": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
+      "slug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "title": "Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "subtitle": "Lịch sử phát minh, vật lý, hóa học và sinh học sự sống",
+      "description": "30 hồ sơ phi hư cấu giải mã cơ chế vật lý, hóa học, sinh học vi mô và những phát minh khoa học định hình thế giới.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú + Thế giới hôm nay · Vật lý vi mô & Phát minh",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover-bc0a7332.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "chapters",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 6,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:10.599Z",
+      "updatedAt": "2026-12-04T11:05:10.599Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.1",
+        "secondaryLines": [
+          "II.1",
+          "IV.2"
+        ],
+        "narrativeForm": "khoa-hoc-thuc-chung",
+        "recommendedNote": "Khoa học thực chứng & lịch sử phát minh"
+      }
+    },
+    {
+      "id": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
+      "slug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "title": "Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "subtitle": "Âm học nhạc cụ, hóa học sắc màu, kiến trúc bản địa & tâm trí",
+      "description": "10 hồ sơ phi hư cấu khám phá vật lý âm thanh, sắc màu thủ công, kiến trúc thích nghi khí hậu và khoa học tự chủ tâm trí.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Vườn trí tuệ + Lớn lên mỗi ngày · Âm học, Mỹ thuật & Nghệ thuật sống",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/thanh-am-sac-mau-va-nghe-thuat-song-cover-fac3cfcf.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "chapters",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 7,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:12.112Z",
+      "updatedAt": "2026-12-04T11:05:12.112Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.1",
+        "secondaryLines": [
+          "I.1",
+          "V.1"
+        ],
+        "narrativeForm": "nghe-thuat-nhan-van",
+        "recommendedNote": "Giao thoa giữa âm học, vật liệu tự nhiên và nghệ thuật sống"
+      }
     }
   ],
   "parts": [
@@ -291,6 +454,51 @@
       "coverUrl": "",
       "sortOrder": 5,
       "createdAt": "2026-12-03T20:22:02+07:00"
+    },
+    {
+      "id": "ebec8748-c4cc-4455-a7f5-7cf38e56821d",
+      "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
+      "title": "Lời mở đầu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T11:05:05.743Z"
+    },
+    {
+      "id": "319ccd41-e43c-4953-ba26-eab55f2436fc",
+      "bookId": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
+      "title": "Lời mở đầu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T11:05:07.347Z"
+    },
+    {
+      "id": "e6ce0930-55f5-47fc-81fe-8b10eb36c73c",
+      "bookId": "2f3d6f73-8371-4194-a4af-bb7f78fb5aeb",
+      "title": "Lời mở đầu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T11:05:09.021Z"
+    },
+    {
+      "id": "2cac4575-73cb-449e-9802-39b8118608fd",
+      "bookId": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
+      "title": "Lời mở đầu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T11:05:10.599Z"
+    },
+    {
+      "id": "d48ba6b0-5afb-4606-b12f-ba3003f952b8",
+      "bookId": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
+      "title": "Lời mở đầu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T11:05:12.112Z"
     }
   ],
   "episodes": [
@@ -2426,6 +2634,149 @@
         "cognitiveDensity": "gentle",
         "narrativeForm": "doi-thoai-suy-tuong"
       }
+    },
+    {
+      "id": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
+      "partId": "ebec8748-c4cc-4455-a7f5-7cf38e56821d",
+      "episodeCode": "00",
+      "title": "Lời mở đầu: Hành trình khám phá Giải Mã Các Nền Văn Minh",
+      "summary": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
+      "categoryTag": "Khảo cổ học",
+      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/00/cover.jpg",
+      "contentMarkdown": "# Lời mở đầu: Hành trình khám phá Giải Mã Các Nền Văn Minh\n\nMỗi cổ vật còn sót lại dưới lớp phù sa, tro núi lửa hay đáy biển sâu đều là một bản ghi chép câm lặng về trí tuệ nhân loại. Bộ sách **Giải Mã Các Nền Văn Minh** (*40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm*) mở ra 40 hồ sơ phi hư cấu được biên soạn cho những khoảng lặng ban đêm — nơi từng sự kiện, hiện vật và cơ chế khoa học được đặt dưới ánh đèn chậm rãi, có bằng chứng khảo cứu và mạch kể điềm tĩnh.\n\nChuỗi 40 hồ sơ lần theo dấu tích khảo cổ học hiện đại từ những khu bảo tồn đá cổ nhất trên cao nguyên Anatolia đến kỹ nghệ luyện kim, thủy lợi và sơn ta nghìn năm trên dải đất Việt Nam. Mỗi tập có thời lượng đọc nghe từ mười lăm đến hai mươi phút, đi qua sáu lớp soi chiếu: từ một chi tiết bất ngờ mở cửa câu chuyện, đến bài toán vật lý hay bối cảnh lịch sử phía sau, cuộc giải mã của giới khoa học, một hiểu lầm phổ biến được gạn lọc lại, mắt xích với thế giới hôm nay và khoảng lặng suy tưởng trước khi khép trang.\n\nToàn bộ 40 hồ sơ của bộ sách được sắp đặt thành 5 chặng liên hoàn theo đúng trình tự khám phá:\n\n**Phần 1: Những Bình Minh Bị Lãng Quên & Các Dòng Sông Phương Đông** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp* và nối tiếp đến *Kênh Ngầm Qanat Và Khu Vườn Sa Mạc Ba Tư*.\n\n**Phần 2: Địa Trung Hải, Sa Mạc Đá, Châu Phi & Bắc Âu** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Đảo Crete — Cung Điện Mê Cung Của Người Minoan* và nối tiếp đến *Đá Mặt Trời Và Con Thuyền Vượt Băng Của Người Viking*.\n\n**Phần 3: Châu Mỹ Rừng Mưa, Đỉnh Núi & Đại Dương Không La Bàn** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Đầu Đá Khổng Lồ Và Bóng Cao Su Của Người Olmec* và nối tiếp đến *Mộng Gỗ Không Đinh Và Thép Gấp Lớp Nhật Bản*.\n\n**Phần 4: Đông Nam Á & Cội Nguồn Việt Nam Dưới Lăng Kính Khảo Cổ Hiện Đại** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Thuyền Khâu Dây Dừa Và Mạng Lưới Gió Mùa Đông Nam Á* và nối tiếp đến *Sơn Ta Nghìn Năm Và Bí Mật Mộ Thuyền Cổ Việt Khê*.\n\n**Phần 5: Hồ Sơ Giải Mã Xuyên Văn Minh — Công Nghệ & Bí Ẩn Nhân Loại** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Những Hệ Chữ Viết Loài Người Vẫn Chưa Giải Mã Được* và nối tiếp đến *Vì Sao Những Nền Văn Minh Vĩ Đại Biến Mất?*.\n\nMinh họa của toàn bộ chuỗi hồ sơ tuân theo chuẩn mực **Atmospheric Chiaroscuro Ink & Mineral Gouache** khổ dọc tràn viền — giữ nét khắc mảnh của bản vẽ khảo cổ và sinh học trên nền màu khoáng dịu mắt ban đêm, tách bạch một điểm nhìn chính và dành lại khoảng thở tĩnh lặng cho trí tưởng tượng.\n\nTừ nền tảng tri thức thực chứng về khảo cổ học, bộ sách lần lượt xuất bản tuần tự từ Tập 01 trở đi, từng bước hoàn thiện trọn vẹn 40 tập như một tủ hồ sơ đêm khuya bền bỉ trên Thư viện Đồi Mơ.",
+      "wordCount": 603,
+      "isTextOnly": true,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-04T11:05:05.743Z",
+      "createdAt": "2026-12-04T11:05:05.743Z",
+      "updatedAt": "2026-12-04T11:05:05.743Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "secondaryLines": [
+          "I.1",
+          "IV.1"
+        ],
+        "narrativeForm": "khao-co-giai-ma",
+        "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại"
+      }
+    },
+    {
+      "id": "98289661-370e-4210-a071-8a8094b0c660",
+      "bookId": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
+      "partId": "319ccd41-e43c-4953-ba26-eab55f2436fc",
+      "episodeCode": "00",
+      "title": "Lời mở đầu: Hành trình khám phá Những Khúc Quanh Lịch Sử",
+      "summary": "40 hồ sơ phi hư cấu giải mã các bước ngoặt lịch sử thế giới và Việt Nam qua lăng kính địa chính trị, thủy văn, ngoại giao và sức bền văn hóa.",
+      "categoryTag": "Bước ngoặt nhân loại",
+      "coverUrl": "/images/episodes/nhung-khuc-quanh-lich-su/00/cover.jpg",
+      "contentMarkdown": "# Lời mở đầu: Hành trình khám phá Những Khúc Quanh Lịch Sử\n\nLịch sử không chỉ là những niên biểu chiến trận rời rạc, mà là mạng lưới những lựa chọn địa chính trị, thủy văn, ngoại giao và sức bền văn hóa. Bộ sách **Những Khúc Quanh Lịch Sử** (*Địa chính trị, bước ngoặt đế chế và bản lĩnh tự chủ*) mở ra 40 hồ sơ phi hư cấu được biên soạn cho những khoảng lặng ban đêm — nơi từng sự kiện, hiện vật và cơ chế khoa học được đặt dưới ánh đèn chậm rãi, có bằng chứng khảo cứu và mạch kể điềm tĩnh.\n\nChuỗi 40 hồ sơ lật mở từng khúc quanh quyết định vận mệnh các quốc gia và đế chế — nơi một con nước thủy triều, một tuyến hải trình gió mùa hay một đạo luật khắc trên phiến đá đã rẽ dòng lịch sử nhân loại. Mỗi tập có thời lượng đọc nghe từ mười lăm đến hai mươi phút, đi qua sáu lớp soi chiếu: từ một chi tiết bất ngờ mở cửa câu chuyện, đến bài toán vật lý hay bối cảnh lịch sử phía sau, cuộc giải mã của giới khoa học, một hiểu lầm phổ biến được gạn lọc lại, mắt xích với thế giới hôm nay và khoảng lặng suy tưởng trước khi khép trang.\n\nToàn bộ 40 hồ sơ của bộ sách được sắp đặt thành 5 chặng liên hoàn theo đúng trình tự khám phá:\n\n**Phần 1: Bình Minh Nhân Loại, Luật Pháp & Những Đế Chế Đầu Tiên** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết* và nối tiếp đến *Kỷ Nguyên Trục — Khi Khổng Tử, Đức Phật Và Socrates Cùng Đặt Câu Hỏi*.\n\n**Phần 2: Địa Trung Hải, Con Đường Tơ Lụa & Bàn Cờ Các Đế Chế Cổ Đại** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Lá Phiếu Gốm Ở Athens — Thử Nghiệm Dân Chủ Đầu Tiên Và Mặt Trái* và nối tiếp đến *Năm 476 Và Sự Chuyển Mình Nghìn Năm Của Đế Chế La Mã*.\n\n**Phần 3: Biển Đông Nam Á Gió Mùa & Cội Nguồn Văn Lang – Âu Lạc** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Nhịp Đập Gió Mùa — Vì Sao Đông Nam Á Là Ngã Tư Hàng Hải Cổ Đại?* và nối tiếp đến *Chăm-Pa Và Phù Nam — Hai Cường Quốc Biển Trên Dải Đất Việt Nam Cổ*.\n\n**Phần 4: Một Nghìn Năm Bắc Thuộc: Cuộc Đấu Tranh Giữ Bản Sắc & Chủ Quyền** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Nghịch Lý Giao Châu — Vì Sao 1.000 Năm Không Thể Đồng Hóa Người Việt?* và nối tiếp đến *Tiếng Việt Đi Qua Nghìn Năm — Cuộc Chiến Thầm Lặng Của Ngôn Ngữ*.\n\n**Phần 5: Khúc Quanh Thế Kỷ X & Những Quy Luật Lịch Sử Xuyên Thời Đại** gồm 8 hồ sơ, mở đầu bằng câu chuyện *Năm 905 — Nước Cờ Không Tiếng Gươm Của Khúc Thừa Dụ Ở Đại La* và nối tiếp đến *Quy Luật Của Những Khúc Quanh — Vì Sao Có Đế Chế Tan Biến, Có Dân Tộc Trường Tồn?*.\n\nMinh họa của toàn bộ chuỗi hồ sơ tuân theo chuẩn mực **Atmospheric Chiaroscuro Ink & Mineral Gouache** khổ dọc tràn viền — giữ nét khắc mảnh của bản vẽ khảo cổ và sinh học trên nền màu khoáng dịu mắt ban đêm, tách bạch một điểm nhìn chính và dành lại khoảng thở tĩnh lặng cho trí tưởng tượng.\n\nTừ nền tảng tri thức thực chứng về bước ngoặt nhân loại, bộ sách lần lượt xuất bản tuần tự từ Tập 01 trở đi, từng bước hoàn thiện trọn vẹn 40 tập như một tủ hồ sơ đêm khuya bền bỉ trên Thư viện Đồi Mơ.",
+      "wordCount": 656,
+      "isTextOnly": true,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-04T11:05:07.347Z",
+      "createdAt": "2026-12-04T11:05:07.347Z",
+      "updatedAt": "2026-12-04T11:05:07.347Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.2",
+        "secondaryLines": [
+          "IV.1"
+        ],
+        "narrativeForm": "dia-chinh-tri-lich-su",
+        "recommendedNote": "Bước ngoặt lịch sử qua lăng kính địa chính trị & chiến lược"
+      }
+    },
+    {
+      "id": "3dcc1e37-1cbb-425c-bc8e-82cbdd85df86",
+      "bookId": "2f3d6f73-8371-4194-a4af-bb7f78fb5aeb",
+      "partId": "e6ce0930-55f5-47fc-81fe-8b10eb36c73c",
+      "episodeCode": "00",
+      "title": "Lời mở đầu: Hành trình khám phá Mật Mã Hành Tinh Xanh",
+      "summary": "25 hồ sơ phi hư cấu khám phá khoa học Trái Đất, thiên văn hành tinh, hải dương học và địa chất Việt Nam.",
+      "categoryTag": "Khoa học Trái Đất",
+      "coverUrl": "/images/episodes/mat-ma-hanh-tinh-xanh/00/cover.jpg",
+      "contentMarkdown": "# Lời mở đầu: Hành trình khám phá Mật Mã Hành Tinh Xanh\n\nBên dưới lớp vỏ đá bình yên mà con người đặt chân mỗi ngày là một hành tinh đang chuyển dịch không ngừng theo chu kỳ hàng triệu năm. Bộ sách **Mật Mã Hành Tinh Xanh** (*Kiến tạo mảng, đại dương, khí hậu cổ và Trái Đất sống*) mở ra 25 hồ sơ phi hư cấu được biên soạn cho những khoảng lặng ban đêm — nơi từng sự kiện, hiện vật và cơ chế khoa học được đặt dưới ánh đèn chậm rãi, có bằng chứng khảo cứu và mạch kể điềm tĩnh.\n\nChuỗi 25 hồ sơ khám phá cơ chế vận hành của Trái Đất sống: từ các mảng kiến tạo nâng dãy Himalaya, những dòng hải lưu điều hòa khí hậu toàn cầu đến hệ thống hang động đá vôi và vùng châu thổ đặc thù của Việt Nam. Mỗi tập có thời lượng đọc nghe từ mười lăm đến hai mươi phút, đi qua sáu lớp soi chiếu: từ một chi tiết bất ngờ mở cửa câu chuyện, đến bài toán vật lý hay bối cảnh lịch sử phía sau, cuộc giải mã của giới khoa học, một hiểu lầm phổ biến được gạn lọc lại, mắt xích với thế giới hôm nay và khoảng lặng suy tưởng trước khi khép trang.\n\nToàn bộ 25 hồ sơ của bộ sách được sắp đặt thành 5 chặng liên hoàn theo đúng trình tự khám phá:\n\n**Phần 1: Hệ Tọa Độ Vô Hình & Cơ Học Thiên Thể Của Trái Đất** gồm 6 hồ sơ, mở đầu bằng câu chuyện *Tấm Lưới Vô Hình Ôm Lấy Trái Đất Và Bài Toán Kinh Độ Trên Biển* và nối tiếp đến *Sao Bắc Cực, Từ Trường Và Nghệ Thuật Định Hướng Giữa Màn Đêm*.\n\n**Phần 2: Kiến Tạo Mảng & Điêu Khắc Địa Chất Hàng Triệu Năm** gồm 4 hồ sơ, mở đầu bằng câu chuyện *Sóng Địa Chấn Soi Vào Tâm Trái Đất Và Siêu Lục Địa Pangaea* và nối tiếp đến *Hóa Học Của Nước Mưa Và Kiến Trúc Hang Động Đá Vôi Sơn Đoòng*.\n\n**Phần 3: Đại Dương Không Khí & Động Cơ Khí Hậu Toàn Cầu** gồm 5 hồ sơ, mở đầu bằng câu chuyện *Năm Tầng Khí Quyển — Tấm Khiên Đốt Cháy Thiên Thạch Và Giữ Nhiệt Hành Tinh* và nối tiếp đến *Lõi Băng Nam Cực Kể Gì Về Lịch Sử Khí Hậu 800.000 Năm Qua?*.\n\n**Phần 4: Thủy Quyển, Dòng Sông Ngầm & Nhịp Đập Đại Dương** gồm 4 hồ sơ, mở đầu bằng câu chuyện *Tuổi Thật Của Giọt Nước — Hành Trình Tỉ Năm Không Mất Đi Một Phân Tử* và nối tiếp đến *Băng Chuyền Nhiệt Muối Đại Dương Và Lực Hút Thủy Triều Của Mặt Trăng*.\n\n**Phần 5: Lớp Vỏ Sự Sống & Dấu Chân Nhân Loại Trên Bản Đồ Địa Lí** gồm 6 hồ sơ, mở đầu bằng câu chuyện *Năm Trăm Năm Cho Một Xăng-Ti-Mét Đất — Hệ Sinh Thái Dưới Bàn Chân* và nối tiếp đến *Đọc Vị Một Vùng Đất — Cách Nhà Địa Lí Nhìn Thấy Lịch Sử Trong Cảnh Quan*.\n\nMinh họa của toàn bộ chuỗi hồ sơ tuân theo chuẩn mực **Atmospheric Chiaroscuro Ink & Mineral Gouache** khổ dọc tràn viền — giữ nét khắc mảnh của bản vẽ khảo cổ và sinh học trên nền màu khoáng dịu mắt ban đêm, tách bạch một điểm nhìn chính và dành lại khoảng thở tĩnh lặng cho trí tưởng tượng.\n\nTừ nền tảng tri thức thực chứng về khoa học trái đất, bộ sách lần lượt xuất bản tuần tự từ Tập 01 trở đi, từng bước hoàn thiện trọn vẹn 25 tập như một tủ hồ sơ đêm khuya bền bỉ trên Thư viện Đồi Mơ.",
+      "wordCount": 638,
+      "isTextOnly": true,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-04T11:05:09.021Z",
+      "createdAt": "2026-12-04T11:05:09.021Z",
+      "updatedAt": "2026-12-04T11:05:09.021Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.2",
+        "secondaryLines": [
+          "II.1"
+        ],
+        "narrativeForm": "khoa-hoc-trai-dat",
+        "recommendedNote": "Khám phá cơ chế vận hành của Trái Đất & đại dương"
+      }
+    },
+    {
+      "id": "d982f5ea-c429-4a07-bec6-cf3c57304565",
+      "bookId": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
+      "partId": "2cac4575-73cb-449e-9802-39b8118608fd",
+      "episodeCode": "00",
+      "title": "Lời mở đầu: Hành trình khám phá Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "summary": "30 hồ sơ phi hư cấu giải mã cơ chế vật lý, hóa học, sinh học vi mô và những phát minh khoa học định hình thế giới.",
+      "categoryTag": "Quy luật vạn vật",
+      "coverUrl": "/images/episodes/the-gioi-vi-mo-va-quy-luat-van-vat/00/cover.jpg",
+      "contentMarkdown": "# Lời mở đầu: Hành trình khám phá Thế Giới Vi Mô & Quy Luật Vạn Vật\n\nMọi quy luật lớn lao của vũ trụ đều khởi đi từ cấu trúc của những hạt nhỏ bé không thể nhìn thấy bằng mắt thường. Bộ sách **Thế Giới Vi Mô & Quy Luật Vạn Vật** (*Lịch sử phát minh, vật lý, hóa học và sinh học sự sống*) mở ra 30 hồ sơ phi hư cấu được biên soạn cho những khoảng lặng ban đêm — nơi từng sự kiện, hiện vật và cơ chế khoa học được đặt dưới ánh đèn chậm rãi, có bằng chứng khảo cứu và mạch kể điềm tĩnh.\n\nChuỗi 30 hồ sơ đưa bạn đi qua thế giới vi mô và những cuộc cách mạng tri thức khoa học thực chứng: từ cấu tạo tế bào, phản ứng hóa học của vật chất quanh ta đến ánh sáng, trọng lực và nhịp quay của các thiên thể. Mỗi tập có thời lượng đọc nghe từ mười lăm đến hai mươi phút, đi qua sáu lớp soi chiếu: từ một chi tiết bất ngờ mở cửa câu chuyện, đến bài toán vật lý hay bối cảnh lịch sử phía sau, cuộc giải mã của giới khoa học, một hiểu lầm phổ biến được gạn lọc lại, mắt xích với thế giới hôm nay và khoảng lặng suy tưởng trước khi khép trang.\n\nToàn bộ 30 hồ sơ của bộ sách được sắp đặt thành 5 chặng liên hoàn theo đúng trình tự khám phá:\n\n**Phần 1: Phương Pháp Khoa Học & Thước Đo Vũ Trụ** gồm 3 hồ sơ, mở đầu bằng câu chuyện *Nghệ Thuật Nghi Ngờ Có Kiểm Chứng — Phương Pháp Khoa Học Ra Đời Thế Nào?* và nối tiếp đến *Ai Định Nghĩa Một Mét Và Một Giây? Cuộc Cách Mạng Hệ Đo Lường Quốc Tế*.\n\n**Phần 2: Kiến Trúc Vật Chất, Dưỡng Khí & Khoa Học Vật Liệu** gồm 6 hồ sơ, mở đầu bằng câu chuyện *Chuyển Động Nhiệt Vô Hình — Vì Sao Nước Đá Nổi Và Sương Sớm Ngưng Tụ?* và nối tiếp đến *Khoa Học Tách Chất — Từ Ruộng Muối Ven Biển Đến Chiết Xuất Tinh Dầu Và Nước Sạch*.\n\n**Phần 3: Tế Bào, Vi Sinh Vật & Mạng Lưới Ngầm Của Rừng Già** gồm 6 hồ sơ, mở đầu bằng câu chuyện *Thành Phố Đêm Trong Một Tế Bào — Ba Mươi Nghìn Tỉ Đơn Vị Sống Đang Làm Gì?* và nối tiếp đến *Wood Wide Web — Mạng Internet Bằng Sợi Nấm Dưới Đáy Rừng Đêm*.\n\n**Phần 4: Cuộc Đổ Bộ Của Thực Vật & Tiến Hóa Động Vật** gồm 5 hồ sơ, mở đầu bằng câu chuyện *Khi Màu Xanh Rời Đại Dương Lên Cạn — Từ Thảm Rêu Đến Rừng Dương Xỉ Hóa Than* và nối tiếp đến *Kỳ Lân Châu Á Sao La Và Hiệu Ứng Quân Bài Domino Trong Hệ Sinh Thái*.\n\n**Phần 5: Lực Vô Hình, Bảo Toàn Năng Lượng & Thiên Văn Đêm Khuya** gồm 10 hồ sơ, mở đầu bằng câu chuyện *Giải Phẫu Những Tương Tác Vô Hình — Từ Đàn Hồi Lò Xo Đến Từ Trường Vũ Trụ* và nối tiếp đến *Hai Trăm Tỉ Ngôi Sao Trong Dải Ngân Hà — Chúng Ta Được Dệt Từ Bụi Sao*.\n\nMinh họa của toàn bộ chuỗi hồ sơ tuân theo chuẩn mực **Atmospheric Chiaroscuro Ink & Mineral Gouache** khổ dọc tràn viền — giữ nét khắc mảnh của bản vẽ khảo cổ và sinh học trên nền màu khoáng dịu mắt ban đêm, tách bạch một điểm nhìn chính và dành lại khoảng thở tĩnh lặng cho trí tưởng tượng.\n\nTừ nền tảng tri thức thực chứng về quy luật vạn vật, bộ sách lần lượt xuất bản tuần tự từ Tập 01 trở đi, từng bước hoàn thiện trọn vẹn 30 tập như một tủ hồ sơ đêm khuya bền bỉ trên Thư viện Đồi Mơ.",
+      "wordCount": 661,
+      "isTextOnly": true,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-04T11:05:10.599Z",
+      "createdAt": "2026-12-04T11:05:10.599Z",
+      "updatedAt": "2026-12-04T11:05:10.599Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.1",
+        "secondaryLines": [
+          "II.1",
+          "IV.2"
+        ],
+        "narrativeForm": "khoa-hoc-thuc-chung",
+        "recommendedNote": "Khoa học thực chứng & lịch sử phát minh"
+      }
+    },
+    {
+      "id": "5de783ad-78f5-4498-b41e-f2effca29ea6",
+      "bookId": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
+      "partId": "d48ba6b0-5afb-4606-b12f-ba3003f952b8",
+      "episodeCode": "00",
+      "title": "Lời mở đầu: Hành trình khám phá Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "summary": "10 hồ sơ phi hư cấu khám phá vật lý âm thanh, sắc màu thủ công, kiến trúc thích nghi khí hậu và khoa học tự chủ tâm trí.",
+      "categoryTag": "Âm học & Mỹ thuật",
+      "coverUrl": "/images/episodes/thanh-am-sac-mau-va-nghe-thuat-song/00/cover.jpg",
+      "contentMarkdown": "# Lời mở đầu: Hành trình khám phá Thanh Âm, Sắc Màu & Nghệ Thuật Sống\n\nNghệ thuật và đời sống thường ngày thực chất được nâng đỡ bởi những quy luật chính xác của vật lý âm thanh, hóa học sắc màu và thần kinh học hành vi. Bộ sách **Thanh Âm, Sắc Màu & Nghệ Thuật Sống** (*Âm học nhạc cụ, hóa học sắc màu, kiến trúc bản địa & tâm trí*) mở ra 10 hồ sơ phi hư cấu được biên soạn cho những khoảng lặng ban đêm — nơi từng sự kiện, hiện vật và cơ chế khoa học được đặt dưới ánh đèn chậm rãi, có bằng chứng khảo cứu và mạch kể điềm tĩnh.\n\nChuỗi 10 hồ sơ khám phá sự giao thoa lặng lẽ giữa khoa học và mỹ cảm: tiếng sóng hài trên dây đàn bầu, sắc xà cừ từ vỏ sò điệp, khí động học mái nhà cổ thích nghi khí hậu và cách não bộ thiết lập nhịp bình tĩnh tự chủ. Mỗi tập có thời lượng đọc nghe từ mười lăm đến hai mươi phút, đi qua sáu lớp soi chiếu: từ một chi tiết bất ngờ mở cửa câu chuyện, đến bài toán vật lý hay bối cảnh lịch sử phía sau, cuộc giải mã của giới khoa học, một hiểu lầm phổ biến được gạn lọc lại, mắt xích với thế giới hôm nay và khoảng lặng suy tưởng trước khi khép trang.\n\nToàn bộ 10 hồ sơ của bộ sách được sắp đặt thành 3 chặng liên hoàn theo đúng trình tự khám phá:\n\n**Phần 1: Vật Lý Thanh Âm, Hóa Học Sắc Màu & Lịch Sử Mỹ Thuật** gồm 4 hồ sơ, mở đầu bằng câu chuyện *Vật Lý Sóng Hài — Vì Sao Đàn Bầu Một Dây Ngân Đủ Mọi Cung Bậc Cảm Xúc?* và nối tiếp đến *Hóa Học Của Màu Dân Gian — Vỏ Sò Điệp, Lá Chàm Và Tỉ Lệ Vàng Cổ Điển*.\n\n**Phần 2: Kiến Trúc Thích Nghi Khí Hậu, Vật Liệu Tự Nhiên & Kỷ Nguyên Số** gồm 3 hồ sơ, mở đầu bằng câu chuyện *Khí Động Học Mái Nhà Cổ Việt Nam Và Khoa Học Bảo Toàn Dưỡng Chất* và nối tiếp đến *Từ Khói Lửa Biên Ải Đến Cáp Quang Đáy Biển Và Nhịp Sinh Học Giấc Ngủ Đêm*.\n\n**Phần 3: Tâm Lý Học Hành Vi, Bản Sắc & Khoa Học Tự Chủ** gồm 3 hồ sơ, mở đầu bằng câu chuyện *Ký Ức Liên Thế Hệ — Cách Nếp Nhà Và Lòng Thấu Cảm Định Hình Con Người* và nối tiếp đến *Cơ Chế Phản Vệ Của Não Bộ — Nhận Diện Rủi Ro Và Nghệ Thuật Thiết Lập Ranh Giới*.\n\nMinh họa của toàn bộ chuỗi hồ sơ tuân theo chuẩn mực **Atmospheric Chiaroscuro Ink & Mineral Gouache** khổ dọc tràn viền — giữ nét khắc mảnh của bản vẽ khảo cổ và sinh học trên nền màu khoáng dịu mắt ban đêm, tách bạch một điểm nhìn chính và dành lại khoảng thở tĩnh lặng cho trí tưởng tượng.\n\nTừ nền tảng tri thức thực chứng về âm học & mỹ thuật, bộ sách lần lượt xuất bản tuần tự từ Tập 01 trở đi, từng bước hoàn thiện trọn vẹn 10 tập như một tủ hồ sơ đêm khuya bền bỉ trên Thư viện Đồi Mơ.",
+      "wordCount": 564,
+      "isTextOnly": true,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-04T11:05:12.112Z",
+      "createdAt": "2026-12-04T11:05:12.112Z",
+      "updatedAt": "2026-12-04T11:05:14.445Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.1",
+        "secondaryLines": [
+          "I.1",
+          "V.1"
+        ],
+        "narrativeForm": "nghe-thuat-nhan-van",
+        "recommendedNote": "Giao thoa giữa âm học, vật liệu tự nhiên và nghệ thuật sống"
+      }
     }
   ],
   "audioTracks": [
@@ -4336,5 +4687,127 @@
       "createdAt": "2026-12-03T20:22:02+07:00"
     }
   ],
-  "orphanedMediaQueue": []
+  "orphanedMediaQueue": [],
+  "studioBindings": [
+    {
+      "id": "32817853-867b-4003-aead-bbcbce4bdc2c",
+      "studioName": "Dự án giai-ma-cac-nen-van-minh",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
+      "tokenPreview": "dms_giai-ma-...1127",
+      "createdAt": "2026-12-04T11:05:05.717Z",
+      "lastUsedAt": "2026-12-04T11:05:05.723Z"
+    },
+    {
+      "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
+      "studioName": "Dự án nhung-khuc-quanh-lich-su",
+      "bookSlug": "nhung-khuc-quanh-lich-su",
+      "tokenHash": "43b25ae3a3c5e2fa289aeb283b5a3ad292e623350ef4b335506659c8c03eb33d",
+      "tokenPreview": "dms_nhung-kh...c64d",
+      "createdAt": "2026-12-04T11:05:07.321Z",
+      "lastUsedAt": "2026-12-04T11:05:07.322Z"
+    },
+    {
+      "id": "8532c39d-3145-498e-894f-56e8ea5d6ea2",
+      "studioName": "Dự án mat-ma-hanh-tinh-xanh",
+      "bookSlug": "mat-ma-hanh-tinh-xanh",
+      "tokenHash": "39a4cc3b42061d3674e3e463f443b1e1d8982da4ea4428a2b1c230c57c65ebba",
+      "tokenPreview": "dms_mat-ma-h...a62c",
+      "createdAt": "2026-12-04T11:05:09.000Z",
+      "lastUsedAt": "2026-12-04T11:05:09.001Z"
+    },
+    {
+      "id": "6d475004-8d1f-47bb-90bf-1dc4224acb78",
+      "studioName": "Dự án the-gioi-vi-mo-va-quy-luat-van-vat",
+      "bookSlug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "tokenHash": "e1e484f44254b66c85ffab32c50d770633d45a43e72968a37f3fc523ad22cdac",
+      "tokenPreview": "dms_the-gioi...814c",
+      "createdAt": "2026-12-04T11:05:10.577Z",
+      "lastUsedAt": "2026-12-04T11:05:10.578Z"
+    },
+    {
+      "id": "c23a00ca-1f94-48e4-8cb6-4249946f91fe",
+      "studioName": "Dự án thanh-am-sac-mau-va-nghe-thuat-song",
+      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "tokenHash": "48c453bc46bb76cca5af2115443d5996900a9e90bbe336f7e7513a3fd72489d7",
+      "tokenPreview": "dms_thanh-am...086a",
+      "createdAt": "2026-12-04T11:05:12.094Z",
+      "lastUsedAt": "2026-12-04T11:05:14.427Z"
+    }
+  ],
+  "ingestLogs": [
+    {
+      "id": "88e024fe-186a-4fab-90b2-4362ddd15eaa",
+      "timestamp": "2026-12-04T11:05:14.445Z",
+      "source": "cli",
+      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "episodeCode": "00",
+      "episodeId": "5de783ad-78f5-4498-b41e-f2effca29ea6",
+      "title": "Lời mở đầu: Hành trình khám phá Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "bda849af-48f2-4eaa-877f-1200115647fa",
+      "timestamp": "2026-12-04T11:05:12.112Z",
+      "source": "cli",
+      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "episodeCode": "00",
+      "episodeId": "5de783ad-78f5-4498-b41e-f2effca29ea6",
+      "title": "Lời mở đầu: Hành trình khám phá Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
+      "id": "886e8f34-fc93-4bf5-8815-dad400acf007",
+      "timestamp": "2026-12-04T11:05:10.599Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "episodeCode": "00",
+      "episodeId": "d982f5ea-c429-4a07-bec6-cf3c57304565",
+      "title": "Lời mở đầu: Hành trình khám phá Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "5b19aef2-d005-47bd-92e9-f0d1524738fa",
+      "timestamp": "2026-12-04T11:05:09.021Z",
+      "source": "cli",
+      "bookSlug": "mat-ma-hanh-tinh-xanh",
+      "episodeCode": "00",
+      "episodeId": "3dcc1e37-1cbb-425c-bc8e-82cbdd85df86",
+      "title": "Lời mở đầu: Hành trình khám phá Mật Mã Hành Tinh Xanh",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "b9f6958b-182e-4d35-a23b-0a8cd7d8e338",
+      "timestamp": "2026-12-04T11:05:07.347Z",
+      "source": "cli",
+      "bookSlug": "nhung-khuc-quanh-lich-su",
+      "episodeCode": "00",
+      "episodeId": "98289661-370e-4210-a071-8a8094b0c660",
+      "title": "Lời mở đầu: Hành trình khám phá Những Khúc Quanh Lịch Sử",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "7d28ef59-2f88-4388-8b59-23bedd2313ef",
+      "timestamp": "2026-12-04T11:05:05.743Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "00",
+      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "title": "Lời mở đầu: Hành trình khám phá Giải Mã Các Nền Văn Minh",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    }
+  ]
 }
