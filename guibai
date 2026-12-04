@@ -6,14 +6,29 @@ export PATH="/Users/mac/Library/Caches/ms-playwright-go/1.57.0:/opt/homebrew/bin
 
 if [ $# -eq 0 ] || [ "${1:-}" = "help" ] || [ "${1:-}" = "--help" ] || [ "${1:-}" = "-h" ]; then
   cat <<'EOF'
-THƯ VIỆN ĐỒI MƠ — CỔNG NỘP THÀNH PHẨM 1 CHIỀU (./guibai)
-Công cụ dành cho các dự án sản xuất bên ngoài. Chỉ gửi gói qua Cửa Kiểm Soát (/api/submissions),
-không có quyền điều hành Thư viện hay ghi đè tập đang xuất bản.
+THƯ VIỆN ĐỒI MƠ — CỔNG NỘP & TỰ QUẢN THÀNH PHẨM 1 CHIỀU (./guibai)
+Công cụ dành cho các dự án sản xuất bên ngoài. Chỉ làm việc qua Cửa Kiểm Soát (/api/submissions)
+với X-Studio-Token khớp đúng bookSlug sở hữu; không có quyền điều hành Thư viện hay tác động sang bộ sách khác.
 
 Cách dùng:
+  # 1. Đọc bảng quy định & danh sách lệnh mới nhất
   ./guibai rules
+
+  # 2. Nộp mới hoặc cập nhật tập (tự đồng bộ lên web nếu bật autoCloudSync)
   ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham"
-  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --book-slug "ten-bo-sach" --episode-code "16"
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --book-slug "ten-bo-sach" --episode-code "01"
+
+  # 3. Đổi mã tập / gộp bản cũ sang bản mới không sinh bản trùng
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --book-slug "ten-bo-sach" --episode-code "01" --replace-episode-code "M004"
+
+  # 4. Thay toàn bộ giọng đọc (thay thế danh sách audioTracks cũ)
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --replace-audio
+
+  # 5. Xóa / gỡ bỏ tập trùng hoặc nháp cũ thuộc chính bộ sách sở hữu
+  ./guibai --book-slug "ten-bo-sach" --delete-episode "M004"
+  ./guibai --book-slug "ten-bo-sach" --delete-episode "M004" --studio-token "dms_..."
+
+  # 6. Kiểm tra thử không ghi dữ liệu
   ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --dry-run
 EOF
   exit 0

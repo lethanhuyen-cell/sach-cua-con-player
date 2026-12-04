@@ -12,6 +12,7 @@ import {
   validateMediaUpload
 } from '../lib/r2';
 import {
+  deleteStudioEpisode,
   getLocalDbPath,
   getPublishSettings,
   ingestEpisodeBundle,
@@ -83,7 +84,30 @@ submissionRoutes.get('/rules', async (c) => {
     endpoints: {
       rules: 'GET /api/submissions/rules',
       upload: 'POST /api/submissions/upload',
-      submit: 'POST /api/submissions'
+      submit: 'POST /api/submissions',
+      deleteEpisode: 'DELETE /api/submissions/episodes (hoặc POST /api/submissions với action="delete_episode")'
+    },
+    studioSelfService: {
+      scope: 'Chỉ áp dụng cho đúng bookSlug khớp X-Studio-Token hợp lệ; cấm tác động sang bộ sách khác và cấm đổi cờ tuyển chọn cấp Thư viện (isRecommended, recommendedOrder, recommendedNote).',
+      allowedEpisodeFields: [
+        'title',
+        'summary',
+        'contentMarkdown',
+        'partTitle',
+        'sortOrder',
+        'coverUrl',
+        'bookCoverFile',
+        'illustrations',
+        'audioTracks',
+        'isTextOnly',
+        'replacesEpisodeCode',
+        'replaceAudioTracks'
+      ],
+      actions: [
+        'Tạo mới / cập nhật trực tiếp tập thuộc bookSlug sở hữu',
+        'Đổi mã tập / gộp bản cũ sang bản mới không sinh bản trùng qua replacesEpisodeCode hoặc --replace-episode-code',
+        'Xóa / gỡ bỏ tập trùng hoặc nháp cũ thuộc bookSlug sở hữu qua DELETE /api/submissions/episodes, POST /api/submissions (action="delete_episode"), hoặc ./guibai --book-slug "<slug>" --delete-episode "<episodeCode_hoặc_id>"'
+      ]
     },
     rulebookFile: 'BANG_QUY_DINH_THU_VIEN.md',
     rulebookMarkdown
@@ -253,6 +277,96 @@ submissionRoutes.post('/upload', async (c) => {
   }
 });
 
+async function handleStudioDeleteEpisode(params: {
+  bookSlug: string;
+  episodeCode?: string;
+  episodeId?: string;
+  studioToken: string;
+  source?: 'api' | 'cli' | 'inbox';
+  skipCloudSync?: boolean;
+}) {
+  const ownership = await verifyStudioBookOwnership({
+    bookSlug: params.bookSlug,
+    studioToken: params.studioToken,
+    autoClaimIfUnbound: false,
+    requireVerifiedToken: true
+  });
+  if (!ownership.allowed) {
+    return { status: 403 as const, body: { ok: false, error: ownership.error } };
+  }
+
+  try {
+    const result = await deleteStudioEpisode({
+      bookSlug: params.bookSlug,
+      episodeCode: params.episodeCode,
+      episodeId: params.episodeId,
+      source: params.source
+    });
+
+    const settings = await getPublishSettings();
+    let cloudSync: Awaited<ReturnType<typeof syncLibraryToVercelGit>> | null = null;
+    if (settings.autoCloudSync && !params.skipCloudSync) {
+      cloudSync = await syncLibraryToVercelGit({
+        message: `chore(${result.book.slug}): remove episode ${result.deletedEpisode.episodeCode} — ${result.deletedEpisode.title}`
+      });
+      await updateIngestLogCloudSync(result.logId, cloudSync.synced);
+    }
+
+    return {
+      status: 200 as const,
+      body: {
+        ok: true,
+        actionType: 'deleted' as const,
+        ...result,
+        cloudSync
+      }
+    };
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể xóa tập truyện.';
+    const statusCode = message.includes('Không tìm thấy') ? (404 as const) : (400 as const);
+    return { status: statusCode, body: { ok: false, error: message } };
+  }
+}
+
+submissionRoutes.delete('/episodes', async (c) => {
+  if (!(await isSubmissionAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực khóa gửi thành phẩm (Submit-Only).' }, 401);
+  }
+
+  const integrity = verifyConstitutionIntegrity();
+  if (!integrity.valid) {
+    return c.json({ error: integrity.error }, 503);
+  }
+
+  let raw: Record<string, unknown> = {};
+  try {
+    const contentType = c.req.header('content-type') || '';
+    if (contentType.includes('application/json')) {
+      raw = (await c.req.json()) as Record<string, unknown>;
+    }
+  } catch {
+    raw = {};
+  }
+
+  const studioToken = (c.req.header('x-studio-token') || '').trim();
+  const bookSlug = String(raw.bookSlug || c.req.query('bookSlug') || '');
+  const episodeCode = String(raw.episodeCode || c.req.query('episodeCode') || '');
+  const episodeId = String(raw.episodeId || c.req.query('episodeId') || '');
+  const skipCloudSync =
+    Boolean(raw.skipCloudSync) || c.req.query('skipCloudSync') === 'true';
+  const source = raw.source === 'inbox' ? 'inbox' : 'cli';
+
+  const res = await handleStudioDeleteEpisode({
+    bookSlug,
+    episodeCode: episodeCode || undefined,
+    episodeId: episodeId || undefined,
+    studioToken,
+    source,
+    skipCloudSync
+  });
+  return c.json(res.body, res.status);
+});
+
 submissionRoutes.post('/', async (c) => {
   if (!(await isSubmissionAuthenticated(c))) {
     return c.json({ error: 'Chưa xác thực khóa gửi thành phẩm (Submit-Only).' }, 401);
@@ -267,6 +381,18 @@ submissionRoutes.post('/', async (c) => {
     const raw = (await c.req.json()) as Record<string, unknown>;
     const studioToken = (c.req.header('x-studio-token') || '').trim();
     const bookSlug = String(raw.bookSlug || '');
+
+    if (raw.action === 'delete_episode') {
+      const res = await handleStudioDeleteEpisode({
+        bookSlug,
+        episodeCode: typeof raw.episodeCode === 'string' ? raw.episodeCode : undefined,
+        episodeId: typeof raw.episodeId === 'string' ? raw.episodeId : undefined,
+        studioToken,
+        source: raw.source === 'inbox' ? 'inbox' : 'cli',
+        skipCloudSync: Boolean(raw.skipCloudSync)
+      });
+      return c.json(res.body, res.status);
+    }
 
     const ownership = await verifyStudioBookOwnership({
       bookSlug,
@@ -286,6 +412,10 @@ submissionRoutes.post('/', async (c) => {
           : undefined,
       partTitle: typeof raw.partTitle === 'string' ? raw.partTitle : undefined,
       episodeCode: String(raw.episodeCode || '01'),
+      replacesEpisodeCode:
+        typeof raw.replacesEpisodeCode === 'string' && raw.replacesEpisodeCode.trim()
+          ? raw.replacesEpisodeCode.trim()
+          : undefined,
       title: String(raw.title || ''),
       summary: typeof raw.summary === 'string' ? raw.summary : undefined,
       categoryTag: typeof raw.categoryTag === 'string' ? raw.categoryTag : undefined,
@@ -300,6 +430,8 @@ submissionRoutes.post('/', async (c) => {
       audioTracks: Array.isArray(raw.audioTracks)
         ? (raw.audioTracks as Parameters<typeof ingestEpisodeBundle>[0]['audioTracks'])
         : undefined,
+      replaceAudioTracks:
+        raw.replaceAudioTracks !== undefined ? Boolean(raw.replaceAudioTracks) : undefined,
       illustrations: Array.isArray(raw.illustrations)
         ? (raw.illustrations as Parameters<typeof ingestEpisodeBundle>[0]['illustrations'])
         : undefined,

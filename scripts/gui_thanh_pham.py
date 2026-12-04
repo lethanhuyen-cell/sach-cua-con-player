@@ -271,17 +271,23 @@ class SubmitOnlyClient:
                 raise RuntimeError(f"Upload HTTP {err.code}: {txt}")
 
 
-def discover_studio_token(bundle_dir: Path, book_slug: str, cli_token: str) -> str:
+def discover_studio_token(search_root: Optional[Path], book_slug: str, cli_token: str) -> str:
     if cli_token.strip():
         return cli_token.strip()
     env_tok = os.environ.get("DOI_MO_STUDIO_TOKEN", "").strip()
     if env_tok:
         return env_tok
-    search_dirs = [bundle_dir, bundle_dir.parent, bundle_dir.parent.parent]
+    search_dirs: List[Path] = []
+    if search_root is not None:
+        search_dirs.extend([search_root, search_root.parent, search_root.parent.parent])
+    cwd = Path.cwd()
+    search_dirs.extend([cwd, cwd.parent, cwd.parent.parent])
     names = [f".doimo-studio-{book_slug}.token", ".doimo-studio.token"]
+    seen: set[Path] = set()
     for d in search_dirs:
-        if not d or not d.is_dir():
+        if not d or d in seen or not d.is_dir():
             continue
+        seen.add(d)
         for name in names:
             p = d / name
             if p.is_file():
@@ -307,12 +313,27 @@ def main() -> int:
     )
 
     parser = argparse.ArgumentParser(
-        description="Gửi thành phẩm 1 chiều từ dự án ngoài qua Cửa Kiểm Soát Thư viện Đồi Mơ"
+        description="Gửi & tự quản thành phẩm 1 chiều từ dự án ngoài qua Cửa Kiểm Soát Thư viện Đồi Mơ"
     )
     parser.add_argument("--rules", action="store_true", help="Hiển thị Bảng Quy định Thư viện Đồi Mơ")
     parser.add_argument("--bundle", default="", help="Đường dẫn tới thư mục gói thành phẩm")
     parser.add_argument("--book-slug", default="", help="Mã slug bộ sách")
-    parser.add_argument("--episode-code", default="", help="Mã số tập (vd: 16, VM-02)")
+    parser.add_argument("--episode-code", default="", help="Mã số tập (vd: 01, 16, VM-02)")
+    parser.add_argument(
+        "--replace-episode-code",
+        default="",
+        help="Đổi mã tập / gộp bản cũ sang bản mới không sinh bản trùng (vd: M004)",
+    )
+    parser.add_argument(
+        "--delete-episode",
+        default="",
+        help="Xóa / gỡ bỏ tập trùng hoặc nháp cũ thuộc chính bookSlug sở hữu (nhập episodeCode hoặc episodeId)",
+    )
+    parser.add_argument(
+        "--replace-audio",
+        action="store_true",
+        help="Thay thế toàn bộ danh sách audioTracks cũ của tập bằng audio mới trong gói",
+    )
     parser.add_argument("--title", default="", help="Tiêu đề tập")
     parser.add_argument("--source", choices=["cli", "inbox"], default="cli")
     parser.add_argument("--backend-url", default=default_url)
@@ -330,8 +351,64 @@ def main() -> int:
         print(rulebook.read_text(encoding="utf-8"))
         return 0
 
+    # Studio-Scoped Self-Service: Delete duplicate / obsolete episode within own bookSlug
+    if args.delete_episode.strip():
+        target_ep = args.delete_episode.strip()
+        search_root: Optional[Path] = None
+        resolved_book_slug = args.book_slug.strip()
+        if args.bundle:
+            search_root = Path(args.bundle).expanduser().resolve()
+            if not resolved_book_slug and search_root.is_dir():
+                mf = search_root / "manifest.json"
+                if mf.is_file():
+                    try:
+                        mdata = json.loads(mf.read_text(encoding="utf-8"))
+                        resolved_book_slug = str(
+                            mdata.get("bookSlug") or (mdata.get("book") or {}).get("slug") or ""
+                        ).strip()
+                    except Exception:
+                        pass
+        if not resolved_book_slug:
+            print(
+                "[LỖI] Thiếu --book-slug khi dùng --delete-episode. Ví dụ: ./guibai --book-slug \"ten-bo-sach\" --delete-episode \"M004\"",
+                file=sys.stderr,
+            )
+            return 1
+
+        studio_token = discover_studio_token(search_root, resolved_book_slug, args.studio_token)
+        if args.dry_run:
+            print(
+                json.dumps(
+                    {
+                        "dryRun": True,
+                        "action": "delete_episode",
+                        "bookSlug": resolved_book_slug,
+                        "deleteEpisode": target_ep,
+                        "hasStudioToken": bool(studio_token),
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
+            return 0
+
+        client = SubmitOnlyClient(args.backend_url, args.submit_key, studio_token=studio_token)
+        status, resp = client.request_json(
+            "DELETE",
+            "/api/submissions/episodes",
+            {
+                "bookSlug": resolved_book_slug,
+                "episodeCode": target_ep,
+                "episodeId": target_ep,
+                "source": args.source,
+                "skipCloudSync": bool(args.no_cloud_push),
+            },
+        )
+        print(json.dumps(resp, ensure_ascii=False, indent=2))
+        return 0 if status < 400 and resp.get("ok") else 1
+
     if not args.bundle:
-        print("[LỖI] Thiếu --bundle. Chạy `./guibai --help` hoặc `./guibai rules` để xem hướng dẫn.", file=sys.stderr)
+        print("[LỖI] Thiếu --bundle (hoặc --delete-episode). Chạy `./guibai --help` hoặc `./guibai rules` để xem hướng dẫn.", file=sys.stderr)
         return 1
 
     bundle_dir = Path(args.bundle).expanduser().resolve()
@@ -351,6 +428,13 @@ def main() -> int:
             file=sys.stderr,
         )
         return 1
+
+    replaces_episode_code = (
+        args.replace_episode_code.strip() or str(bundle.get("replacesEpisodeCode") or "").strip()
+    )
+    replace_audio_tracks = bool(args.replace_audio) or (
+        bundle.get("replaceAudioTracks") is True
+    )
 
     local_warnings: List[str] = []
     if bundle["coverFile"]:
@@ -373,6 +457,8 @@ def main() -> int:
                     "submitOnly": True,
                     "bookSlug": bundle["bookSlug"],
                     "episodeCode": bundle["episodeCode"],
+                    "replacesEpisodeCode": replaces_episode_code or None,
+                    "replaceAudioTracks": replace_audio_tracks,
                     "title": bundle["title"],
                     "audioTracksCount": len(bundle["audioTracks"]),
                     "illustrationsCount": len(bundle["illustrations"]),
@@ -473,6 +559,10 @@ def main() -> int:
         "skipCloudSync": bool(args.no_cloud_push),
         "uploadedRepoPaths": uploaded_repo_paths,
     }
+    if replaces_episode_code:
+        payload["replacesEpisodeCode"] = replaces_episode_code
+    if replace_audio_tracks:
+        payload["replaceAudioTracks"] = True
     if "isTextOnly" in bundle["manifest"]:
         payload["isTextOnly"] = bool(bundle["manifest"]["isTextOnly"])
     if bundle["partTitle"]:

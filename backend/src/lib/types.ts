@@ -51,7 +51,7 @@ export interface IngestLogEntry {
   episodeId: string;
   title: string;
   finalStatus: PublishStatus;
-  actionType?: 'created' | 'updated' | 'staged_revision';
+  actionType?: 'created' | 'updated' | 'staged_revision' | 'deleted';
   warnings: string[];
   cloudSynced?: boolean;
 }

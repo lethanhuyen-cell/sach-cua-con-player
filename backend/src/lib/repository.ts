@@ -1361,6 +1361,7 @@ export interface IngestEpisodeBundleInput {
   };
   partTitle?: string;
   episodeCode: string;
+  replacesEpisodeCode?: string;
   title: string;
   summary?: string;
   categoryTag?: string;
@@ -1518,6 +1519,7 @@ export async function verifyStudioBookOwnership(params: {
   bookSlug: string;
   studioToken?: string;
   autoClaimIfUnbound?: boolean;
+  requireVerifiedToken?: boolean;
 }): Promise<{ allowed: boolean; error?: string; issuedToken?: string }> {
   return withWriteLock(async () => {
     const cleanSlug = slugifyVietnamese(params.bookSlug || '');
@@ -1555,6 +1557,13 @@ export async function verifyStudioBookOwnership(params: {
       return { allowed: true };
     }
 
+    if (params.requireVerifiedToken) {
+      return {
+        allowed: false,
+        error: `Bộ sách '${cleanSlug}' chưa có Thẻ dự án (Studio Token) hợp lệ để thực hiện thao tác tự quản.`
+      };
+    }
+
     if (params.autoClaimIfUnbound) {
       const issued = `dms_${cleanSlug.slice(0, 16)}_${crypto.randomBytes(16).toString('hex')}`;
       const newBinding: StudioBinding = {
@@ -1574,12 +1583,25 @@ export async function verifyStudioBookOwnership(params: {
   });
 }
 
+function stripLibraryCurationFlags(
+  meta: KnowledgeMetadata | undefined
+): KnowledgeMetadata | undefined {
+  if (!meta) return undefined;
+  const copy: KnowledgeMetadata = { ...meta };
+  delete copy.isRecommended;
+  delete copy.recommendedNote;
+  delete copy.recommendedOrder;
+  return copy;
+}
+
 function mergeEpisodeKnowledgeMeta(
   existing: KnowledgeMetadata | undefined,
-  incoming: KnowledgeMetadata | undefined
+  incoming: KnowledgeMetadata | undefined,
+  strictExternal = false
 ): KnowledgeMetadata | undefined {
-  if (!incoming) return existing;
-  const merged: KnowledgeMetadata = { ...incoming };
+  const safeIncoming = strictExternal ? stripLibraryCurationFlags(incoming) : incoming;
+  if (!safeIncoming) return existing;
+  const merged: KnowledgeMetadata = { ...safeIncoming };
   if (existing?.isRecommended !== undefined) merged.isRecommended = existing.isRecommended;
   if (existing?.recommendedNote !== undefined) merged.recommendedNote = existing.recommendedNote;
   if (existing?.recommendedOrder !== undefined) merged.recommendedOrder = existing.recommendedOrder;
@@ -1693,6 +1715,7 @@ export async function ingestEpisodeBundle(
       throw new Error('Thiếu mã bộ sách (bookSlug) hợp lệ.');
     }
     const cleanEpisodeCode = (input.episodeCode || '01').normalize('NFC').trim();
+    const cleanReplacesCode = (input.replacesEpisodeCode || '').normalize('NFC').trim();
     const cleanedFields = sanitizeSubmissionTextFields({
       title: input.title || '',
       summary: input.summary,
@@ -1712,10 +1735,13 @@ export async function ingestEpisodeBundle(
     const incomingTracks = (input.audioTracks || []).filter(
       (t) => t.audioUrl && t.audioUrl.trim() && t.voiceKey && t.voiceKey.trim()
     );
-    const cleanedEpKnowledgeMeta = sanitizeKnowledgeMetadata(input.knowledgeMeta);
+    const cleanedEpKnowledgeMeta = sanitizeKnowledgeMetadata(
+      strictExternal ? stripLibraryCurationFlags(input.knowledgeMeta) : input.knowledgeMeta
+    );
     const effectiveRequestedStatus = strictExternal ? 'auto' : input.requestedStatus;
     const effectiveAllowOverride = strictExternal ? false : input.allowOverrideMode;
-    const effectiveReplaceAudio = strictExternal ? false : Boolean(input.replaceAudioTracks);
+    const explicitTextOnlyReset = input.isTextOnly === true && incomingTracks.length === 0;
+    const effectiveReplaceAudio = Boolean(input.replaceAudioTracks) || explicitTextOnlyReset;
     const now = new Date().toISOString();
 
     if (isSupabaseConfigured()) {
@@ -1728,6 +1754,9 @@ export async function ingestEpisodeBundle(
         const meta = input.bookMeta || {};
         const bookTitle = stripOsEmojis((meta.title || cleanBookSlug).normalize('NFC')).text || cleanBookSlug;
         const rightsConfirmed = meta.rightsConfirmed !== false;
+        const safeBookKnowledge = sanitizeKnowledgeMetadata(
+          strictExternal ? stripLibraryCurationFlags(meta.knowledgeMeta) : meta.knowledgeMeta
+        );
         const { data: bData, error: bErr } = await sb
           .from('books')
           .insert({
@@ -1748,7 +1777,7 @@ export async function ingestEpisodeBundle(
             show_episode_numbers: meta.showEpisodeNumbers !== false,
             sort_order: db.books.length,
             status: 'draft',
-            knowledge_meta: sanitizeKnowledgeMetadata(meta.knowledgeMeta) || {},
+            knowledge_meta: safeBookKnowledge || {},
             updated_at: now
           })
           .select('*')
@@ -1779,14 +1808,34 @@ export async function ingestEpisodeBundle(
           deletedAt: null,
           knowledgeMeta: sanitizeKnowledgeMetadata(bData.knowledge_meta)
         };
+      } else if (input.bookMeta?.coverUrl?.trim() && input.bookMeta.coverUrl.trim() !== book.coverUrl) {
+        const nextCover = input.bookMeta.coverUrl.trim();
+        await sb.from('books').update({ cover_url: nextCover, updated_at: now }).eq('id', book.id);
+        book = { ...book, coverUrl: nextCover, updatedAt: now };
       }
 
-      const existingEp = db.episodes.find(
+      const matchedByNewCode = db.episodes.find(
         (e) =>
           e.bookId === book!.id &&
           !e.deletedAt &&
           e.episodeCode.trim().toUpperCase() === cleanEpisodeCode.toUpperCase()
       );
+      const replacedEp =
+        cleanReplacesCode && cleanReplacesCode.toUpperCase() !== cleanEpisodeCode.toUpperCase()
+          ? db.episodes.find(
+              (e) =>
+                e.bookId === book!.id &&
+                !e.deletedAt &&
+                e.episodeCode.trim().toUpperCase() === cleanReplacesCode.toUpperCase()
+            )
+          : undefined;
+      const existingEp = matchedByNewCode || replacedEp;
+      const duplicateReplacedEp =
+        matchedByNewCode && replacedEp && matchedByNewCode.id !== replacedEp.id
+          ? replacedEp
+          : undefined;
+      const replaceAudioForEpisode =
+        effectiveReplaceAudio || (Boolean(replacedEp) && incomingTracks.length > 0);
       const existingIlls = existingEp
         ? db.illustrations
             .filter((i) => i.episodeId === existingEp.id)
@@ -1889,7 +1938,7 @@ export async function ingestEpisodeBundle(
       }
 
       let finalTracks: AudioTrack[] = resolvedTracks;
-      if (existingEp && !effectiveReplaceAudio) {
+      if (existingEp && !replaceAudioForEpisode) {
         const prevTracks = db.audioTracks.filter((t) => t.episodeId === existingEp.id);
         const byVoice = new Map<string, AudioTrack>();
         for (const pt of prevTracks) {
@@ -1921,9 +1970,11 @@ export async function ingestEpisodeBundle(
       const isTextOnly =
         finalTracks.length === 0 &&
         (input.isTextOnly !== undefined ? Boolean(input.isTextOnly) : existingEp?.isTextOnly ?? false);
+      const baseExistingKnowledge = existingEp?.knowledgeMeta || duplicateReplacedEp?.knowledgeMeta;
       const mergedKnowledgeMeta = mergeEpisodeKnowledgeMeta(
-        existingEp?.knowledgeMeta,
-        cleanedEpKnowledgeMeta
+        baseExistingKnowledge,
+        cleanedEpKnowledgeMeta,
+        strictExternal
       );
 
       const shouldStageRevision =
@@ -1947,7 +1998,7 @@ export async function ingestEpisodeBundle(
         const nextMarkdown = cleanMarkdown || existingEp.contentMarkdown;
         const nextWordCount = cleanMarkdown ? wordCount : existingEp.wordCount;
         warnings.push(
-          `Bản cập nhật thành phẩm cho Tập ${existingEp.episodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
+          `Bản cập nhật thành phẩm cho Tập ${cleanEpisodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
         );
 
         const revision: PendingEpisodeRevision = {
@@ -1955,7 +2006,7 @@ export async function ingestEpisodeBundle(
           episodeId: existingEp.id,
           bookId: book.id,
           bookSlug: book.slug,
-          episodeCode: existingEp.episodeCode,
+          episodeCode: cleanEpisodeCode,
           title: cleanTitle,
           summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
           categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
@@ -2009,7 +2060,7 @@ export async function ingestEpisodeBundle(
         ...(existingEp ? { id: existingEp.id } : {}),
         book_id: book.id,
         part_id: partId ?? existingEp?.partId ?? null,
-        episode_code: existingEp ? existingEp.episodeCode : cleanEpisodeCode,
+        episode_code: cleanEpisodeCode,
         title: cleanTitle,
         summary: (cleanedFields.summary || existingEp?.summary || '').normalize('NFC').trim(),
         category_tag: (cleanedFields.categoryTag || existingEp?.categoryTag || '').normalize('NFC').trim(),
@@ -2034,6 +2085,19 @@ export async function ingestEpisodeBundle(
         .select('*')
         .single();
       if (epErr) throw new Error(epErr.message);
+
+      if (duplicateReplacedEp) {
+        await sb.from('audio_tracks').delete().eq('episode_id', duplicateReplacedEp.id);
+        await sb.from('illustrations').delete().eq('episode_id', duplicateReplacedEp.id);
+        await sb.from('episodes').delete().eq('id', duplicateReplacedEp.id);
+        warnings.push(
+          `Đã gộp và gỡ bỏ bản tập cũ mã '${duplicateReplacedEp.episodeCode}' sang tập '${cleanEpisodeCode}'.`
+        );
+      } else if (replacedEp && existingEp?.id === replacedEp.id) {
+        warnings.push(
+          `Đã đổi mã tập trực tiếp từ '${replacedEp.episodeCode}' sang '${cleanEpisodeCode}' (không sinh bản trùng).`
+        );
+      }
 
       await sb.from('audio_tracks').delete().eq('episode_id', epData.id);
       if (finalTracks.length > 0) {
@@ -2128,7 +2192,9 @@ export async function ingestEpisodeBundle(
     if (!book) {
       const meta = input.bookMeta || {};
       const bookTitle = stripOsEmojis((meta.title || cleanBookSlug).normalize('NFC')).text || cleanBookSlug;
-      const cleanedBookMeta = sanitizeKnowledgeMetadata(meta.knowledgeMeta);
+      const cleanedBookMeta = sanitizeKnowledgeMetadata(
+        strictExternal ? stripLibraryCurationFlags(meta.knowledgeMeta) : meta.knowledgeMeta
+      );
       book = {
         id: crypto.randomUUID(),
         slug: cleanBookSlug,
@@ -2155,18 +2221,35 @@ export async function ingestEpisodeBundle(
       };
       localDb.books.push(book);
       createdBook = true;
-    } else if (!strictExternal && input.bookMeta?.coverUrl && !book.coverUrl) {
+    } else if (input.bookMeta?.coverUrl?.trim() && input.bookMeta.coverUrl.trim() !== book.coverUrl) {
       book.coverUrl = input.bookMeta.coverUrl.trim();
       book.updatedAt = now;
     }
 
-    const existingIdx = localDb.episodes.findIndex(
+    const matchedByNewIdx = localDb.episodes.findIndex(
       (e) =>
         e.bookId === book!.id &&
         !e.deletedAt &&
         e.episodeCode.trim().toUpperCase() === cleanEpisodeCode.toUpperCase()
     );
+    const replacedIdx =
+      cleanReplacesCode && cleanReplacesCode.toUpperCase() !== cleanEpisodeCode.toUpperCase()
+        ? localDb.episodes.findIndex(
+            (e) =>
+              e.bookId === book!.id &&
+              !e.deletedAt &&
+              e.episodeCode.trim().toUpperCase() === cleanReplacesCode.toUpperCase()
+          )
+        : -1;
+    const existingIdx = matchedByNewIdx !== -1 ? matchedByNewIdx : replacedIdx;
     const existingEp = existingIdx !== -1 ? localDb.episodes[existingIdx] : undefined;
+    const replacedEp = replacedIdx !== -1 ? localDb.episodes[replacedIdx] : undefined;
+    const duplicateReplacedEp =
+      matchedByNewIdx !== -1 && replacedIdx !== -1 && matchedByNewIdx !== replacedIdx
+        ? localDb.episodes[replacedIdx]
+        : undefined;
+    const replaceAudioForEpisode =
+      effectiveReplaceAudio || (Boolean(replacedEp) && incomingTracks.length > 0);
     const existingIlls = existingEp
       ? localDb.illustrations
           .filter((i) => i.episodeId === existingEp.id)
@@ -2255,7 +2338,7 @@ export async function ingestEpisodeBundle(
     }
 
     let finalTracks: AudioTrack[] = resolvedTracks;
-    if (existingEp && !effectiveReplaceAudio) {
+    if (existingEp && !replaceAudioForEpisode) {
       const prevTracks = localDb.audioTracks.filter((t) => t.episodeId === existingEp.id);
       const byVoice = new Map<string, AudioTrack>();
       for (const pt of prevTracks) {
@@ -2287,9 +2370,11 @@ export async function ingestEpisodeBundle(
     const isTextOnly =
       finalTracks.length === 0 &&
       (input.isTextOnly !== undefined ? Boolean(input.isTextOnly) : existingEp?.isTextOnly ?? false);
+    const baseExistingKnowledge = existingEp?.knowledgeMeta || duplicateReplacedEp?.knowledgeMeta;
     const mergedKnowledgeMeta = mergeEpisodeKnowledgeMeta(
-      existingEp?.knowledgeMeta,
-      cleanedEpKnowledgeMeta
+      baseExistingKnowledge,
+      cleanedEpKnowledgeMeta,
+      strictExternal
     );
 
     const shouldStageRevision =
@@ -2313,7 +2398,7 @@ export async function ingestEpisodeBundle(
       const nextMarkdown = cleanMarkdown || existingEp.contentMarkdown;
       const nextWordCount = cleanMarkdown ? wordCount : existingEp.wordCount;
       warnings.push(
-        `Bản cập nhật thành phẩm cho Tập ${existingEp.episodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
+        `Bản cập nhật thành phẩm cho Tập ${cleanEpisodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
       );
 
       const revision: PendingEpisodeRevision = {
@@ -2321,7 +2406,7 @@ export async function ingestEpisodeBundle(
         episodeId: existingEp.id,
         bookId: book.id,
         bookSlug: book.slug,
-        episodeCode: existingEp.episodeCode,
+        episodeCode: cleanEpisodeCode,
         title: cleanTitle,
         summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
         categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
@@ -2349,7 +2434,7 @@ export async function ingestEpisodeBundle(
         timestamp: now,
         source,
         bookSlug: book.slug,
-        episodeCode: existingEp.episodeCode,
+        episodeCode: cleanEpisodeCode,
         episodeId: existingEp.id,
         title: cleanTitle,
         finalStatus: 'draft',
@@ -2394,7 +2479,7 @@ export async function ingestEpisodeBundle(
       epRecord = {
         ...existingEp,
         partId: partId ?? existingEp.partId,
-        episodeCode: existingEp.episodeCode,
+        episodeCode: cleanEpisodeCode,
         title: cleanTitle,
         summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
         categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
@@ -2469,6 +2554,28 @@ export async function ingestEpisodeBundle(
       ];
     }
 
+    if (duplicateReplacedEp) {
+      const dupMediaUrls = collectEpisodeMediaUrls(localDb, duplicateReplacedEp);
+      localDb.episodes = localDb.episodes.filter((e) => e.id !== duplicateReplacedEp.id);
+      localDb.audioTracks = localDb.audioTracks.filter((t) => t.episodeId !== duplicateReplacedEp.id);
+      localDb.illustrations = localDb.illustrations.filter(
+        (i) => i.episodeId !== duplicateReplacedEp.id
+      );
+      if (localDb.pendingRevisions) {
+        localDb.pendingRevisions = localDb.pendingRevisions.filter(
+          (r) => r.episodeId !== duplicateReplacedEp.id
+        );
+      }
+      cleanupUnreferencedStudioMedia(localDb, book.slug, dupMediaUrls);
+      warnings.push(
+        `Đã gộp và gỡ bỏ bản tập cũ mã '${duplicateReplacedEp.episodeCode}' sang tập '${cleanEpisodeCode}'.`
+      );
+    } else if (replacedEp && existingEp?.id === replacedEp.id) {
+      warnings.push(
+        `Đã đổi mã tập trực tiếp từ '${replacedEp.episodeCode}' sang '${cleanEpisodeCode}' (không sinh bản trùng).`
+      );
+    }
+
     if (finalStatus === 'published' && book.status !== 'published' && book.rightsConfirmed) {
       book = { ...book, status: 'published', updatedAt: now };
       localDb.books = localDb.books.map((b) => (b.id === book!.id ? book! : b));
@@ -2504,6 +2611,232 @@ export async function ingestEpisodeBundle(
       warnings,
       audioTrackCount: finalTracks.length,
       illustrationCount: nextIlls.length
+    };
+  });
+}
+
+function collectEpisodeMediaUrls(db: LibraryDatabase, ep: Episode): string[] {
+  const urls = new Set<string>();
+  if (ep.coverUrl?.trim()) urls.add(ep.coverUrl.trim());
+  for (const t of db.audioTracks) {
+    if (t.episodeId === ep.id && t.audioUrl?.trim()) urls.add(t.audioUrl.trim());
+  }
+  for (const i of db.illustrations) {
+    if (i.episodeId === ep.id && i.imageUrl?.trim()) urls.add(i.imageUrl.trim());
+  }
+  return Array.from(urls);
+}
+
+function isMediaUrlStillReferenced(db: LibraryDatabase, url: string): boolean {
+  const clean = url.trim();
+  if (!clean) return false;
+  if (db.books.some((b) => b.coverUrl?.trim() === clean)) return true;
+  if (db.parts.some((p) => p.coverUrl?.trim() === clean)) return true;
+  if (db.audioTracks.some((t) => t.audioUrl?.trim() === clean)) return true;
+  if (db.illustrations.some((i) => i.imageUrl?.trim() === clean)) return true;
+  if (
+    db.episodes.some(
+      (e) =>
+        e.coverUrl?.trim() === clean ||
+        (e.contentMarkdown && e.contentMarkdown.includes(clean))
+    )
+  ) {
+    return true;
+  }
+  if (
+    (db.pendingRevisions || []).some(
+      (r) =>
+        r.coverUrl?.trim() === clean ||
+        r.audioTracks.some((t) => t.audioUrl?.trim() === clean) ||
+        r.illustrations.some((i) => i.imageUrl?.trim() === clean) ||
+        (r.contentMarkdown && r.contentMarkdown.includes(clean))
+    )
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function cleanupUnreferencedStudioMedia(
+  db: LibraryDatabase,
+  bookSlug: string,
+  candidateUrls: string[]
+): string[] {
+  const removedRepoPaths: string[] = [];
+  const publicRoot = process.env.LOCAL_DB_PATH
+    ? path.join(path.dirname(getLocalDbPath()), '_test_public')
+    : path.resolve(path.dirname(getLocalDbPath()), '..', 'public');
+
+  const allowedPrefixes = [
+    path.resolve(publicRoot, 'audio', bookSlug) + path.sep,
+    path.resolve(publicRoot, 'images', 'episodes', bookSlug) + path.sep
+  ];
+
+  for (const url of candidateUrls) {
+    if (!url.startsWith('/')) continue;
+    if (isMediaUrlStillReferenced(db, url)) continue;
+    const relFromPublic = url.replace(/^\/+/, '');
+    const absPath = path.resolve(publicRoot, relFromPublic);
+    if (!allowedPrefixes.some((prefix) => absPath.startsWith(prefix))) continue;
+    if (fs.existsSync(absPath) && fs.statSync(absPath).isFile()) {
+      try {
+        fs.unlinkSync(absPath);
+        removedRepoPaths.push(path.posix.join('public', relFromPublic));
+      } catch {
+        // Ignore filesystem errors during best-effort cleanup
+      }
+    }
+  }
+  return removedRepoPaths;
+}
+
+export interface DeleteStudioEpisodeResult {
+  logId: string;
+  book: Book;
+  deletedEpisode: Episode;
+  removedAudioTrackCount: number;
+  removedIllustrationCount: number;
+  removedMediaPaths: string[];
+}
+
+export async function deleteStudioEpisode(params: {
+  bookSlug: string;
+  episodeCode?: string;
+  episodeId?: string;
+  source?: 'api' | 'cli' | 'inbox';
+}): Promise<DeleteStudioEpisodeResult> {
+  return withWriteLock(async () => {
+    const cleanBookSlug = slugifyVietnamese(params.bookSlug || '');
+    if (!cleanBookSlug) {
+      throw new Error('Thiếu mã bộ sách (bookSlug) hợp lệ.');
+    }
+    const targetId = (params.episodeId || '').trim();
+    const targetCode = (params.episodeCode || '').normalize('NFC').trim();
+    if (!targetId && !targetCode) {
+      throw new Error('Thiếu episodeCode hoặc episodeId của tập cần xóa.');
+    }
+
+    const source: 'api' | 'cli' | 'inbox' =
+      params.source === 'cli' || params.source === 'inbox' ? params.source : 'api';
+    const now = new Date().toISOString();
+
+    if (isSupabaseConfigured()) {
+      const sb = getSupabaseAdmin();
+      const db = await fetchDatabaseFromSupabase();
+      const book = db.books.find((b) => b.slug === cleanBookSlug && !b.deletedAt);
+      if (!book) {
+        throw new Error(`Không tìm thấy bộ sách '${cleanBookSlug}'.`);
+      }
+
+      const targetEp = db.episodes.find(
+        (e) =>
+          e.bookId === book.id &&
+          !e.deletedAt &&
+          ((targetId && e.id === targetId) ||
+            (targetCode &&
+              (e.episodeCode.trim().toUpperCase() === targetCode.toUpperCase() ||
+                e.id === targetCode)))
+      );
+      if (!targetEp) {
+        throw new Error(
+          `Không tìm thấy tập '${targetId || targetCode}' thuộc bộ sách '${cleanBookSlug}'.`
+        );
+      }
+
+      const removedAudioTrackCount = db.audioTracks.filter((t) => t.episodeId === targetEp.id).length;
+      const removedIllustrationCount = db.illustrations.filter(
+        (i) => i.episodeId === targetEp.id
+      ).length;
+
+      await sb.from('audio_tracks').delete().eq('episode_id', targetEp.id);
+      await sb.from('illustrations').delete().eq('episode_id', targetEp.id);
+      const { error: delErr } = await sb.from('episodes').delete().eq('id', targetEp.id);
+      if (delErr) throw new Error(delErr.message);
+
+      const revisions = await getPendingRevisions();
+      if (revisions.some((r) => r.episodeId === targetEp.id)) {
+        await savePendingRevisions(revisions.filter((r) => r.episodeId !== targetEp.id));
+      }
+
+      return {
+        logId: crypto.randomUUID(),
+        book,
+        deletedEpisode: targetEp,
+        removedAudioTrackCount,
+        removedIllustrationCount,
+        removedMediaPaths: []
+      };
+    }
+
+    createAutoBackupIfNeeded();
+    const localDb = readLocalDb();
+    const book = localDb.books.find((b) => b.slug === cleanBookSlug && !b.deletedAt);
+    if (!book) {
+      throw new Error(`Không tìm thấy bộ sách '${cleanBookSlug}'.`);
+    }
+
+    const targetEp = localDb.episodes.find(
+      (e) =>
+        e.bookId === book.id &&
+        !e.deletedAt &&
+        ((targetId && e.id === targetId) ||
+          (targetCode &&
+            (e.episodeCode.trim().toUpperCase() === targetCode.toUpperCase() ||
+              e.id === targetCode)))
+    );
+    if (!targetEp) {
+      throw new Error(
+        `Không tìm thấy tập '${targetId || targetCode}' thuộc bộ sách '${cleanBookSlug}'.`
+      );
+    }
+
+    const candidateMediaUrls = collectEpisodeMediaUrls(localDb, targetEp);
+    const removedAudioTrackCount = localDb.audioTracks.filter(
+      (t) => t.episodeId === targetEp.id
+    ).length;
+    const removedIllustrationCount = localDb.illustrations.filter(
+      (i) => i.episodeId === targetEp.id
+    ).length;
+
+    localDb.episodes = localDb.episodes.filter((e) => e.id !== targetEp.id);
+    localDb.audioTracks = localDb.audioTracks.filter((t) => t.episodeId !== targetEp.id);
+    localDb.illustrations = localDb.illustrations.filter((i) => i.episodeId !== targetEp.id);
+    if (localDb.pendingRevisions) {
+      localDb.pendingRevisions = localDb.pendingRevisions.filter(
+        (r) => r.episodeId !== targetEp.id
+      );
+    }
+
+    const removedMediaPaths = cleanupUnreferencedStudioMedia(
+      localDb,
+      book.slug,
+      candidateMediaUrls
+    );
+
+    const logId = crypto.randomUUID();
+    const logEntry: IngestLogEntry = {
+      id: logId,
+      timestamp: now,
+      source,
+      bookSlug: book.slug,
+      episodeCode: targetEp.episodeCode,
+      episodeId: targetEp.id,
+      title: targetEp.title,
+      finalStatus: targetEp.status,
+      actionType: 'deleted',
+      warnings: []
+    };
+    localDb.ingestLogs = [logEntry, ...(localDb.ingestLogs || [])].slice(0, 50);
+
+    writeLocalDb(localDb);
+
+    return {
+      logId,
+      book,
+      deletedEpisode: targetEp,
+      removedAudioTrackCount,
+      removedIllustrationCount,
+      removedMediaPaths
     };
   });
 }

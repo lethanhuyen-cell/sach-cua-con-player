@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T14:36:38.837Z",
+  "exportedAt": "2026-12-04T14:53:55.648Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -2602,58 +2602,6 @@
       }
     },
     {
-      "id": "1001-chuyen-de-nghi-m000",
-      "bookId": "1001-chuyen-de-nghi",
-      "partId": "1001-chuyen-de-nghi-bo_01",
-      "episodeCode": "M000",
-      "title": "Lời mở đầu: Từ Ban Biên Tập Đài Phát Thanh Đồi Mơ",
-      "summary": "Số ra mắt giới thiệu Trạm Radio Đồi Mơ, Giáo sư Cú và bản đồ 5 Bộ",
-      "categoryTag": "Mở đầu toàn tủ sách",
-      "coverUrl": "/images/episodes/1001-chuyen-de-nghi/00/cover.jpg",
-      "contentMarkdown": "# Lời mở đầu: Từ Ban Biên Tập Đài Phát Thanh Đồi Mơ\n\n\nChào bạn. Bạn đang kết nối với tần số phát sóng lúc chín giờ tối hằng ngày của Đài Phát Thanh Đồi Mơ — nơi lên sóng loạt chương trình thuộc tủ sách **1001 Chuyện Để Nghĩ**.\n\nCó những câu hỏi không bao giờ xuất hiện trong đề thi, nhưng lại theo chúng ta rất lâu. Tại sao một lời chê thoáng qua lại nặng hơn chín lời khen? Tại sao bạn thân đôi khi trở thành người xa lạ? Vì sao người rất thông minh vẫn mắc sai lầm ngớ ngẩn? Và thế nào là công bằng, tự do hay một cuộc đời đáng sống?\n\nMỗi tối vào lúc chín giờ, Đài Phát Thanh Đồi Mơ sẽ mở một lá thư do các bạn trẻ gửi về chiếc hộp thư gỗ dưới chân dốc. Người trực tiếp trò chuyện cùng bạn là một vị khách mời đặc biệt của đài: **Giáo sư Cú**.\n\nThú thật, ngay cả Ban Biên Tập chúng tôi cũng giữ kín tên thật, tuổi tác và quá khứ của vị Giáo sư này. Một phần vì lời hẹn với ông, một phần vì điều thú vị nhất nằm ở những cuộc trò chuyện chứ không phải tờ lý lịch. Bạn chỉ cần biết ông sống trên đồi thông, đọc rất nhiều và thích uống trà đêm.\n\n\n---\n\n\nĐèn phòng thu đã bật sáng. Ban Biên Tập Đài Phát Thanh Đồi Mơ chúc bạn có những khoảng lặng dễ chịu trước giờ đi ngủ, bắt đầu từ số phát sóng đầu tiên ngay sau đây cùng Giáo sư Cú.\n",
-      "wordCount": 276,
-      "isTextOnly": true,
-      "sortOrder": 0,
-      "status": "published",
-      "publishedAt": "2026-12-03T20:22:02+07:00",
-      "createdAt": "2026-12-03T20:22:02+07:00",
-      "updatedAt": "2026-12-03T20:22:02+07:00",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "V",
-        "audienceBand": "teen_11_15",
-        "listeningRhythm": "curious_evening",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "doi-thoai-suy-tuong"
-      }
-    },
-    {
-      "id": "1001-chuyen-de-nghi-m004",
-      "bookId": "1001-chuyen-de-nghi",
-      "partId": "1001-chuyen-de-nghi-bo_01",
-      "episodeCode": "M004",
-      "title": "Làm sao để một lời chê không làm mình tổn thương?",
-      "summary": "Đã có bài mẫu 7p cũ — nâng cấp 15p Radio Đồi Mơ",
-      "categoryTag": "Nhân sinh",
-      "coverUrl": "/images/episodes/1001-chuyen-de-nghi/01/cover.jpg",
-      "contentMarkdown": "# Làm sao để một lời chê không làm mình tổn thương?\n\n\nChín giờ tối rồi. Đèn trên Đồi Mơ đã sáng, và tối nay tôi mở lá thư đầu tiên gửi về.\n\n*\"Bác Cú ơi, làm sao để một lời chê không làm mình tổn thương ạ? Hôm qua cháu thuyết trình môn Sử, cô giáo và gần cả lớp đều khen. Chỉ có một bạn ngồi bàn cuối buột miệng bảo giọng cháu nghe chán quá. Vậy mà từ tối qua đến giờ, cháu quên sạch những lời khen, chỉ nhớ mãi đúng câu nói đó. Có phải cháu quá nhạy cảm và yếu đuối không ạ?\"*\n\nCảm ơn bạn vì đã viết ra điều mà rất nhiều người ở tuổi bạn đang giấu kín một mình.\n\nThật ra, thứ làm ta mệt mỏi sau một lời chê thường không chỉ là câu nói ấy. Nó còn là cảm giác chẳng biết kể cùng ai. Mang chuyện này nói với người lớn, rất dễ nhận lại một câu gạt đi nhanh gọn: *\"Có thế mà cũng để bụng, nghĩ làm gì cho mệt.\"* Kể với bạn bè, lại sợ bị cho là nhạy cảm quá mức, là hay làm quá. Thế là bạn chọn cách im lặng. Bạn mang đúng một câu nói lạnh lùng ấy lên giường, để nó lặp đi lặp lại trong bóng tối, rồi tự hỏi hay là mình kém thật, hay là mình yếu đuối quá.\n\nCàng cố gạt đi, câu nói đó lại càng vang rõ hơn — rõ cả giọng điệu, cả ánh mắt lúc người kia buông lời. Trong khi chín lời khen ấm áp ban chiều dường như đã tan đi đâu mất.\n\nĐiều đầu tiên tôi muốn nói thật thẳng với bạn tối nay là: không, bạn không hề yếu đuối.\n\nBạn cứ để ý mà xem. Một chiếc áo trắng mới tinh chỉ dính đúng một chấm mực nhỏ xíu, nhưng hễ nhìn vào gương, mắt ta chỉ dán chặt vào đúng chấm mực đó chứ chẳng còn thấy cả chiếc áo sạch nữa. Một chiếc điện thoại mới mua chỉ xước nhẹ một vệt ở góc màn hình, thế là cả tuần lễ ta chỉ nhìn thấy mỗi vệt xước ấy.\n\nTâm trí con người vận hành y hệt như vậy. Trong tâm lý học, người ta gọi đó là **thiên kiến tiêu cực**: điều làm ta tổn thương gần như luôn bám dai hơn và in sâu hơn điều làm ta vui. Đánh rơi một tờ tiền khiến ta xót lâu hơn nhiều so với niềm vui khi tình cờ nhặt được đúng tờ tiền ấy. Mới quen một người, ta cần hàng chục lần thấy họ tử tế mới dám tin; nhưng chỉ cần đúng một lần họ nói xấu sau lưng, niềm tin xây suốt nhiều tháng lập tức rạn vỡ.\n\nBộ não của chúng ta vốn không được thiết kế để giúp ta lúc nào cũng thấy dễ chịu. Nó được thiết kế để giữ cho ta an toàn. Khi nghe lời khen, bộ não thấy mọi thứ đang ổn nên cho qua rất nhanh. Nhưng khi nghe một lời chê, nó lập tức coi đó là dấu hiệu cảnh báo rằng mình đang có sơ hở hoặc có người không hài lòng. Thế là nó giữ chặt câu nói ấy ngay trước mắt để đề phòng.\n\nMà ở tuổi từ mười hai đến mười bảy, vết xước ấy lại thường đau hơn gấp đôi. Người lớn đôi khi quên mất cảm giác đó, nhưng đây chính là giai đoạn bạn đang tự hỏi *mình là ai, mình có đủ giỏi, đủ đáng mến không*. Khi hình ảnh về bản thân còn đang hình thành và chưa kịp vững chãi, mỗi lời nhận xét từ bạn bè cùng trang lứa đều rơi thẳng vào chỗ nhạy cảm nhất. Nghe lời khen, ta dễ tự gạt đi rằng *chắc họ nói cho lịch sự thôi*. Còn nghe lời chê, ta lập tức chột dạ: *Liệu có phải họ vừa nhìn thấy sự thật về mình không?*\n\nNhưng có một sự thật ít ai để ý: ta hay mặc định rằng ai đó chê mình là vì mình sai hoặc mình kém. Chưa chắc đâu.\n\nCó rất nhiều câu chê bật ra chẳng liên quan gì đến chất lượng bài thuyết trình hay con người bạn cả. Đôi khi người nói vừa bị bố mẹ mắng ở nhà, đang mệt, hoặc hơi ghen tị khi thấy bạn làm tốt. Cũng có khi họ quen miệng nhận xét cộc lốc mà không hề nghĩ lời mình nói sẽ làm người khác mất ngủ. Những câu chê kiểu đó nói rất nhiều về tâm trạng của người nói, chứ hầu như chẳng nói được gì về bạn.\n\nDù vậy, nói thật với nhau một điều không mấy êm tai nhé: không phải lời chê nào cũng sai, và ta cũng không thể lớn lên nếu xung quanh chỉ toàn tiếng vỗ tay.\n\nMột người chơi thể thao không ai dám chỉ ra động tác lệch sẽ rất sớm chấn thương. Một người bạn không ai dám nói thật khi mình cư xử vô tâm sẽ dần mất đi những người quý mình nhất. Đôi khi một câu góp ý hơi rát tai lại giúp ta nhìn ra điểm mù mà tự mắt mình không thấy. Ví dụ đoạn giữa bài thuyết trình hôm qua, có thể giọng bạn hơi đều thật vì bạn đang cố đọc nhanh cho kịp giờ.\n\nVấn đề không nằm ở việc trên đời có lời chê. Vấn đề nằm ở chỗ khi đang buồn, ta rất dễ đánh đồng **việc mình làm** với **con người mình**.\n\nMột bài thuyết trình năm phút có đoạn hơi đều không có nghĩa bạn là người nhàm chán. Một bài kiểm tra điểm thấp không có nghĩa bạn kém cỏi. Một lần vụng về trước đám đông không định nghĩa cả con người bạn. Nỗi buồn rất hay phóng đại một nhận xét nhỏ về *một khoảnh khắc*, rồi biến nó thành bản án cho *toàn bộ bản thân ta*.\n\nVà có một điều nữa ta cần nhìn thẳng: lần đầu tiên bạn đau là do câu nói của bạn bàn cuối, nhưng chín lần đau tiếp theo từ tối qua đến giờ lại là do chính ta vô tình phát lại. Nhất là khi lời chê đó nằm trên màn hình điện thoại hay trong nhóm trò chuyện. Người viết câu đó có lẽ đã tắt máy và ngủ ngon từ hai tiếng trước, chỉ còn ta cứ mở lên đọc lại hết lần này đến lần khác, tự làm mình xước thêm nhiều lần nữa.\n\nVậy ngày mai, nếu một lời chê lại rơi xuống — trong lớp học, ở nhà hay trên mạng — ta nên làm gì để nó không kéo chìm cả buổi tối của mình?\n\nTrước hết, đừng tự mắng mình yếu đuối. Thấy nhói lên khi bị chê là phản xạ rất người. Bạn cứ thừa nhận gọn với bản thân: *\"Ừ, câu đó làm mình khó chịu thật.\"* Lạ ở chỗ, ngay khi bạn thôi không ép mình phải giả vờ mạnh mẽ nữa, cảm giác bức bối đó lại dịu xuống nhanh hơn.\n\nRồi khi cơn nhói bớt đi một chút, bạn hãy thử đổi chỗ ngồi trong tưởng tượng: nếu người vừa bị chê câu đó không phải bạn, mà là người bạn thân nhất của bạn, bạn sẽ nói gì với bạn ấy? Cách này hay ở chỗ, ta thường cực kỳ khắt khe với chính mình, nhưng lại rất tỉnh táo và công bằng khi bảo vệ người mình quý. Bạn sẽ nhận ra ngay câu nói kia là một lời góp ý thật lòng có chỗ đáng sửa, hay chỉ là một câu buột miệng vô tâm không đáng để mang về nhà.\n\nCòn nếu bị chê ngay trước mặt cả lớp, bạn không cần nổi nóng cãi lại, cũng đừng cúi mặt co rúm lại để rồi về nhà ấm ức. Nếu thấy lời góp ý có phần đúng, chỉ cần gật đầu điềm tĩnh: *\"Cảm ơn cậu nhắc, lần sau mình để ý thêm.\"* Nếu đó là một câu châm chọc vô duyên, cứ mỉm cười nhạt một cái rồi quay sang việc của mình. Sự bình tĩnh ngay lúc ấy mới là thứ khiến người đối diện phải nể — nó cho thấy lời nói của họ không đủ sức điều khiển tâm trạng bạn.\n\nVà tối đến, trước khi ngủ, nếu đầu óc lại tự động tua câu chê kia, bạn hãy chủ động nhớ lại hai hoặc ba lời khen thật lòng mình nhận được hôm nay. Cô giáo đã khen chi tiết nào, người bạn ngồi cạnh đã nói câu gì? Không phải để tự dối mình, mà để trả lại sự công bằng cho thực tế. Chín lời khen kia là có thật, không có lý do gì phải xóa sạch chúng chỉ vì một chấm mực nhỏ.\n\n\n---\n\n\nTối nay, trước khi tắt đèn, chỉ có một ý nghĩ nhỏ thế này thôi.\n\nMột câu nói vô tình từ người chẳng thật sự hiểu bạn không xứng đáng lấy đi cả một đêm ngon giấc của bạn. Và vì chính bạn đã biết một lời chê buột miệng có thể ở lại lâu đến thế trong lòng người nghe, ngày mai trước khi nhận xét về ai đó, ta có thể chậm lại một nhịp được không?\n\nChúc bạn một đêm thật yên. Tôi là Giáo sư Cú, phát sóng từ Radio Đồi Mơ.\n",
-      "wordCount": 1610,
-      "isTextOnly": true,
-      "sortOrder": 1,
-      "status": "published",
-      "publishedAt": "2026-12-03T20:22:02+07:00",
-      "createdAt": "2026-12-03T20:22:02+07:00",
-      "updatedAt": "2026-12-03T20:22:02+07:00",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "V",
-        "audienceBand": "teen_11_15",
-        "listeningRhythm": "curious_evening",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "doi-thoai-suy-tuong"
-      }
-    },
-    {
       "id": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "ebec8748-c4cc-4455-a7f5-7cf38e56821d",
@@ -4857,46 +4805,6 @@
       "createdAt": "2026-11-28T02:20:00.000Z"
     },
     {
-      "id": "1001-chuyen-de-nghi-m000-ill-01",
-      "episodeId": "1001-chuyen-de-nghi-m000",
-      "imageUrl": "/images/episodes/1001-chuyen-de-nghi/00/scene_01.jpg",
-      "altText": "Lời mở đầu: Từ Ban Biên Tập Đài Phát Thanh Đồi Mơ - minh họa 1",
-      "sortOrder": 1,
-      "createdAt": "2026-12-03T20:22:02+07:00"
-    },
-    {
-      "id": "1001-chuyen-de-nghi-m004-ill-01",
-      "episodeId": "1001-chuyen-de-nghi-m004",
-      "imageUrl": "/images/episodes/1001-chuyen-de-nghi/01/scene_01.jpg",
-      "altText": "Làm sao để một lời chê không làm mình tổn thương? - minh họa 1",
-      "sortOrder": 1,
-      "createdAt": "2026-12-03T20:22:02+07:00"
-    },
-    {
-      "id": "1001-chuyen-de-nghi-m004-ill-02",
-      "episodeId": "1001-chuyen-de-nghi-m004",
-      "imageUrl": "/images/episodes/1001-chuyen-de-nghi/01/scene_02.jpg",
-      "altText": "Làm sao để một lời chê không làm mình tổn thương? - minh họa 2",
-      "sortOrder": 2,
-      "createdAt": "2026-12-03T20:22:02+07:00"
-    },
-    {
-      "id": "1001-chuyen-de-nghi-m004-ill-03",
-      "episodeId": "1001-chuyen-de-nghi-m004",
-      "imageUrl": "/images/episodes/1001-chuyen-de-nghi/01/scene_03.jpg",
-      "altText": "Làm sao để một lời chê không làm mình tổn thương? - minh họa 3",
-      "sortOrder": 3,
-      "createdAt": "2026-12-03T20:22:02+07:00"
-    },
-    {
-      "id": "1001-chuyen-de-nghi-m004-ill-04",
-      "episodeId": "1001-chuyen-de-nghi-m004",
-      "imageUrl": "/images/episodes/1001-chuyen-de-nghi/01/scene_04.jpg",
-      "altText": "Làm sao để một lời chê không làm mình tổn thương? - minh họa 4",
-      "sortOrder": 4,
-      "createdAt": "2026-12-03T20:22:02+07:00"
-    },
-    {
       "id": "af97fd52-f027-4a9f-82c1-ecf12810f4d5",
       "episodeId": "c02001db-5d2f-4c10-98ab-67c61eafe8a6",
       "imageUrl": "/images/episodes/1001-chuyen-de-nghi/00/scene_01.jpg",
@@ -5219,6 +5127,30 @@
     }
   ],
   "ingestLogs": [
+    {
+      "id": "c4928a80-30bd-415e-a6d7-cfbaa94b229e",
+      "timestamp": "2026-12-04T14:53:55.643Z",
+      "source": "cli",
+      "bookSlug": "1001-chuyen-de-nghi",
+      "episodeCode": "M004",
+      "episodeId": "1001-chuyen-de-nghi-m004",
+      "title": "Làm sao để một lời chê không làm mình tổn thương?",
+      "finalStatus": "published",
+      "actionType": "deleted",
+      "warnings": []
+    },
+    {
+      "id": "9df50a2c-a51c-4ddc-9c77-ab68836275a2",
+      "timestamp": "2026-12-04T14:53:55.621Z",
+      "source": "cli",
+      "bookSlug": "1001-chuyen-de-nghi",
+      "episodeCode": "M000",
+      "episodeId": "1001-chuyen-de-nghi-m000",
+      "title": "Lời mở đầu: Từ Ban Biên Tập Đài Phát Thanh Đồi Mơ",
+      "finalStatus": "published",
+      "actionType": "deleted",
+      "warnings": []
+    },
     {
       "id": "546ec41c-9aa4-41e4-aca5-66905f726fb7",
       "timestamp": "2026-12-04T14:36:33.958Z",

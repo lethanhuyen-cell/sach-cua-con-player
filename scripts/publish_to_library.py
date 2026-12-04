@@ -588,6 +588,8 @@ def discover_bundle(
         "bookMeta": manifest.get("book") or manifest.get("bookMeta") or {},
         "partTitle": manifest.get("partTitle") or "",
         "episodeCode": episode_code,
+        "replacesEpisodeCode": str(manifest.get("replacesEpisodeCode") or "").strip(),
+        "replaceAudioTracks": manifest.get("replaceAudioTracks"),
         "title": title,
         "summary": manifest.get("summary") or "",
         "categoryTag": manifest.get("categoryTag") or "",
