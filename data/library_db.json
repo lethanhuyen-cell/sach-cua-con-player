@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T14:36:17.442Z",
+  "exportedAt": "2026-12-04T14:36:33.967Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -508,6 +508,15 @@
       "coverUrl": "",
       "sortOrder": 1,
       "createdAt": "2026-12-04T14:36:14.979Z"
+    },
+    {
+      "id": "2a7e2be9-f8fe-4166-aa95-5028e1ebfafe",
+      "bookId": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
+      "title": "Phần 1: Bình Minh Nhân Loại, Luật Pháp & Những Đế Chế Đầu Tiên",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T14:36:31.093Z"
     }
   ],
   "episodes": [
@@ -2869,20 +2878,20 @@
     {
       "id": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "bookId": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
-      "partId": "9ae03303-1184-4a4a-9a80-f5ea02937181",
+      "partId": "2a7e2be9-f8fe-4166-aa95-5028e1ebfafe",
       "episodeCode": "01",
       "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
       "summary": "Rìu đá An Khê (~80 vạn năm) và mảnh gỗ cháy dưới tầng đất sét",
       "categoryTag": "Bước ngoặt nhân loại",
       "coverUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/cover.jpg",
-      "contentMarkdown": "Giữa thung lũng thượng du sông Ba đầy nắng gió ở thị xã An Khê, tỉnh Gia Lai, mũi bay bằng thép nhỏ gạt nhẹ lớp đất sét đỏ cứng như sành tại khu di chỉ Gò Đá. Dưới ánh sáng xiên buổi sớm, cạnh vát sắc lẹm của một chiếc rìu tay bằng đá quắc-zít xám nâu từ từ lộ ra khỏi tầng đất nguyên sinh, đầu nhọn còn nguyên vết ghè hai mặt, phần chuôi vẫn giữ lớp vỏ cuội tròn vừa vặn một lòng bàn tay người. Nằm sát ngay bên cạnh hòn đá ghè thô sơ ấy là một mảnh thủy tinh thiên thạch tektite đen bóng nhỏ bằng đầu ngón tay cái — thứ tro bụi vũ trụ rơi xuống mặt đất trong cùng một khoảnh khắc địa chất xa xưa.\n\n![Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg)\n\nKhông một dòng chữ nào từng được khắc quanh thềm sông Ba ấy. Không có bia đá, không có sách sử, không có cả những truyền thuyết truyền miệng về người thợ đá đã ngồi bên bờ suối năm nào. Vậy mà chỉ từ hai mẩu vật chất câm lặng đặt cạnh nhau trong lớp đất đỏ ấy, khoa học hiện đại vẫn đọc ra được tuổi đời chính xác đến hàng nghìn năm. Cuộc truy tìm quá khứ khi không còn nhân chứng biết viết chữ chính là công việc thầm lặng của những thám tử thời gian.\n\n***\n\nPhần lớn quãng đường tồn tại của loài người trên Trái Đất trôi qua trước khi chữ viết đầu tiên được nặn lên thẻ đất sét hay mai rùa. Ngay cả khi chữ viết đã ra đời, các bộ biên niên sử xưa vẫn chỉ chiếm một góc rất hẹp của bức tranh thật. Đọc một trang Đại Việt sử ký toàn thư khắc ván in năm 1697, hậu thế nghe thấy tiếng nói của triều đình, biết vua quan nghĩ gì, ban lệnh ra sao, nhưng hiếm khi biết người thợ gốm ăn bữa cơm thế nào, hay ngôi nhà dân gian có dáng mái ra sao. Đôi khi, chính người cầm bút trong sử quán thời xưa cũng chép theo nhãn quan của phe thắng trận, khiến nhiều lớp bụi thời gian vô tình phủ lên sự thật.\n\n![Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg)\n\nBởi vậy, lịch sử cần đến những nhân chứng không biết nói dối — những hiện vật còn sót lại dưới lòng đất, trên mặt tường hay trong từng thớ gỗ già. Tại khu khai quật số 18 Hoàng Diệu giữa lòng Hoàng thành Thăng Long, khi các nhà khảo cổ cắt sâu thành hào đất xuống hơn bốn thước, quá khứ bỗng xếp hàng ngay ngắn theo chiều thẳng đứng. Lớp đất mặt trên cùng giữ lại gạch lát thời Nguyễn; dưới một tầng nữa là nền cung điện thời Lê với thềm rồng đá uy nghi ở Điện Kính Thiên; sâu hơn là gốm men ngọc thời Trần, rồi những viên ngói úp bằng đất nung trang trí đôi chim phượng uốn lượn mềm mại của kinh thành thời Lý; và tận tầng đáy sũng nước ngầm vẫn còn nền móng gạch của thành Đại La xưa hơn một thiên niên kỷ. Một vách đất dựng đứng trở thành cuốn sách nhiều tầng, trang nào nằm sâu hơn thì câu chuyện nằm xa hơn.\n\n![Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg)\n\nCó những chứng tích chẳng cần đào sâu mới gặp, mà đứng sừng sững ngay giữa phố phường đông đúc hôm nay. Trên bức tường gạch cổ của Cửa Bắc thành Hà Nội bên phố Phan Đình Phùng, hai vết lõm tròn sâu hoắm do đạn pháo tàu chiến Pháp bắn vào năm 1882 vẫn được giữ nguyên vẹn suốt hơn một trăm bốn mươi năm, không hề trát vữa che lấp hay đắp gạch cho bằng phẳng. Dưới con mắt khoa học bảo tồn di sản, hai vết sẹo trên tường gạch ấy quý giá ngang bất kỳ trang hồ sơ nào: góc xuyên của vết lõm cho biết hướng đặt pháo ngoài sông Hồng, độ sâu đo được tầm công phá của hỏa lực cuối thế kỷ mười chín, và nhắc hậu thế nhớ nguyên vẹn khoảnh khắc giữ thành năm xưa mà không một lời tô vẽ nào thay thế nổi.\n\n![Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg)\n\n***\n\nNhưng đọc tầng đất chỉ cho biết vật gì nằm trước, vật gì nằm sau; làm thế nào để gắn một con số năm cụ thể cho mảnh đá nằm im lìm giữa vùng đất chưa từng thấy bóng chữ viết?\n\nTại vùng thượng du sông Ba ở An Khê, mảnh thủy tinh đen tektite nằm kẹp đúng trong tầng văn hóa cùng hàng loạt rìu tay và mũi nhọn tam diện tại Gò Đá và Rộc Tưng đã mở ra chiếc chìa khóa bất ngờ. Tektite vốn là những giọt đá nóng chảy bắn tung lên bầu trời khi một thiên thạch lớn va xuống mặt đất khoảng tám trăm nghìn năm trước, nguội đi giữa không trung thành hạt thủy tinh đen rồi rơi rải xuống một phần châu Á và châu Đại Dương. Bên trong hạt thủy tinh đen ấy chứa sẵn một lượng nhỏ nguyên tố kali tự nhiên, từ từ phân rã thành khí ác-gông với nhịp độ ổn định không gì lay chuyển nổi. Khi các nhà khoa học Việt Nam và Nga đưa những hạt tektite từ An Khê vào máy đo đồng vị Kali–Argon, đồng hồ nguyên tử âm thầm chạy suốt hàng trăm thiên niên kỷ đã trả về kết quả rõ ràng: mẫu Gò Đá nằm quanh mốc 806.000 năm, còn lớp đất tại Rộc Tưng 1 quanh mốc 782.000 năm. Bằng một hạt bụi thiên thạch rơi đúng tầng rìu đá, bước chân đầu tiên của Người đứng thẳng trên dải đất Việt Nam được định vị lùi sâu về tám mươi vạn năm trước.\n\n![Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg)\n\nVới những dấu tích trẻ hơn trong vòng năm vạn năm gần đây — một khúc củi cháy dở trong bếp lửa tiền sử, mảnh xương thú săn, hay hạt lúa sém tro — giới khảo cổ lại mở một chiếc đồng hồ nguyên tử khác do nhà hóa học người Mỹ Willard Libby tìm ra vào năm 1949. Mọi sinh vật sống trên Trái Đất khi còn hít thở và ăn uống đều hấp thụ một lượng nhỏ đồng vị phóng xạ các-bon mười bốn từ khí quyển. Giây phút sinh vật ngừng thở hay cây cối bị đốn hạ, nguồn nạp mới lập tức khép lại, còn lượng các-bon mười bốn sẵn có bắt đầu giảm đi một nửa sau mỗi chu kỳ 5.730 năm. Chỉ cần đếm lượng các-bon mười bốn còn sót lại trong một mẩu than củi nhỏ bằng hạt đỗ, phòng thí nghiệm có thể đọc ngược thời gian đã trôi qua kể từ buổi tối ngọn lửa ấy tắt tàn.\n\n![Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg)\n\nVà để chiếc đồng hồ các-bon không bị sai lệch theo biến động khí quyển từng thời kỳ, thiên nhiên đã tự chuẩn bị sẵn một bộ lịch đối chiếu sống trên sườn núi. Mỗi năm đi qua, thân cây gỗ đều sinh thêm một vòng tăng trưởng mới: năm nào mưa thuận gió hòa, vòng gỗ nở rộng; năm nào hạn hán khắc nghiệt hay sương giá kéo dài, vòng gỗ thắt hẹp lại thành vạch mảnh khảnh. Bằng cách ghép nối các dải vân gỗ gối đầu lên nhau từ những cây thông cổ thụ nghìn năm tuổi tới những thân gỗ chìm trong đầm lầy hay xà nhà cổ đại, các nhà khoa học đã dựng lên được những cuốn lịch vòng năm cây liên tục dài hơn mười nghìn năm — cho phép đọc từng mùa khô hạn cổ xưa và hiệu chỉnh chính xác từng năm cho mọi mẫu đo phóng xạ trên toàn cầu.\n\n![Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg)\n\n***\n\nĐến đầu thế kỷ hai mươi mốt, những thám tử thời gian lại tìm thấy chữ viết còn nhỏ hơn cả hạt bụi, nằm cuộn tròn bên trong những mẩu xương hóa thạch tưởng chỉ đáng bỏ đi.\n\nNăm 2008, trong hang động lạnh buốt mang tên Denisova ở vùng núi Altai sâu thẳm thuộc Siberia nước Nga, các nhà khảo cổ nhặt được một mẩu xương đốt ngón tay hóa thạch bé hơn nửa đốt ngón tay út của một đứa trẻ. Dưới kính hiển vi thông thường, mảnh xương nhỏ xíu ấy chẳng mang đủ hình dáng giải phẫu để phân biệt chủ nhân nó thuộc giống người nào. Nhưng hai năm sau, vào năm 2010, nhóm nghiên cứu của nhà di truyền học người Thụy Điển Svante Pääbo đã làm điều tưởng chừng bất khả thi: tách chiết thành công chuỗi phân tử di truyền cổ đại còn bám lại giữa tinh thể xương suốt hàng chục nghìn năm băng giá. Kết quả giải mã làm giới nhân chủng học chấn động: mẩu xương bé xíu kia thuộc về một nhánh người cổ hoàn toàn chưa từng được biết tới — người Denisova — từng chung sống và hòa huyết với tổ tiên của chính người hiện đại trên lục địa Á Âu.\n\n![Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg)\n\nTừ hang lạnh Siberia quay về lại lưu vực sông Hồng nghìn năm văn hiến, chính sự phối hợp giữa nhiều nguồn chứng tích cũng giúp ta nhìn người xưa thật gần. Trên thân chiếc thạp đồng Đào Thịnh của cư dân Đông Sơn, những đường nét khắc mảnh mai diễn tả mái nhà sàn cong như mũi thuyền, cảnh đôi nam nữ giã gạo chày tay nhịp nhàng và con thuyền chở đầy chiến binh đội mũ lông chim. Nếu chỉ đọc những dòng chép ngắn ngủi của sử sách phương Bắc về miền đất phương Nam cổ xưa, hẳn ta khó hình dung nổi một xã hội rực rỡ, giàu mỹ cảm và tràn đầy sinh lực như thế đã tồn tại từ trước Công nguyên. Chiếc thạp đồng trở thành một trang sử đúc bằng hợp kim, đối thoại bình đẳng với mọi trang giấy chữ viết sau này.\n\n![Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg)\n\nNgay cả những câu chuyện truyền miệng tưởng như khoác áo kỳ ảo nhất — truyền thuyết Thánh Gióng nhổ bụi tre ngà đánh tan giặc Ân rồi bay về trời từ đỉnh núi Sóc, hay chuyện bọc trăm trứng sinh nở giữa núi rừng và miền biển — khi đặt cạnh bản đồ phân bố di chỉ khảo cổ dọc sông Hồng và vùng trung du Bắc Bộ vẫn ánh lên lớp cốt lõi lịch sử chân thực: ký ức tập thể về những trận lũ lớn, về nghề rèn sắt nung đồng, và về ý thức nương tựa bảo vệ lẫn nhau trước ngoại xâm từ thuở dựng nước.\n\n***\n\nĐiều làm khoa học lịch sử hôm nay trở nên tỉnh táo nằm ở chỗ nó không vội tin một mảnh ghép đơn lẻ. Nhà sử học hiện đại giống như người đứng giữa phòng tối với nhiều ngọn đèn pin rọi từ các phía khác nhau: vách đất Hoàng thành xác nhận thứ tự triều đại, bản in mộc năm 1697 giữ lại tên người và chính sự, hạt tektite An Khê khóa chặt mốc tám trăm nghìn năm, còn chuỗi di truyền cổ đại mở ra những cuộc thiên di chưa từng có trong sách vở. Cũng chính vì thế, những vết đạn pháo trên Cửa Bắc thành Hà Nội hay vết xước trên lưỡi rìu đá không bao giờ bị cọ rửa cho mới bóng: giá trị của chứng tích nằm ở chính sự trung thực nguyên vẹn của nó.\n\nKhi hiểu cách thời gian tự ghi chép lại chính mình, ta bỗng thấy quá khứ không hề khô cứng hay nằm xa tít ngoài tầm với. Cũng ngay tối nay, trong căn phòng yên tĩnh trước giờ nghỉ, những vật dụng bình dị nằm trên bàn — một cuốn nhật ký viết dở nét mực còn tươi, tấm ảnh cũ bạc góc của ông bà, hay vết sờn quen thuộc trên chiếc bàn gỗ — đều đang lặng lẽ lưu giữ dấu vân tay của thời đại này. Mọi khoảnh khắc ta đang sống hôm nay rồi sẽ trở thành một tầng đất hiền hòa cho những người thám tử mai sau nhẹ tay lật mở và lắng nghe.\n\n![Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg)",
-      "wordCount": 2044,
+      "contentMarkdown": "# Tập 01: Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết\n\nGiữa thung lũng thượng du sông Ba đầy nắng gió ở thị xã An Khê, tỉnh Gia Lai, mũi bay bằng thép nhỏ gạt nhẹ lớp đất sét đỏ cứng như sành tại khu di chỉ Gò Đá. Dưới ánh sáng xiên buổi sớm, cạnh vát sắc lẹm của một chiếc rìu tay bằng đá quắc-zít xám nâu từ từ lộ ra khỏi tầng đất nguyên sinh, đầu nhọn còn nguyên vết ghè hai mặt, phần chuôi vẫn giữ lớp vỏ cuội tròn vừa vặn một lòng bàn tay người. Nằm sát ngay bên cạnh hòn đá ghè thô sơ ấy là một mảnh thủy tinh thiên thạch tektite đen bóng nhỏ bằng đầu ngón tay cái — thứ tro bụi vũ trụ rơi xuống mặt đất trong cùng một khoảnh khắc địa chất xa xưa.\n\n![Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg)\n\nKhông một dòng chữ nào từng được khắc quanh thềm sông Ba ấy. Không có bia đá, không có sách sử, không có cả những truyền thuyết truyền miệng về người thợ đá đã ngồi bên bờ suối năm nào. Vậy mà chỉ từ hai mẩu vật chất câm lặng đặt cạnh nhau trong lớp đất đỏ ấy, khoa học hiện đại vẫn đọc ra được tuổi đời chính xác đến hàng nghìn năm. Cuộc truy tìm quá khứ khi không còn nhân chứng biết viết chữ chính là công việc thầm lặng của những thám tử thời gian.\n\n***\n\nPhần lớn quãng đường tồn tại của loài người trên Trái Đất trôi qua trước khi chữ viết đầu tiên được nặn lên thẻ đất sét hay mai rùa. Ngay cả khi chữ viết đã ra đời, các bộ biên niên sử xưa vẫn chỉ chiếm một góc rất hẹp của bức tranh thật. Đọc một trang Đại Việt sử ký toàn thư khắc ván in năm 1697, hậu thế nghe thấy tiếng nói của triều đình, biết vua quan nghĩ gì, ban lệnh ra sao, nhưng hiếm khi biết người thợ gốm ăn bữa cơm thế nào, hay ngôi nhà dân gian có dáng mái ra sao. Đôi khi, chính người cầm bút trong sử quán thời xưa cũng chép theo nhãn quan của phe thắng trận, khiến nhiều lớp bụi thời gian vô tình phủ lên sự thật.\n\n![Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg)\n\nBởi vậy, lịch sử cần đến những nhân chứng không biết nói dối — những hiện vật còn sót lại dưới lòng đất, trên mặt tường hay trong từng thớ gỗ già. Tại khu khai quật số 18 Hoàng Diệu giữa lòng Hoàng thành Thăng Long, khi các nhà khảo cổ cắt sâu thành hào đất xuống hơn bốn thước, quá khứ bỗng xếp hàng ngay ngắn theo chiều thẳng đứng. Lớp đất mặt trên cùng giữ lại gạch lát thời Nguyễn; dưới một tầng nữa là nền cung điện thời Lê với thềm rồng đá uy nghi ở Điện Kính Thiên; sâu hơn là gốm men ngọc thời Trần, rồi những viên ngói úp bằng đất nung trang trí đôi chim phượng uốn lượn mềm mại của kinh thành thời Lý; và tận tầng đáy sũng nước ngầm vẫn còn nền móng gạch của thành Đại La xưa hơn một thiên niên kỷ. Một vách đất dựng đứng trở thành cuốn sách nhiều tầng, trang nào nằm sâu hơn thì câu chuyện nằm xa hơn.\n\n![Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg)\n\nCó những chứng tích chẳng cần đào sâu mới gặp, mà đứng sừng sững ngay giữa phố phường đông đúc hôm nay. Trên bức tường gạch cổ của Cửa Bắc thành Hà Nội bên phố Phan Đình Phùng, hai vết lõm tròn sâu hoắm do đạn pháo tàu chiến Pháp bắn vào năm 1882 vẫn được giữ nguyên vẹn suốt hơn một trăm bốn mươi năm, không hề trát vữa che lấp hay đắp gạch cho bằng phẳng. Dưới con mắt khoa học bảo tồn di sản, hai vết sẹo trên tường gạch ấy quý giá ngang bất kỳ trang hồ sơ nào: góc xuyên của vết lõm cho biết hướng đặt pháo ngoài sông Hồng, độ sâu đo được tầm công phá của hỏa lực cuối thế kỷ mười chín, và nhắc hậu thế nhớ nguyên vẹn khoảnh khắc giữ thành năm xưa mà không một lời tô vẽ nào thay thế nổi.\n\n![Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg)\n\n***\n\nNhưng đọc tầng đất chỉ cho biết vật gì nằm trước, vật gì nằm sau; làm thế nào để gắn một con số năm cụ thể cho mảnh đá nằm im lìm giữa vùng đất chưa từng thấy bóng chữ viết?\n\nTại vùng thượng du sông Ba ở An Khê, mảnh thủy tinh đen tektite nằm kẹp đúng trong tầng văn hóa cùng hàng loạt rìu tay và mũi nhọn tam diện tại Gò Đá và Rộc Tưng đã mở ra chiếc chìa khóa bất ngờ. Tektite vốn là những giọt đá nóng chảy bắn tung lên bầu trời khi một thiên thạch lớn va xuống mặt đất khoảng tám trăm nghìn năm trước, nguội đi giữa không trung thành hạt thủy tinh đen rồi rơi rải xuống một phần châu Á và châu Đại Dương. Bên trong hạt thủy tinh đen ấy chứa sẵn một lượng nhỏ nguyên tố kali tự nhiên, từ từ phân rã thành khí ác-gông với nhịp độ ổn định không gì lay chuyển nổi. Khi các nhà khoa học Việt Nam và Nga đưa những hạt tektite từ An Khê vào máy đo đồng vị Kali–Argon, đồng hồ nguyên tử âm thầm chạy suốt hàng trăm thiên niên kỷ đã trả về kết quả rõ ràng: mẫu Gò Đá nằm quanh mốc 806.000 năm, còn lớp đất tại Rộc Tưng 1 quanh mốc 782.000 năm. Bằng một hạt bụi thiên thạch rơi đúng tầng rìu đá, bước chân đầu tiên của Người đứng thẳng trên dải đất Việt Nam được định vị lùi sâu về tám mươi vạn năm trước.\n\n![Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg)\n\nVới những dấu tích trẻ hơn trong vòng năm vạn năm gần đây — một khúc củi cháy dở trong bếp lửa tiền sử, mảnh xương thú săn, hay hạt lúa sém tro — giới khảo cổ lại mở một chiếc đồng hồ nguyên tử khác do nhà hóa học người Mỹ Willard Libby tìm ra vào năm 1949. Mọi sinh vật sống trên Trái Đất khi còn hít thở và ăn uống đều hấp thụ một lượng nhỏ đồng vị phóng xạ các-bon mười bốn từ khí quyển. Giây phút sinh vật ngừng thở hay cây cối bị đốn hạ, nguồn nạp mới lập tức khép lại, còn lượng các-bon mười bốn sẵn có bắt đầu giảm đi một nửa sau mỗi chu kỳ 5.730 năm. Chỉ cần đếm lượng các-bon mười bốn còn sót lại trong một mẩu than củi nhỏ bằng hạt đỗ, phòng thí nghiệm có thể đọc ngược thời gian đã trôi qua kể từ buổi tối ngọn lửa ấy tắt tàn.\n\n![Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg)\n\nVà để chiếc đồng hồ các-bon không bị sai lệch theo biến động khí quyển từng thời kỳ, thiên nhiên đã tự chuẩn bị sẵn một bộ lịch đối chiếu sống trên sườn núi. Mỗi năm đi qua, thân cây gỗ đều sinh thêm một vòng tăng trưởng mới: năm nào mưa thuận gió hòa, vòng gỗ nở rộng; năm nào hạn hán khắc nghiệt hay sương giá kéo dài, vòng gỗ thắt hẹp lại thành vạch mảnh khảnh. Bằng cách ghép nối các dải vân gỗ gối đầu lên nhau từ những cây thông cổ thụ nghìn năm tuổi tới những thân gỗ chìm trong đầm lầy hay xà nhà cổ đại, các nhà khoa học đã dựng lên được những cuốn lịch vòng năm cây liên tục dài hơn mười nghìn năm — cho phép đọc từng mùa khô hạn cổ xưa và hiệu chỉnh chính xác từng năm cho mọi mẫu đo phóng xạ trên toàn cầu.\n\n![Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg)\n\n***\n\nĐến đầu thế kỷ hai mươi mốt, những thám tử thời gian lại tìm thấy chữ viết còn nhỏ hơn cả hạt bụi, nằm cuộn tròn bên trong những mẩu xương hóa thạch tưởng chỉ đáng bỏ đi.\n\nNăm 2008, trong hang động lạnh buốt mang tên Denisova ở vùng núi Altai sâu thẳm thuộc Siberia nước Nga, các nhà khảo cổ nhặt được một mẩu xương đốt ngón tay hóa thạch bé hơn nửa đốt ngón tay út của một đứa trẻ. Dưới kính hiển vi thông thường, mảnh xương nhỏ xíu ấy chẳng mang đủ hình dáng giải phẫu để phân biệt chủ nhân nó thuộc giống người nào. Nhưng hai năm sau, vào năm 2010, nhóm nghiên cứu của nhà di truyền học người Thụy Điển Svante Pääbo đã làm điều tưởng chừng bất khả thi: tách chiết thành công chuỗi phân tử di truyền cổ đại còn bám lại giữa tinh thể xương suốt hàng chục nghìn năm băng giá. Kết quả giải mã làm giới nhân chủng học chấn động: mẩu xương bé xíu kia thuộc về một nhánh người cổ hoàn toàn chưa từng được biết tới — người Denisova — từng chung sống và hòa huyết với tổ tiên của chính người hiện đại trên lục địa Á Âu.\n\n![Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg)\n\nTừ hang lạnh Siberia quay về lại lưu vực sông Hồng nghìn năm văn hiến, chính sự phối hợp giữa nhiều nguồn chứng tích cũng giúp ta nhìn người xưa thật gần. Trên thân chiếc thạp đồng Đào Thịnh của cư dân Đông Sơn, những đường nét khắc mảnh mai diễn tả mái nhà sàn cong như mũi thuyền, cảnh đôi nam nữ giã gạo chày tay nhịp nhàng và con thuyền chở đầy chiến binh đội mũ lông chim. Nếu chỉ đọc những dòng chép ngắn ngủi của sử sách phương Bắc về miền đất phương Nam cổ xưa, hẳn ta khó hình dung nổi một xã hội rực rỡ, giàu mỹ cảm và tràn đầy sinh lực như thế đã tồn tại từ trước Công nguyên. Chiếc thạp đồng trở thành một trang sử đúc bằng hợp kim, đối thoại bình đẳng với mọi trang giấy chữ viết sau này.\n\n![Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg)\n\nNgay cả những câu chuyện truyền miệng tưởng như khoác áo kỳ ảo nhất — truyền thuyết Thánh Gióng nhổ bụi tre ngà đánh tan giặc Ân rồi bay về trời từ đỉnh núi Sóc, hay chuyện bọc trăm trứng sinh nở giữa núi rừng và miền biển — khi đặt cạnh bản đồ phân bố di chỉ khảo cổ dọc sông Hồng và vùng trung du Bắc Bộ vẫn ánh lên lớp cốt lõi lịch sử chân thực: ký ức tập thể về những trận lũ lớn, về nghề rèn sắt nung đồng, và về ý thức nương tựa bảo vệ lẫn nhau trước ngoại xâm từ thuở dựng nước.\n\n***\n\nĐiều làm khoa học lịch sử hôm nay trở nên tỉnh táo nằm ở chỗ nó không vội tin một mảnh ghép đơn lẻ. Nhà sử học hiện đại giống như người đứng giữa phòng tối với nhiều ngọn đèn pin rọi từ các phía khác nhau: vách đất Hoàng thành xác nhận thứ tự triều đại, bản in mộc năm 1697 giữ lại tên người và chính sự, hạt tektite An Khê khóa chặt mốc tám trăm nghìn năm, còn chuỗi di truyền cổ đại mở ra những cuộc thiên di chưa từng có trong sách vở. Cũng chính vì thế, những vết đạn pháo trên Cửa Bắc thành Hà Nội hay vết xước trên lưỡi rìu đá không bao giờ bị cọ rửa cho mới bóng: giá trị của chứng tích nằm ở chính sự trung thực nguyên vẹn của nó.\n\nKhi hiểu cách thời gian tự ghi chép lại chính mình, ta bỗng thấy quá khứ không hề khô cứng hay nằm xa tít ngoài tầm với. Cũng ngay tối nay, trong căn phòng yên tĩnh trước giờ nghỉ, những vật dụng bình dị nằm trên bàn — một cuốn nhật ký viết dở nét mực còn tươi, tấm ảnh cũ bạc góc của ông bà, hay vết sờn quen thuộc trên chiếc bàn gỗ — đều đang lặng lẽ lưu giữ dấu vân tay của thời đại này. Mọi khoảnh khắc ta đang sống hôm nay rồi sẽ trở thành một tầng đất hiền hòa cho những người thám tử mai sau nhẹ tay lật mở và lắng nghe.\n\n![Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg)",
+      "wordCount": 2062,
       "isTextOnly": false,
       "sortOrder": 1,
       "status": "published",
       "publishedAt": "2026-12-04T14:18:11.711Z",
       "createdAt": "2026-12-04T14:18:11.711Z",
-      "updatedAt": "2026-12-04T14:18:14.381Z",
+      "updatedAt": "2026-12-04T14:36:33.958Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -3570,18 +3579,6 @@
       "updatedAt": "2026-11-28T02:20:00.000Z"
     },
     {
-      "id": "c910d40e-1d6f-43dc-9670-60fa1ebe916a",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "voiceProfileId": "voice-thien-minh",
-      "audioUrl": "/audio/nhung-khuc-quanh-lich-su/LS-01_Thien_Minh_48kHz.mp3",
-      "durationSeconds": 503,
-      "fileSizeBytes": 5566658,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
       "id": "e1b9d290-de5a-4fd0-9a84-601a765b11e0",
       "episodeId": "c02001db-5d2f-4c10-98ab-67c61eafe8a6",
       "voiceProfileId": "vp-male-tam-duc",
@@ -3628,6 +3625,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-04T14:36:14.979Z"
+    },
+    {
+      "id": "c910d40e-1d6f-43dc-9670-60fa1ebe916a",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "voiceProfileId": "voice-thien-minh",
+      "audioUrl": "/audio/nhung-khuc-quanh-lich-su/LS-01_Thien_Minh_48kHz.mp3",
+      "durationSeconds": 503,
+      "fileSizeBytes": 5566658,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T14:36:31.093Z"
     }
   ],
   "illustrations": [
@@ -4888,86 +4897,6 @@
       "createdAt": "2026-12-03T20:22:02+07:00"
     },
     {
-      "id": "968d6286-832b-4310-aa0a-0ed2f7496ab5",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg",
-      "altText": "Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng",
-      "sortOrder": 0,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "36a759ee-bd4e-47c8-8c97-48f5faefc5dc",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg",
-      "altText": "Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm",
-      "sortOrder": 1,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "d2290672-f4c8-4260-a9c0-565d2b416e48",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg",
-      "altText": "Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La",
-      "sortOrder": 2,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "b750c39a-3647-4f99-bb4a-645ca8daaa33",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg",
-      "altText": "Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông",
-      "sortOrder": 3,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "2d98c46f-5c24-44ba-a8e3-5f57511e1a2c",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg",
-      "altText": "Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh",
-      "sortOrder": 4,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "23eeaf60-2a50-45a4-b2f9-34f988df475f",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg",
-      "altText": "Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm",
-      "sortOrder": 5,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "77768361-e093-42fa-866f-4df42e2a70e2",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg",
-      "altText": "Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa",
-      "sortOrder": 6,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "c6712da3-9390-4bfd-bf14-5cbf01c6e6c1",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg",
-      "altText": "Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông",
-      "sortOrder": 7,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "21694a9f-c841-47bd-a630-1e5f7ed6e710",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg",
-      "altText": "Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng",
-      "sortOrder": 8,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
-      "id": "f85f98e9-a86a-49fe-9177-77d197040fb1",
-      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
-      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg",
-      "altText": "Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao",
-      "sortOrder": 9,
-      "createdAt": "2026-12-04T14:18:11.711Z"
-    },
-    {
       "id": "af97fd52-f027-4a9f-82c1-ecf12810f4d5",
       "episodeId": "c02001db-5d2f-4c10-98ab-67c61eafe8a6",
       "imageUrl": "/images/episodes/1001-chuyen-de-nghi/00/scene_01.jpg",
@@ -5150,6 +5079,86 @@
       "altText": "Cặp cột đá chữ T đứng im lặng giữa vòng tường cổ dưới bầu trời đêm đầy sao trên cao nguyên Anatolia",
       "sortOrder": 9,
       "createdAt": "2026-12-04T14:36:14.979Z"
+    },
+    {
+      "id": "fded3514-da50-4d87-aec5-b84eb84abdbc",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg",
+      "altText": "Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "71d6a416-f84f-4e84-b751-1eee4fb78677",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg",
+      "altText": "Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "9bf9f947-3c50-498b-bd45-b6c3ec65e06e",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg",
+      "altText": "Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "9af24223-7f14-4fe5-88c8-9e3dbe82d45a",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg",
+      "altText": "Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "3c63004d-3449-4e6d-bbf1-5fe4fa4618bd",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg",
+      "altText": "Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "afb6f558-8629-47c8-af29-9135233d5c9b",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg",
+      "altText": "Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "65d16b80-b5cc-4052-9fd3-f582e90a3e25",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg",
+      "altText": "Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa",
+      "sortOrder": 6,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "c1ca93d9-12ff-4988-8efe-d8469b58376c",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg",
+      "altText": "Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông",
+      "sortOrder": 7,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "6e9c2035-634d-444b-be6b-c38aee23256c",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg",
+      "altText": "Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng",
+      "sortOrder": 8,
+      "createdAt": "2026-12-04T14:36:31.093Z"
+    },
+    {
+      "id": "759ac564-72bb-43d6-9554-6669bb4aa4bc",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg",
+      "altText": "Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao",
+      "sortOrder": 9,
+      "createdAt": "2026-12-04T14:36:31.093Z"
     }
   ],
   "orphanedMediaQueue": [],
@@ -5170,7 +5179,7 @@
       "tokenHash": "43b25ae3a3c5e2fa289aeb283b5a3ad292e623350ef4b335506659c8c03eb33d",
       "tokenPreview": "dms_nhung-kh...c64d",
       "createdAt": "2026-12-04T11:05:07.321Z",
-      "lastUsedAt": "2026-12-04T11:42:21.792Z"
+      "lastUsedAt": "2026-12-04T14:36:33.939Z"
     },
     {
       "id": "8532c39d-3145-498e-894f-56e8ea5d6ea2",
@@ -5211,6 +5220,34 @@
   ],
   "ingestLogs": [
     {
+      "id": "546ec41c-9aa4-41e4-aca5-66905f726fb7",
+      "timestamp": "2026-12-04T14:36:33.958Z",
+      "source": "cli",
+      "bookSlug": "nhung-khuc-quanh-lich-su",
+      "episodeCode": "01",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "a9278777-74bd-496e-8eb2-6690c72c4818",
+      "timestamp": "2026-12-04T14:36:31.093Z",
+      "source": "cli",
+      "bookSlug": "nhung-khuc-quanh-lich-su",
+      "episodeCode": "01",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
+        "Đã tự động đan 10 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ],
+      "cloudSynced": true
+    },
+    {
       "id": "19975888-fd97-43cf-9c50-9ab305883f4e",
       "timestamp": "2026-12-04T14:36:17.433Z",
       "source": "cli",
@@ -5220,7 +5257,8 @@
       "title": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "a371fc78-c992-497f-a3e5-9fcce04fd97b",
