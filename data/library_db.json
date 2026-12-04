@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T11:22:57+07:00",
+  "exportedAt": "2026-12-04T12:49:39+07:00",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -175,75 +175,6 @@
         ],
         "isRecommended": true,
         "recommendedNote": "Thư viện chọn lọc · Hợp nghe chung cả nhà"
-      }
-    },
-    {
-      "id": "book-giai-ma-van-minh",
-      "slug": "giai-ma-cac-nen-van-minh",
-      "title": "Giải Mã Các Nền Văn Minh",
-      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
-      "description": "Hành trình phi hư cấu đi qua 40 di chỉ khảo cổ từ Göbekli Tepe, Lưỡng Hà, Ai Cập, Kush đến cỗ máy Antikythera, bê tông biển La Mã, thành cổ Maya và trống đồng Đông Sơn — nơi tia LiDAR, đồng vị phóng xạ và kính hiển vi hiện đại giải mã những kỹ nghệ vượt thời đại của người xưa.",
-      "author": "Thư viện Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "12–18 tuổi",
-      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Khảo cổ & Công nghệ cổ đại",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "ochre",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 3,
-      "status": "published",
-      "createdAt": "2026-12-04T11:22:57+07:00",
-      "updatedAt": "2026-12-04T11:22:57+07:00",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.1",
-        "secondaryLines": [
-          "III.2",
-          "I.4"
-        ],
-        "audienceBand": "teen_11_15",
-        "recommendedGrades": [
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12
-        ],
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "deep",
-        "narrativeForm": "lich-su-phat-kien",
-        "crossCuttingConcepts": [
-          "su-that-bang-chung",
-          "phat-kien-sang-tao",
-          "ban-sac-coi-nguon",
-          "tuong-thuoc-ket-noi"
-        ],
-        "liberalCompetencies": [
-          "tu-duy-phan-bien",
-          "tu-duy-he-thong",
-          "thau-cam-nhan-van"
-        ],
-        "curriculumAnchors": [
-          "LSDL-6:van-minh-co-dai-phuong-dong",
-          "LSDL-6:hy-lap-la-ma-co-dai",
-          "LSDL-6:dong-nam-a-va-viet-nam-co-dai"
-        ],
-        "topicKeywords": [
-          "khảo cổ học",
-          "văn minh cổ đại",
-          "công nghệ cổ đại",
-          "Göbekli Tepe",
-          "Ai Cập",
-          "Lưỡng Hà",
-          "Đông Sơn"
-        ]
       }
     },
     {
@@ -563,6 +494,48 @@
         "narrativeForm": "doi-thoai-suy-tuong",
         "isRecommended": true,
         "recommendedOrder": 1
+      }
+    },
+    {
+      "id": "book-giai-ma-van-minh",
+      "slug": "giai-ma-cac-nen-van-minh",
+      "title": "Giải Mã Các Nền Văn Minh",
+      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
+      "description": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18+ tuổi",
+      "genreTag": "Chuyện xưa và thế giới · Khảo cổ · Văn minh nhân loại",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "amber",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 11,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T12:49:39+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "khao-co-giai-ma",
+        "isRecommended": true,
+        "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại"
       }
     }
   ],
@@ -2840,6 +2813,32 @@
         "cognitiveDensity": "gentle",
         "narrativeForm": "doi-thoai-suy-tuong"
       }
+    },
+    {
+      "id": "book-giai-ma-van-minh-vm01",
+      "bookId": "book-giai-ma-van-minh",
+      "partId": "book-giai-ma-van-minh-part-01",
+      "episodeCode": "VM-01",
+      "title": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
+      "summary": "Giải Mã Các Nền Văn Minh — Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
+      "categoryTag": "Khảo cổ học",
+      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/cover.jpg",
+      "contentMarkdown": "# Tập 01: Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp\n\nVào một buổi chiều tháng Mười năm 1994, gió khô thổi qua ngọn đồi đá vôi trọc nằm cách thành phố Şanlıurfa ở đông nam Thổ Nhĩ Kỳ khoảng mười lăm ki-lô-mét. Người dân địa phương gọi ngọn đồi này là Göbekli Tepe, nghĩa là Đồi Bụng Phệ, bởi dáng đất nhô tròn lên giữa cao nguyên bằng phẳng. Suốt nhiều thập kỷ trước đó, những người chăn cừu vẫn lùa đàn qua đây, thi thoảng chạm phải vài phiến đá vôi lớn nhô khỏi lớp đất đỏ. Ba mươi năm trước buổi chiều ấy, một nhóm khảo cổ học người Mỹ từng ghé qua khảo sát chớp nhoáng, nhìn mấy phiến đá trơ trụi trên bề mặt rồi ghi vào sổ tay rằng đây chỉ là một nghĩa trang bỏ hoang từ thời trung cổ, không đáng để đào sâu.\n\nNhưng nhà khảo cổ học người Đức Klaus Schmidt lại nhìn thấy một chi tiết khác. Dưới chân ông, hàng nghìn mảnh đá lửa sắc cạnh nằm rải rác dày đặc trên sườn đồi — dấu tích không bao giờ thuộc về thời trung cổ. Khi ông cúi xuống gạt lớp đất bụi quanh một phiến đá vôi phẳng lì, đầu khối đá không hề kết thúc ở đó mà tiếp tục ăn sâu xuống lòng đất với phần thân hẹp hơn, tạo thành dáng một chữ T khổng lồ. Ngay khoảnh khắc ấy, lịch sử khởi nguyên của loài người đứng trước một câu hỏi làm đảo lộn mọi trang sách từng được viết.\n\nKhi những lớp đất cát dày hàng mét được bóc tách dần qua nhiều mùa khai quật, thứ hiện ra không phải một vài tấm bia rời rạc. Nằm nối tiếp nhau dưới lòng ngọn đồi là những vòng tròn kiến trúc khổng lồ bằng đá, đường kính có nơi lên tới hai mươi mét. Đứng dọc theo tường bao là những cột đá vôi hình chữ T cao khoảng bốn mét, tất cả đều xoay mặt vào trong, hướng về cặp cột trung tâm cao tới năm mét rưỡi, nặng từ mười đến mười sáu tấn mỗi cột.\n\n![Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — scene_01.jpg](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg)\n\nPhép đo đồng vị phóng xạ các-bon trên các mẫu than củi và vật liệu hữu cơ trong lớp vữa đất tại tầng sâu nhất đã trả về một con số khiến cả giới khảo cổ học lặng đi. Những vòng đá này được dựng lên vào khoảng năm 9.600 đến năm 8.200 trước Công nguyên — tức cách ngày nay hơn mười một nghìn năm. Để hình dung khoảng thời gian đó, hãy đặt nó cạnh những biểu tượng quen thuộc nhất của thế giới cổ đại. Khi người Ai Cập cổ đại bắt đầu đặt những khối đá đầu tiên cho Đại Kim tự tháp Giza, Göbekli Tepe đã già hơn bảy nghìn năm và bị vùi lấp dưới lòng đất từ rất lâu. Ngay cả vòng đá Stonehenge ở nước Anh cũng ra đời muộn hơn ngọn đồi này hơn sáu nghìn năm.\n\nĐiều gây kinh ngạc không chỉ nằm ở tuổi đời, mà ở bối cảnh của thế giới vào thiên niên kỷ thứ mười trước Công nguyên. Lúc ấy, Kỷ Băng hà cuối cùng vừa mới rút đi. Khí hậu Trái Đất bắt đầu ấm dần lên và ẩm ướt hơn. Trên vùng cao nguyên đá vôi thuộc dải đất Lưỡi liềm Màu mỡ ở Thượng Lưỡng Hà, những thảo nguyên khô lạnh trước kia dần chuyển mình thành cảnh quan giàu sức sống hơn, nơi có những rặng cây dẻ cười, cây hạnh nhân dại và những cánh đồng lúa mì einkorn mọc hoang dã trải dài theo các thung lũng.\n\nCon người thời kỳ đó thuộc về giai đoạn mà khảo cổ học gọi là Thời kỳ Đồ đá mới Tiền gốm. Trong tay họ chưa có bất kỳ một mảnh kim loại nào — không sắt, không đồng đỏ, không đồng thau. Họ chưa biết nung đất sét thành nồi niêu hay bình gốm. Họ chưa phát minh ra bánh xe, cũng chưa thuần hóa gia súc để kéo vật nặng. Toàn bộ đời sống của họ vẫn dựa vào săn bắt những đàn linh dương gazelle, lợn rừng, bò rừng aurochs di cư theo mùa và thu hái hạt ngũ cốc mọc tự nhiên trên sườn đồi.\n\nChính tại đây, một bài toán kỹ thuật tưởng chừng bất khả thi được đặt ra. Làm thế nào những cộng đồng săn bắt và hái lượm, chỉ có công cụ bằng đá trong tay, lại có thể cắt ra khỏi nền núi những khối đá vôi nguyên khối cao bằng một ngôi nhà hai tầng, di chuyển chúng lên đỉnh đồi và dựng thẳng đứng với độ chính xác đáng nể?\n\nCâu trả lời không nằm trong các giả thuyết huyền bí, mà nằm ngay tại những mỏ đá vôi lộ thiên cách khu di chỉ chỉ vài trăm mét. Các nhà khảo cổ đã tìm thấy trên mặt đá gốc những rãnh đục sâu chạy thẳng tắp, bao quanh hình dáng một cột chữ T khổng lồ vẫn còn dính liền vào lòng núi. Khối đá chưa hoàn thiện này dài tới gần bảy mét và ước tính nặng khoảng năm mươi tấn. Nó bị bỏ lại ngay tại mỏ có lẽ vì xuất hiện một vết nứt ngầm trong thớ đá khi người thợ sắp tách nó ra. Chính hiện vật bỏ dở ấy lại trở thành bản thiết kế sống động nhất về kỹ thuật khai thác đá mười một nghìn năm trước.\n\nNgười xưa không nhập khẩu đá từ phương xa. Họ chọn ngay những tầng đá vôi tự nhiên nằm ngang trên cao nguyên xung quanh đỉnh đồi. Để cắt rãnh vào đá vôi, họ dùng những chiếc búa đá bazan núi lửa cứng và nặng hơn nhiều, được mang về từ các vùng mỏ cách đó hàng chục ki-lô-mét. Hàng chục người thợ ngồi dọc theo đường vạch sẵn, gõ đều đặn từng nhát búa đá bazan xuống nền đá vôi mềm hơn, tạo thành một rãnh sâu bao quanh khối cột. Khi rãnh đã đủ sâu, họ chèn nêm gỗ khô vào khe đá rồi tưới nước cho gỗ nở ra, hoặc dùng đòn bẩy bằng thân cây lớn để tách nguyên khối đá khỏi mặt đất theo các thớ nứt tự nhiên.\n\nKhối đá sau khi tách rời sẽ được kéo trượt trên những con lăn bằng thân gỗ thẳng, có dây thừng bện từ sợi thực vật kéo hai bên, nhích từng đoạn ngắn theo sườn dốc thoai thoải về phía công trường. Tại đó, một hố móng hình chữ nhật đã được đục sẵn xuống nền đá gốc để làm bệ đỡ. Người thợ dựng nghiêng cột đá vào bệ, dùng đòn bẩy gỗ và đất đắp từng lớp nâng dần lên cho tới khi cột đứng thẳng, rồi chêm chặt bằng đá nhỏ và vữa đất sét.\n\nNhưng kỳ công nhất lại nằm ở những hình chạm nổi trên thân cột. Dưới ánh nắng xiên của cao nguyên Anatolia, bề mặt đá vôi hiện lên hàng loạt hình ảnh động vật sống động đến lạ thường: những con rắn trườn thành từng đàn, cáo đứng giương đuôi, lợn rừng nhe nanh, sếu, vịt, bò rừng và bọ cạp. Nếu quan sát kỹ bằng tay và kính lúp khảo cổ, ta sẽ nhận ra một kỹ thuật chạm khắc cực kỳ tốn công. Người thợ không khắc nét chìm vào mặt đá. Họ dùng những lưỡi đá lửa sắc như dao để đục bỏ toàn bộ lớp đá vôi xung quanh, hạ thấp cả mặt phẳng rộng lớn đi vài cen-ti-mét để hình con thú nổi hẳn lên như một bức phù điêu. Chỉ một nhát đục lệch tay cũng có thể làm gãy một chiếc chân cáo hay một cánh chim, không thể vá lại được.\n\n![Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — scene_02.jpg](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_02.jpg)\n\nVà điều thú vị hơn cả: chính những cột đá chữ T ấy không phải là những trụ kiến trúc vô tri. Khi các nhà khảo cổ ghép nối từng chi tiết chạm khắc trên hai cột trung tâm ở Công trình D — công trình được bảo tồn nguyên vẹn nhất tại Göbekli Tepe — họ nhận ra một quy luật nhất quán. Phần đầu ngang phía trên là cái đầu nhìn nghiêng, phần thân dọc bên dưới là dáng người đang đứng. Dọc hai bên hông của Cột 18 và Cột 31, những cánh tay mảnh dài được chạm nổi xuôi xuống, khuỷu tay gập góc rồi hai bàn tay với đủ năm ngón chụm lại ở phía trước bụng. Ngang eo có một chiếc thắt lưng chạm khóa vuông tinh xảo, từ đó buông xuống một tấm khố mang hình dáng bộ da cáo. Những cột đá nặng hơn mười tấn này là những hình người khổng lồ cách điệu không có khuôn mặt, đứng quây thành vòng tròn như một cuộc họp mặt trầm mặc của tổ tiên hay những thực thể bảo hộ trong thế giới tinh thần của người tiền sử.\n\nNằm ngay trong bức tường bao của Công trình D là một hiện vật khiến giới khảo cổ tranh luận suốt nhiều năm: Cột 43, thường được gọi là Phiến đá Kền kền. Mặt rộng của cột đá dày đặc các biểu tượng sắp xếp thành nhiều tầng rõ rệt. Ở phần trên cùng là ba hình vòm có quai giống như những chiếc túi xách, xen lẫn hình chim nước và bọ cạp. Ở trung tâm là một con kền kền lớn đang dang rộng cánh, ngay phía trên đầu cánh là một hình tròn nhẵn. Phía dưới chân cột là hình một con bọ cạp lớn và một dáng người không đầu.\n\nNhiều giả thuyết đã được đặt ra cho Phiến đá Kền kền. Có nhà nghiên cứu liên hệ hình ảnh con kền kền và người không đầu với tập tục mai táng trên cao và nghi lễ lưu giữ hộp sọ tổ tiên vốn rất phổ biến ở vùng Cận Đông thời Đồ đá mới — nơi loài kền kền được xem như người đưa linh hồn về bầu trời. Một số nhóm nghiên cứu khác lại thử đối chiếu vị trí các loài thú với bản đồ các chòm sao cổ đại, dù giới khảo cổ chính thống vẫn giữ thái độ rất thận trọng và chưa công nhận cách giải thích thiên văn đó. Dù mang ý nghĩa nào, mật độ ký hiệu có trật tự trên Cột 43 cho thấy con người từ hơn mười một nghìn năm trước đã sở hữu một hệ thống kể chuyện bằng biểu tượng phức tạp, lâu rất lâu trước khi chữ viết ra đời ở Lưỡng Hà.\n\n![Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — scene_03.jpg](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg)\n\nChính sự tồn tại của Göbekli Tepe đã đánh đổ một giả thuyết lớn từng thống trị sách sử suốt thế kỷ hai mươi. Trước năm 1994, gần như mọi nhà sử học đều tin vào một trình tự một chiều: con người phải phát minh ra nông nghiệp trước, biết trồng lúa mì và chăn nuôi để tạo ra lương thực dư thừa, định cư thành làng mạc ổn định, rồi sau đó mới đủ nhân lực và thời gian để cùng nhau xây dựng những công trình tưởng niệm và tôn giáo quy mô lớn.\n\nGöbekli Tepe đảo ngược hoàn toàn trật tự ấy. Hàng trăm nghìn mảnh xương động vật khai quật được tại đây đều thuộc về thú hoang dã — phần lớn là linh dương gazelle và bò rừng — chưa hề có dấu vết biến đổi khung xương của vật nuôi thuần hóa. Các hạt ngũ cốc tìm thấy cũng là giống hoang dã tự nhiên. Điều đó chứng tỏ con người đã biết tổ chức hàng trăm nhân lực, phân công lao động từ khai thác đá, vận chuyển, chạm khắc đến săn bắn cung cấp thức ăn để xây dựng những công trình vĩ đại trước khi cuộc Cách mạng Nông nghiệp thực sự diễn ra. Tôn giáo, nghi lễ và nhu cầu tụ họp cộng đồng không phải là kết quả của nông nghiệp; trái lại, chính chúng có thể là lý do khiến con người bắt đầu ở lại lâu hơn tại một vùng đất.\n\nThế nhưng, khoa học khảo cổ không dừng lại ở cú lật ngược đầu tiên. Trong những năm gần đây, nhóm nghiên cứu của Viện Khảo cổ học Đức do nhà khảo cổ Lee Clare điều phối, phối hợp cùng các chuyên gia Thổ Nhĩ Kỳ, đã tiếp tục lật lại chính nhận định ban đầu của thời kỳ đầu khai quật.\n\nSuốt gần hai mươi năm, người ta thường hình dung Göbekli Tepe như một ngôi đền lộ thiên hoàn toàn trống trải trên đỉnh đồi khô cằn, nơi không có nguồn nước và không ai sinh sống thường xuyên — các bộ lạc chỉ tìm tới theo mùa để làm lễ rồi lại ra đi. Tuy nhiên, những hố khai quật mở rộng gần đây đã cho thấy một bức tranh đời sống phức tạp và gần gũi hơn nhiều.\n\nTrước hết, những vòng tròn cột đá không hề lộ thiên dưới nắng gió. Phân tích cấu trúc tường bao, các băng ghế đá chạy vòng quanh và vị trí cân đối của hai cột trung tâm cho thấy những công trình này từng có mái che kiên cố bằng gỗ và đất đắp. Hai cột chữ T khổng lồ ở giữa đóng vai trò như hai trụ đỡ mái chính. Bước vào bên trong một công trình như thế mười một nghìn năm trước là bước vào một không gian kín, tối mờ, mát lạnh giữa mùa hè cao nguyên, nơi ánh lửa bập bùng hắt bóng những con cáo, con rắn và con kền kền chạm nổi lên vách đá vôi.\n\nThứ hai, ngọn đồi này không hề thiếu nước như giả định cũ. Các nhà khảo cổ đã phát hiện những bể chứa nước mưa và rãnh dẫn nước được đục trực tiếp xuống nền đá vôi gốc ngay trong khu di chỉ, có sức chứa hàng trăm mét khối nước. Nhờ hệ thống thu gom nước mưa thông minh ấy, một cộng đồng đông đảo có thể lưu trú dài ngày ngay trên đỉnh đồi khô gió.\n\n![Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — scene_04.jpg](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg)\n\nQuan trọng hơn nữa, bao quanh các vòng tròn kiến trúc lớn, các lớp đất gần đây đã lộ ra nền móng của những ngôi nhà sinh hoạt thường nhật, lò sưởi, hố rác thức ăn và hàng nghìn chiếc cối đá, chày đá dùng để giã và nghiền hạt ngũ cốc hoang dã. Nấu nướng, nghiền hạt, chế tác công cụ đá và tổ chức nghi lễ diễn ra đan xen trong cùng một không gian sống. Göbekli Tepe không phải một thánh địa tách biệt khỏi đời thường, mà là một khu định cư phức hợp ở ngay ngưỡng cửa chuyển mình của nhân loại.\n\nVà ngọn đồi này cũng không hề đơn độc. Dự án khảo cổ quy mô lớn mang tên Taş Tepeler — nghĩa là Những Ngọn Đồi Đá — đang được triển khai trên khắp tỉnh Şanlıurfa đã phát hiện hơn mười di chỉ cùng thời kỳ nằm rải rác quanh bình nguyên Harran. Nổi bật nhất là Karahan Tepe, cách Göbekli Tepe khoảng ba mươi lăm ki-lô-mét về phía đông, nơi các nhà khảo cổ tìm thấy cả những gian phòng đục sâu trực tiếp vào nền đá tự nhiên cùng những tượng điêu khắc ba chiều sống động. Göbekli Tepe hóa ra là một mắt xích trong cả một mạng lưới văn hóa rộng lớn đã phát triển rực rỡ ở vùng Thượng Lưỡng Hà cách đây hơn một trăm thế kỷ.\n\nTừ những chiếc cối đá nghiền hạt và xương thú của các bữa tiệc cộng đồng trên đỉnh đồi ấy, ta nhìn thấy một sợi dây nối thẳng tới thế giới hôm nay. Khi hàng trăm người thường xuyên tụ họp tại những trung tâm như Göbekli Tepe và Karahan Tepe, nhu cầu lương thực tăng lên vượt quá khả năng hái lượm rải rác trong tự nhiên. Chính những ngọn núi bao quanh vùng đất này — đặc biệt là dãy núi lửa Karaca Dağ gần đó — đã được di truyền học hiện đại xác định là nơi giống lúa mì einkorn hoang dã lần đầu tiên được con người chọn lọc và thuần hóa thành cây trồng nông nghiệp. Những ổ bánh mì, những cánh đồng lúa mạch, những ngôi làng và các thành phố hàng triệu dân của thế kỷ hai mươi mốt đều mang trong mình một phần di sản âm thầm bắt đầu từ những bước chân tụ họp trên các ngọn đồi đá ấy.\n\nDù khoa học đã đi được một quãng đường dài kể từ buổi chiều tháng Mười năm 1994, Göbekli Tepe vẫn còn giữ lại rất nhiều điều chưa nói hết. Những lần quét bằng ra-đa xuyên đất cho thấy toàn bộ những gì nhân loại đã đào lên và chiêm ngưỡng suốt ba thập kỷ qua mới chỉ chiếm một phần rất nhỏ — ước tính chưa tới mười lăm phần trăm diện tích thực sự của di chỉ. Hàng chục vòng tròn đá khác cùng hàng trăm cột chữ T vẫn đang nằm im lìm dưới lớp đất đỏ của ngọn đồi. Các nhà khảo cổ ngày nay cố tình giữ nguyên phần lớn ngọn đồi chưa khai quật, để dành lại cho các thế hệ tương lai khi công nghệ nghiên cứu còn tinh vi hơn nữa.\n\nCũng còn đó những câu hỏi chưa khép lại. Vì sao sau khoảng một nghìn năm trăm năm tồn tại, những vòng tròn cột đá khổng lồ ở Tầng ba dần bị thay thế bởi những căn phòng hình chữ nhật nhỏ hơn, rồi toàn bộ khu di chỉ bị chôn vùi dưới hàng trăm nghìn mét khối đất đá? Trước đây nhiều người tin rằng chính cư dân cổ đại đã chủ động lấp kín ngôi đền như một nghi lễ chia tay, nhưng các nghiên cứu địa tầng gần đây lại đặt ra khả năng đất đá đã trôi sạt nhiều lần từ các sườn nhà ở phía trên xuống lấp đầy các vòng trũng. Câu trả lời cuối cùng vẫn đang chờ ở những lớp đất chưa mở.\n\nĐêm nay, gió vẫn thổi qua cao nguyên đá vôi ở đông nam Thổ Nhĩ Kỳ, mang theo hơi lạnh dịu của vùng đất cổ xưa. Dưới mái vòm bảo vệ hiện đại, những cột đá chữ T cao năm mét vẫn đứng im lặng trong bóng tối, hai bàn tay chạm nổi khép nhẹ phía trước thân đá đã qua mười một nghìn năm mưa nắng. Phần lớn câu chuyện của những người thợ đá đầu tiên trên Trái Đất vẫn đang ngủ yên dưới lớp đất dày, kiên nhẫn chờ ánh sáng của những ngày sau.",
+      "wordCount": 3187,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-04T12:49:39+07:00",
+      "createdAt": "2026-12-04T12:49:39+07:00",
+      "updatedAt": "2026-12-04T12:49:39+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "audienceBand": "teen_11_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "khao-co-giai-ma"
+      }
     }
   ],
   "audioTracks": [
@@ -3430,6 +3429,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-11-28T02:20:00.000Z"
+    },
+    {
+      "id": "trk-vm-01-thien-minh",
+      "episodeId": "book-giai-ma-van-minh-vm01",
+      "voiceProfileId": "voice-thien-minh",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/01_VM-01_Thien_Minh_48kHz.mp3",
+      "durationSeconds": 780,
+      "fileSizeBytes": 8619437,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T12:49:39+07:00"
     }
   ],
   "illustrations": [
@@ -4448,6 +4459,38 @@
       "altText": "Làm sao để một lời chê không làm mình tổn thương? - minh họa 4",
       "sortOrder": 4,
       "createdAt": "2026-12-03T20:22:02+07:00"
+    },
+    {
+      "id": "ill-vm-01-01",
+      "episodeId": "book-giai-ma-van-minh-vm01",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
+      "altText": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — Tranh 1",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T12:49:39+07:00"
+    },
+    {
+      "id": "ill-vm-01-02",
+      "episodeId": "book-giai-ma-van-minh-vm01",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_02.jpg",
+      "altText": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — Tranh 2",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T12:49:39+07:00"
+    },
+    {
+      "id": "ill-vm-01-03",
+      "episodeId": "book-giai-ma-van-minh-vm01",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg",
+      "altText": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — Tranh 3",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T12:49:39+07:00"
+    },
+    {
+      "id": "ill-vm-01-04",
+      "episodeId": "book-giai-ma-van-minh-vm01",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg",
+      "altText": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp — Tranh 4",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T12:49:39+07:00"
     }
   ],
   "orphanedMediaQueue": []
