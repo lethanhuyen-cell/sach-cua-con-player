@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T05:53:06.000Z",
+  "exportedAt": "2026-12-04T10:54:28.000Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -57,7 +57,7 @@
       "sortOrder": 0,
       "status": "published",
       "createdAt": "2026-10-15T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -227,7 +227,7 @@
       "description": "Hiểu mình & Cảm xúc (10 số phát sóng · Thứ 2)",
       "coverUrl": "",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "part-lim-02",
@@ -236,7 +236,7 @@
       "description": "Hiểu mình & Cảm xúc (10 số phát sóng · Thứ 2)",
       "coverUrl": "",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "part-lim-03",
@@ -245,7 +245,7 @@
       "description": "Hiểu mình & Cảm xúc (10 số phát sóng · Thứ 2)",
       "coverUrl": "",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "1001-chuyen-de-nghi-bo_01",
@@ -310,7 +310,7 @@
       "status": "published",
       "publishedAt": "2026-10-15T14:00:00.000Z",
       "createdAt": "2026-10-15T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -365,7 +365,7 @@
       "status": "published",
       "publishedAt": "2026-10-18T14:00:00.000Z",
       "createdAt": "2026-10-18T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -430,7 +430,7 @@
       "status": "published",
       "publishedAt": "2026-10-22T14:00:00.000Z",
       "createdAt": "2026-10-22T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -490,7 +490,7 @@
       "status": "published",
       "publishedAt": "2026-10-26T14:00:00.000Z",
       "createdAt": "2026-10-26T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -552,7 +552,7 @@
       "status": "published",
       "publishedAt": "2026-10-30T14:00:00.000Z",
       "createdAt": "2026-10-30T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -604,7 +604,7 @@
       "status": "published",
       "publishedAt": "2026-11-03T14:00:00.000Z",
       "createdAt": "2026-11-03T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -660,7 +660,7 @@
       "status": "published",
       "publishedAt": "2026-11-06T14:00:00.000Z",
       "createdAt": "2026-11-06T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -715,7 +715,7 @@
       "status": "published",
       "publishedAt": "2026-11-09T14:00:00.000Z",
       "createdAt": "2026-11-09T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -769,7 +769,7 @@
       "status": "published",
       "publishedAt": "2026-11-19T14:00:00.000Z",
       "createdAt": "2026-11-19T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -823,7 +823,7 @@
       "status": "published",
       "publishedAt": "2026-11-22T14:00:00.000Z",
       "createdAt": "2026-11-22T14:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -876,7 +876,7 @@
       "status": "published",
       "publishedAt": "2026-11-24T15:00:00.000Z",
       "createdAt": "2026-11-24T15:00:00.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -934,9 +934,9 @@
       "isTextOnly": false,
       "sortOrder": 11,
       "status": "published",
-      "publishedAt": "2026-12-04T05:53:06.000Z",
-      "createdAt": "2026-12-04T05:53:06.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "keepsake": "Nón thông khô xòe vảy báo nắng của Anh Sóc Pippin",
@@ -960,9 +960,9 @@
       "isTextOnly": false,
       "sortOrder": 12,
       "status": "published",
-      "publishedAt": "2026-12-04T05:53:06.000Z",
-      "createdAt": "2026-12-04T05:53:06.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "keepsake": "Chiếc mũ đấu sồi khô sần vảy gỗ của Bác Lửng Alder"
@@ -982,9 +982,9 @@
       "isTextOnly": false,
       "sortOrder": 13,
       "status": "published",
-      "publishedAt": "2026-12-04T05:53:06.000Z",
-      "createdAt": "2026-12-04T05:53:06.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "keepsake": "Chiếc gai nhím rỗng ruột tự rụng của Cô Nhím Holly"
@@ -1004,9 +1004,9 @@
       "isTextOnly": false,
       "sortOrder": 14,
       "status": "published",
-      "publishedAt": "2026-12-04T05:53:06.000Z",
-      "createdAt": "2026-12-04T05:53:06.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "keepsake": "Chiếc cánh bướm đêm khô vân mắt tròn bên kho cỏ"
@@ -1026,12 +1026,152 @@
       "isTextOnly": false,
       "sortOrder": 15,
       "status": "published",
-      "publishedAt": "2026-12-04T05:53:06.000Z",
-      "createdAt": "2026-12-04T05:53:06.000Z",
-      "updatedAt": "2026-12-04T05:53:06.000Z",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "keepsake": "Mảnh vỏ dẻ khô in hoa tuyết bào tử nấm hương"
+      }
+    },
+    {
+      "id": "ep-lim-16",
+      "bookId": "book-lim-vacci",
+      "partId": "part-lim-03",
+      "episodeCode": "16",
+      "title": "Bác Lửng Alder và tấm thảm rêu",
+      "summary": "Ba ngày gió heo may thổi thông thốc qua sườn đồi phía bắc khiến vạt đá cuội ven khe suối khô ráo hẳn đi. Nhảy lách tách trên phiến đá xám tìm hạt thông rụng, Lim chợt dừng lại trước một…",
+      "categoryTag": "Cây hoa & Nấm rừng",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/16/cover.jpg",
+      "contentMarkdown": "Ba ngày gió heo may thổi thông thốc qua sườn đồi phía bắc khiến vạt đá cuội ven khe suối khô ráo hẳn đi. Nhảy lách tách trên phiến đá xám tìm hạt thông rụng, Lim chợt dừng lại trước một mảng gì đó xám nâu, quăn queo và khô xác như nhúm vỏ trà cũ bám trên mặt đá nắng chiếu.\n\nChú chim nhỏ nghiêng đầu, khẽ chạm đầu mỏ mảnh vào đám lá li ti ấy. Chúng cứng và giòn sột soạt như sắp vỡ vụn dưới cơn gió kế tiếp.\n\n— Mẹ ơi, bác Alder ơi — Lim buồn bã gọi khẽ — cả đám cỏ tí hon trên tảng đá này bị nắng hanh làm chết khô hết mất rồi ạ.\n\nBác Lửng Rừng Alder đang cặm cụi xếp lại xấp vỏ bạch dương bên bờ suối liền ngẩng khuôn mặt trắng có hai vệt sọc đen hiền hậu lên. Bác thong thả bước lại gần phiến đá, chiếc tạp dề vải lanh mộc màu yến mạch khẽ chạm vào đám cỏ ba lá ven bờ. Cúi cái mũi đen ươn ướt xuống ngửi sát mặt đá, bác mỉm cười lắc đầu:\n\n— Chúng chưa chết đâu cháu ạ. Đó không phải cỏ, mà là họ nhà rêu đang khép cửa ngủ chờ mưa đấy thôi. Cháu thử nhìn kỹ xem chuyện gì sắp xảy ra nhé.\n\nNói rồi, bác Alder vốc bàn chân trước có những chiếc móng dài xuống dòng suối trong vắt, nhấc lên để vài giọt nước mát lạnh rơi tí tách xuống đúng mảng rêu khô xám kia.\n\nLim chớp đôi mắt đen tròn, cúi sát xuống cách mặt đá chừng một gang cánh.\n\nĐiều diễn ra ngay sau đó khiến chú chim cổ đỏ năm đầu đời đứng sững không chớp mắt. Giọt nước suối vừa chạm xuống không hề lăn đi mà thấm biến ngay tức khắc. Chỉ mươi nhịp thở sau, những chiếc lá bé li ti đang quăn rúm màu nâu xám bỗng từ từ duỗi thẳng ra, căng mọng lên và đổi dần sang sắc xanh ngọc lục bảo tươi non mơn mởn như chưa từng trải qua một ngày nắng hạn nào.\n\n![](/images/episodes/lim-va-me-vacci/16/scene_01.jpg)\n\n— Ơ kìa mẹ! — Lim khẽ bật thốt, đôi cánh nâu ô-liu điểm mấy chấm tơ kem nhạt khẽ nhún nhẹ. — Chúng vừa uống nước tỉnh dậy nhanh hơn cả lúc con uống sương buổi sáng! Rễ của chúng giấu ở chỗ nào dưới hòn đá cứng thế này mà hút nước tài vậy hả bác?\n\n❦\n\nMẹ Vacci đáp nhẹ xuống cạnh con trên rìa đá mát, lấy từ chiếc túi dẹt sát hông ra chiếc kính lúp đồng mỏng rồi gác nghiêng cán kính vào kẽ hai viên sỏi nhỏ ngay sát thảm rêu vừa hồi tỉnh.\n\n— Con ghé mắt qua kính xem dưới chân những cây rêu tí hon ấy có chiếc rễ cọc nào đâm xuống đá như mầm sồi hôm nọ không nhé.\n\nLim nghiêng chiếc mũ beret xanh đá dẹt, nheo mắt nhìn qua mặt kính trong veo. Dưới chân hàng trăm ngọn rêu cao chưa đầy đốt ngón chân chim hoàn toàn không có chiếc rễ trắng mập nào cả, chỉ lơ thơ những sợi tơ nâu mảnh như tơ nhện bám khẽ vào các hốc li ti trên mặt đá nhám. Bác Alder dùng một cọng thông khô khẽ nâng nhẹ mép thảm rêu lên cho hai mẹ con quan sát.\n\n— Họ nhà rêu là những cư dân thực vật cổ xưa bậc nhất từng rời mặt nước bước lên đất liền từ hàng trăm triệu năm trước, khi mặt đất còn toàn đá trọc — bác Alder trầm ấm kể. — Chúng chưa hề có mạch dẫn nước bên trong thân, cũng chẳng có rễ thật như cây sồi hay cây phong đâu. Những sợi tơ nâu dưới đáy chỉ là sợi giả rễ giúp rêu vịn vào vách đá hay mái ngói cũ để khỏi bị gió cuốn bay, chứ không hề đâm thủng đá hay làm nứt ngói như nhiều người lầm tưởng.\n\n![](/images/episodes/lim-va-me-vacci/16/scene_02.jpg)\n\n— Không có rễ hút nước, thế nước đi lối nào vào cây ạ? — Lim ngạc nhiên hỏi lại.\n\n— Đi thẳng qua từng chiếc lá mỏng tanh trước mặt con đấy — Mẹ Vacci dịu dàng chỉ đầu cánh vào phiến lá rêu xanh biếc đang long lanh dưới nắng xiên. — Lá cây sồi dày nhiều lớp và phủ sáp bóng, còn mỗi chiếc lá rêu chỉ mỏng đúng bằng một lớp tế bào duy nhất. Nước mưa, sương mù và bụi khoáng trong gió thấm thẳng qua khắp mặt lá vào nuôi cây chỉ trong vài giây. Cũng vì không có áo sáp che chắn nên khi nắng hanh rút cạn chín phần mười lượng nước, rêu đành tự thu mình khô lại nằm nghỉ nhiều tháng liền, hễ gặp một giọt mưa là lại bừng xanh.\n\nLim khẽ chạm mỏ vào đầu ngọn rêu ướt mát. Cả thảm rêu giờ đây trông hệt một khu rừng thông thu nhỏ bằng nhung xanh dày đặc, êm tới mức bước chân mảnh của chú chim cổ đỏ đặt lên cứ lún nhẹ như bước trên nệm bông.\n\n❦\n\nMen theo khe suối ngược lên chỗ hõm đất trũng dưới bóng rễ dẻ cổ thụ, Bác Alder dẫn hai mẹ con tới một vạt rêu khác có sắc xanh pha trắng ngà, mọc dày thành từng cụm phồng tròn đẫm nước.\n\nBác Alder ấn nhẹ bàn chân lớn xuống rìa đám rêu xốp ấy. Lập tức, một dòng nước trong veo tứa ra ánh bạc quanh kẽ móng như bác vừa vắt nhẹ một miếng bọt biển khổng lồ. Khi bác nhấc chân lên, cụm rêu lại phồng căng trở lại, hút sạch chỗ nước vừa chảy ra.\n\n![](/images/episodes/lim-va-me-vacci/16/scene_03.jpg)\n\n— Đây là rêu than bùn giữ nước giỏi nhất khu rừng mình — bác Lửng gật gù giải thích. — Bên trong thân nó đan xen rất nhiều khoang tế bào rỗng chỉ chuyên làm bình trữ nước, nhờ vậy một nhúm rêu khô có thể ngậm lượng nước nặng gấp hai mươi đến ba mươi lần cơ thể nó. Suốt mùa mưa lớn, những thảm rêu trên cao nguyên này uống bớt nước lũ để đất đồi không bị xói lở; tới mùa khô, chúng lại nhả từng giọt ẩm mát nuôi dòng suối chảy rỉ rả suốt bốn mùa.\n\nLim cúi sát xuống giọt nước trong vắt đọng giữa kẽ lá rêu. Mẹ Vacci khẽ mỉm cười kể thêm rằng ngay trong một giọt nước bé bằng hạt kê giữa đám rêu ẩm ấy còn có cả một xóm cư dân tí hon mắt thường không sao thấy nổi, trong đó có loài gấu nước tám chân bé xíu dẻo dai bậc nhất thiên nhiên, sống yên ổn nhờ mái nhà nhung rêu che nắng giữ sương.\n\nNghe thấy dưới chân mình có cả một xóm nhỏ vô hình đang trú ngụ, Lim vội nhấc nhẹ đôi chân mảnh bước sang phiến đá khô bên cạnh, không dám giẫm mạnh lên phần đệm rêu phồng xốp nữa.\n\n![](/images/episodes/lim-va-me-vacci/16/scene_04.jpg)\n\n— Thảo nào hôm trước mẹ chọn những sợi rêu khô sạch ở bìa nắng về lót dưới chiếc giường nôi trong hốc sồi êm ấm đến thế! — Lim thích thú nhớ lại.\n\n— Không chỉ chim chóc hay sóc rừng mượn rêu lót tổ đâu cháu — Bác Alder mở trang sổ vỏ bạch dương vẽ hình một nhánh rêu than bùn cho Lim xem. — Nhờ khả năng thấm hút sạch và tiết ra chất kìm hãm vi khuẩn tự nhiên, ngày xưa con người còn dùng loài rêu xốp này phơi sạch để đắp giữ cho vết thương mau lành. Hơn nữa, vì rêu uống thẳng không khí qua lá mà không có lớp vỏ lọc, nơi nào khói bụi ô nhiễm là rêu lụi tàn đầu tiên. Còn ở Thung Lũng Rừng Phong này, nhìn rêu phủ xanh mướt khắp thân cây và ghềnh đá là biết gió núi quê mình vẫn tinh khiết lắm.\n\n❦\n\nNắng chiều bắt đầu ngả xiên qua vòm lá phong đỏ trên sườn cao nguyên, chiếu rọi vào mặt vách đá rêu phong một thứ ánh sáng trong trẻo dịu mát.\n\nTrên một đám rêu xanh thẫm mọc nơi gờ đá thoáng gió, Lim chợt nhận ra hàng trăm sợi cuống mảnh như tơ đồng vươn thẳng lên cao hơn mặt lá, đầu mỗi sợi cuống đều đội một chiếc bầu nhỏ xíu có nắp nhọn trông hệt những chiếc đèn lồng tí hon đang khép mũ.\n\n— Bác Alder ơi, rêu cũng trổ nụ hoa nhỏ trên ngọn kia kìa!\n\nBác Lửng cúi xuống nhìn theo đầu cánh của Lim rồi hiền hậu giảng giải:\n\n![](/images/episodes/lim-va-me-vacci/16/scene_05.jpg)\n\n— Họ nhà rêu cũng giống dương xỉ, suốt đời không bao giờ nở hoa hay kết hạt đâu cháu ạ. Những chiếc bầu nhỏ đội mũ trên cuống cao kia là túi nang bào tử đấy. Khi gió thu hanh khô thổi qua, chiếc nắp nhỏ trên đỉnh nang sẽ bật mở, để hàng nghìn hạt bào tử mịn như sương phấn bay theo làn gió tìm đến những phiến đá ẩm mới mà gây dựng thảm rừng tí hon tiếp theo.\n\nĐúng lúc ấy, một làn gió chiều mát rượi lướt qua khe suối. Vài chiếc túi nang đã chín vàng khẽ rung rinh, thả ra một làn bụi sáng mỏng tang lấp lánh trong vệt nắng xiên rồi tan biến vào khoảng không tĩnh lặng.\n\nDưới chân tảng đá khô bên rìa nắng, vài sợi cuống nang rêu mùa cũ đã thả hết bào tử tự rụng xuống phiến đá nhẵn, khô tạnh và nhẹ bẫng như mấy sợi tơ vàng gắn chiếc mũ nhỏ xíu nơi đầu ngọn. Bác Alder khẽ đẩy hai sợi cuống nang khô sạch về phía chú chim nhỏ:\n\n![](/images/episodes/lim-va-me-vacci/16/scene_06.jpg)\n\n— Quà của khu rừng tí hon dành cho người biết bước chân thật khẽ đấy, Lim ạ.\n\nLim cúi đầu cảm ơn bác Lửng, dùng đầu mỏ gắp nhẹ hai sợi cuống nang rêu khô mảnh mai đặt vào chiếc túi da thuộc nâu bên hông. Chú gài khuy gỗ lại, chiếc túi nhẹ tới mức như chỉ cất thêm một hơi gió mát của khe suối chiều thu.\n\nChào tạm biệt Bác Lửng Alder bên lối mòn dẫn về hang rễ dẻ, hai mẹ con vỗ đôi cánh tự do lướt êm dưới vòm lá trở về hốc rễ Cây Sồi Di Sản. Đặt hai chiếc đèn lồng nang rêu tí hon lên kệ gỗ cong cạnh mảnh vỏ dẻ in hoa bào tử nấm hôm trước, Lim rúc mình vào ổ rêu mềm đắp chăn lá khâu. Ngoài rèm lá thường xuân, sương đêm cao nguyên bắt đầu giăng mờ, thấm êm xuống từng thảm rêu xanh đang lặng lẽ giữ gìn hơi thở ẩm mát cho cả khu rừng chìm vào giấc ngủ sâu.",
+      "wordCount": 1854,
+      "isTextOnly": false,
+      "sortOrder": 16,
+      "status": "published",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "keepsake": "Hai sợi cuống nang rêu khô đội mũ đèn lồng tí hon",
+        "facts": [
+          "Thực vật tiên phong cổ xưa lên cạn (>450 triệu năm):: Mở đường phủ xanh các bề mặt đá trọc trên lục địa (*Kew POWO*).",
+          "Lá mỏng đúng 1 lớp tế bào:: Hấp thụ nước mưa, sương và chất khoáng trực tiếp qua toàn bộ bề mặt lá (*Plant Biology*).",
+          "Điều tiết dòng chảy & chống xói mòn đầu nguồn:: Thấm giữ nước mưa lớn và nhả ẩm từ từ nuôi suối mùa khô (*UNEP*).",
+          "Bể lưu trữ carbon lớn của hành tinh:: Các thảm than bùn *Sphagnum* tích lũy lượng carbon lớn gấp đôi toàn bộ rừng cây trên thế giới cộng lại (*UNEP*)."
+        ]
+      }
+    },
+    {
+      "id": "ep-lim-17",
+      "bookId": "book-lim-vacci",
+      "partId": "part-lim-03",
+      "episodeCode": "17",
+      "title": "Cô Ong Clover và bông cúc trăm hoa",
+      "summary": "Nắng thu rải một lớp sáng trong veo dọc bờ giậu đá dẫn xuống mảnh vườn nhỏ phía nam sườn đồi, nơi hầu hết các luống hoa mùa hạ đã khép cánh nhường chỗ cho những khóm cúc vàng và cúc…",
+      "categoryTag": "Cây hoa & Nấm rừng",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/17/cover.jpg",
+      "contentMarkdown": "Nắng thu rải một lớp sáng trong veo dọc bờ giậu đá dẫn xuống mảnh vườn nhỏ phía nam sườn đồi, nơi hầu hết các luống hoa mùa hạ đã khép cánh nhường chỗ cho những khóm cúc vàng và cúc trắng đang bung nở rực rỡ.\n\nĐậu trên thanh rào gỗ táo, Lim lấy làm lạ khi theo dõi một cô ong nghệ nhỏ xíu chỉ nhỉnh hơn hạt dẻ cười một chút. Cô ong có bộ lông nhung đen xen hai khoang vàng cam êm mượt, chóp bụng trắng muốt như bông cỏ và đôi chân sau mang hai giỏ phấn tròn vàng óng. Thay vì đáp xuống hút mật một thoáng rồi bay sang bông khác như lũ bướm trắng, cô ong cứ đáp yên trên mặt nhụy vàng của một đóa cúc trắng lớn, cặm cụi bước nhích từng milimét theo vòng tròn suốt cả buổi không rời.\n\nTò mò quá, Lim khẽ vỗ cánh chuyền xuống cành cúc cứng cáp ngay bên dưới, nghiêng chiếc mũ beret xanh đá chào thật lễ phép:\n\n— Em chào cô ong ạ! Bông cúc này nhiều mật đến thế hay sao mà cô đứng mãi một bông chưa sang bông khác vậy ạ?\n\nCô ong nghệ dừng đôi râu mảnh, ngước đôi mắt đen bóng nhìn chú chim cổ đỏ rồi cất giọng thanh trong pha tiếng vo ve hiền hậu:\n\n— Chào chú chim cổ đỏ nhỏ nhé! Cô là Clover, ong nghệ bờ rào đây. Cháu tưởng cô mới thăm có một bông hoa thôi ư? Từ nãy tới giờ cô vừa ghé thăm tròn ba mươi sáu bông hoa khác nhau ngay trên chiếc đĩa vàng này rồi đấy!\n\n![](/images/episodes/lim-va-me-vacci/17/scene_01.jpg)\n\nLim tròn xoe mắt, nhìn đi nhìn lại đóa cúc trắng có nhụy vàng tròn xoe trước mỏ mình, rồi quay sang nhìn Mẹ Vacci vừa đáp xuống cành bên cạnh:\n\n— Ba mươi sáu bông hoa ạ? Cháu chỉ thấy có một bông cúc xoè hơn hai chục cánh trắng quanh cái nhụy vàng thôi mà cô Clover!\n\n❦\n\nCô Ong Nghệ Clover khẽ rung đôi cánh mỏng trong suốt ánh lên dưới nắng sớm, nhích nhẹ sang bên cạnh để nhường chỗ cho Mẹ Vacci gác chiếc kính lúp đồng mỏng vào chạc lá răng cưa thơm ngát sát bên bông cúc.\n\n— Cháu thử nhìn thật kỹ qua chiếc kính của mẹ vào chính giữa cái mâm vàng này xem — Cô Clover mỉm cười chỉ đôi râu nhỏ xuống chỗ mình vừa đứng. — Cả họ nhà Cúc đông đúc khắp thế gian đều giấu một bí mật đánh lừa đôi mắt nhìn từ xa đấy.\n\n![](/images/episodes/lim-va-me-vacci/17/scene_02.jpg)\n\nLim ghé sát mắt vào mặt kính lúp. Chú chim nhỏ suýt nữa reo lên vì kinh ngạc.\n\nCái \"nhụy vàng\" tròn đầy mà chú vẫn tưởng là tâm của một bông hoa đơn lẻ, khi phóng lớn lên hóa ra lại là cả một quảng trường ken đặc hàng trăm chiếc ống vàng nhỏ li ti xếp xoắn ốc đều tăm tắp sát cạnh nhau! Vòng ngoài cùng của quảng trường ấy, hàng chục chiếc ống nhỏ đã xòe năm cánh sao tí hon trên đỉnh, đẩy nhị phấn vàng tươi thơm nức lên đón nắng; còn những vòng bên trong tâm thì vẫn đang là những chiếc nụ ống xanh vàng khép kín chờ đến lượt nở vào sáng hôm sau.\n\n![](/images/episodes/lim-va-me-vacci/17/scene_03.jpg)\n\n— Mỗi chấm ống nhỏ xíu ở giữa chính là một bông hoa hoàn chỉnh có đủ mật ngọt và phấn hoa riêng đấy con ạ — Mẹ Vacci dịu dàng giải thích. — Thế còn những \"cánh trắng\" dài xòe quanh rìa ngoài kia, con nhìn gốc của chúng xem?\n\nLim dịch tầm mắt ra mép rìa. Thật kỳ lạ, mỗi \"cánh hoa\" trắng muốt dài thon bên ngoài cũng là một bông hoa riêng biệt hình lưỡi nhỏ không mang phấn, chuyên làm nhiệm vụ giương cao những dải cờ sáng rực rỡ giữa nắng thu để vẫy gọi Cô Ong Clover và các bạn côn trùng từ tít đằng xa nhìn thấy mà bay tới.\n\n— Thay vì mỗi bông hoa bé tí tẹo đứng lẻ loi dễ bị gió thu lướt qua chẳng ai nhận ra — Cô Clover hào hứng tiếp lời trong lúc khéo léo chải những hạt phấn vàng vào giỏ phấn nơi cẳng chân sau — hàng trăm chị em hoa nhỏ trong gia đình nhà cúc đã tụ họp chung trên một chiếc đài xanh, phân công nhau người giương cờ gọi bạn ở vòng ngoài, người mở tiệc mật ngọt ở vòng trong. Nhờ vậy cô chỉ cần đáp xuống một lần là thong thả đi bộ thăm hết ngôi nhà này sang ngôi nhà khác, chẳng tốn sức bay xa giữa trời gió se lạnh!\n\n❦\n\nMột cơn gió thu mát rượi thổi qua luống cúc vàng rực sát chân tường đá, mang theo mùi hương hăng nhẹ, thanh khiết và the mát của lá và đài hoa cúc. Lim để ý thấy trên luống cải cách đó vài bước có mấy con rệp xanh nhỏ bám lá, nhưng quanh những khóm cúc trắng và cúc vàng thì tuyệt nhiên mặt lá xanh thẫm sạch bóng không một bóng sâu hại cắn phá.\n\n![](/images/episodes/lim-va-me-vacci/17/scene_04.jpg)\n\n— Cô Clover ơi, mùi thơm hơi hăng hăng ở lá và đài cúc có phải để giữ cho lá không bị sâu gặm không ạ? — Lim tinh ý hỏi.\n\n— Đúng thế đấy cháu! — Cô Ong Nghệ gật đầu khen ngợi. — Nhiều loài hoa cúc, nhất là các giống cúc trắng vùng đồi đá, tự chưng cất trong đài hoa một hợp chất tự nhiên tên là pyrethrin khiến lũ rệp và sâu hại choáng váng không dám bén mảng, nhưng dưới nắng trời lại tự phân hủy hiền lành, chẳng làm hại đất vườn hay những người bạn thụ phấn chân chính như cô.\n\nLim ngước nhìn dọc bờ giậu: mùa này hoa táo, hoa mận trên đồi đều đã kết trái từ lâu, chỉ riêng những khóm cúc vàng, cúc trắng, cúc tím mới chịu bung nở đồng loạt. Chú băn khoăn tự hỏi làm sao cây cúc không có đồng hồ mà biết đúng lúc mùa thu sang để nở hoa.\n\nMẹ Vacci khẽ chạm đầu cánh vào một chiếc lá cúc xanh sẫm chia thùy sâu:\n\n![](/images/episodes/lim-va-me-vacci/17/scene_05.jpg)\n\n— Chiếc đồng hồ của hoa cúc nằm ngay ở những chiếc lá này đấy Lim ạ. Hoa cúc là loài cây ngày ngắn: suốt mùa hè ngày dài đêm ngắn, cây chỉ chăm chỉ đâm cành nuôi lá; phải đợi tới khi mùa thu về, bóng đêm kéo dài quá mười hai tiếng mỗi ngày, cây mới nhận ra tín hiệu chuyển mùa để đồng loạt đánh thức hàng trăm mầm hoa cùng bung nở, dâng nguồn mật quý cuối năm cho đàn ong dự trữ trước khi sương giá tràn về.\n\nCô Clover khẽ xoa đôi chân trước, mắt ánh lên niềm biết ơn thật thà:\n\n— Nếu không có những thảm cúc bền bỉ nở muộn cuối thu này, họ nhà ong nghệ chúng cô khó lòng tích đủ năng lượng cho ong chúa vượt qua giấc ngủ đông dài dưới lòng đất ẩm đâu cháu ạ.\n\n❦\n\nPhía bên kia bờ rào thấp, bác làm vườn đội chiếc mũ vải nâu đang nhẹ tay hái những búp cúc vàng hàm tiếu xếp đều lên chiếc nong tre sạch phơi trên giàn gỗ đón nắng hanh. Hương cúc hoa vàng gặp nắng ấm tỏa ra dịu ngọt, thanh sạch và êm đềm lan khắp góc vườn sườn đồi.\n\n![](/images/episodes/lim-va-me-vacci/17/scene_06.jpg)\n\nMẹ Vacci kể nhỏ cho Lim nghe rằng con người từ hàng nghìn năm nay đã biết ướp phơi những đóa cúc vàng không chứa chất gây mất ngủ ấy để pha thứ trà ấm dịu mát, giúp thư giãn đôi mắt và ru giấc ngủ đêm sâu lành.\n\nChợt ánh mắt Lim dừng lại ở một cành cúc già từ đợt nở đầu mùa bên góc đá. Dù những cánh hoa trên bông ấy đã khô se lại sang màu vàng sẫm theo sương gió, không hề có một cánh hoa nào rụng rời rơi vãi xuống nền đất bên dưới như cánh đào hay cánh hồng mùa trước; tất cả vẫn quấn quýt ôm tròn lấy chiếc đài hoa xanh xám trên đầu cuống dẻo dai.\n\n— Mẹ nhìn kìa, bông cúc khô rồi mà các cánh hoa vẫn nắm chặt nhau trên cành chứ không chịu rơi xuống đất!\n\n— Bởi trăm bông hoa nhỏ đã cùng nở chung trên một chiếc đài nên đến lúc khép lại mùa hoa, chúng vẫn giữ trọn vẹn bên nhau trên cành như thế đấy con — Mẹ Vacci ấm áp nhìn con.\n\nBên dưới chân giàn phơi gỗ nơi bác làm vườn vừa bưng nong vào hiên nhà, một búp cúc vàng nhỏ xíu đã sấy nắng khô ráo vô tình lăn nhẹ xuống phiến đá sạch ven lối đi. Cô Ong Nghệ Clover bay lượn một vòng quanh chiếc mũ beret xanh đá của Lim để chỉ chỗ búp hoa nhỏ nằm khuất cạnh lá cỏ ba lá:\n\n— Cháu mang búp nắng thu ấy về kệ gỗ ở nhà đi Lim, suốt mùa lạnh chỉ cần mở nắp túi là vẫn ngửi thấy mùi nắng vườn hoa đấy.\n\nLim mừng rỡ cảm ơn Cô Clover, dùng đầu mỏ gắp nhẹ búp cúc vàng khô tròn xinh thơm dịu đặt vào chiếc túi da nâu rồi gài cúc gỗ cẩn thận. Chào tạm biệt cô ong nghệ chăm chỉ đang vẫy cánh bay về tổ dưới gốc bờ rào ấm nắng, hai mẹ con vỗ cánh bay ngược triền đồi thông êm ả trở về Cây Sồi Di Sản khi ánh chiều tím biếc vừa buông xuống khu vườn.",
+      "wordCount": 1665,
+      "isTextOnly": false,
+      "sortOrder": 17,
+      "status": "published",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "keepsake": "Búp hoa cúc vàng khô thơm dịu nắng thu",
+        "facts": [
+          "Sự phân công giữa 2 loại hoa con:: Vòng ngoài là các **hoa hình lưỡi/cánh môi (*ray florets*)** làm biển hiệu thị giác thu hút côn trùng; mâm tròn ở giữa là hàng trăm **hoa…",
+          "Nguồn mật cứu cánh cuối thu cho côn trùng thụ phấn:: Cung cấp phấn và mật giàu năng lượng giúp ong nghệ tích lũy mỡ dự trữ trước mùa ngủ đông (*RHS*).",
+          "Hoạt chất làm dịu thần kinh trong trà cúc hoa vàng:: *Chrysanthemum indicum* không chứa caffein, giàu *apigenin* và *flavonoid* giúp thư giãn và dịu mắt (*NCBI PMC6412586*).",
+          "Cuống mạch gỗ dẻo dai giữ tươi bền bỉ:: Giữ nước và độ tươi lâu từ 2–3 tuần, vượt trội nhiều loài hoa thân thảo khác (*RHS*)."
+        ]
+      }
+    },
+    {
+      "id": "ep-lim-18",
+      "bookId": "book-lim-vacci",
+      "partId": "part-lim-03",
+      "episodeCode": "18",
+      "title": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "summary": "Dưới bóng mát sâu thẳm của vách đá ẩm phía đông Thung Lũng Rừng Phong, nơi hơi sương từ khe nước ngầm phả lên lành lạnh cả lúc gần trưa, những khóm dương xỉ rừng xòe từng tàu lá xanh…",
+      "categoryTag": "Cây hoa & Nấm rừng",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/18/cover.jpg",
+      "contentMarkdown": "Dưới bóng mát sâu thẳm của vách đá ẩm phía đông Thung Lũng Rừng Phong, nơi hơi sương từ khe nước ngầm phả lên lành lạnh cả lúc gần trưa, những khóm dương xỉ rừng xòe từng tàu lá xanh thẫm tựa như những chiếc lông chim khổng lồ đan vào nhau.\n\nĐang nhảy chuyền dưới gầm một tàu lá dài để tránh giọt sương rơi, Lim bỗng ngước đầu lên rồi vội vàng vỗ cánh bay lùi ra ngoài, giọng đầy lo lắng gọi lớn:\n\n— Mẹ ơi! Bác Alder ơi! Bụi cây xanh đẹp thế này đang gặp nạn rồi! Mặt dưới lá bị sâu bọ đẻ trứng vàng nâu kín đặc từng hàng một, sắp nở ra ăn trụi hết lá mất thôi!\n\nBác Lửng Rừng Alder đang dùng mũi ngửi lớp đất mùn gần gốc dẻ cổ thụ liền lật đật bước tới. Bác nghiêng cái đầu lớn có hai sọc đen trắng nhìn xuống gầm tàu lá dương xỉ mà Lim vừa chỉ, rồi khẽ phì cười hiền từ làm mấy sợi ria bạc rung rinh:\n\n— Khoan đừng lấy mỏ gõ rụng của cây đi nhé Lim! Nếu cháu mổ sạch những chấm tròn nâu vàng ấy là bụi dương xỉ buồn lắm đấy, vì đó đâu phải trứng sâu hại lá!\n\n![](/images/episodes/lim-va-me-vacci/18/scene_01.jpg)\n\nLim ngơ ngác đậu trên hòn đá phủ rêu đối diện, nghiêng chiếc mũ beret xanh đá nhìn kỹ mặt sau tàu lá dương xỉ bị gió lật nghiêng. Quả thật, dọc hai bên gân của từng thùy lá nhỏ, hàng trăm chấm tròn màu nâu đồng nổi lên đều tăm tắp như ai dùng thước đo rồi chấm từng giọt sáp ong thẳng hàng từ gốc tới ngọn, tuyệt nhiên không có vết lá nào bị cắn rách hay héo úa.\n\n— Không phải trứng sâu mà sao chúng lại xếp ngay ngắn dưới gầm lá thế hả bác? — Lim tò mò bước lại gần hơn.\n\n❦\n\nMẹ Vacci đáp xuống nhánh gỗ khô bên cạnh, rút chiếc kính lúp đồng mỏng gác khéo lên chạc cành rêu ngay sát mép tàu lá dương xỉ thấp nhất để ánh sáng ban ngày rọi xuyên qua.\n\n— Con ghé mắt nhìn một chấm tròn qua kính lúp xem bên trong đó cất giấu thứ gì nào.\n\n![](/images/episodes/lim-va-me-vacci/18/scene_02.jpg)\n\nQua thấu kính tròn trong suốt, mỗi chấm nâu đồng hóa ra không phải một hạt trơn nhẵn, mà là một cụm hàng chục chiếc túi cầu bé li ti chen vai nhau như chùm quả mọng tí hon. Quanh lưng mỗi chiếc túi nhỏ ấy đều có một vòng đai tế bào khía đốt trông hệt sống lưng con sâu róm bằng hổ phách óng ánh.\n\nĐúng lúc một tia nắng trưa hiếm hoi lách qua vòm sồi chiếu ấm lên rìa lá, phép màu cơ học của khu rừng cổ bắt đầu diễn ra ngay trước mắt Lim. Hơi nắng làm khô nước trong các vòng đai tế bào khiến chúng co rút căng dần về phía sau như cánh cung được kéo hết cỡ, rồi *tách* một tiếng khẽ không nghe thấy bằng tai thường, vòng đai bật ngược trở lại như chiếc máy bắn đá tí hon, phóng văng một làn bụi bào tử mịn như khói vàng bay vút ra xa theo luồng gió!\n\n— Chà, dưới gầm lá có cả trăm chiếc máy bắn đá nhỏ xíu! — Lim thán phục thốt lên.\n\n— Những chấm tròn ấy gọi là ổ túi bào tử đấy cháu ạ — Bác Alder mở tập vỏ bạch dương lật tới trang ép một nhành dương xỉ cổ có ghi nét bút than tỉ mỉ. — Họ nhà dương xỉ đã xanh tươi trên Trái Đất từ hơn ba trăm sáu mươi triệu năm trước, xưa hơn cả loài khủng long và xưa hơn cả những bông hoa đầu tiên hàng trăm triệu năm. Thuở ấy thế gian chưa hề biết đến phấn hoa hay ong bướm, nên dương xỉ suốt đời không bao giờ nở hoa, cũng chẳng kết quả hay mang hạt.\n\n— Thế câu chuyện cổ tích anh sóc Pippin từng nghe kể về bông hoa dương xỉ phát sáng vào đêm trăng giữa hạ chỉ là chuyện tưởng tượng thôi ạ? — Lim chớp đôi mắt đen láy hỏi mẹ.\n\n![](/images/episodes/lim-va-me-vacci/18/scene_03.jpg)\n\nMẹ Vacci mỉm cười gật đầu:\n\n— Đúng vậy con ạ. Người xưa thấy dương xỉ cứ mọc lên xanh tốt mà chẳng bao giờ thấy hoa thấy hạt nên mới thêu dệt rằng hoa dương xỉ nở giấu vào nửa đêm. Kỳ thực, dương xỉ gửi gắm thế hệ mai sau vào hàng triệu hạt bào tử bay ra từ những chiếc máy bắn đá tí hon dưới mặt lá kia.\n\n❦\n\nBác Alder dẫn hai mẹ con men xuống hốc đá thấp ẩm ướt sát mép nước rỉ, nơi lớp đất mùn đen lúc nào cũng bóng loáng màng sương. Bác dùng móng chân chỉ nhẹ vào một chấm xanh mỏng mảnh nằm sát mặt đất ẩm, chỉ nhỉnh hơn vảy thông một chút và có hình dáng giống hệt một chiếc lá trái tim xanh biếc phẳng lì.\n\n![](/images/episodes/lim-va-me-vacci/18/scene_04.jpg)\n\n— Hạt bào tử dương xỉ bay theo gió rơi xuống chỗ đất ẩm này chưa mọc ngay thành cây dương xỉ lớn đâu nhé — bác Lửng hạ giọng kể như bật mí một điều thầm kín. — Trước hết nó nảy thành tấm nguyên tản hình trái tim bé xíu kia. Phải chờ đến hôm có giọt mưa rừng hay giọt sương đêm phủ ướt mặt tấm trái tim xanh ấy, các tế bào mầm mới bơi gặp được nhau trong màng nước mỏng để sinh ra một cây dương xỉ con thực thụ. Vì thế, nơi nào dương xỉ mọc dày xanh mướt là dấu hiệu chắc chắn lòng đất dưới chân khu rừng đang dồi dào mạch nước ngầm trong sạch.\n\nCách tấm nguyên tản hình trái tim không xa, từ gốc khóm dương xỉ mẹ đang vươn lên ba chiếc mầm non phủ lớp lông tơ nâu mịn. Thay vì mọc thẳng đứng như ngọn cỏ hay mầm sồi, cả ba chiếc đọt non đều cuộn xoáy tròn trôn ốc nhiều vòng chặt khít từ trong ra ngoài, trông giống hệt đầu cần của một cây đàn vĩ cầm chạm gỗ tinh xảo.\n\n![](/images/episodes/lim-va-me-vacci/18/scene_05.jpg)\n\nLim nghiêng đầu ngắm nghía vòng xoáy xanh non ấy từ bên trái rồi lại sang bên phải:\n\n— Sao chiếc lá non không vươn thẳng lên luôn mà lại cuộn tròn như con ốc sên thế hả mẹ?\n\n— Vì phần chóp ngọn non nớt nhất của tàu lá nằm ở tít tâm vòng xoáy đấy con — Mẹ Vacci khẽ chỉ đầu cánh vào giữa cuộn lá mà không chạm làm xước lớp lông tơ. — Khi chồi lá phải chui từ dưới lớp đất đá và cành mục lên đón sáng, các tế bào mặt ngoài lớn nhanh hơn mặt trong khiến lá tự cuộn tròn thành chiếc khiên ôm kín lấy chóp non mềm mại ở giữa. Đợi khi vươn cao an toàn rồi, mặt trong mới lớn bù lên, từ từ mở từng vòng xoáy duỗi dài thành tàu lá xòe rộng đón nắng lọc khí cho khu rừng.\n\n![](/images/episodes/lim-va-me-vacci/18/scene_06.jpg)\n\n❦\n\nNgước nhìn lên chạc cây dẻ già râm mát phía trên vách đá, Lim còn bắt gặp một họ hàng khác của dương xỉ đang bám vững chãi ngay nơi hốc cành: những phiến lá nguyên bản to bóng không xẻ thùy xếp xòe tròn như một chiếc tổ chim xanh biếc khổng lồ, khéo léo hứng từng chiếc lá phong khô rụng từ trên cao xuống để ủ thành mùn và giữ nước mưa tự nuôi sống mình giữa lưng chừng trời mà chẳng làm hại cây chủ.\n\nBác Alder bỗng dừng bước trước một bụi dương xỉ thân cứng mọc rìa lối mòn, giọng trở nên điềm đạm dặn dò kỹ lưỡng:\n\n— Ở vài vùng núi, con người biết chọn hái đọt non của riêng loài rau dớn bờ suối đem nấu chín làm thức ăn; nhưng tuyệt đại đa số các loài dương xỉ rừng hoang như bụi dương xỉ diều hâu này đều cất giấu chất độc tự vệ rất mạnh trong lá non để không bị thú rừng ăn trụi. Bởi vậy trong rừng tự nhiên, chúng mình chỉ ngắm vẻ đẹp của chiếc đàn cầm xanh ấy thôi, tuyệt đối không bao giờ mổ nếm thử nhé.\n\nLim gật đầu thật nghiêm túc ghi nhớ lời bác Lửng dặn.\n\nDưới khe đá khô ráo nơi tàu lá dương xỉ năm ngoái đã hóa nâu đồng tự nhiên theo mùa thu, một chóp lá nhỏ khô giòn tự gãy rời nằm vắt trên đám rêu xanh. Lật mặt sau mảnh lá khô màu đồng cổ ấy lên, hàng vỏ ổ túi bào tử rỗng vẫn in dấu hai hàng chấm tròn đều đặn tinh xảo như đường khâu trên da thuộc.\n\nĐược bác Alder gật đầu mỉm cười khích lệ, Lim nhẹ nhàng gắp chóp lá dương xỉ khô phẳng phiu ấy đặt nằm êm vào chiếc túi da nâu đeo chéo. Chiều thu buông màn sương mỏng mát lạnh dọc vách đá cổ xưa; hai mẹ con vẫy cánh chào bác Lửng rồi bay chuyền êm ả về hốc rễ Cây Sồi Di Sản, mang theo câu chuyện về loài cây ba trăm triệu năm không cần nở hoa mà vẫn dệt xanh kín cả đại ngàn.",
+      "wordCount": 1607,
+      "isTextOnly": false,
+      "sortOrder": 18,
+      "status": "published",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "keepsake": "Chóp lá dương xỉ khô in hai hàng ổ túi bào tử đồng cổ",
+        "facts": [
+          "Thực vật có mạch cổ đại (>360 triệu năm, kỷ Than Đá):: Xuất hiện trước khủng long và trước thực vật có hoa hàng trăm triệu năm (*Kew POWO*).",
+          "Không hoa, không quả, không hạt:: Sinh sản hoàn toàn bằng bào tử vi mô (*Encyclopaedia Britannica*).",
+          "Phụ thuộc màng nước lỏng để thụ tinh — Chỉ thị mạch ẩm trong lành:: Sự hiện diện dày đặc của dương xỉ báo hiệu độ ẩm rừng và nguồn nước ngầm ổn định (*IUCN*).",
+          "Khả năng lọc khí formaldehyde và điều hòa vi khí hậu ẩm:: Bề mặt tàu lá rộng thanh lọc không khí hiệu quả (*NASA Clean Air Study*)."
+        ]
+      }
+    },
+    {
+      "id": "ep-lim-19",
+      "bookId": "book-lim-vacci",
+      "partId": "part-lim-03",
+      "episodeCode": "19",
+      "title": "Cô Ong Clover và quả ớt không cay",
+      "summary": "Cuối mảnh vườn nắng ấm phía sau kho thóc nông trang, có một luống cây bụi thấp lá xanh mướt đang treo lúc lỉu những trái thon nhỏ bóng loáng đỏ rực như những chiếc đèn lồng tí hon hướng…",
+      "categoryTag": "Cây hoa & Nấm rừng",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/19/cover.jpg",
+      "contentMarkdown": "Cuối mảnh vườn nắng ấm phía sau kho thóc nông trang, có một luống cây bụi thấp lá xanh mướt đang treo lúc lỉu những trái thon nhỏ bóng loáng đỏ rực như những chiếc đèn lồng tí hon hướng mũi lên trời.\n\nHai mẹ con vừa đáp xuống bờ giậu gỗ thì bắt gặp Bạn Chuột Đồng Dusty đang ôm chầm lấy mõm, đôi chân bé xíu dậm lạch bạch trên lối cỏ khô. Ngay dưới chân Dusty là một trái ớt chín đỏ vừa rụng bị cắn khuyết một miếng nhỏ nơi sườn quả.\n\n— Nóng quá, lưỡi mình bị lửa đốt cháy rồi bạn Lim ơi! — Dusty mếu máo kêu lên, chạy vụt tới vũng nước mưa đọng trên phiến đá trũng bên vòi tưới, hớp lấy hớp để từng ngụm nước lạnh. Thế nhưng vừa uống nước xong, chú chuột đồng nhỏ lại càng phẩy hai chân trước rối rít hơn: — Lạ quá, uống nước mát vào mà cái nóng lại lan khắp cả vòm miệng thế này.\n\nĐang đậu trên cành hoa trắng nhỏ năm cánh ngay bụi cây kế bên, Cô Ong Nghệ Clover vội bay vù xuống ngang tầm mắt Dusty, cất giọng hối hả:\n\n![](/images/episodes/lim-va-me-vacci/19/scene_01.jpg)\n\n— Đừng uống nước lã nữa bạn Dusty. Chạy mau sang bên hiên chuồng Bác Dê Bramble, nhấp một giọt sữa ấm còn đọng bên mép khay gỗ sạch của bác ấy là hết bỏng rát ngay!\n\nDusty tin lời phóng vút qua khe rào sang hiên chuồng dê. Chỉ lát sau, chú chuột đồng đã lon ton quay lại, thở phào nhẹ nhõm khoe cái lưỡi nhỏ đã dịu mát hẳn đi như vừa được rửa sạch cơn nóng.\n\nĐứng trên cành thấp nhìn trái ớt đỏ rực nằm trên phiến đá, Lim tò mò không sao nhịn nổi. Thấy một hạt ớt vàng dẹt cùng mẩu thịt quả đỏ bóng văng ra cạnh đó, chú chim cổ đỏ rụt rè hỏi Mẹ Vacci xem mình có thử chạm mỏ vào được không. Mẹ Vacci khẽ mỉm cười gật đầu.\n\nLim nhón chân, dè dặt gắp mẩu thịt quả đỏ lẫn chiếc hạt nhỏ nuốt thử rồi nhắm tịt mắt lại chờ cơn lửa nóng bùng lên.\n\n![](/images/episodes/lim-va-me-vacci/19/scene_02.jpg)\n\nMột giây... hai giây... rồi năm giây trôi qua. Trong mỏ Lim chỉ có vị ngọt dịu, thanh mát và thơm giòn của trái chín mùa thu, tuyệt nhiên không hề có lấy một chút xíu cay nóng nào!\n\n— Ơ kìa mẹ, cô Clover, bạn Dusty! — Lim mở choàng mắt ngơ ngác. — Trái này ngọt mát lắm mà, có nóng tí nào đâu ạ.\n\n❦\n\nBạn Chuột Dusty trố mắt lùi lại hai bước nhìn Lim như nhìn một nhà ảo thuật, còn Cô Ong Nghệ Clover thì khẽ rung đôi cánh ánh nắng cười khúc khích trên bông hoa trắng:\n\n— Không phải bạn Dusty nói dối đâu Lim, mà chính cây ớt đã cố tình viết hai bức thư khác hẳn nhau gửi cho loài thú và loài chim đấy cháu ạ.\n\nMẹ Vacci đáp xuống phiến đá cạnh trái ớt rụng, dùng đầu cánh chỉ vào phần ruột bên trong vết cắn:\n\n— Chất tạo ra cảm giác cay trong quả ớt có tên là capsaicin. Thực ra nó chẳng phải là vị chua, ngọt hay mặn đâu, mà là một hợp chất biết bấm nhầm vào chiếc chuông báo nhiệt trên đầu dây thần kinh của các loài thú có vú như bạn Dusty hay con người, đánh lừa bộ não tưởng rằng lưỡi đang chạm vào nước nóng trên bốn mươi ba độ C. Vì chất capsaicin này là một lớp dầu không tan trong nước lã, lúc nãy Dusty uống nước chỉ làm dầu cay trôi loang rộng hơn; phải nhờ chất đạm casein trong giọt sữa dê quấn lấy giọt dầu cay như xà phòng thì lưỡi mới dịu ngay được.\n\n![](/images/episodes/lim-va-me-vacci/19/scene_03.jpg)\n\n— Thế sao cái chuông báo nóng trong miệng con lại không kêu hả mẹ? — Lim ngạc nhiên hỏi.\n\n— Bởi chiếc khóa nhận biết nhiệt của tất cả loài chim chúng mình có cấu tạo khác hẳn loài thú nên hoàn toàn không bị chất dầu capsaicin đánh lừa — Mẹ Vacci dịu dàng giải thích. — Đó là kế sách tuyệt khéo của cây ớt đấy con: những bạn thú như Dusty có hàm răng sắc nghiền nát hạt làm hạt ớt không nảy mầm được nữa, nên cây ớt dùng vị cay nồng để nhắc thú tránh xa và đồng thời ngăn nấm mốc làm hỏng quả. Ngược lại, chim cổ đỏ chúng mình nuốt trọn hạt nguyên vẹn rồi bay đi xa gieo mầm giúp cây, nên cây ớt nhuộm vỏ quả sang màu đỏ thật bắt mắt, tích đầy vitamin C nhiều gấp đôi quả cam ngọt lành để mời riêng loài chim tới dự tiệc!\n\n![](/images/episodes/lim-va-me-vacci/19/scene_04.jpg)\n\nBạn Chuột Dusty gãi gãi chóp tai tròn, bật cười khâm phục:\n\n— Thì ra cây ớt không ghét mình, chỉ là cây muốn nhờ đôi cánh của bạn Lim mang hạt đi xa mà thôi! Nhưng chắc mấy cái hạt vàng bên trong mới là chỗ cay nhất phải không cô Clover?\n\n![](/images/episodes/lim-va-me-vacci/19/scene_05.jpg)\n\n❦\n\nCô Ong Nghệ Clover lắc nhẹ đôi râu đen nhánh, bay sà xuống đậu trên cuống trái ớt bị tách hé trên đá. Mẹ Vacci gác chiếc kính lúp đồng vào cạnh cuống quả để cả Lim và Dusty cùng ghé nhìn.\n\nQua mặt kính phóng đại, hai người bạn nhỏ thấy rõ những hạt ớt dẹt màu vàng rơm thực chất chỉ xếp bám dọc theo một dải mô xốp màu trắng ngà chạy giữa lòng quả. Trên bề mặt dải gân trắng xốp ấy mới lấp lánh những túi dầu li ti căng mọng.\n\n— Chỗ cay nhất không phải hạt ớt đâu hai cháu nhé — Cô Clover chỉ rõ. — Chính dải gân trắng xốp giữ hạt ở giữa quả mới là nhà máy duy nhất sản sinh ra dầu capsaicin; còn hạt ớt chỉ vô tình dính lớp dầu từ dải gân trắng ấy truyền sang mà thôi. Để đo độ nóng khác nhau của họ hàng nhà ớt, người ta còn lập ra cả một thang đo tên là Scoville: có giống ớt hiểm nhỏ xíu nóng rực hàng trăm nghìn điểm, nhưng ngay luống bên cạnh kia lại là người anh em ớt chuông quả to tròn có độ cay bằng không tròn trĩnh!\n\n![](/images/episodes/lim-va-me-vacci/19/scene_06.jpg)\n\nLim ngoái nhìn sang bụi ớt chuông kế bên mang những quả xanh, quả vàng mập mạp bóng mượt. Mẹ Vacci nói thêm rằng giống ớt chuông ấy vốn cùng một loài với ớt cay, chỉ vì một biến đổi tự nhiên làm cây ngừng tạo ra enzyme pha chế chất cay nên bao nhiêu dưỡng chất đều hóa thành vị ngọt giòn mát lành.\n\nĐúng lúc đó, Cô Ong Nghệ Clover bay lên ôm lấy một bông hoa ớt năm cánh trắng muốt đang nở chúc mặt xuống dưới tán lá xanh. Thay vì chỉ thò vòi hút mật êm ru như ở luống hoa khác, Cô Clover bỗng khép gọn đôi cánh lại trên lưng rồi phát ra một tràng rung *vù... vù...* trầm gọn, nhanh và vang như tiếng dây đàn rung tít trong một giây ngắn ngủi.\n\nNgay tức khắc, từ chóp nhị hoa hình chóp nón giữa bông hoa trắng, một làn bụi phấn trắng ngà bắn tơi ra phủ lấm tấm lên lớp lông nhung vàng đen dưới bụng cô ong!\n\n— Bao phấn của hoa ớt và hoa cà chua giống như lọ muối tiêu chỉ mở lỗ nhỏ ở chóp đỉnh thôi cháu ạ — Cô Clover vừa chải phấn vào giỏ chân sau vừa vui vẻ giải thích. — Gió thổi thường không rũ phấn ra nổi, nên ong nghệ chúng cô phải bấm chặt vào cánh hoa rồi rung cơ ngực đúng nhịp cộng hưởng để lắc hạt phấn tuôn ra, giúp bông hoa trắng nhỏ kết thành trái ớt mẩy đầy.\n\n❦\n\nDusty vẫy cái đuôi dài chào tạm biệt để về hang hạt lúa mạch trước khi nắng chiều tắt, không quên cảm ơn Cô Clover về mẹo giọt sữa cứu nguy cái lưỡi nhỏ.\n\nDưới gốc bụi ớt già cuối luống, nơi vài trái chín khô từ đợt đầu thu đã được chim rừng ghé mổ hết phần thịt đỏ, còn sót lại trên phiến đá sạch một chiếc đài hoa năm cánh khô cứng màu xanh rêu xòe hệt ngôi sao nhỏ, nằm cạnh một hạt ớt vàng rơm dẹt phẳng đã được nắng gió hong khô bóng láng.\n\n— Đài sao xanh và hạt vàng cho nhà thám hiểm không sợ cay đây này Lim — Cô Ong Nghệ Clover nghiêng đôi râu chỉ xuống phiến đá trước khi vỗ cánh bay về bờ rào cỏ ba lá ấm nắng.\n\nLim lễ phép chào tạm biệt Cô Clover, nhẹ nhàng dùng mỏ gắp chiếc đài ớt hình ngôi sao năm cánh cùng hạt ớt nhỏ đặt vào chiếc túi da nâu bên hông. Hai mẹ con tung cánh bay ngược triền đồi thông lộng gió trở về hốc rễ Cây Sồi Di Sản; trong ánh chiều êm ả, Lim thầm mỉm cười khi nghĩ đến bức thư màu đỏ ngọt lành mà bụi cây nhỏ dưới vườn đã tin cậy gửi riêng cho đôi cánh của loài chim.",
+      "wordCount": 1591,
+      "isTextOnly": false,
+      "sortOrder": 19,
+      "status": "published",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "keepsake": "Đài hoa ớt năm cánh khô hình sao và hạt ớt vàng",
+        "facts": [
+          "Loài chim hoàn toàn không thấy cay:: Thụ thể `TRPV1` ở chim không nhạy cảm với capsaicin, giúp chim ăn quả ớt chín ngọt dịu mà không bị nóng rát (*Integrative & Comparative…",
+          "Kháng nấm mốc bảo vệ quả:: Capsaicin ức chế nấm *Fusarium* xâm nhập qua vết chích côn trùng làm thối quả (*PNAS*).",
+          "Vì sao nước lã không làm hết cay mà sữa lại hiệu quả:: Capsaicin là phân tử kỵ nước gốc dầu; protein *casein* trong sữa bao bọc và rửa trôi phân tử capsaicin khỏi thụ thể thần…",
+          "Hàm lượng Vitamin C vượt trội:: Quả ớt tươi giàu vitamin C gấp 2–3 lần cam cùng trọng lượng và giàu sắc tố *carotenoid* (*USDA FoodData Central*)."
+        ]
+      }
+    },
+    {
+      "id": "ep-lim-20",
+      "bookId": "book-lim-vacci",
+      "partId": "part-lim-03",
+      "episodeCode": "20",
+      "title": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "summary": "Cơn mưa rào đầu tối vừa dứt hạt, để lại khắp Thung Lũng Rừng Phong mùi đất ẩm nồng đượm và những giọt nước trong veo còn treo lấp lánh trên rèm lá thường xuân trước cửa hốc rễ Cây Sồi Di…",
+      "categoryTag": "Cây hoa & Nấm rừng",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/20/cover.jpg",
+      "contentMarkdown": "Cơn mưa rào đầu tối vừa dứt hạt, để lại khắp Thung Lũng Rừng Phong mùi đất ẩm nồng đượm và những giọt nước trong veo còn treo lấp lánh trên rèm lá thường xuân trước cửa hốc rễ Cây Sồi Di Sản.\n\nĐúng lúc bóng hoàng hôn tím sẫm vừa khép hẳn sau rặng thông phía tây, bên ngoài bậc rêu vang lên tiếng chân quen thuộc cùng giọng gọi trầm ấm:\n\n— Vacci ơi, cháu Lim ơi, mưa vừa ủ đủ sương ẩm cho hẻm gỗ dẻ rồi đấy. Hai mẹ con có muốn đi xem những chiếc đèn lồng không khói của khu rừng bật sáng không nào?\n\nNghe thấy \"đèn lồng không khói\", Lim tỉnh cả cơn ngái ngủ đầu hôm, vội đội ngay chiếc mũ beret xanh đá và khoác chiếc túi da thuộc nâu chạy ra bậc cửa. Bác Lửng Rừng Alder đã đứng chờ sẵn dưới gốc sồi, chiếc tạp dề vải lanh mộc gọn gàng ôm trước ngực, hơi thở ấm phả nhẹ trong làn không khí mát lạnh sau mưa.\n\nĐi bộ và bay chuyền thấp sát bên bác Lửng dọc con đường mòn rợp bóng vòm cây già chừng dăm phút, cả ba rẽ vào một hõm suối khuất gió nơi không một tia trăng non nào lọt tới được. Bóng tối dày và êm như nhung đen bao trùm lấy gốc cây.\n\nThế rồi, ngay khi mắt Lim vừa quen dần với khoảng tối dưới tán rừng sâu, chú chim nhỏ bỗng nín thở dừng sững trên chạc rễ thấp.\n\nCách đó chỉ hai bước chân, dọc theo thân một khúc gỗ sồi mục ẩm ướt nằm vắt ngang bờ rêu, hàng chục chiếc ô nấm nhỏ xíu đang tự tỏa ra thứ ánh sáng màu xanh lục ngọc bích dịu mát và trong trẻo lạ thường. Không chỉ những chiếc mũ nấm tròn mảnh như giọt sương sáng rực lên, mà qua các vết nứt của lớp vỏ gỗ mục, từng đường chỉ sáng xanh mảnh li ti cũng đan chằng chịt bên trong thớ gỗ như thể ai đó vừa đem cả một dải sao nhỏ trên bầu trời giấu vào lòng thân cây cũ.\n\n![](/images/episodes/lim-va-me-vacci/20/scene_01.jpg)\n\n— Mẹ ơi... khúc gỗ có đèn thật kìa! — Lim thì thầm khẽ đến mức sợ tiếng nói to làm những đốm sáng xanh bay mất. — Có phải các bạn đom đóm mùa hạ còn trốn lại dưới vỏ cây không hả bác Alder?\n\n❦\n\nBác Lửng Alder ngồi xuống thảm rêu ướt cạnh khúc gỗ, khuôn mặt trắng sọc đen hiện lên dịu hiền dưới ánh xanh ngọc bích phản chiếu.\n\n— Mùa thu lạnh thế này đom đóm bên suối đã đi nghỉ cả rồi cháu ạ — bác Lửng mỉm cười lắc đầu. — Thứ ánh sáng xanh ngọc cháu đang thấy chính là ánh sáng phát ra từ cơ thể của những cây nấm phát sáng và cả mạng lưới sợi nấm ngầm đang dệt bên trong thớ gỗ mục đấy, người đi rừng xưa vẫn gọi gỗ sáng như thế là gỗ lân tinh.\n\nLim dè dặt nhảy tới sát rìa khúc gỗ, hơi rụt đầu cánh lại vì sợ chạm vào đốm sáng sẽ bị bỏng nóng như chạm vào chiếc đèn bão của bác làm vườn ở nông trang. Thấy vậy, Mẹ Vacci đáp xuống ngay bên con, nhẹ nhàng duỗi đầu cánh lông vũ của mẹ chạm sát vào không gian ngay trên mũ nấm xanh biếc:\n\n![](/images/episodes/lim-va-me-vacci/20/scene_02.jpg)\n\n— Con thử đưa chóp cánh lại gần cảm nhận xem, chiếc đèn của nấm có nóng chút nào không?\n\nLim chầm chậm nghiêng đầu cánh lại cách vành mũ nấm chừng nửa đốt chân. Lạ thay, luồng không khí quanh tán nấm đang sáng rực ấy mát rượi, ẩm mịn hơi sương mưa, hoàn toàn không tỏa ra dù chỉ một chút hơi ấm mỏng manh nào!\n\n— Đèn sáng rõ thế này mà mát lạnh nguyên như giọt nước mưa mẹ ạ!\n\n— Vì đây là ánh sáng lạnh sinh học một trăm phần trăm đấy con — Mẹ Vacci êm ái giải thích. — Ngọn đèn dầu hay bóng điện phải tốn rất nhiều năng lượng biến thành sức nóng mới phát sáng được; còn bên trong tế bào nấm có một chất hữu cơ tên là luciferin kết hợp với enzyme luciferase và khí oxy trong đêm ẩm, biến trọn vẹn năng lượng thành ánh sáng màu xanh ngọc bích dịu mắt mà không hề sinh ra nhiệt làm khô cánh nấm mỏng manh.\n\nBác Alder khẽ gật đầu bổ sung thêm rằng phép màu hóa học ấy chỉ diễn ra trọn vẹn khi khu rừng vừa tắm mưa xong, độ ẩm không khí đạt trên tám mươi phần trăm như tối nay. Hễ gặp những đêm gió hanh khô kéo dài, phản ứng tự khắc chậm lại, những chiếc đèn nấm sẽ lim dim dịu tắt để giữ gìn sức sống chờ cơn mưa kế tiếp.\n\n![](/images/episodes/lim-va-me-vacci/20/scene_03.jpg)\n\n❦\n\nLim nghiêng đầu ngắm những đường tơ sáng xanh lục chạy ngoằn ngoèo trong kẽ gỗ mục. Chú băn khoăn nhớ lại hôm trước hai mẹ con cũng từng đi qua lối suối này vào buổi sáng mà chẳng hề thấy khúc gỗ phát sáng chút nào:\n\n![](/images/episodes/lim-va-me-vacci/20/scene_04.jpg)\n\n— Bác Alder ơi, ban ngày nấm cũng bật đèn xanh thế này mà bị nắng che mất, hay ban ngày nấm tắt đèn đi ngủ ạ?\n\n![](/images/episodes/lim-va-me-vacci/20/scene_05.jpg)\n\n— Cháu đoán trúng phóc rồi đấy! — Bác Lửng khen ngợi, rút từ túi tạp dề ra chiếc kính lúp đồng của Mẹ Vacci vừa nhờ bác cầm hộ rồi gác nhẹ lên mô đất rêu đối diện cụm nấm sáng. — Loài nấm phát sáng có hẳn một chiếc đồng hồ sinh học ngày và đêm rất chuẩn xác. Ban ngày trời sáng trưng, bật đèn chẳng ai nhìn thấy thì uổng phí sức lực vô ích, nên nấm giảm hẳn việc tạo chất phát sáng để nghỉ ngơi và âm thầm tiết enzyme phân giải thớ gỗ cứng trả chất mùn màu mỡ lại cho đất rừng. Phải đợi đúng lúc màn đêm buông kín như bây giờ, nấm mới vặn sáng hết cỡ những chiếc đèn ngọc bích này lên.\n\nVừa dứt lời bác Alder, từ trong bóng tối ẩm dưới tán dương xỉ, một chú bọ cánh cứng nhỏ vỏ đen nhánh cùng hai chú ruồi đêm cánh mỏng bị thu hút bởi quầng sáng xanh dịu liền vỗ cánh bay thẳng tới, đáp nhẹ lên mép những chiếc mũ nấm phát sáng.\n\n![](/images/episodes/lim-va-me-vacci/20/scene_06.jpg)\n\nQua mặt kính lúp đồng phản chiếu sắc lục huyền ảo, Lim thấy rõ khi chú bọ cánh cứng bò men dưới gầm các phiến nấm sáng rực, hàng nghìn hạt bào tử nấm li ti trắng mịn đã bám nhẹ lên sáu chiếc chân nhỏ và nắp cánh cứng của chú bọ. Vài nhịp thở sau, chú bọ cánh cứng lại xòe cánh bay vút sang một gốc cây đổ khác phía bên kia khe suối, vô tình làm người đưa thư chở giúp hạt mầm nấm vượt qua khoảng rừng rậm kín gió!\n\n— Hóa ra ở đáy rừng đêm lặng gió, nấm không nhờ gió thổi bào tử đi xa được nên mới thắp ngọn hải đăng xanh để mời các bạn côn trùng ăn đêm ghé qua chở bào tử đi giùm! — Lim thích thú nhận ra mối liên kết tài tình giữa đốm sáng lạnh và đôi cánh nhỏ trong đêm.\n\n❦\n\nCách khúc gỗ mục vài bước chân, dưới gốc một cây sồi già khác có một cụm nấm lớn hơn mang sắc vàng cam sẫm cũng đang ánh lên quầng xanh mờ ảo nơi các phiến nấm dưới gầm mũ. Thấy Lim định nhảy lại gần ngắm thử cụm nấm ma trơi lớn ấy, Bác Lửng Alder liền điềm đạm đặt bàn chân trước chắn ngang lối rêu, giọng dặn dò rõ ràng và nghiêm nghị như ở chuyến đi xem nấm rừng lần trước:\n\n— Đứng ngắm từ đây thôi nhé Lim. Trên thế gian có hơn một trăm loài nấm biết tự phát sáng trong đêm, từ những tai nấm mỏng trắng ngà sau mưa tới loài nấm ma trơi màu cam dưới gốc sồi kia, nhưng hầu hết chúng đều mang độc tố rất mạnh làm đau bụng dữ dội nếu nuốt phải. Ánh sáng xanh của nấm chỉ là lời mời dành riêng cho bọ cánh cứng cõng bào tử, chứ tuyệt đối không bao giờ là thức ăn cho chim hay thú rừng đâu cháu nhé.\n\nLim vội lùi gọn về sát bên cánh mẹ Vacci, lễ phép vâng lời bác Lửng.\n\nBên rìa phiến đá cuội khô cách xa cụm nấm một quãng an toàn, nơi chú bọ cánh cứng đêm vừa đậu nghỉ chốc lát trước khi bay đi, có một mẩu vỏ sồi ngoài khô ráo sạch tinh mang hình vầng trăng khuyết nhỏ, trên mặt vỏ còn đọng một giọt sương đêm phản chiếu ánh xanh ngọc bích lung linh từ khúc gỗ phía đối diện hắt sang.\n\nLim khẽ nghiêng đầu hỏi bác Alder và mẹ xem mảnh vỏ sồi khô ráo bên ngoài phiến đá này có an toàn không; thấy bác Lửng kiểm tra kỹ rồi gật đầu mỉm cười, chú chim nhỏ mới gắp nhẹ mảnh vỏ hình trăng khuyết sau khi vẩy sạch giọt sương, đặt gọn vào chiếc túi da nâu bên sườn.\n\nTối thu sâu dần, hơi sương mát lành ôm ấp khắp hẻm suối tĩnh mịch. Chào tạm biệt Bác Lửng Alder bên ngã rẽ hang rễ dẻ, hai mẹ con vỗ cánh bay chầm chậm trở về tổ ấm dưới hốc rễ Cây Sồi Di Sản. Đặt mảnh vỏ trăng khuyết lên kệ gỗ nhỏ cạnh chiếc đèn lồng nang rêu và búp cúc vàng thơm dịu, Lim cuộn tròn trong ổ rêu êm ái; dưới mí mắt đang khép dần của chú chim cổ đỏ, những đốm đèn lồng xanh ngọc bích không khói không nóng dưới đáy rừng sâu vẫn lặng lẽ tỏa sáng suốt đêm dài, canh giữ nhịp tuần hoàn thầm lặng của khu rừng già.",
+      "wordCount": 1723,
+      "isTextOnly": false,
+      "sortOrder": 20,
+      "status": "published",
+      "publishedAt": "2026-12-04T10:54:28.000Z",
+      "createdAt": "2026-12-04T10:54:28.000Z",
+      "updatedAt": "2026-12-04T10:54:28.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "keepsake": "Mảnh vỏ sồi khô hình trăng khuyết bên khe suối đêm",
+        "facts": [
+          "Hơn 100 loài nấm phát quang sinh học trên thế giới:: Phân bố trên các thân gỗ mục ở rừng ẩm ôn đới và nhiệt đới (*Kew Royal Botanic Gardens*).",
+          "Bước sóng ánh sáng xanh ngọc bích (`520–530 nm`):: Dải sắc lục dịu mắt đặc trưng của phát quang nấm (*Nature Chemical Biology*).",
+          "Phụ thuộc độ ẩm cao (>80%) sau mưa:: Khi khô hạn kéo dài, hoạt động enzyme giảm và ánh sáng tự lụi tắt (*Medical Mycology*).",
+          "Vai trò tiến hóa \"Ngọn hải đăng thu hút côn trùng phát tán bào tử\":: Dưới tầng đáy rừng kín gió, ánh sáng dẫn dụ bọ cánh cứng, ruồi đêm tới đậu mang bào tử đi xa (*BioScience*)."
+        ]
       }
     },
     {
@@ -2299,7 +2439,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-00-female",
@@ -2311,7 +2451,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-01-male",
@@ -2323,7 +2463,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-01-female",
@@ -2335,7 +2475,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-02-male",
@@ -2347,7 +2487,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-02-female",
@@ -2359,7 +2499,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-03-male",
@@ -2371,7 +2511,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-03-female",
@@ -2383,7 +2523,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-04-male",
@@ -2395,7 +2535,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-04-female",
@@ -2407,7 +2547,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-05-male",
@@ -2419,7 +2559,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-05-female",
@@ -2431,7 +2571,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-06-male",
@@ -2443,7 +2583,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-06-female",
@@ -2455,7 +2595,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-07-male",
@@ -2467,7 +2607,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-07-female",
@@ -2479,7 +2619,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-08-male",
@@ -2491,7 +2631,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-08-female",
@@ -2503,7 +2643,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-09-male",
@@ -2515,7 +2655,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-09-female",
@@ -2527,7 +2667,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-10-male",
@@ -2539,7 +2679,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-10-female",
@@ -2551,7 +2691,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-11-male",
@@ -2563,7 +2703,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-12-male",
@@ -2575,7 +2715,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-13-male",
@@ -2587,7 +2727,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-14-male",
@@ -2599,7 +2739,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "at-ep-lim-15-male",
@@ -2611,7 +2751,67 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T05:53:06.000Z"
+      "updatedAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "at-ep-lim-16-male",
+      "episodeId": "ep-lim-16",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lim-va-me-vacci/16_Tap_16_Bac_Lung_Alder_Va_Tam_Tham_Reu_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 639,
+      "fileSizeBytes": 5658502,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "at-ep-lim-17-male",
+      "episodeId": "ep-lim-17",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lim-va-me-vacci/17_Tap_17_Co_Ong_Clover_Va_Bong_Cuc_Tram_Hoa_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 571,
+      "fileSizeBytes": 5084883,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "at-ep-lim-18-male",
+      "episodeId": "ep-lim-18",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lim-va-me-vacci/18_Tap_18_Bac_Lung_Alder_Va_La_Cuon_Dan_Cam_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 548,
+      "fileSizeBytes": 4813175,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "at-ep-lim-19-male",
+      "episodeId": "ep-lim-19",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lim-va-me-vacci/19_Tap_19_Co_Ong_Clover_Va_Qua_Ot_Khong_Cay_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 561,
+      "fileSizeBytes": 4995611,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "at-ep-lim-20-male",
+      "episodeId": "ep-lim-20",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lim-va-me-vacci/20_Tap_20_Bac_Lung_Alder_Va_Dom_Den_Nam_Rung_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 594,
+      "fileSizeBytes": 5316501,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "trk-thd-01-male",
@@ -2885,7 +3085,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_01.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-02",
@@ -2893,7 +3093,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_02.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-03",
@@ -2901,7 +3101,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_03.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-04",
@@ -2909,7 +3109,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_04.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-05",
@@ -2917,7 +3117,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_05.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-06",
@@ -2925,7 +3125,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_06.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-07",
@@ -2933,7 +3133,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_07.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-00-08",
@@ -2941,7 +3141,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/00/scene_08.jpg",
       "altText": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-01",
@@ -2949,7 +3149,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_01.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-02",
@@ -2957,7 +3157,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_02.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-03",
@@ -2965,7 +3165,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_03.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-04",
@@ -2973,7 +3173,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_04.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-05",
@@ -2981,7 +3181,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_05.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-06",
@@ -2989,7 +3189,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_06.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-01-07",
@@ -2997,7 +3197,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/01/scene_07.jpg",
       "altText": "Bác Chó Barley và con đường vô hình",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-01",
@@ -3005,7 +3205,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_01.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-02",
@@ -3013,7 +3213,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_02.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-03",
@@ -3021,7 +3221,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_03.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-04",
@@ -3029,7 +3229,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_04.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-05",
@@ -3037,7 +3237,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_05.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-06",
@@ -3045,7 +3245,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_06.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-07",
@@ -3053,7 +3253,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_07.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-02-08",
@@ -3061,7 +3261,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/02/scene_08.jpg",
       "altText": "Cô Mèo Amber và bước chân thầm lặng",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-01",
@@ -3069,7 +3269,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_01.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-02",
@@ -3077,7 +3277,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_02.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-03",
@@ -3085,7 +3285,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_03.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-04",
@@ -3093,7 +3293,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_04.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-05",
@@ -3101,7 +3301,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_05.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-06",
@@ -3109,7 +3309,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_06.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-07",
@@ -3117,7 +3317,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_07.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-03-08",
@@ -3125,7 +3325,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/03/scene_08.jpg",
       "altText": "Bác Bò Bruno và bữa cỏ hai lần",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-01",
@@ -3133,7 +3333,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_01.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-02",
@@ -3141,7 +3341,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_02.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-03",
@@ -3149,7 +3349,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_03.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-04",
@@ -3157,7 +3357,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_04.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-05",
@@ -3165,7 +3365,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_05.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-06",
@@ -3173,7 +3373,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_06.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-07",
@@ -3181,7 +3381,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_07.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-04-08",
@@ -3189,7 +3389,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/04/scene_08.jpg",
       "altText": "Bác Trâu Brook và chiếc áo bùn",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-01",
@@ -3197,7 +3397,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_01.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-02",
@@ -3205,7 +3405,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_02.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-03",
@@ -3213,7 +3413,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_03.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-04",
@@ -3221,7 +3421,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_04.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-05",
@@ -3229,7 +3429,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_05.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-06",
@@ -3237,7 +3437,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_06.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-07",
@@ -3245,7 +3445,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_07.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-05-08",
@@ -3253,7 +3453,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/05/scene_08.jpg",
       "altText": "Anh Ngựa Tawny và bước chạy một ngón",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-01",
@@ -3261,7 +3461,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_01.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-02",
@@ -3269,7 +3469,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_02.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-03",
@@ -3277,7 +3477,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_03.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-04",
@@ -3285,7 +3485,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_04.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-05",
@@ -3293,7 +3493,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_05.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-06",
@@ -3301,7 +3501,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_06.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-07",
@@ -3309,7 +3509,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_07.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-06-08",
@@ -3317,7 +3517,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/06/scene_08.jpg",
       "altText": "Bác Dê Bramble và vách đá không bậc",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-01",
@@ -3325,7 +3525,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_01.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-02",
@@ -3333,7 +3533,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_02.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-03",
@@ -3341,7 +3541,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_03.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-04",
@@ -3349,7 +3549,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_04.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-05",
@@ -3357,7 +3557,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_05.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-06",
@@ -3365,7 +3565,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_06.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-07-07",
@@ -3373,7 +3573,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/07/scene_07.jpg",
       "altText": "Cô Cừu Daisy và áo bông trút mưa",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-01",
@@ -3381,7 +3581,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_01.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-02",
@@ -3389,7 +3589,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_02.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-03",
@@ -3397,7 +3597,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_03.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-04",
@@ -3405,7 +3605,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_04.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-05",
@@ -3413,7 +3613,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_05.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-08-06",
@@ -3421,7 +3621,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/08/scene_06.jpg",
       "altText": "Bác Lợn Pip và chiếc mũi ủi đất",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-01",
@@ -3429,7 +3629,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_01.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-02",
@@ -3437,7 +3637,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_02.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-03",
@@ -3445,7 +3645,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_03.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-04",
@@ -3453,7 +3653,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_04.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-05",
@@ -3461,7 +3661,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_05.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-09-06",
@@ -3469,7 +3669,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/09/scene_06.jpg",
       "altText": "Bạn Thỏ Hazel và đôi tai hứng gió",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-01",
@@ -3477,7 +3677,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_01.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-02",
@@ -3485,7 +3685,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_02.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-03",
@@ -3493,7 +3693,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_03.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-04",
@@ -3501,7 +3701,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_04.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-05",
@@ -3509,7 +3709,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_05.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-10-06",
@@ -3517,7 +3717,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/10/scene_06.jpg",
       "altText": "Chú Chuột Dusty và chiếc răng không ngủ",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-01",
@@ -3525,7 +3725,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_01.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-02",
@@ -3533,7 +3733,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_02.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-03",
@@ -3541,7 +3741,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_03.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-04",
@@ -3549,7 +3749,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_04.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-05",
@@ -3557,7 +3757,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_05.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-11-06",
@@ -3565,7 +3765,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/11/scene_06.jpg",
       "altText": "Anh Sóc Pippin và kho báu dưới rễ",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-01",
@@ -3573,7 +3773,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_01.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-02",
@@ -3581,7 +3781,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_02.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-03",
@@ -3589,7 +3789,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_03.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-04",
@@ -3597,7 +3797,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_04.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-05",
@@ -3605,7 +3805,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_05.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-12-06",
@@ -3613,7 +3813,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/12/scene_06.jpg",
       "altText": "Bác Lửng Alder và mùa quả sồi rụng",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-01",
@@ -3621,7 +3821,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_01.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-02",
@@ -3629,7 +3829,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_02.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-03",
@@ -3637,7 +3837,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_03.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-04",
@@ -3645,7 +3845,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_04.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-05",
@@ -3653,7 +3853,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_05.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-13-06",
@@ -3661,7 +3861,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/13/scene_06.jpg",
       "altText": "Cô Nhím Holly và chiếc áo nghìn gai",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-01",
@@ -3669,7 +3869,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_01.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-02",
@@ -3677,7 +3877,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_02.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-03",
@@ -3685,7 +3885,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_03.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-04",
@@ -3693,7 +3893,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_04.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-05",
@@ -3701,7 +3901,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_05.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-14-06",
@@ -3709,7 +3909,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/14/scene_06.jpg",
       "altText": "Anh Dơi Vesper và đôi cánh ngón tay",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-01",
@@ -3717,7 +3917,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_01.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-02",
@@ -3725,7 +3925,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_02.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-03",
@@ -3733,7 +3933,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_03.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-04",
@@ -3741,7 +3941,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_04.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-05",
@@ -3749,7 +3949,7 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_05.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-ep-lim-15-06",
@@ -3757,7 +3957,247 @@
       "imageUrl": "/images/episodes/lim-va-me-vacci/15/scene_06.jpg",
       "altText": "Bác Lửng Alder và chiếc ô nấm hương",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T05:53:06.000Z"
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-01",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_01.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-02",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_02.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-03",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_03.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-04",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_04.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-05",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_05.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-16-06",
+      "episodeId": "ep-lim-16",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/16/scene_06.jpg",
+      "altText": "Bác Lửng Alder và tấm thảm rêu",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-01",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_01.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-02",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_02.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-03",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_03.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-04",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_04.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-05",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_05.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-17-06",
+      "episodeId": "ep-lim-17",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/17/scene_06.jpg",
+      "altText": "Cô Ong Clover và bông cúc trăm hoa",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-01",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_01.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-02",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_02.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-03",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_03.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-04",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_04.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-05",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_05.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-18-06",
+      "episodeId": "ep-lim-18",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/18/scene_06.jpg",
+      "altText": "Bác Lửng Alder và lá cuộn đàn cầm",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-01",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_01.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-02",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_02.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-03",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_03.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-04",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_04.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-05",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_05.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-19-06",
+      "episodeId": "ep-lim-19",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/19/scene_06.jpg",
+      "altText": "Cô Ong Clover và quả ớt không cay",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-01",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_01.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 0,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-02",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_02.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-03",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_03.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-04",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_04.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-05",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_05.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T10:54:28.000Z"
+    },
+    {
+      "id": "ill-ep-lim-20-06",
+      "episodeId": "ep-lim-20",
+      "imageUrl": "/images/episodes/lim-va-me-vacci/20/scene_06.jpg",
+      "altText": "Bác Lửng Alder và đốm đèn nấm rừng",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T10:54:28.000Z"
     },
     {
       "id": "ill-thd-01-00",
