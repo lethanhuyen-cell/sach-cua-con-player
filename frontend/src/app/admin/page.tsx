@@ -33,6 +33,10 @@ export default async function AdminDashboardPage() {
       trashedBooks={data.trashedBooks}
       trashedEpisodes={data.trashedEpisodes}
       voiceProfiles={data.voiceProfiles}
+      initialPublishSettings={data.publishSettings}
+      ingestLogs={data.ingestLogs}
+      pendingRevisions={data.pendingRevisions}
+      studioBindings={data.studioBindings}
     />
   );
 }

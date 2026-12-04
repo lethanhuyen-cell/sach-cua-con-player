@@ -8,19 +8,33 @@ import {
   clearClientAdminSession,
   getClientAdminHeaders
 } from '@/lib/apiClient';
-import { Book, Episode, HydratedBook, VoiceProfile } from '@/lib/types';
+import {
+  Book,
+  Episode,
+  HydratedBook,
+  IngestLogEntry,
+  IngestPublishMode,
+  PendingEpisodeRevision,
+  PublishSettings,
+  StudioBinding,
+  VoiceProfile
+} from '@/lib/types';
 import { isEpisodeReadingOnly } from '@/lib/presets';
 import { BookCover } from '@/components/ui/BookCover';
 import {
   BookOpenIcon,
   CheckIcon,
+  ClockIcon,
   CuratedSparkIcon,
   DownloadIcon,
   EyeIcon,
+  LockIcon,
   MicIcon,
   PlusIcon,
+  RepeatIcon,
   SearchIcon,
-  TrashIcon
+  TrashIcon,
+  UploadIcon
 } from '@/components/ui/Icons';
 
 interface CuratedDraftItem {
@@ -57,19 +71,134 @@ interface AdminDashboardClientProps {
   trashedBooks: Book[];
   trashedEpisodes: (Episode & { bookTitle: string })[];
   voiceProfiles: VoiceProfile[];
+  initialPublishSettings?: PublishSettings;
+  ingestLogs?: IngestLogEntry[];
+  pendingRevisions?: PendingEpisodeRevision[];
+  studioBindings?: StudioBinding[];
 }
 
 export function AdminDashboardClient({
   activeBooks,
   trashedBooks,
   trashedEpisodes,
-  voiceProfiles: initialVoices
+  voiceProfiles: initialVoices,
+  initialPublishSettings,
+  ingestLogs = [],
+  pendingRevisions = [],
+  studioBindings = []
 }: AdminDashboardClientProps) {
   const router = useRouter();
   const [tab, setTab] = useState<'books' | 'curated' | 'voices' | 'trash'>('books');
   const [expandedBookId, setExpandedBookId] = useState<string | null>(
     activeBooks[0]?.id || null
   );
+  const [publishSettings, setPublishSettings] = useState<PublishSettings>(
+    initialPublishSettings || {
+      ingestPublishMode: 'auto_publish',
+      autoCloudSync: true,
+      updatedAt: ''
+    }
+  );
+
+  useEffect(() => {
+    if (initialPublishSettings) {
+      setPublishSettings(initialPublishSettings);
+    }
+  }, [initialPublishSettings]);
+
+  const draftEpisodes = useMemo(() => {
+    const drafts: { book: HydratedBook; episode: HydratedBook['episodes'][number] }[] = [];
+    for (const book of activeBooks) {
+      for (const ep of book.episodes) {
+        if (ep.status !== 'published') {
+          drafts.push({ book, episode: ep });
+        }
+      }
+    }
+    return drafts;
+  }, [activeBooks]);
+
+  const studioBindingBySlug = useMemo(() => {
+    const map = new Map<string, StudioBinding>();
+    for (const b of studioBindings) {
+      map.set(b.bookSlug, b);
+    }
+    return map;
+  }, [studioBindings]);
+
+  const totalPendingQueue = draftEpisodes.length + pendingRevisions.length;
+
+  const bookTitleById = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const b of activeBooks) {
+      map.set(b.id, b.title);
+    }
+    return map;
+  }, [activeBooks]);
+
+  const latestWarningsByEpisodeId = useMemo(() => {
+    const map = new Map<string, string[]>();
+    for (const log of ingestLogs) {
+      if (log.episodeId && !map.has(log.episodeId) && Array.isArray(log.warnings)) {
+        map.set(log.episodeId, log.warnings);
+      }
+    }
+    return map;
+  }, [ingestLogs]);
+
+  const handleRejectPendingRevision = async (episodeId: string, title: string) => {
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/revisions/reject'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ episodeId })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể hủy bản cập nhật.');
+      } else {
+        setFeedback(`Đã hủy bản cập nhật chờ duyệt cho "${title}". Tập đang phát ngoài web vẫn giữ nguyên.`);
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi hủy bản cập nhật.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleIssueStudioToken = async (bookSlug: string, bookTitle: string) => {
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/studio-tokens'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({
+          action: 'issue',
+          bookSlug,
+          studioName: `Dự án ${bookTitle}`
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể cấp mã dự án.');
+      } else {
+        setFeedback(
+          `Đã cấp mã dự án riêng cho "${bookTitle}" (${bookSlug}): ${data.rawToken} — Hãy lưu vào tệp .doimo-studio-${bookSlug}.token tại dự án ngoài.`
+        );
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi cấp mã dự án.');
+    } finally {
+      setBusy(false);
+    }
+  };
 
   // Curated shelf ("Có thể bạn sẽ thích") state
   const [bookCurated, setBookCurated] = useState<Record<string, CuratedDraftItem>>(() =>
@@ -109,6 +238,114 @@ export function AdminDashboardClient({
     clearClientAdminSession();
     router.push('/admin/login');
     router.refresh();
+  };
+
+  const handleChangePublishMode = async (mode: IngestPublishMode) => {
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/ingest-settings'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ ingestPublishMode: mode })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể đổi chế độ xuất bản.');
+      } else {
+        if (data.settings) setPublishSettings(data.settings);
+        setFeedback(
+          mode === 'auto_publish'
+            ? 'Đã bật chế độ Demo: Thành phẩm từ xưởng ngoài sẽ tự xuất bản lên kệ.'
+            : 'Đã bật chế độ Công khai: Thành phẩm từ xưởng ngoài sẽ vào Hàng đợi Bản nháp chờ bạn duyệt.'
+        );
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi đổi chế độ xuất bản.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleApproveEpisodes = async (episodeIds: string[]) => {
+    if (episodeIds.length === 0) return;
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/episodes/approve'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ episodeIds })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể duyệt tập truyện.');
+      } else {
+        const count = Array.isArray(data.approvedIds) ? data.approvedIds.length : 0;
+        const skippedMsg =
+          Array.isArray(data.skipped) && data.skipped.length > 0
+            ? ` (Bỏ qua ${data.skipped.length} tập: ${data.skipped[0].reason})`
+            : '';
+        const syncMsg = data.cloudSync?.message ? ` · ${data.cloudSync.message}` : '';
+        setFeedback(`Đã duyệt xuất bản ${count} tập lên kệ${skippedMsg}${syncMsg}`);
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi duyệt tập truyện.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleCloudSync = async () => {
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/cloud-sync'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({})
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể đồng bộ lên Cloud.');
+      } else {
+        setFeedback(data.message || 'Đã đồng bộ dữ liệu lên Cloud.');
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi đồng bộ Cloud.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleRejectDraftEpisode = async (episodeId: string, title: string) => {
+    setBusy(true);
+    setFeedback(null);
+    try {
+      const res = await fetch(apiUrl('/api/admin/trash'), {
+        method: 'POST',
+        credentials: 'include',
+        headers: getClientAdminHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ entity: 'episode', id: episodeId, action: 'trash' })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setFeedback(data.error || 'Không thể từ chối tập truyện.');
+      } else {
+        setFeedback(`Đã chuyển "${title}" vào Thùng rác.`);
+        router.refresh();
+      }
+    } catch {
+      setFeedback('Lỗi kết nối khi từ chối tập nháp.');
+    } finally {
+      setBusy(false);
+    }
   };
 
   const handleDownloadBackup = async () => {
@@ -455,6 +692,356 @@ export function AdminDashboardClient({
       {/* TAB 1: BOOKS & EPISODES */}
       {tab === 'books' && (
         <div className="space-y-4">
+          {/* Cổng Đấu Nối Xưởng Ngoài & Chế Độ Xuất Bản */}
+          <section
+            aria-label="Cổng đấu nối xưởng ngoài và chế độ xuất bản"
+            style={{
+              backgroundColor: 'var(--bg-elevated)',
+              border: '1px solid var(--border-hairline)'
+            }}
+            className="rounded-[10px] p-3.5 space-y-3"
+          >
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div className="space-y-0.5">
+                <span className="vn-eyebrow" style={{ color: 'var(--accent-primary)' }}>
+                  Cổng đấu nối xưởng sản xuất
+                </span>
+                <h2 className="text-[14.5px] font-bold font-editorial">
+                  Chế độ tiếp nhận thành phẩm tự động
+                </h2>
+                <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                  {publishSettings.ingestPublishMode === 'auto_publish'
+                    ? 'Đang ở giai đoạn Demo: Thành phẩm đạt chuẩn từ dự án ngoài sẽ tự lên kệ và đồng bộ Cloud.'
+                    : 'Đang ở giai đoạn Công khai: Thành phẩm mới từ dự án ngoài sẽ vào Hàng đợi Bản nháp để bạn duyệt.'}
+                </p>
+              </div>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={handleCloudSync}
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  border: '1px solid var(--border-hairline)',
+                  color: 'var(--accent-primary)'
+                }}
+                className="h-8 px-3 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1.5 shrink-0"
+              >
+                <UploadIcon size={13} />
+                <span>Đồng bộ Cloud (Vercel)</span>
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => handleChangePublishMode('auto_publish')}
+                style={{
+                  backgroundColor:
+                    publishSettings.ingestPublishMode === 'auto_publish'
+                      ? 'var(--accent-primary)'
+                      : 'var(--bg-surface)',
+                  color:
+                    publishSettings.ingestPublishMode === 'auto_publish'
+                      ? 'var(--accent-primary-fg)'
+                      : 'var(--text-primary)',
+                  border: '1px solid var(--border-hairline)'
+                }}
+                className="min-h-[38px] px-3 py-2 rounded-[8px] font-semibold flex items-center justify-center gap-1.5 transition"
+              >
+                <RepeatIcon size={13} />
+                <span>Giai đoạn Demo · Tự xuất bản</span>
+              </button>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => handleChangePublishMode('review_draft')}
+                style={{
+                  backgroundColor:
+                    publishSettings.ingestPublishMode === 'review_draft'
+                      ? 'var(--accent-warm)'
+                      : 'var(--bg-surface)',
+                  color:
+                    publishSettings.ingestPublishMode === 'review_draft'
+                      ? '#FDFBF6'
+                      : 'var(--text-primary)',
+                  border: '1px solid var(--border-hairline)'
+                }}
+                className="min-h-[38px] px-3 py-2 rounded-[8px] font-semibold flex items-center justify-center gap-1.5 transition"
+              >
+                <ClockIcon size={13} />
+                <span>Khi Công khai · Chờ duyệt nháp</span>
+              </button>
+            </div>
+
+            {ingestLogs.length > 0 && (
+              <div
+                style={{
+                  borderTop: '1px solid var(--border-hairline)',
+                  color: 'var(--text-secondary)'
+                }}
+                className="pt-2.5 space-y-1 text-[11px]"
+              >
+                <p className="font-semibold" style={{ color: 'var(--text-primary)' }}>
+                  Tiếp nhận tự động gần đây
+                </p>
+                {ingestLogs.slice(0, 5).map((log) => (
+                  <div
+                    key={log.id}
+                    className="flex flex-wrap items-center justify-between gap-2 tabular-nums"
+                  >
+                    <span className="truncate">
+                      [{log.source.toUpperCase()}] {log.bookSlug} · Tập {log.episodeCode}:{' '}
+                      {log.title}
+                    </span>
+                    <span
+                      style={{
+                        color:
+                          log.finalStatus === 'published'
+                            ? 'var(--accent-primary)'
+                            : 'var(--accent-warm-text)'
+                      }}
+                      className="font-semibold shrink-0"
+                    >
+                      {log.actionType === 'staged_revision'
+                        ? 'Chờ duyệt cập nhật'
+                        : log.actionType === 'updated'
+                          ? log.finalStatus === 'published'
+                            ? 'Đã cập nhật web'
+                            : 'Cập nhật nháp'
+                          : log.finalStatus === 'published'
+                            ? 'Đã lên kệ'
+                            : 'Chờ duyệt mới'}
+                      {log.warnings.length > 0 ? ` · ${log.warnings.length} lưu ý` : ''}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </section>
+
+          {/* Hàng đợi Xét duyệt (Tập mới & Bản cập nhật thành phẩm) */}
+          {(totalPendingQueue > 0 || publishSettings.ingestPublishMode === 'review_draft') && (
+            <section
+              aria-label="Hàng đợi xét duyệt"
+              style={{
+                backgroundColor: 'var(--bg-surface)',
+                border: '1px solid var(--border-hairline)'
+              }}
+              className="rounded-[10px] p-3.5 space-y-2.5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-[14px] font-bold font-editorial">
+                    Hàng đợi Xét duyệt ({totalPendingQueue})
+                  </h2>
+                  <p className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
+                    {totalPendingQueue === 0
+                      ? 'Hiện chưa có tập mới hay bản cập nhật nào đang chờ duyệt.'
+                      : 'Kiểm tra biên bản khử trùng và bấm Duyệt để đồng bộ lên Thư viện.'}
+                  </p>
+                </div>
+                {totalPendingQueue > 0 && (
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() =>
+                      handleApproveEpisodes([
+                        ...pendingRevisions.map((r) => r.episodeId),
+                        ...draftEpisodes.map((d) => d.episode.id)
+                      ])
+                    }
+                    style={{
+                      backgroundColor: 'var(--accent-primary)',
+                      color: 'var(--accent-primary-fg)'
+                    }}
+                    className="h-8 px-3 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1.5"
+                  >
+                    <CheckIcon size={13} />
+                    <span>Duyệt tất cả ({totalPendingQueue} mục)</span>
+                  </button>
+                )}
+              </div>
+
+              {totalPendingQueue > 0 && (
+                <div
+                  style={{ borderTop: '1px solid var(--border-hairline)' }}
+                  className="divide-y divide-[var(--border-hairline)] pt-1"
+                >
+                  {pendingRevisions.map((rev) => (
+                    <div
+                      key={rev.id}
+                      className="py-2.5 flex flex-wrap items-start justify-between gap-2 text-xs"
+                    >
+                      <div className="min-w-0 flex-1 space-y-1">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span
+                            style={{
+                              backgroundColor: 'var(--bg-elevated)',
+                              border: '1px solid var(--border-hairline)',
+                              color: 'var(--accent-warm-text)'
+                            }}
+                            className="px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide"
+                          >
+                            Bản cập nhật
+                          </span>
+                          <p className="font-semibold font-editorial truncate">
+                            {bookTitleById.get(rev.bookId) || rev.bookSlug} · Tập {rev.episodeCode}:{' '}
+                            {rev.title}
+                          </p>
+                        </div>
+                        <p
+                          className="text-[11px] tabular-nums"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {rev.isTextOnly
+                            ? 'Chỉ đọc chữ'
+                            : `${rev.audioTracks.length} giọng đọc`}{' '}
+                          · {rev.wordCount} từ · {rev.illustrations.length} tranh
+                        </p>
+                        {rev.warnings.length > 0 && (
+                          <div
+                            className="text-[11px] space-y-0.5"
+                            style={{ color: 'var(--accent-warm-text)' }}
+                          >
+                            {rev.warnings.map((w, idx) => (
+                              <p key={idx}>Biên bản kiểm dịch: {w}</p>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                      <div className="flex items-center gap-1.5 shrink-0">
+                        <Link
+                          href={`/episodes/${rev.episodeId}`}
+                          style={{
+                            backgroundColor: 'var(--bg-elevated)',
+                            border: '1px solid var(--border-hairline)'
+                          }}
+                          className="h-8 px-2.5 rounded-[6px] inline-flex items-center"
+                        >
+                          Bản hiện hành
+                        </Link>
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() => handleRejectPendingRevision(rev.episodeId, rev.title)}
+                          style={{
+                            backgroundColor: 'var(--bg-elevated)',
+                            border: '1px solid var(--border-hairline)',
+                            color: 'var(--accent-berry)'
+                          }}
+                          className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1"
+                        >
+                          <TrashIcon size={12} />
+                          <span>Hủy cập nhật</span>
+                        </button>
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() => handleApproveEpisodes([rev.episodeId])}
+                          style={{
+                            backgroundColor: 'var(--accent-primary)',
+                            color: 'var(--accent-primary-fg)'
+                          }}
+                          className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1 font-semibold"
+                        >
+                          <CheckIcon size={12} />
+                          <span>Duyệt cập nhật</span>
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+
+                  {draftEpisodes.map(({ book, episode: ep }) => {
+                    const epWarnings = latestWarningsByEpisodeId.get(ep.id) || [];
+                    return (
+                      <div
+                        key={ep.id}
+                        className="py-2.5 flex flex-wrap items-start justify-between gap-2 text-xs"
+                      >
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span
+                              style={{
+                                backgroundColor: 'var(--bg-elevated)',
+                                border: '1px solid var(--border-hairline)',
+                                color: 'var(--accent-primary)'
+                              }}
+                              className="px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide"
+                            >
+                              Tập mới
+                            </span>
+                            <p className="font-semibold font-editorial truncate">
+                              {book.title} · Tập {ep.episodeCode}: {ep.title}
+                            </p>
+                          </div>
+                          <p
+                            className="text-[11px] tabular-nums"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {isEpisodeReadingOnly(ep)
+                              ? 'Chỉ đọc chữ'
+                              : `${ep.audioTracks.length} giọng đọc`}{' '}
+                            · {ep.wordCount} từ
+                          </p>
+                          {epWarnings.length > 0 && (
+                            <div
+                              className="text-[11px] space-y-0.5"
+                              style={{ color: 'var(--accent-warm-text)' }}
+                            >
+                              {epWarnings.map((w, idx) => (
+                                <p key={idx}>Biên bản kiểm dịch: {w}</p>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          <Link
+                            href={`/episodes/${ep.id}?preview=1`}
+                            style={{
+                              backgroundColor: 'var(--bg-elevated)',
+                              border: '1px solid var(--border-hairline)'
+                            }}
+                            className="h-8 px-2.5 rounded-[6px] inline-flex items-center"
+                          >
+                            Xem thử
+                          </Link>
+                          <button
+                            type="button"
+                            disabled={busy}
+                            onClick={() => handleRejectDraftEpisode(ep.id, ep.title)}
+                            style={{
+                              backgroundColor: 'var(--bg-elevated)',
+                              border: '1px solid var(--border-hairline)',
+                              color: 'var(--accent-berry)'
+                            }}
+                            className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1"
+                          >
+                            <TrashIcon size={12} />
+                            <span>Từ chối</span>
+                          </button>
+                          <button
+                            type="button"
+                            disabled={busy}
+                            onClick={() => handleApproveEpisodes([ep.id])}
+                            style={{
+                              backgroundColor: 'var(--accent-primary)',
+                              color: 'var(--accent-primary-fg)'
+                            }}
+                            className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1 font-semibold"
+                          >
+                            <CheckIcon size={12} />
+                            <span>Duyệt lên kệ</span>
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </section>
+          )}
+
           <Link
             href="/admin/books/new"
             style={{
@@ -470,6 +1057,7 @@ export function AdminDashboardClient({
           {activeBooks.map((book) => {
             const isExpanded = expandedBookId === book.id;
             const publishedEps = book.episodes.filter((e) => e.status === 'published').length;
+            const binding = studioBindingBySlug.get(book.slug);
 
             return (
               <div
@@ -509,6 +1097,17 @@ export function AdminDashboardClient({
                     <h2 className="text-[16px] font-bold font-editorial truncate mt-0.5">
                       {book.title}
                     </h2>
+                    <p
+                      className="text-[11px] mt-0.5 flex items-center gap-1.5 flex-wrap tabular-nums"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      <LockIcon size={11} />
+                      <span>
+                        {binding
+                          ? `Mã dự án riêng: ${binding.tokenPreview}`
+                          : 'Chưa khóa mã dự án riêng'}
+                      </span>
+                    </p>
 
                     <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xs">
                       <Link
@@ -532,6 +1131,20 @@ export function AdminDashboardClient({
                         <PlusIcon size={13} />
                         <span>Thêm Tập</span>
                       </Link>
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => handleIssueStudioToken(book.slug, book.title)}
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          border: '1px solid var(--border-hairline)',
+                          color: 'var(--accent-primary)'
+                        }}
+                        className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1 font-medium"
+                      >
+                        <LockIcon size={12} />
+                        <span>{binding ? 'Đổi mã dự án' : 'Cấp mã dự án'}</span>
+                      </button>
                       <button
                         type="button"
                         onClick={() => setExpandedBookId(isExpanded ? null : book.id)}
@@ -578,6 +1191,21 @@ export function AdminDashboardClient({
                             </p>
                           </div>
                           <div className="flex items-center gap-1.5 shrink-0">
+                            {ep.status !== 'published' && (
+                              <button
+                                type="button"
+                                disabled={busy}
+                                onClick={() => handleApproveEpisodes([ep.id])}
+                                style={{
+                                  backgroundColor: 'var(--accent-primary)',
+                                  color: 'var(--accent-primary-fg)'
+                                }}
+                                className="h-8 px-2.5 rounded-[6px] inline-flex items-center gap-1 font-semibold"
+                              >
+                                <CheckIcon size={12} />
+                                <span>Duyệt</span>
+                              </button>
+                            )}
                             <Link
                               href={`/episodes/${ep.id}?preview=1`}
                               style={{

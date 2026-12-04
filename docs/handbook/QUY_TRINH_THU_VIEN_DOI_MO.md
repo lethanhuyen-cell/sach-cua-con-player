@@ -97,6 +97,11 @@ sequenceDiagram
 | 5 | **Tệp âm thanh** | Chuẩn MP3 48kHz, gán đúng Giọng đọc, không rè xước | [ ] |
 | 6 | **Tranh minh họa** | Tranh dọc 3:4 xen kẽ, không chèn chú thích caption dưới ảnh | [ ] |
 
+### 2.2. Đấu nối & Đồng bộ Cập nhật Tự động từ Xưởng Bên Ngoài (`./guibai` & `_inbox/`)
+
+- Thay cho thao tác dán tay từng tập trên `/admin`, các dự án bên ngoài có thể gửi mới hoặc cập nhật thành phẩm (sửa cách đọc Audio, thay tranh minh họa, sửa văn bản) qua **Cửa Kiểm Soát 1 chiều** bằng lệnh `./guibai --bundle "<thư_mục_tập>"` hoặc thả vào `_inbox/` (`./xuatban watch`).
+- Mỗi dự án chỉ được cấp quyền trên **đúng bộ sách của mình** qua `Studio Token`, toàn bộ thành phẩm tự động đi qua **Buồng Khử Trùng 6 Tầng** (chặn file giả, tẩy emoji, bóc hộp phụ & caption, chuẩn hóa `NFC`) trước khi tự xuất bản (chế độ Demo) hoặc vào **Hàng đợi Xét duyệt** trên `/admin` (chế độ Công khai). Chi tiết xem [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md).
+
 ---
 
 ## QUY TRÌNH 3: TIÊU CHUẨN MEDIA & ĐỒNG BỘ DỮ LIỆU

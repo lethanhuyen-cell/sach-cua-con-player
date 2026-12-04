@@ -8,6 +8,7 @@ import { isSupabaseConfigured } from './lib/repository';
 import { isR2Configured } from './lib/r2';
 import { libraryRoutes } from './routes/library';
 import { adminRoutes } from './routes/admin';
+import { submissionRoutes } from './routes/submissions';
 
 const app = new Hono();
 
@@ -27,7 +28,7 @@ app.use(
       return '';
     },
     allowMethods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-    allowHeaders: ['Content-Type', 'Authorization'],
+    allowHeaders: ['Content-Type', 'Authorization', 'X-Submit-Key', 'X-Ingest-Key', 'X-Studio-Token'],
     credentials: true,
     maxAge: 86400
   })
@@ -116,6 +117,7 @@ app.get('/uploads/*', (c) => {
 });
 
 app.route('/api', libraryRoutes);
+app.route('/api/submissions', submissionRoutes);
 app.route('/api/admin', adminRoutes);
 
 app.notFound((c) => c.json({ error: 'API endpoint không tồn tại.' }, 404));
@@ -132,7 +134,7 @@ app.onError((err, c) => {
 
 export { app };
 
-if (!process.env.VERCEL) {
+if (!process.env.VERCEL && process.env.DOI_MO_NO_LISTEN !== '1') {
   const port = Number(process.env.PORT || 4000);
 
   const server = serve(

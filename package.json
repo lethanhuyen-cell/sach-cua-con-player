@@ -13,6 +13,11 @@
     "start:backend": "pnpm --dir backend run start",
     "start:frontend": "pnpm --dir frontend run start",
     "typecheck:backend": "pnpm --dir backend run typecheck",
-    "typecheck:frontend": "pnpm --dir frontend run typecheck"
+    "typecheck:frontend": "pnpm --dir frontend run typecheck",
+    "submit:bundle": "/usr/bin/python3 scripts/gui_thanh_pham.py",
+    "ingest:push": "/usr/bin/python3 scripts/publish_to_library.py",
+    "ingest:watch": "/usr/bin/python3 scripts/watch_inbox.py",
+    "ingest:once": "/usr/bin/python3 scripts/watch_inbox.py --once",
+    "ingest:sync": "/usr/bin/python3 scripts/publish_to_library.py --sync-cloud"
   }
 }

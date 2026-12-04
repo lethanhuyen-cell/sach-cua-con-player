@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="/Users/mac/Library/Caches/ms-playwright-go/1.57.0:/opt/homebrew/bin:/usr/local/bin:$PATH"
+
+if [ $# -eq 0 ] || [ "${1:-}" = "help" ] || [ "${1:-}" = "--help" ] || [ "${1:-}" = "-h" ]; then
+  cat <<'EOF'
+THƯ VIỆN ĐỒI MƠ — CỔNG NỘP THÀNH PHẨM 1 CHIỀU (./guibai)
+Công cụ dành cho các dự án sản xuất bên ngoài. Chỉ gửi gói qua Cửa Kiểm Soát (/api/submissions),
+không có quyền điều hành Thư viện hay ghi đè tập đang xuất bản.
+
+Cách dùng:
+  ./guibai rules
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham"
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --book-slug "ten-bo-sach" --episode-code "16"
+  ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham" --dry-run
+EOF
+  exit 0
+fi
+
+if [ "${1:-}" = "rules" ]; then
+  exec /usr/bin/python3 "$ROOT_DIR/scripts/gui_thanh_pham.py" --rules
+fi
+
+exec /usr/bin/python3 "$ROOT_DIR/scripts/gui_thanh_pham.py" "$@"

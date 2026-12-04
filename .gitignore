@@ -3,6 +3,8 @@ node_modules/
 .next/
 dist/
 out/
+backend/data/
+frontend/data/
 backend/storage/uploads/
 data/library_db_backup_*.json
 .env
@@ -11,6 +13,9 @@ data/library_db_backup_*.json
 *.tsbuildinfo
 next-env.d.ts
 _archive/
+_inbox/*
+!_inbox/README.md
+!_inbox/_TEMPLATE_GOI_THANH_PHAM/
 *.mhtml
 /*.jpeg
 /*.png

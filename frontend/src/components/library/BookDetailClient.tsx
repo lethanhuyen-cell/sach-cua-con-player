@@ -59,7 +59,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
     playEpisode
   } = useLibraryPlayer();
 
-  const [showIntro, setShowIntro] = useState(false);
+  const [showIntro, setShowIntro] = useState(() => book.episodes.length === 0);
   const [isSearchOpen, setIsSearchOpen] = useState(book.episodes.length > 15);
   const [searchQuery, setSearchQuery] = useState('');
   const [quickFilter, setQuickFilter] = useState<'none' | 'new' | 'saved'>('none');
@@ -314,13 +314,16 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
   }, [book.episodes, books]);
 
   const hasAudioBook = Boolean(primaryAudioTarget);
-  const summaryStats = hasAudioBook
-    ? completedAudioCount > 0
-      ? `${completedAudioCount}/${book.episodes.length} đã nghe`
-      : `${book.episodes.length} tập`
-    : completedReadCount > 0
-      ? `${completedReadCount}/${book.episodes.length} đã đọc`
-      : `${book.episodes.length} tập · Đọc chữ`;
+  const summaryStats =
+    book.episodes.length === 0
+      ? 'Sắp lên kệ tập đầu tiên'
+      : hasAudioBook
+        ? completedAudioCount > 0
+          ? `${completedAudioCount}/${book.episodes.length} đã nghe`
+          : `${book.episodes.length} tập`
+        : completedReadCount > 0
+          ? `${completedReadCount}/${book.episodes.length} đã đọc`
+          : `${book.episodes.length} tập · Đọc chữ`;
 
   return (
     <div className="pb-6">
@@ -696,7 +699,53 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
         )}
 
         {/* 4. Minimalist High-Density Episode List */}
-        {displayedEpisodes.length === 0 ? (
+        {book.episodes.length === 0 ? (
+          <div className="space-y-3">
+            <div
+              style={{
+                backgroundColor: 'var(--bg-surface)',
+                border: '1px solid var(--border-hairline)',
+                color: 'var(--text-secondary)'
+              }}
+              className="rounded-[10px] p-4 space-y-1.5"
+            >
+              <p className="text-xs font-semibold font-editorial" style={{ color: 'var(--text-primary)' }}>
+                Sách mới mở kệ
+              </p>
+              <p className="text-xs leading-relaxed">
+                Các tập đầu tiên của bộ sách đang được biên tập và sẽ lần lượt lên kệ mỗi ngày.
+              </p>
+            </div>
+
+            {book.parts.length > 0 && (
+              <div className="space-y-2">
+                <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                  Các phần trong bộ sách ({book.parts.length} phần)
+                </h2>
+                <div
+                  style={{
+                    backgroundColor: 'var(--bg-elevated)',
+                    border: '1px solid var(--border-hairline)'
+                  }}
+                  className="rounded-[10px] divide-y divide-[var(--border-hairline)] overflow-hidden"
+                >
+                  {book.parts.map((part, idx) => (
+                    <div key={part.id} className="px-3 py-2.5 space-y-0.5">
+                      <p className="text-[13px] font-semibold font-editorial">
+                        {idx + 1}. {part.title}
+                      </p>
+                      {part.description && (
+                        <p className="text-[11.5px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                          {part.description}
+                        </p>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        ) : displayedEpisodes.length === 0 ? (
           <div
             style={{
               backgroundColor: 'var(--bg-surface)',

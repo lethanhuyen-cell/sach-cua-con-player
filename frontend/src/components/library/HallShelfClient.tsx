@@ -6,6 +6,7 @@ import { HydratedBook } from '@/lib/types';
 import { LIBRARY_HALLS, LibraryHallDefinition } from '@/lib/halls';
 import {
   BOOK_PRESETS,
+  formatRelativePublishDate,
   getEpisodeDurationLabel,
   isEpisodeReadingOnly
 } from '@/lib/presets';
@@ -15,8 +16,8 @@ import {
   matchesAudienceFilter
 } from '@/lib/knowledge';
 import {
-  buildLibraryRecommendations,
-  RecommendedBookItem
+  buildNewArrivalsShelfData,
+  NewArrivalsBookItem
 } from '@/lib/recommendations';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
@@ -50,7 +51,7 @@ function HallGlyph({ slug }: { slug: LibraryHallDefinition['slug'] }) {
       return <LanternIcon size={15} />;
     case 'vuon-tri-tue':
       return <FeatherIcon size={15} />;
-    case 'co-the-ban-se-thich':
+    case 'moi-len-ke':
       return <CuratedSparkIcon size={15} />;
   }
 }
@@ -96,38 +97,34 @@ export function HallShelfClient({
     } catch {}
   };
 
-  const isCuratedHall = hall.kind === 'curated';
+  const isNewArrivalsHall = hall.kind === 'new_arrivals';
   const preset = BOOK_PRESETS[hall.preset] || BOOK_PRESETS.moss;
   const washBg = isNight ? preset.nightWash : preset.dayWash;
 
-  const curatedRecommendations = useMemo(() => {
-    if (!isCuratedHall) return null;
-    return buildLibraryRecommendations({
+  const newArrivalsData = useMemo(() => {
+    if (!isNewArrivalsHall) return null;
+    return buildNewArrivalsShelfData({
       books: booksInHall,
-      progressMap,
-      readingProgressMap,
-      favorites,
-      openedEpisodeIds,
       audienceFilter,
-      isNight
+      openedEpisodeIds,
+      progressMap,
+      readingProgressMap
     });
   }, [
-    isCuratedHall,
+    isNewArrivalsHall,
     booksInHall,
-    progressMap,
-    readingProgressMap,
-    favorites,
-    openedEpisodeIds,
     audienceFilter,
-    isNight
+    openedEpisodeIds,
+    progressMap,
+    readingProgressMap
   ]);
 
   const filteredBooksInHall = useMemo(() => {
-    if (isCuratedHall) {
-      return curatedRecommendations?.books.map((item) => item.book) || [];
+    if (isNewArrivalsHall) {
+      return newArrivalsData?.books.map((item) => item.book) || [];
     }
     return booksInHall.filter((b) => matchesAudienceFilter(b, audienceFilter));
-  }, [isCuratedHall, curatedRecommendations, booksInHall, audienceFilter]);
+  }, [isNewArrivalsHall, newArrivalsData, booksInHall, audienceFilter]);
 
   const shelfRows = useMemo(() => {
     const rows: HydratedBook[][] = [];
@@ -137,18 +134,21 @@ export function HallShelfClient({
     return rows;
   }, [filteredBooksInHall]);
 
-  const curatedBookRows = useMemo(() => {
-    if (!curatedRecommendations) return [] as RecommendedBookItem[][];
-    const items = curatedRecommendations.books;
-    const rows: RecommendedBookItem[][] = [];
+  const newArrivalBookRows = useMemo(() => {
+    if (!newArrivalsData) return [] as NewArrivalsBookItem[][];
+    const items = newArrivalsData.books;
+    const rows: NewArrivalsBookItem[][] = [];
     const chunkSize = items.length <= 2 ? 2 : 3;
     for (let i = 0; i < items.length; i += chunkSize) {
       rows.push(items.slice(i, i + chunkSize));
     }
     return rows;
-  }, [curatedRecommendations]);
+  }, [newArrivalsData]);
 
   const formatBookStats = (book: HydratedBook): string => {
+    if (book.episodes.length === 0) {
+      return 'Sắp lên kệ tập mới';
+    }
     const isAudioBook = book.episodes.some((ep) => !isEpisodeReadingOnly(ep));
     const completedAudioCount = book.episodes.filter(
       (ep) => progressMap[ep.id]?.completed
@@ -268,7 +268,7 @@ export function HallShelfClient({
               <div className="flex items-center gap-1.5">
                 <span
                   style={{
-                    color: isCuratedHall
+                    color: isNewArrivalsHall
                       ? 'var(--accent-warm)'
                       : isNight
                         ? preset.nightAccent
@@ -280,8 +280,8 @@ export function HallShelfClient({
                 <h1 className="text-[17px] font-bold font-editorial leading-snug">{hall.title}</h1>
               </div>
               <p className="text-[11.5px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                {isCuratedHall
-                  ? 'Gợi ý kết hợp từ mạch đọc trên thiết bị và tuyển chọn của Thư viện'
+                {isNewArrivalsHall
+                  ? 'Tổng hợp các bộ sách và tập truyện vừa đẩy lên kệ gần nhất'
                   : hall.epigraph}
               </p>
             </div>
@@ -372,22 +372,24 @@ export function HallShelfClient({
               </div>
             )}
           </div>
-        ) : isCuratedHall && curatedRecommendations ? (
+        ) : isNewArrivalsHall && newArrivalsData ? (
           <div className="space-y-6">
-            {/* TẦNG 1: BỘ SÁCH GỢI Ý TRÊN KỆ GỖ SỒI */}
+            {/* TẦNG 1: BỘ SÁCH MỚI & VỪA CẬP NHẬT TRÊN KỆ GỖ SỒI (TỐI ĐA 6 BỘ) */}
             <div className="space-y-3">
               <div className="flex items-baseline justify-between gap-2">
-                <h2 className="text-[15.5px] font-bold font-editorial">Bộ sách gợi ý cho bạn</h2>
+                <h2 className="text-[15.5px] font-bold font-editorial">
+                  Bộ sách mới &amp; vừa cập nhật
+                </h2>
                 <span
                   className="text-[11px] font-semibold tabular-nums"
                   style={{ color: 'var(--accent-warm-text)' }}
                 >
-                  {curatedRecommendations.books.length} bộ chọn lọc
+                  {newArrivalsData.books.length} bộ sách
                 </span>
               </div>
 
-              {curatedBookRows.map((row, rowIdx) => {
-                const useTwoCols = curatedRecommendations.books.length <= 2;
+              {newArrivalBookRows.map((row, rowIdx) => {
+                const useTwoCols = newArrivalsData.books.length <= 2;
                 const gridColsClass = useTwoCols
                   ? 'grid grid-cols-2 sm:grid-cols-3 gap-3 md:gap-4 px-1'
                   : 'grid grid-cols-3 gap-3 md:gap-4 px-1';
@@ -396,7 +398,7 @@ export function HallShelfClient({
                   : Math.max(0, 3 - row.length);
 
                 return (
-                  <div key={`curated-row-${rowIdx}`}>
+                  <div key={`new-arrival-row-${rowIdx}`}>
                     <div className={`${gridColsClass} items-end`}>
                       {row.map(({ book }) => (
                         <Link
@@ -412,7 +414,7 @@ export function HallShelfClient({
                         </Link>
                       ))}
                       {Array.from({ length: emptySlots }).map((_, emptyIdx) => (
-                        <div key={`empty-curated-cover-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                        <div key={`empty-arrival-cover-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
                       ))}
                     </div>
 
@@ -423,16 +425,17 @@ export function HallShelfClient({
                     />
 
                     <div className={`${gridColsClass} pt-2`}>
-                      {row.map(({ book, reason }) => (
+                      {row.map(({ book, statusNote, latestPushIso }) => (
                         <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
                           <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
                             {book.title}
                           </h3>
                           <p
+                            suppressHydrationWarning
                             className="text-[11px] font-medium leading-snug line-clamp-2 mt-0.5"
                             style={{ color: 'var(--accent-warm-text)' }}
                           >
-                            {reason}
+                            {statusNote} · {formatRelativePublishDate(latestPushIso)}
                           </p>
                           <p
                             className="text-[11px] mt-0.5 tabular-nums truncate"
@@ -443,7 +446,7 @@ export function HallShelfClient({
                         </Link>
                       ))}
                       {Array.from({ length: emptySlots }).map((_, emptyIdx) => (
-                        <div key={`empty-curated-meta-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                        <div key={`empty-arrival-meta-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
                       ))}
                     </div>
                   </div>
@@ -451,23 +454,23 @@ export function HallShelfClient({
               })}
             </div>
 
-            {/* TẦNG 2: TẬP TRUYỆN GỢI Ý TIẾP NỐI (4-6 THẺ NGANG 1 CHẠM) */}
-            {curatedRecommendations.episodes.length > 0 && (
+            {/* TẦNG 2: DANH SÁCH 12 TẬP VỪA ĐẨY LÊN KỆ GẦN NHẤT */}
+            {newArrivalsData.episodes.length > 0 && (
               <div className="space-y-2.5">
                 <div className="flex items-baseline justify-between gap-2">
                   <h2 className="text-[15.5px] font-bold font-editorial">
-                    {isNight ? 'Tập truyện gợi ý tối nay' : 'Tập truyện gợi ý tiếp nối'}
+                    Tập truyện mới đẩy gần nhất
                   </h2>
                   <span
                     className="text-[11px] font-semibold tabular-nums"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    {curatedRecommendations.episodes.length} gợi ý
+                    {newArrivalsData.episodes.length} tập
                   </span>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-                  {curatedRecommendations.episodes.map(({ book, episode, reason }) => {
+                  {newArrivalsData.episodes.map(({ book, episode, pushedIso, isUnread }) => {
                     const isItemPlaying = activeEpisode?.id === episode.id && isPlaying;
                     const durLabel = getEpisodeDurationLabel(episode, { prefixTextOnly: true });
                     const epHasAudio = !isEpisodeReadingOnly(episode);
@@ -494,10 +497,11 @@ export function HallShelfClient({
 
                         <Link href={`/episodes/${episode.id}`} className="flex-1 min-w-0 space-y-0.5">
                           <p
+                            suppressHydrationWarning
                             className="text-[10.5px] font-semibold truncate"
                             style={{ color: 'var(--accent-warm-text)' }}
                           >
-                            {reason}
+                            {isUnread ? 'Mới' : 'Cập nhật'} · {formatRelativePublishDate(pushedIso)}
                           </p>
                           <h3 className="text-[13.5px] font-bold font-editorial leading-snug line-clamp-1">
                             Tập {episode.episodeCode}: {episode.title}

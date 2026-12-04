@@ -312,13 +312,15 @@ export default function BooksShelfPage() {
                     className="text-[11px] mt-0.5 tabular-nums truncate"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    {isAudioBook
-                      ? completedAudioCount > 0
-                        ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
-                        : `${book.episodes.length} tập`
-                      : completedReadCount > 0
-                        ? `${completedReadCount} / ${book.episodes.length} tập đã đọc`
-                        : `${book.episodes.length} tập · Đọc chữ`}
+                    {book.episodes.length === 0
+                      ? 'Sắp lên kệ tập mới'
+                      : isAudioBook
+                        ? completedAudioCount > 0
+                          ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
+                          : `${book.episodes.length} tập`
+                        : completedReadCount > 0
+                          ? `${completedReadCount} / ${book.episodes.length} tập đã đọc`
+                          : `${book.episodes.length} tập · Đọc chữ`}
                   </p>
                   {latestNewEp && (
                     <p

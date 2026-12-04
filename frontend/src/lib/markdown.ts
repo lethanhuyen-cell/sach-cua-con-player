@@ -6,15 +6,32 @@ export type StoryBlock =
   | { type: 'divider' }
   | { type: 'image'; url: string; alt: string };
 
+function stripLeadingYamlFrontmatter(raw: string): string {
+  const cleaned = raw.replace(/^\uFEFF/, '');
+  const fmMatch = cleaned.match(/^---\s*\n([\s\S]*?)\n---\s*(?:\n|$)/);
+  if (!fmMatch) return cleaned;
+  const bodyLines = fmMatch[1]
+    .split('\n')
+    .map((l) => l.trim())
+    .filter((l) => l.length > 0 && !l.startsWith('#'));
+  const looksLikeYaml =
+    bodyLines.length > 0 &&
+    bodyLines.every((l) => /^[a-zA-Z0-9_.-]+\s*:/.test(l) || /^-\s+/.test(l));
+  return looksLikeYaml ? cleaned.slice(fmMatch[0].length).trimStart() : cleaned;
+}
+
 /**
  * Parses Episode Markdown into clean literary blocks per GEMINI.md Constitution:
+ * - Strips leading YAML frontmatter metadata blocks if present
  * - Strips redundant top # H1 / ## H2 headers that duplicate book/episode titles
  * - Extracts inline ![alt](url) images as uncaptioned 3:4 portrait blocks
  * - Never emits caption boxes or end-note boxes
  */
 export function parseStoryMarkdown(markdown: string, episodeTitle?: string): StoryBlock[] {
   if (!markdown) return [];
-  const normalized = markdown.normalize('NFC').replace(/\r\n/g, '\n').trim();
+  const normalized = stripLeadingYamlFrontmatter(
+    markdown.normalize('NFC').replace(/\r\n/g, '\n').trim()
+  ).trim();
   const rawParagraphs = normalized.split(/\n{2,}/);
   const blocks: StoryBlock[] = [];
   let passedOpeningBody = false;
@@ -137,7 +154,10 @@ export function collectEpisodeIllustrations(episode: HydratedEpisode): { url: st
 
 export function countWords(text: string): number {
   if (!text) return 0;
-  const withoutImages = text.replace(/!\[[^\]]*\]\([^)]+\)/g, ' ');
+  const withoutFrontmatter = stripLeadingYamlFrontmatter(
+    text.normalize('NFC').replace(/\r\n/g, '\n')
+  );
+  const withoutImages = withoutFrontmatter.replace(/!\[[^\]]*\]\([^)]+\)/g, ' ');
   const tokens = withoutImages.trim().split(/\s+/).filter(Boolean);
   return tokens.length;
 }

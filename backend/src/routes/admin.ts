@@ -10,17 +10,28 @@ import {
   clearLoginFailures,
   createAdminToken,
   getConfiguredAdminPassword,
+  hasExternalSubmitHeaderOnly,
   isAdminAuthenticated,
   recordLoginFailure
 } from '../lib/auth';
+import { getCloudSyncStatus, syncLibraryToVercelGit } from '../lib/cloudSync';
 import { createR2PresignedUpload, isR2Configured, validateMediaUpload } from '../lib/r2';
 import {
   CuratedRecommendationPatch,
+  approveDraftEpisodes,
   buildBackupExportPayload,
   bumpAdminSessionVersion,
   getAdminLibrary,
   getAdminSessionVersion,
+  getLocalDbPath,
+  getPublishSettings,
+  ingestEpisodeBundle,
+  issueStudioToken,
+  rejectPendingRevision,
+  revokeStudioToken,
   saveCuratedRecommendations,
+  savePublishSettings,
+  updateIngestLogCloudSync,
   updateTrashState,
   upsertBook,
   upsertEpisode,
@@ -126,6 +137,26 @@ adminRoutes.delete('/login', async (c) => {
 
   deleteCookie(c, ADMIN_COOKIE_NAME, { path: '/' });
   return c.json({ ok: true });
+});
+
+// Strict Admin-Only Guard: block any external submit-only key from calling /api/admin/*
+adminRoutes.use('*', async (c, next) => {
+  if (c.req.path.endsWith('/session') || c.req.path.endsWith('/login')) {
+    return next();
+  }
+  if (await isAdminAuthenticated(c)) {
+    return next();
+  }
+  if (hasExternalSubmitHeaderOnly(c)) {
+    return c.json(
+      {
+        error:
+          'Dự án bên ngoài chỉ có quyền nộp thành phẩm qua cổng kiểm dịch /api/submissions, không có quyền điều hành Thư viện.'
+      },
+      403
+    );
+  }
+  return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
 });
 
 adminRoutes.get('/books', async (c) => {
@@ -248,14 +279,19 @@ adminRoutes.post('/upload', async (c) => {
     return c.json({ mode: 'local' });
   }
 
-  // Mode 2: Local multipart FormData upload -> writes to backend/storage/uploads/books/{bookSlug}/
+  // Mode 2: Local multipart FormData upload
   try {
     const form = await c.req.formData();
     const file = form.get('file');
     const kind = form.get('kind') === 'audio' ? 'audio' : 'image';
+    const target = String(form.get('target') || '');
     const bookSlug = String(form.get('bookSlug') || 'general')
       .replace(/[^a-z0-9-]/gi, '-')
       .toLowerCase();
+    const episodeCode = String(form.get('episodeCode') || '01')
+      .replace(/[^a-z0-9_-]/gi, '')
+      .toLowerCase() || '01';
+    const role = String(form.get('role') || '');
 
     if (!(file instanceof File)) {
       return c.json({ error: 'Không nhận được tệp tải lên.' }, 400);
@@ -269,12 +305,55 @@ adminRoutes.post('/upload', async (c) => {
     const ext = (file.name.split('.').pop() || (kind === 'audio' ? 'mp3' : 'jpg'))
       .toLowerCase()
       .replace(/[^a-z0-9]/g, '');
+    const buffer = Buffer.from(await file.arrayBuffer());
+
+    // Repo public/ target for Vercel Git-based static CDN deployment
+    if (target === 'public_repo') {
+      const baseNameNoExt = path.basename(file.name, path.extname(file.name))
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/g, 'd')
+        .replace(/Đ/g, 'D')
+        .replace(/[^a-zA-Z0-9._-]+/g, '_')
+        .replace(/^_+|_+$/g, '') || `${kind}_${Date.now()}`;
+
+      let relSubPath: string;
+      if (kind === 'audio') {
+        relSubPath = path.posix.join('audio', bookSlug, `${baseNameNoExt}.${ext}`);
+      } else if (role === 'book_cover') {
+        relSubPath = path.posix.join('images', 'books', `${bookSlug}-cover.${ext}`);
+      } else {
+        relSubPath = path.posix.join(
+          'images',
+          'episodes',
+          bookSlug,
+          episodeCode,
+          `${baseNameNoExt}.${ext}`
+        );
+      }
+
+      const publicRoot = process.env.LOCAL_DB_PATH
+        ? path.join(path.dirname(getLocalDbPath()), '_test_public')
+        : path.resolve(path.dirname(getLocalDbPath()), '..', 'public');
+
+      const destPath = path.join(publicRoot, relSubPath);
+      fs.mkdirSync(path.dirname(destPath), { recursive: true });
+      fs.writeFileSync(destPath, buffer);
+
+      return c.json({
+        ok: true,
+        publicUrl: `/${relSubPath}`,
+        repoRelativePath: path.posix.join('public', relSubPath),
+        fileSizeBytes: file.size,
+        mimeType: file.type
+      });
+    }
+
     const fileName = `${kind}-${Date.now()}-${crypto.randomBytes(4).toString('hex')}.${ext}`;
     const relDir = path.join('uploads', 'books', bookSlug);
     const absDir = path.join(process.cwd(), 'storage', relDir);
     fs.mkdirSync(absDir, { recursive: true });
 
-    const buffer = Buffer.from(await file.arrayBuffer());
     fs.writeFileSync(path.join(absDir, fileName), buffer);
 
     const publicBase = (
@@ -290,6 +369,163 @@ adminRoutes.post('/upload', async (c) => {
     });
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Tải tệp thất bại.';
+    return c.json({ error: message }, 500);
+  }
+});
+
+adminRoutes.get('/ingest-settings', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  const settings = await getPublishSettings();
+  const cloudStatus = await getCloudSyncStatus();
+  return c.json({ settings, cloudStatus });
+});
+
+adminRoutes.post('/ingest-settings', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json();
+    const settings = await savePublishSettings({
+      ingestPublishMode: body.ingestPublishMode,
+      autoCloudSync: body.autoCloudSync
+    });
+    return c.json({ ok: true, settings });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể lưu cấu hình xuất bản.';
+    return c.json({ error: message }, 400);
+  }
+});
+
+adminRoutes.post('/ingest', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json();
+    const isAdmin = await isAdminAuthenticated(c);
+    const result = await ingestEpisodeBundle({
+      ...body,
+      allowOverrideMode: Boolean(isAdmin && body.allowOverrideMode)
+    });
+
+    const settings = await getPublishSettings();
+    let cloudSync: Awaited<ReturnType<typeof syncLibraryToVercelGit>> | null = null;
+    if (
+      result.finalStatus === 'published' &&
+      settings.autoCloudSync &&
+      !body.skipCloudSync
+    ) {
+      cloudSync = await syncLibraryToVercelGit({
+        message: `feat(${result.book.slug}): auto-publish ${result.episode.episodeCode} — ${result.episode.title}`,
+        extraSafePaths: Array.isArray(body.uploadedRepoPaths) ? body.uploadedRepoPaths : []
+      });
+      await updateIngestLogCloudSync(result.logId, cloudSync.synced);
+    }
+
+    return c.json({
+      ok: true,
+      ...result,
+      cloudSync
+    });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể tiếp nhận gói thành phẩm.';
+    return c.json({ error: message }, 400);
+  }
+});
+
+adminRoutes.post('/episodes/approve', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json();
+    const episodeIds: string[] = Array.isArray(body.episodeIds)
+      ? body.episodeIds.map(String)
+      : body.episodeId
+        ? [String(body.episodeId)]
+        : [];
+    const result = await approveDraftEpisodes(episodeIds);
+
+    let cloudSync: Awaited<ReturnType<typeof syncLibraryToVercelGit>> | null = null;
+    const settings = await getPublishSettings();
+    if (
+      result.approvedIds.length > 0 &&
+      (body.syncCloud ?? settings.autoCloudSync)
+    ) {
+      cloudSync = await syncLibraryToVercelGit({
+        message: `feat(library): approve and publish ${result.approvedIds.length} episode(s)`
+      });
+    }
+
+    return c.json({ ok: true, ...result, cloudSync });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể duyệt tập truyện.';
+    return c.json({ error: message }, 400);
+  }
+});
+
+adminRoutes.post('/revisions/reject', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json();
+    const episodeId = String(body.episodeId || '').trim();
+    const rejected = await rejectPendingRevision(episodeId);
+    return c.json({ ok: true, rejected });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể hủy bản cập nhật chờ duyệt.';
+    return c.json({ error: message }, 400);
+  }
+});
+
+adminRoutes.post('/studio-tokens', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json();
+    const action = body.action === 'revoke' ? 'revoke' : 'issue';
+    const bookSlug = String(body.bookSlug || '').trim();
+    if (!bookSlug) {
+      return c.json({ error: 'Thiếu mã bộ sách (bookSlug).' }, 400);
+    }
+    if (action === 'revoke') {
+      await revokeStudioToken(bookSlug);
+      return c.json({ ok: true, revoked: true });
+    }
+    const studioName = typeof body.studioName === 'string' ? body.studioName : undefined;
+    const issued = await issueStudioToken({ bookSlug, studioName });
+    return c.json({ ok: true, ...issued });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Không thể quản lý mã dự án.';
+    return c.json({ error: message }, 400);
+  }
+});
+
+adminRoutes.get('/cloud-sync', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  const status = await getCloudSyncStatus();
+  return c.json(status);
+});
+
+adminRoutes.post('/cloud-sync', async (c) => {
+  if (!(await isAdminAuthenticated(c))) {
+    return c.json({ error: 'Chưa xác thực quyền quản trị.' }, 401);
+  }
+  try {
+    const body = await c.req.json().catch(() => ({}));
+    const result = await syncLibraryToVercelGit({
+      message: typeof body?.message === 'string' ? body.message : undefined
+    });
+    return c.json({ ok: result.synced, ...result });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Đồng bộ Cloud thất bại.';
     return c.json({ error: message }, 500);
   }
 });

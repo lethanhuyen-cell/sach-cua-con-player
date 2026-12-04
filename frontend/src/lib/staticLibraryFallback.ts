@@ -82,8 +82,7 @@ function hydratePublished(db: LibraryDatabase): HydratedBook[] {
         });
 
       return { ...book, parts, episodes };
-    })
-    .filter((b) => b.episodes.length > 0);
+    });
 }
 
 export function getPublishedLibraryLocal(): HydratedBook[] {

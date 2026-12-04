@@ -124,3 +124,11 @@ create policy "Public read parts" on public.parts for select using (true);
 create policy "Public read published episodes" on public.episodes for select using (status = 'published' and deleted_at is null);
 create policy "Public read audio_tracks" on public.audio_tracks for select using (true);
 create policy "Public read illustrations" on public.illustrations for select using (true);
+
+-- 7. App Settings & Ingest Configuration (Demo Auto-Publish vs Public Review-Draft)
+create table if not exists public.app_settings (
+  key text primary key,
+  value jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+alter table public.app_settings enable row level security;

@@ -2,6 +2,59 @@ export type BookPreset = 'moss' | 'ochre' | 'rosewood' | 'lavender';
 export type CoverFocalPoint = 'top' | 'center' | 'bottom';
 export type PublishStatus = 'draft' | 'published';
 export type TocMode = 'thematic' | 'sequential';
+export type IngestPublishMode = 'auto_publish' | 'review_draft';
+
+export interface PublishSettings {
+  ingestPublishMode: IngestPublishMode;
+  autoCloudSync: boolean;
+  updatedAt: string;
+}
+
+export interface StudioBinding {
+  id: string;
+  studioName: string;
+  bookSlug: string;
+  tokenHash: string;
+  tokenPreview: string;
+  createdAt: string;
+  lastUsedAt?: string;
+}
+
+export interface PendingEpisodeRevision {
+  id: string;
+  episodeId: string;
+  bookId: string;
+  bookSlug: string;
+  episodeCode: string;
+  title: string;
+  summary: string;
+  categoryTag: string;
+  partId: string | null;
+  coverUrl: string;
+  contentMarkdown: string;
+  wordCount: number;
+  isTextOnly: boolean;
+  knowledgeMeta?: KnowledgeMetadata;
+  audioTracks: AudioTrack[];
+  illustrations: Illustration[];
+  warnings: string[];
+  source: 'api' | 'cli' | 'inbox';
+  submittedAt: string;
+}
+
+export interface IngestLogEntry {
+  id: string;
+  timestamp: string;
+  source: 'api' | 'cli' | 'inbox';
+  bookSlug: string;
+  episodeCode: string;
+  episodeId: string;
+  title: string;
+  finalStatus: PublishStatus;
+  actionType?: 'created' | 'updated' | 'staged_revision';
+  warnings: string[];
+  cloudSynced?: boolean;
+}
 
 export type PillarCode = 'I' | 'II' | 'III' | 'IV' | 'V' | 'VI';
 
@@ -175,6 +228,10 @@ export interface LibraryDatabase {
   audioTracks: AudioTrack[];
   illustrations: Illustration[];
   orphanedMediaQueue?: { url: string; scheduledDeleteAfter: string }[];
+  publishSettings?: PublishSettings;
+  ingestLogs?: IngestLogEntry[];
+  studioBindings?: StudioBinding[];
+  pendingRevisions?: PendingEpisodeRevision[];
 }
 
 export interface LocalEpisodeProgress {

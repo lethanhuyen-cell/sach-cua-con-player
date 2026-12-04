@@ -1,6 +1,6 @@
 # NHẬT KÝ & SỔ TAY BÀN GIAO DỰ ÁN THƯ VIỆN ĐỒI MƠ (`PROJECT_JOURNAL.md`)
 
-**Cập nhật lần cuối:** `2026-12-04 00:05 (GMT+7)`  
+**Cập nhật lần cuối:** `2026-12-04 18:50 (GMT+7)`  
 **Định danh chính thức:** **Thư viện Đồi Mơ** (*Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti*)  
 **Ranh giới dự án:** Thư viện chỉ đảm nhận lưu trữ, phân loại, trình bày sách đọc/sách nói gia đình và quản trị xuất bản qua `/admin` — **tách biệt hoàn toàn** với khâu sáng tác nội dung gốc hay vẽ tranh minh họa bên ngoài.
 
@@ -12,8 +12,8 @@
 1. **Truy cập mở không rào cản đăng nhập:** Người thân bấm link là vào thẳng Thư viện; không mã mời, không tài khoản người nghe; gắn `noindex, nofollow, noarchive`; chỉ khóa đăng nhập riêng tại `/admin`.
 2. **Hành trình Không gian 6 Lớp cho bạn đọc nhỏ tuổi:**
    - *Lớp 1 — Cổng Đồi Mơ (mở theo yêu cầu qua nút `CỔNG` / `Ra Cổng`):* Vòm tranh Ngày/Đêm + đom đóm/đèn lồng nhẹ + nút `Mời vào!`.
-   - *Lớp 2 — Sảnh sách (`/` vào thẳng ngay từ SSR):* Khối `Đang đọc / Đang nghe`, kệ `Mới lên kệ`, nút `[Tìm]`, `[Đã lưu]` (mở `SearchAndSavedSheet`), `[Sáng/Đêm]`.
-   - *Lớp 3 — Các kệ sách:* 6 Kệ phân loại tự nhiên (`Khoa học & Tự nhiên`, `Ẩm thực & Nếp nhà`, `Văn học`, `Lịch sử & Văn hóa`, `Nghệ thuật`, `Kỹ năng sống`).
+   - *Lớp 2 — Không gian chung (`/` vào thẳng ngay từ SSR):* Thanh `Đang đọc / Đang nghe` thu gọn + bộ lọc độ tuổi + 3 tầng nội dung: Tầng 1 Slide gạt ngang `Có thể bạn sẽ thích` (tối đa `5` tập có nội dung tương tự theo hành vi đọc/nghe/lưu trên thiết bị), Tầng 2 Lưới `6` Kệ sách, Tầng 3 Dải kệ gỗ sồi 1 hàng `Tủ sách Đồi Mơ`, cùng nút `[Tìm]`, `[Đã lưu]` (mở `SearchAndSavedSheet`), `[Sáng/Đêm]`.
+   - *Lớp 3 — Các kệ sách:* `6` Kệ phân loại tự nhiên với **`Mới lên kệ`** (`/halls/moi-len-ke`) ở vị trí số 1, tiếp theo là `5` kệ chủ đề (`Thiên nhiên kỳ thú`, `Chuyện xưa và thế giới`, `Thế giới hôm nay`, `Lớn lên mỗi ngày`, `Vườn trí tuệ`).
    - *Lớp 4 — Không gian Kệ gỗ sồi (`/halls/[slug]`):* Khung tranh Hero Stage 2/3 + Wash màu nước Preset + gờ kệ gỗ sồi nâng đỡ bìa `3:4` sạch.
    - *Lớp 5 — Bàn mở sách & Mục lục (`/books/[slug]`):* Thanh định vị `Wayfinder`, `CHUNK_SIZE = 25`, hai vùng chạm Đọc chữ / Nghe audio.
    - *Lớp 6 — Trang đọc văn học & Trình phát ru ngủ (`/episodes/[id]` & `Sleep Player`):* Tuân thủ tuyệt đối Điều 1 `GEMINI.md`, vi điều khiển `[⏸]` `0px` trên thanh `Sticky 42px`, tự lưu vị trí cuộn đọc chữ, hẹn giờ ru ngủ 1 chạm (`Hết tập dừng êm` giảm âm lượng `8s` qua Web Audio `GainNode`).
@@ -30,6 +30,10 @@
 ### C. Kiến trúc Tách biệt Frontend – Backend (Cô lập Lỗi Tuyệt đối — Điều 4 `GEMINI.md`)
 - Hệ thống chia thành **2 ứng dụng độc lập hoàn toàn**: `frontend/` (Next.js App Router chạy cổng `3000`, thuần giao diện, 0 SDK DB/R2, 0 route `/api/*`) và `backend/` (Node.js + Hono TypeScript chạy cổng `4000`, đảm nhận REST API `/api/*`, `/health`, xác thực Admin, Supabase/JSON local, Cloudflare R2 và phục vụ `/uploads/*` có HTTP Range Request).
 - Mọi giao tiếp từ Frontend sang Backend đi qua `frontend/src/lib/apiClient.ts` có timeout `8s` và `try/catch` an toàn: nếu Backend tạm ngắt hoặc bảo trì, Frontend vẫn trả `HTTP 200` và không sập toàn hệ thống.
+
+### D. Cửa Kiểm Soát Biên Giới 1 Chiều & Đồng bộ Cập nhật Theo Phạm vi Dự án (Điều 5 `GEMINI.md`)
+- Các dự án sản xuất bên ngoài kết nối về Thư viện qua **Cửa 1 chiều `/api/submissions`** (`./guibai` hoặc `_inbox/`), bị chặn `403` trước mọi API điều hành `/api/admin/*` và gắn **Thẻ Dự Án riêng (`StudioBinding`)** theo đúng `bookSlug` (lưu `SHA-256`).
+- Mọi thành phẩm (tạo mới hoặc cập nhật cách đọc, hình ảnh, văn bản của chính bộ sách đó) đi qua **Buồng Khử Trùng 6 Tầng** (`Magic Bytes`, kiểm tra toàn vẹn `GEMINI.md`, `Path Jail` + hậu tố `SHA-8` phá cache CDN, tẩy 100% OS Emoji, lọc hộp *"Kỷ vật trong túi da"* & `caption`), cập nhật tại chỗ (`in-place`) ở chế độ Demo (`auto_publish`) hoặc chờ duyệt không gián đoạn web (`PendingEpisodeRevision`) ở chế độ Công khai (`review_draft`).
 
 ---
 
@@ -52,18 +56,21 @@
 | **Sáng 28/11/2026** | **Chặng 13: Chuẩn hoá Cấu trúc Thư mục Dự án** | Tạo [README.md](../../README.md) làm bản đồ gốc; gom tài liệu và mockup vào `docs/` (`handbook/`, `specs/`, `mockups/`); gom dữ liệu nguồn vào `data/seeds/`; chuẩn hoá `public/audio/lim-va-me-vacci/` và `public/images/episodes/lim-va-me-vacci/` theo `[slug]` đồng nhất với `tieu-hat-de` kèm `rewrites()` tương thích ngược trong `next.config.mjs`; phân nhóm `src/components/` thành 4 miền (`admin/`, `layout/`, `library/`, `ui/`); xoá các bản sao media trùng lặp (~310 MB) và đưa ảnh tham chiếu nháp, ảnh kệ v1, bản sao lưu tĩnh cũ vào `_archive/` (gitignored). |
 | **Tối 03/12/2026** | **Chặng 14: Tách biệt Độc lập Frontend & Backend (Cô lập Lỗi Tuyệt đối)** | Bổ sung **Điều 4** vào [GEMINI.md](../../GEMINI.md) và nâng cấp [ARCHITECTURE.md](../specs/ARCHITECTURE.md) lên **v2.0 (Decoupled)**. Tách nguyên khối Next.js cũ thành 2 dịch vụ độc lập hoàn toàn: **`backend/`** (Node.js + Hono TypeScript cổng `4000`, `Dockerfile`, `/health`, CORS, xác thực song song Cookie + `Bearer` token chống chặn cookie chéo miền trên iOS Safari, Range Request `/uploads/*` và `app.onError`) và **`frontend/`** (Next.js App Router cổng `3000`, gỡ sạch `@supabase/supabase-js`, `@aws-sdk/*`, `src/app/api/*`, giao tiếp duy nhất qua `frontend/src/lib/apiClient.ts` có timeout `8s` & Graceful Degradation, nối `frontend/public -> ../public` để tương thích 100% với các script xuất sách tự động bên ngoài). Đã kiểm thử E2E toàn diện 3 bộ sách, luồng `/admin` và cô lập lỗi thực tế. |
 | **Đêm 03/12/2026** | **Chặng 15: Kiểm toán & Tối ưu Giao diện Theo Chuẩn UI/UX Pro Max (3 Gói)** | **Gói 1 (Hiến pháp & Ban đêm):** Thêm `--accent-warm-text: #7C5C2B` (WCAG AA `> 5.2:1`), `variant="reader"` trên `LibraryWayfinder` (`← [Tên bộ sách] / Trang chủ / Tập XX`), giới hạn tranh xen mạch đọc `max-h-[68dvh] object-contain`, nới vùng chạm nút Header (`38×38px`), tách `A-/A+` khỏi nút Sáng/Đêm và nâng thanh tua `.bedtime-range` lên `32px`. **Gói 2 (Accessibility & Mobile):** Chống iOS Safari auto-zoom (`text-base sm:text-xs`), chuyển Mini-player sang `<button>` ngữ nghĩa, hoàn thiện focus-trap + `Escape` + khóa cuộn nền + mở khóa trẻ em bằng phím `Space`/`Enter`, `:focus-visible`, `scroll-padding-top/bottom` và `prefers-reduced-motion`. **Gói 3 (SSR & Quản trị):** Mở thẳng Sảnh từ SSR (`hasPassedGate = true`, bỏ chờ hydrate trắng trang), `fetchPriority="high"`/`decoding="async"`, đồng bộ nhãn `/saved` (`Đang đọc & nghe`), mở rộng `/admin` lên `920px` trên desktop kèm nút Hiện/Ẩn mật khẩu. Đã xác minh sạch lỗi bằng `tsc --noEmit` và `next build --webpack`. |
+| **Chiều 04/12/2026** | **Chặng 16: Cửa Kiểm Soát Đấu Nối Xưởng Ngoài, Khử Trùng 6 Tầng & Đồng Bộ Cập Nhật Theo Từng Bộ Sách** | Ban hành **Điều 5** vào [GEMINI.md](../../GEMINI.md) và lập hướng dẫn [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md). Triển khai **Cửa Kiểm Soát Biên Giới 1 Chiều**: tách `SUBMIT_API_KEY` + `/api/submissions` (`./guibai`, `scripts/gui_thanh_pham.py`, `_inbox/` + `scripts/watch_inbox.py`) khỏi cổng quản trị `/api/admin/*` (`./xuatban`, khóa `403` mọi leo thang quyền); xây dựng **Buồng Khử Trùng 6 Tầng** (`backend/src/lib/sanitizer.ts`: `verifyConstitutionIntegrity`, `verifyMediaMagicBytes`, `Path Jail` + hậu tố `SHA-8`, tẩy 100% OS Emoji, lọc hộp *"Kỷ vật túi da"* & `caption` & câu kết MC, đan tranh `3:4` tự động); bổ sung **Thẻ Dự Án theo Bộ sách (`StudioBinding`)** khóa chặt quyền cập nhật theo `bookSlug`; hỗ trợ **Cập nhật Thành phẩm tại chỗ (`in-place`)** ở chế độ Demo (`auto_publish`) và **Bản cập nhật chờ duyệt (`PendingEpisodeRevision`)** không gián đoạn web ở chế độ Công khai (`review_draft`); nâng cấp `/admin` với Hàng đợi Xét duyệt hợp nhất (Duyệt/Hủy cập nhật, Duyệt/Từ chối tập mới, Cấp/Đổi mã dự án), tự động đẩy Git an toàn lên Vercel Cloud (`cloudSync.ts`) và thêm lệnh khóa bất biến Hiến pháp `chflags uchg GEMINI.md` (`./xuatban lock-constitution`). |
+| **Tối 04/12/2026** | **Chặng 17: Tái cấu trúc Không gian chung 3 Tầng, Kệ số 1 *"Mới lên kệ"* & Slide Gợi ý Nội dung Tương tự** | Đổi kệ *"Có thể bạn sẽ thích"* cũ thành **`Mới lên kệ`** (`/halls/moi-len-ke`, redirect tương thích ngược từ `/halls/co-the-ban-se-thich` & `/halls/sach-moi-len-ke`) và đưa lên vị trí đầu tiên trong `LIBRARY_HALLS` (`frontend/src/lib/halls.ts` & `backend/src/lib/halls.ts`), bên trong trưng bày `6` bộ sách mới/vừa cập nhật trên kệ gỗ sồi + `12` tập mới đẩy gần nhất theo `publishedAt`/`createdAt` (không bị rỗng sau 14 ngày). Thay lưới xếp chồng *"Tủ sách nổi bật"* đầu trang chủ bằng Slide gạt ngang **`Có thể bạn sẽ thích`** (tối đa `5` tập truyện, `scroll-snap`, nút `<` `>` trên desktop, chấm vị trí & hé mép thẻ kế tiếp trên di động) vận hành bởi động cơ gợi ý tương đồng đa tầng (`curiosityTrails`, `topicKeywords`, `crossCuttingConcepts`, cụm từ khóa ngữ nghĩa tiếng Việt `extractContentTokens`, `primaryLine` & kệ chủ đề, tối đa `2` tập/bộ, Cold-Start chọn `5` tập từ `5` bộ khác nhau). Thay khối cuối trang chủ bằng dải kệ gỗ sồi gạt ngang 1 hàng **`Tủ sách Đồi Mơ`** kèm liên kết `Tất cả (N)` (`8` bộ sách, `53` tập hiện hành). Đã vượt qua `tsc --noEmit` cả 2 bên, `next build --webpack` và kiểm thử trình duyệt Sáng/Đêm trên Desktop (`1280×800`) & Mobile (`390×844`). |
 
 ---
 
 ## 3. Bản đồ Chỉ mục Tài liệu & Tài sản Dự án
 
 ### Tài liệu Cốt lõi (Đọc theo thứ tự ưu tiên)
-1. [GEMINI.md](../../GEMINI.md) — **Hiến pháp bất khả xâm phạm** (Điều 1–4).
+1. [GEMINI.md](../../GEMINI.md) — **Hiến pháp bất khả xâm phạm** (Điều 1–5).
 2. [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) — **Kiến trúc Tri thức v2.0 & Danh mục Xuất bản Khai phóng (11–15 tuổi, trọng tâm Lớp 6)**.
 3. [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) — **Bộ Quy trình Vận hành Chuẩn cuối** (4 quy trình cốt lõi).
 4. [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) — **Cẩm nang Thiết kế & Vận hành Chuẩn cuối**.
 5. [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) — **Nhật ký & Sổ tay Bàn giao Toàn diện**.
 6. [OPTIMAL_UX_DESIGN_BRIEF.md](../specs/OPTIMAL_UX_DESIGN_BRIEF.md) — **Hồ sơ Đặc tả Trải nghiệm & Thiết kế Không gian 6 Lớp**.
+7. [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) — **Hướng dẫn Đấu nối 1 chiều, Thẻ Dự Án (`Studio Token`) & Đồng bộ Cập nhật**.
 
 ### Tài liệu Kiến trúc & Mockup Tham chiếu
 - [ARCHITECTURE.md](../specs/ARCHITECTURE.md) — Kiến trúc v2.0 tách biệt độc lập Frontend (`frontend/`) & Backend (`backend/`).
@@ -77,33 +84,27 @@
 ## 4. Trạng thái Dự án Hiện tại & Bàn giao Đóng máy (Handover Status)
 
 - **Kiến trúc Hệ thống:** Đã tách rời hoàn toàn thành 2 dịch vụ độc lập **`frontend/`** (cổng `3000`) và **`backend/`** (cổng `4000`), cả 2 đều đã cài đặt `node_modules`, vượt qua `typecheck`, `build` và kiểm thử cô lập lỗi thực tế.
-- **Trạng thái Git:** Kiến trúc tách rời Chặng 14 (`frontend/` + `backend/` + tài liệu) đã được commit gọn gàng; riêng `data/` và `public/` giữ nguyên trên working tree để tiến trình xuất audio đang chạy nền tiếp tục ghi an toàn.
-- **Trạng thái Triển khai (Deploy):** Sẵn sàng cấu hình deploy tách biệt (`frontend/` lên Vercel trỏ `NEXT_PUBLIC_API_URL`, `backend/` lên Render/Railway/Fly.io/VPS trỏ `CORS_ORIGIN`).
-- **Trạng thái Thư viện:**
-  - *Bộ 1 — Lim và Mẹ Vacci:* 11 tập đầy đủ chữ, tranh minh họa dọc 3:4 chuẩn phong cách *Miền Dâu Dại* và 3 tùy chọn giọng đọc Studio.
-  - *Bộ 2 — Tiểu Hạt Dẻ Thích Ăn Vụng:* 21 tập đọc chữ mượt mà, trong đó 7 tập đầu (`ep-thd-01` → `ep-thd-07`) đã tích hợp audio chuẩn Studio 48kHz giọng `Nam · Thiền Tâm Đức` (tổng thời lượng 1 giờ 24 phút).
-  - *Không gian 6 Lớp & 5 Nấc Wayfinder:* Đầy đủ 14 tranh Ngày/Đêm bút sắt màu nước cho Sảnh và 6 Kệ sách, điều hướng mượt mà, không giật trang, không khẩu hiệu.
+- **Cổng Tiếp Nhận & Đồng Bộ Xưởng Ngoài:** Đã hoàn thiện Cửa Kiểm Soát 1 chiều (`./guibai`, `_inbox/`, `/api/submissions`), Thẻ Dự Án riêng (`StudioBinding`), Buồng Khử Trùng 6 Tầng, công tắc `Demo (auto_publish) ↔ Công khai (review_draft)` trên `/admin` và lệnh điều hành nội bộ `./xuatban` (bao gồm `lock-constitution`).
+- **Kho Sách & Giao Diện Hiện Hành (Tối 04/12/2026):** Kho đang phục vụ **`8` bộ sách, `6` kệ sách (`Mới lên kệ` ở vị trí số 1 + `5` kệ chủ đề) và `53` tập đã xuất bản**; giao diện Không gian chung 3 tầng mới (`Có thể bạn sẽ thích` slide 5 tập theo hành vi → `Các kệ sách` → dải kệ gỗ `Tủ sách Đồi Mơ`) đã build sạch lỗi và kiểm chứng thực tế Sáng/Đêm trên Desktop & Mobile.
+- **Trạng thái Đóng máy An toàn:** Toàn bộ tiến trình máy chủ dev/test cục bộ (`3000`, `3015`, `4000`, `watch_inbox`) đều đã dừng sạch, sẵn sàng tắt máy nghỉ và mở lại làm việc tiếp.
 
 ---
 
-## 5. Chỉ dẫn Khởi động lại vào Ngày mai (Resume Guide)
+## 5. Chỉ dẫn Vận hành Nhanh (`Quick Start`)
 
-Khi mở máy làm tiếp vào ngày mai:
-
-1. **Kiểm tra trạng thái dự án:**
+1. **Khởi chạy 2 dịch vụ độc lập (nếu phát triển giao diện cục bộ):**
    ```bash
-   cd "/Users/mac/Desktop/THƯ VIỆN DƯỚI GỐC CÂY SỒI"
-   git status
+   cd backend && pnpm run dev   # http://localhost:4000
+   cd frontend && pnpm run dev  # http://localhost:3000
    ```
-2. **Khởi chạy 2 dịch vụ độc lập trên 2 cửa sổ Terminal:**
+2. **Đấu nối dự án ngoài & Điều hành Thư viện:**
    ```bash
-   # Terminal 1 — Chạy Backend API độc lập (http://localhost:4000)
-   cd backend && pnpm run dev
+   # Dự án ngoài gửi mới hoặc cập nhật thành phẩm của đúng bộ sách mình:
+   ./guibai --bundle "/duong/dan/toi/Goi_Thanh_Pham"
 
-   # Terminal 2 — Chạy Frontend Web độc lập (http://localhost:3000)
-   cd frontend && pnpm run dev
+   # Chủ thư viện chuyển chế độ Demo <-> Công khai hoặc quét _inbox/:
+   ./xuatban mode demo
+   ./xuatban mode public
+   ./xuatban watch
+   ./xuatban lock-constitution
    ```
-3. **Các việc ưu tiên làm tiếp vào ngày mai (Backlog):**
-   - **Commit & chuẩn bị Deploy tách biệt:** Lưu commit Chặng 14 vào Git; cấu hình môi trường deploy riêng cho `backend/` (Render / Railway / Fly.io / VPS) và cập nhật Root Directory `frontend` kèm `NEXT_PUBLIC_API_URL` trên Vercel.
-   - **Kiểm thử luồng Quản trị `/admin` trên trình duyệt:** Đăng nhập `/admin/login`, kiểm tra tạo/sửa sách, kệ gợi ý và upload thử tệp qua Backend cổng `4000`.
-   - **Chặng 2 Tiểu Hạt Dẻ:** Khi có thêm file audio thu âm 48kHz các tập `08` → `21`, đưa vào `frontend/public/audio/tieu-hat-de/` (hoặc upload qua R2) và cập nhật trong `data/library_db.json`.

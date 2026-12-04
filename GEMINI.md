@@ -58,3 +58,19 @@ Tài liệu này là **Hiến pháp bất khả xâm phạm** áp dụng cho to�
    - **`backend/` (Node.js + Hono TypeScript — mặc định cổng `4000`):** Chỉ đảm nhiệm REST API (`/api/*`), Health Check (`/health`), xác thực phiên quản trị, truy vấn Supabase/JSON local và ký Presigned URL Cloudflare R2. Có xử lý lỗi toàn cục (`onError`) để không làm sập tiến trình khi phát sinh ngoại lệ.
 3. **Khả năng chịu lỗi độc lập (*Graceful Degradation*):**
    - Mọi lệnh gọi API từ Frontend đều có `timeout` và `try/catch` an toàn: nếu Backend đang bảo trì hoặc tạm thời gián đoạn, Frontend vẫn khởi chạy và hiển thị giao diện bình thường thay vì lỗi trắng trang `500`.
+
+---
+
+## Điều 5. Cửa Kiểm Soát Đấu Nối Xưởng Ngoài & Phạm Vi Sở Hữu Theo Bộ Sách
+
+1. **Tách biệt tuyệt đối quyền Nộp thành phẩm (`Submit-Only`) và quyền Điều hành (`Admin-Only`):**
+   - Các dự án sản xuất sách nói / sáng tác bên ngoài **chỉ được phép** gửi gói thành phẩm 1 chiều qua cổng `/api/submissions` (bằng công cụ `./guibai` hoặc thả vào `_inbox/` với khóa `SUBMIT_API_KEY`), bị chặn **`403 Forbidden`** trước mọi API điều hành `/api/admin/*`.
+   - **Nghiêm cấm** dự án bên ngoài đọc, sửa hay ghi đè trực tiếp `data/library_db.json`, `GEMINI.md`, `frontend/` hay `backend/`.
+2. **Phạm vi sở hữu theo từng Bộ sách (`StudioBinding`):**
+   - Mỗi dự án ngoài gắn với một **Thẻ Dự Án (`Studio Token`)** riêng khóa chặt theo đúng `bookSlug` của bộ sách mình (chỉ lưu mã băm `SHA-256` trong cơ sở dữ liệu).
+   - Nghiêm cấm dự án A tác động chéo sang bộ sách của dự án B; bảo toàn 100% các thiết lập điều hành của Thư viện (`isRecommended`, `recommendedNote`, `recommendedOrder`, `genreTag`, `themePreset`, `sortOrder`).
+3. **Buồng Khử Trùng 6 Tầng bắt buộc:**
+   - Mọi gói thành phẩm gửi vào đều phải vượt qua kiểm tra toàn vẹn `GEMINI.md`, kiểm tra chữ ký nhị phân thật (`Magic Bytes`) của âm thanh và hình ảnh, khóa ngăn tệp riêng (`Path Jail` + hậu tố `SHA-8` phá cache CDN), tẩy sạch 100% biểu tượng emoji hệ điều hành, lọc bỏ *"Kỷ vật trong túi da"* / ghi chú cuối tập / câu chào kết phát thanh viên / dòng chú thích ảnh, chuẩn hóa tiếng Việt `NFC` và tự đan tranh `3:4`.
+4. **Đồng bộ Cập nhật theo 2 Chế độ (`Demo` ↔ `Công khai`):**
+   - **Giai đoạn Demo (`auto_publish`):** Bản tạo mới hoặc bản cập nhật thành phẩm hợp lệ (thay đổi cách đọc Audio, tranh minh họa, văn bản của tập thuộc chính dự án đó) được cập nhật tại chỗ (`in-place`) và tự đồng bộ lên Vercel Cloud.
+   - **Giai đoạn Công khai (`review_draft`):** Tập mới hoặc bản cập nhật cho tập đang công khai được giữ an toàn trong Hàng đợi Xét duyệt (`pendingRevisions` / `draft`) trên `/admin` — tập đang phát trên web vẫn giữ nguyên không gián đoạn cho tới khi Chủ thư viện bấm *Duyệt*.

@@ -27,6 +27,43 @@ interface EpisodeReaderClientProps {
   isPreview?: boolean;
 }
 
+function renderInlineStoryText(text: string): React.ReactNode {
+  if (!text || (!text.includes('*') && !text.includes('_'))) {
+    return text;
+  }
+  const tokenRe = /(\*\*\*[^*\n]+?\*\*\*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*)/g;
+  const parts: React.ReactNode[] = [];
+  let lastIdx = 0;
+  let match: RegExpExecArray | null;
+  let keyIdx = 0;
+
+  while ((match = tokenRe.exec(text)) !== null) {
+    if (match.index > lastIdx) {
+      parts.push(text.slice(lastIdx, match.index));
+    }
+    const raw = match[0];
+    if (raw.startsWith('***') && raw.endsWith('***')) {
+      parts.push(
+        <strong key={`fmt-${keyIdx++}`}>
+          <em>{raw.slice(3, -3)}</em>
+        </strong>
+      );
+    } else if (raw.startsWith('**') && raw.endsWith('**')) {
+      parts.push(<strong key={`fmt-${keyIdx++}`}>{raw.slice(2, -2)}</strong>);
+    } else if (raw.startsWith('*') && raw.endsWith('*')) {
+      parts.push(<em key={`fmt-${keyIdx++}`}>{raw.slice(1, -1)}</em>);
+    } else {
+      parts.push(raw);
+    }
+    lastIdx = match.index + raw.length;
+  }
+
+  if (lastIdx < text.length) {
+    parts.push(text.slice(lastIdx));
+  }
+  return parts.length > 0 ? parts : text;
+}
+
 /**
  * Màn hình 3: Giao diện Đọc Tập liền mạch (GEMINI.md Điều 1):
  * 1. Cấm tuyệt đối mọi hộp phụ cuối tập và hộp chú thích dưới tranh.
@@ -532,7 +569,7 @@ export function EpisodeReaderClient({
                       key={idx}
                       className="text-[1.12em] font-semibold font-editorial pt-3"
                     >
-                      {block.text}
+                      {renderInlineStoryText(block.text)}
                     </h2>
                   );
                 }
@@ -577,7 +614,7 @@ export function EpisodeReaderClient({
                 }
                 return (
                   <p key={idx} className="text-[1em]">
-                    {block.text}
+                    {renderInlineStoryText(block.text)}
                   </p>
                 );
               })}

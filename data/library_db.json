@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-04T14:36:33.967Z",
+  "exportedAt": "2026-12-04T14:36:38.837Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -5229,7 +5229,8 @@
       "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "a9278777-74bd-496e-8eb2-6690c72c4818",

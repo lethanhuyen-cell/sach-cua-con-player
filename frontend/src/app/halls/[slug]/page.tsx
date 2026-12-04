@@ -28,11 +28,11 @@ export default async function HallDetailPage({
 
   const allBooks = await serverFetchPublishedLibrary();
   const booksInHall =
-    hall.kind === 'curated'
+    hall.kind === 'new_arrivals'
       ? allBooks
       : allBooks.filter((b) => resolveBookHalls(b).some((h) => h.slug === hall.slug));
   const litHallSlugs = LIBRARY_HALLS.filter((h) =>
-    h.kind === 'curated'
+    h.kind === 'new_arrivals'
       ? allBooks.length > 0
       : allBooks.some((b) => resolveBookHalls(b).some((bh) => bh.slug === h.slug))
   ).map((h) => h.slug);

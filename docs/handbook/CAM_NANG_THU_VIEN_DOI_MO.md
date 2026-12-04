@@ -5,7 +5,7 @@
 | **Định danh chính thức** | **Thư viện Đồi Mơ** — *Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti* |
 | **Hệ mỹ thuật cốt lõi** | **Phương án A — Ấn Bản Giấy Cotton (*Botanical Paper Edition*)** |
 | **Hệ thống điều hướng** | **Định vị Không gian 5 Nấc (*5-Step Spatial Wayfinder*)** |
-| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) |
+| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) · [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) |
 
 ---
 
@@ -166,3 +166,29 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
     npm run typecheck && npm run build
     ```
   - Khi triển khai trên Vercel hoặc Cloudflare, hệ thống hoạt động ở chế độ Dual-Engine: ưu tiên đọc PostgreSQL Supabase & R2 khi có biến môi trường; tự động dự phòng đọc `data/library_db.json` mượt mà khi chạy offline cục bộ.
+
+---
+
+## CHƯƠNG 6. CỬA KIỂM SOÁT XƯỞNG NGOÀI & ĐỒNG BỘ CẬP NHẬT THEO BỘ SÁCH
+
+Tuân thủ **Điều 5 [GEMINI.md](../../GEMINI.md)**, Thư viện vận hành **Cửa Kiểm Soát Biên Giới 1 Chiều (*Zero-Trust Studio Airlock*)** để tiếp nhận thành phẩm mới và đồng bộ các bản sửa đổi từ các dự án sáng tác / sản xuất sách nói bên ngoài mà không bao giờ làm xáo trộn Thư viện.
+
+### 6.1. Phân tách Quyền hạn & Thẻ Sở hữu Dự án (`Studio Token`)
+
+- **Cửa 1 chiều (`/api/submissions`):** Các dự án ngoài chỉ được gửi thành phẩm qua lệnh `./guibai` ([gui_thanh_pham.py](../../scripts/gui_thanh_pham.py)) hoặc thả vào `_inbox/` ([watch_inbox.py](../../scripts/watch_inbox.py)) kèm `SUBMIT_API_KEY`. Mọi yêu cầu mang khóa gửi bài gọi vào `/api/admin/*` đều bị chặn **`403 Forbidden`**.
+- **Thẻ Dự Án theo Bộ sách (`StudioBinding`):** Mỗi bộ sách gắn với một `Studio Token` riêng (`x-studio-token`), chỉ lưu mã băm `SHA-256` trong DB. Dự án A chỉ được cập nhật thành phẩm của bộ sách A (Audio, tranh minh họa, văn bản), bị chặn `403` nếu đụng sang bộ sách B và luôn bảo toàn 100% các thiết lập của Chủ thư viện (Kệ gợi ý, `genreTag`, `themePreset`, `sortOrder`).
+
+### 6.2. Buồng Khử Trùng 6 Tầng & Cơ chế Phá Cache CDN `SHA-8`
+
+1. Kiểm tra toàn vẹn Hiến pháp `GEMINI.md` (`verifyConstitutionIntegrity`).
+2. Kiểm tra chữ ký nhị phân thật (`Magic Bytes`) của âm thanh và hình ảnh, từ chối tệp giả mạo.
+3. Khóa ngăn tệp (`Path Jail`): chỉ cho phép lưu vào `public/audio/<bookSlug>/` và `public/images/episodes/<bookSlug>/<episodeCode>/`, tự gắn hậu tố `SHA-8` khi nội dung nhị phân thay đổi để phá cache CDN trên web và không làm hỏng bản đang phát.
+4. Tẩy sạch **100% biểu tượng emoji hệ điều hành** ở tiêu đề, tóm tắt và văn bản.
+5. Bóc bỏ *"Kỷ vật trong túi da"*, ghi chú cuối tập, bài học rút ra, câu chào kết phát thanh viên và chú thích `caption` dưới ảnh.
+6. Chuẩn hóa Unicode `NFC` (`134/134` dấu tiếng Việt) và tự đan tranh `3:4` nếu bản chữ chưa chèn ảnh.
+
+### 6.3. Hai Chế độ Vận hành `Demo ↔ Công khai` & Khóa Bất biến Hiến pháp
+
+- **Giai đoạn Demo (`auto_publish`):** Thành phẩm mới hoặc bản cập nhật hợp lệ (cách đọc, tranh, chữ) được cập nhật trực tiếp tại chỗ (`in-place`) và tự đồng bộ an toàn lên Vercel Cloud (`cloudSync.ts`).
+- **Giai đoạn Công khai (`review_draft`):** Tập mới hoặc bản cập nhật của tập đang công khai được giữ trong **Hàng đợi Xét duyệt** (`pendingRevisions` / `draft`) trên `/admin` (tập đang phát trên web vẫn giữ nguyên) để Chủ thư viện bấm **`Duyệt cập nhật`** / **`Duyệt lên kệ`** hoặc **`Hủy cập nhật`** / **`Từ chối`**.
+- **Khóa bất biến `GEMINI.md`:** Chủ thư viện dùng `./xuatban lock-constitution` (`chflags uchg GEMINI.md`) để khóa tệp Hiến pháp ở mức hệ điều hành macOS (chi tiết xem tại [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md)).

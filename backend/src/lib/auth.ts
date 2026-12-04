@@ -96,3 +96,71 @@ export async function isAdminAuthenticated(c: Context): Promise<boolean> {
   }
   return false;
 }
+
+function safeEqualSecret(a: string, b: string): boolean {
+  if (!a || !b || a.length !== b.length) return false;
+  return crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b));
+}
+
+function getConfiguredSubmitKeys(): string[] {
+  return [
+    (process.env.SUBMIT_API_KEY || '').trim(),
+    (process.env.INGEST_API_KEY || '').trim()
+  ].filter(Boolean);
+}
+
+export function hasExternalSubmitHeaderOnly(c: Context): boolean {
+  const localSubmit = (c.req.header('x-local-submit') || '').trim();
+  const localIngest = (c.req.header('x-local-ingest') || '').trim();
+  if (localSubmit || localIngest) return true;
+
+  const xSubmit = (c.req.header('x-submit-key') || '').trim();
+  const xIngest = (c.req.header('x-ingest-key') || '').trim();
+  if (xSubmit || xIngest) return true;
+
+  const authHeader = c.req.header('authorization') || '';
+  const bearerKey = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
+  if (bearerKey) {
+    const keys = getConfiguredSubmitKeys();
+    if (keys.some((k) => safeEqualSecret(bearerKey, k))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+export async function isSubmissionAuthenticated(c: Context): Promise<boolean> {
+  if (await isAdminAuthenticated(c)) {
+    return true;
+  }
+
+  const configuredKeys = getConfiguredSubmitKeys();
+  const submitKey = (c.req.header('x-submit-key') || '').trim();
+  const ingestKey = (c.req.header('x-ingest-key') || '').trim();
+  const authHeader = c.req.header('authorization') || '';
+  const bearerKey = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
+
+  if (configuredKeys.length > 0) {
+    for (const key of configuredKeys) {
+      if (
+        safeEqualSecret(submitKey, key) ||
+        safeEqualSecret(ingestKey, key) ||
+        safeEqualSecret(bearerKey, key)
+      ) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  // Dev local loopback bridge without explicit env key
+  if (process.env.NODE_ENV !== 'production') {
+    const localSubmit = (c.req.header('x-local-submit') || '').trim();
+    const localIngest = (c.req.header('x-local-ingest') || '').trim();
+    if (localSubmit === 'doi-mo-submit-only' || localIngest === 'doi-mo-local-studio') {
+      return true;
+    }
+  }
+
+  return false;
+}

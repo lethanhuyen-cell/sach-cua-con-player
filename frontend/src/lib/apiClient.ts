@@ -2,6 +2,10 @@ import type {
   Episode,
   HydratedBook,
   HydratedEpisode,
+  IngestLogEntry,
+  PendingEpisodeRevision,
+  PublishSettings,
+  StudioBinding,
   VoiceProfile
 } from './types';
 
@@ -96,6 +100,10 @@ export interface AdminLibraryResponse {
   trashedBooks: HydratedBook[];
   trashedEpisodes: Array<Episode & { bookTitle: string }>;
   voiceProfiles: VoiceProfile[];
+  publishSettings?: PublishSettings;
+  ingestLogs?: IngestLogEntry[];
+  pendingRevisions?: PendingEpisodeRevision[];
+  studioBindings?: StudioBinding[];
 }
 
 const SERVER_FETCH_TIMEOUT_MS = 8000;

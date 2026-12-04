@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="/Users/mac/Library/Caches/ms-playwright-go/1.57.0:/opt/homebrew/bin:/usr/local/bin:$PATH"
+
+CMD="${1:-help}"
+if [ $# -gt 0 ]; then
+  shift
+fi
+
+case "$CMD" in
+  push)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" "$@"
+    ;;
+  watch)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/watch_inbox.py" "$@"
+    ;;
+  inbox-once)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/watch_inbox.py" --once "$@"
+    ;;
+  mode)
+    MODE_ARG="${1:-}"
+    case "$MODE_ARG" in
+      demo|auto|auto_publish)
+        exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --set-mode auto_publish
+        ;;
+      public|draft|review|review_draft)
+        exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --set-mode review_draft
+        ;;
+      *)
+        echo "Cách dùng: ./xuatban mode [demo | public]"
+        exit 1
+        ;;
+    esac
+    ;;
+  sync-cloud)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --sync-cloud "$@"
+    ;;
+  grant-studio)
+    SLUG_ARG="${1:-}"
+    if [ -z "$SLUG_ARG" ]; then
+      echo "Cách dùng: ./xuatban grant-studio <book-slug> [Tên dự án]"
+      exit 1
+    fi
+    shift
+    NAME_ARG="${1:-}"
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --grant-studio "$SLUG_ARG" --studio-name "$NAME_ARG"
+    ;;
+  revoke-studio)
+    SLUG_ARG="${1:-}"
+    if [ -z "$SLUG_ARG" ]; then
+      echo "Cách dùng: ./xuatban revoke-studio <book-slug>"
+      exit 1
+    fi
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --revoke-studio "$SLUG_ARG"
+    ;;
+  lock-constitution)
+    chflags uchg "$ROOT_DIR/GEMINI.md"
+    echo "Đã khóa bất biến Hiến pháp GEMINI.md (chflags uchg). Không tiến trình nào có thể sửa hoặc xóa nhầm."
+    ;;
+  unlock-constitution)
+    chflags nouchg "$ROOT_DIR/GEMINI.md"
+    echo "Đã mở khóa GEMINI.md (chflags nouchg) để Chủ thư viện chỉnh sửa."
+    ;;
+  *)
+    cat <<'EOF'
+THƯ VIỆN ĐỒI MƠ — CÔNG CỤ ĐIỀU HÀNH NỘI BỘ CỦA CHỦ THƯ VIỆN (./xuatban)
+(Lưu ý: Các dự án bên ngoài chỉ được phép dùng ./guibai để nộp thành phẩm qua Cửa Kiểm Soát)
+
+Các lệnh quản trị:
+  ./xuatban push --bundle "/duong/dan/toi/Goi_Tap"   Đẩy trực tiếp 1 gói bằng quyền Chủ thư viện
+  ./xuatban watch                                    Canh gác liên tục thư mục _inbox/ (nộp qua cửa kiểm dịch)
+  ./xuatban inbox-once                               Quét 1 lượt thư mục _inbox/ rồi thoát
+  ./xuatban mode demo                                Bật chế độ Demo (tự động xuất bản lên kệ)
+  ./xuatban mode public                              Bật chế độ Công khai (vào Bản nháp chờ duyệt)
+  ./xuatban sync-cloud                               Đẩy dữ liệu & media mới lên Vercel Cloud
+  ./xuatban grant-studio <book-slug> [Tên dự án]     Cấp/đổi mã dự án riêng cho từng bộ sách
+  ./xuatban revoke-studio <book-slug>                Thu hồi/mở khóa mã dự án của bộ sách
+  ./xuatban lock-constitution                        Khóa cứng tệp GEMINI.md ở mức hệ điều hành macOS
+  ./xuatban unlock-constitution                      Mở khóa GEMINI.md khi Chủ thư viện cần cập nhật
+EOF
+    ;;
+esac

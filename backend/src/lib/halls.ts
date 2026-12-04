@@ -8,9 +8,9 @@ export type ThematicHallSlug =
   | 'lon-len-moi-ngay'
   | 'vuon-tri-tue';
 
-export const CURATED_HALL_SLUG = 'co-the-ban-se-thich' as const;
+export const NEW_ARRIVALS_HALL_SLUG = 'moi-len-ke' as const;
 
-export type LibraryHallSlug = ThematicHallSlug | typeof CURATED_HALL_SLUG;
+export type LibraryHallSlug = typeof NEW_ARRIVALS_HALL_SLUG | ThematicHallSlug;
 
 export interface LibraryHallDefinition {
   slug: LibraryHallSlug;
@@ -20,7 +20,7 @@ export interface LibraryHallDefinition {
   preset: BookPreset;
   dayHeroUrl: string;
   nightHeroUrl: string;
-  kind: 'thematic' | 'curated';
+  kind: 'thematic' | 'new_arrivals';
 }
 
 export interface ThematicHallDefinition extends LibraryHallDefinition {
@@ -86,24 +86,26 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
   }
 ];
 
-export const CURATED_HALL: LibraryHallDefinition = {
-  slug: CURATED_HALL_SLUG,
-  title: 'Kệ Có thể bạn sẽ thích',
-  shortTitle: 'Có thể bạn sẽ thích',
-  epigraph: 'Gợi ý theo mạch đọc & tuyển chọn',
+export const NEW_ARRIVALS_HALL: LibraryHallDefinition = {
+  slug: NEW_ARRIVALS_HALL_SLUG,
+  title: 'Kệ Mới lên kệ',
+  shortTitle: 'Mới lên kệ',
+  epigraph: 'Sách và tập truyện vừa cập nhật',
   preset: 'ochre',
   dayHeroUrl: '/images/halls/van-hoc-dong-thoai-day.jpg',
   nightHeroUrl: '/images/halls/van-hoc-dong-thoai-night.jpg',
-  kind: 'curated'
+  kind: 'new_arrivals'
 };
 
-export const LIBRARY_HALLS: LibraryHallDefinition[] = [...THEMATIC_HALLS, CURATED_HALL];
+export const LIBRARY_HALLS: LibraryHallDefinition[] = [NEW_ARRIVALS_HALL, ...THEMATIC_HALLS];
 
-export function isCuratedHallSlug(slug: string): boolean {
-  return slug === CURATED_HALL_SLUG;
+export function isNewArrivalsHallSlug(slug: string): boolean {
+  return slug === NEW_ARRIVALS_HALL_SLUG;
 }
 
-const LEGACY_SLUG_MAP: Record<string, ThematicHallSlug> = {
+const LEGACY_SLUG_MAP: Record<string, LibraryHallSlug> = {
+  'co-the-ban-se-thich': NEW_ARRIVALS_HALL_SLUG,
+  'sach-moi-len-ke': NEW_ARRIVALS_HALL_SLUG,
   'khoa-hoc-tu-nhien': 'thien-nhien-ky-thu',
   'lich-su-van-hoa': 'chuyen-xua-va-the-gioi',
   'am-thuc-nep-nha': 'lon-len-moi-ngay',
@@ -120,7 +122,7 @@ export function getThematicHallBySlug(slug: string): ThematicHallDefinition | un
   return THEMATIC_HALLS.find((h) => h.slug === slug);
 }
 
-export function resolveLegacyHallSlug(slug: string): ThematicHallSlug | undefined {
+export function resolveLegacyHallSlug(slug: string): LibraryHallSlug | undefined {
   return LEGACY_SLUG_MAP[slug];
 }
 

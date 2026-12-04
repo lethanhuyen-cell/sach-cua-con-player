@@ -1,0 +1,45 @@
+{
+  "bookSlug": "ten-bo-sach-slug",
+  "book": {
+    "title": "Tên Bộ Sách Đầy Đủ",
+    "subtitle": "Phụ đề ngắn gọn",
+    "description": "Mô tả ngắn giới thiệu bộ sách.",
+    "author": "Lê Thanh Uyên",
+    "illustrator": "Xưởng minh họa Đồi Mơ",
+    "ageRange": "4–10 tuổi",
+    "genreTag": "Thiên nhiên kỳ thú",
+    "rightsConfirmed": true,
+    "themePreset": "moss",
+    "tocMode": "thematic"
+  },
+  "partTitle": "Phần 1: Khởi đầu (tùy chọn)",
+  "episodeCode": "01",
+  "title": "Tên tập truyện (không cần lặp chữ Tập 01)",
+  "summary": "Tóm tắt 1–2 câu hiển thị ở mục lục tập.",
+  "categoryTag": "Thiên nhiên",
+  "storyFile": "story.md",
+  "coverFile": "cover.jpg",
+  "isTextOnly": false,
+  "illustrations": [
+    {
+      "file": "illustrations/scene_01.jpg",
+      "altText": "Cảnh mở đầu tập truyện",
+      "anchorText": "Một câu ngắn trong đoạn văn để neo tranh (tùy chọn)"
+    }
+  ],
+  "audioTracks": [
+    {
+      "file": "audio/female_my_duyen.mp3",
+      "voiceKey": "female_my_duyen",
+      "voiceDisplayName": "Nữ · Mỹ Duyên",
+      "narratorName": "Mỹ Duyên",
+      "isDefault": true
+    }
+  ],
+  "knowledgeMeta": {
+    "primaryPillar": "I",
+    "audienceBand": "child_4_10",
+    "listeningRhythm": "wind_down",
+    "cognitiveDensity": "gentle"
+  }
+}

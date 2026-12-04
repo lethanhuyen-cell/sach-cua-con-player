@@ -77,7 +77,7 @@ export function LibraryWayfinder({
   const litHalls = useMemo(
     () =>
       LIBRARY_HALLS.filter((h) =>
-        h.kind === 'curated'
+        h.kind === 'new_arrivals'
           ? books.length > 0
           : books.some((b) => resolveBookHalls(b).some((bh) => bh.slug === h.slug))
       ),
@@ -220,8 +220,8 @@ export function LibraryWayfinder({
 
   // Books list for 'book' tray
   const bookTrayData = useMemo(() => {
-    if (targetHall.kind === 'curated') {
-      return { heading: 'Bộ sách gợi ý trong Thư viện', items: books };
+    if (targetHall.kind === 'new_arrivals') {
+      return { heading: 'Bộ sách mới cập nhật trong Thư viện', items: books };
     }
     const sameHallBooks = books.filter((b) =>
       resolveBookHalls(b).some((h) => h.slug === targetHall.slug)
