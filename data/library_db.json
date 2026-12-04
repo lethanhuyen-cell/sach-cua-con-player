@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "exportedAt": "2026-12-03T17:34:26.000Z",
+  "exportedAt": "2026-12-04T11:22:57+07:00",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -178,6 +178,353 @@
       }
     },
     {
+      "id": "book-giai-ma-van-minh",
+      "slug": "giai-ma-cac-nen-van-minh",
+      "title": "Giải Mã Các Nền Văn Minh",
+      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
+      "description": "Hành trình phi hư cấu đi qua 40 di chỉ khảo cổ từ Göbekli Tepe, Lưỡng Hà, Ai Cập, Kush đến cỗ máy Antikythera, bê tông biển La Mã, thành cổ Maya và trống đồng Đông Sơn — nơi tia LiDAR, đồng vị phóng xạ và kính hiển vi hiện đại giải mã những kỹ nghệ vượt thời đại của người xưa.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18 tuổi",
+      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Khảo cổ & Công nghệ cổ đại",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 3,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T11:22:57+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "secondaryLines": [
+          "III.2",
+          "I.4"
+        ],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "deep",
+        "narrativeForm": "lich-su-phat-kien",
+        "crossCuttingConcepts": [
+          "su-that-bang-chung",
+          "phat-kien-sang-tao",
+          "ban-sac-coi-nguon",
+          "tuong-thuoc-ket-noi"
+        ],
+        "liberalCompetencies": [
+          "tu-duy-phan-bien",
+          "tu-duy-he-thong",
+          "thau-cam-nhan-van"
+        ],
+        "curriculumAnchors": [
+          "LSDL-6:van-minh-co-dai-phuong-dong",
+          "LSDL-6:hy-lap-la-ma-co-dai",
+          "LSDL-6:dong-nam-a-va-viet-nam-co-dai"
+        ],
+        "topicKeywords": [
+          "khảo cổ học",
+          "văn minh cổ đại",
+          "công nghệ cổ đại",
+          "Göbekli Tepe",
+          "Ai Cập",
+          "Lưỡng Hà",
+          "Đông Sơn"
+        ]
+      }
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su",
+      "slug": "nhung-khuc-quanh-lich-su",
+      "title": "Những Khúc Quanh Lịch Sử",
+      "subtitle": "40 đêm giải mã bàn cờ đế chế, địa chính trị và bản lĩnh tự chủ Việt Nam",
+      "description": "40 hồ sơ bước ngoặt nối liền lịch sử thế giới và lịch sử Việt Nam — từ rìu đá An Khê, bộ luật Hammurabi, cú sụp đổ Đồ Đồng năm 1177 TCN, Con đường Tơ lụa đến nỏ Liên Châu Cổ Loa, sức sống tiếng Việt qua nghìn năm Bắc thuộc và nhịp thủy triều Bạch Đằng năm 938.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18 tuổi",
+      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Bước ngoặt lịch sử & Đất Việt",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/nhung-khuc-quanh-lich-su-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 4,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T11:22:57+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.2",
+        "secondaryLines": [
+          "II.1",
+          "III.1"
+        ],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "deep",
+        "narrativeForm": "du-ky-nhap-vai",
+        "crossCuttingConcepts": [
+          "nhan-qua",
+          "ban-sac-coi-nguon",
+          "da-goc-nhin",
+          "tuong-thuoc-ket-noi"
+        ],
+        "liberalCompetencies": [
+          "tu-duy-he-thong",
+          "tu-duy-phan-bien",
+          "thau-cam-nhan-van"
+        ],
+        "curriculumAnchors": [
+          "LSDL-6:nguon-goc-loai-nguoi",
+          "LSDL-6:van-lang-au-lac-bac-thuoc",
+          "LSDL-6:ngo-quyen-938",
+          "LSDL-6:champa-phu-nam"
+        ],
+        "topicKeywords": [
+          "lịch sử Việt Nam",
+          "lịch sử thế giới",
+          "địa chính trị",
+          "Bạch Đằng",
+          "Cổ Loa",
+          "Con đường Tơ lụa"
+        ]
+      }
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh",
+      "slug": "mat-ma-hanh-tinh-xanh",
+      "title": "Mật Mã Hành Tinh Xanh",
+      "subtitle": "25 hồ sơ khoa học Trái Đất, kiến tạo mảng và nhịp đập đại dương",
+      "description": "Từ bài toán kinh độ trên biển, ảo giác bản đồ phẳng Mercator, góc nghiêng 23,5 độ tạo nên bốn mùa đến mũi khoan sâu Kola, kiến trúc hang đá vôi Sơn Đoòng, lõi băng Nam Cực 800.000 năm và băng chuyền nhiệt muối điều hòa khí hậu toàn cầu.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú + Chuyện xưa và thế giới · Khoa học Trái Đất & Hải dương",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/mat-ma-hanh-tinh-xanh-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 5,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T11:22:57+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.2",
+        "secondaryLines": [
+          "I.1",
+          "II.3"
+        ],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong",
+        "crossCuttingConcepts": [
+          "he-thong",
+          "quy-luat-mau-hinh",
+          "can-bang-ben-vung",
+          "nhan-qua"
+        ],
+        "liberalCompetencies": [
+          "tu-duy-he-thong",
+          "tu-duy-phan-bien"
+        ],
+        "curriculumAnchors": [
+          "LSDL-6:ban-do-va-trai-dat",
+          "LSDL-6:kien-tao-mang",
+          "LSDL-6:khi-hau-va-bien-doi-khi-hau",
+          "LSDL-6:thuy-quyen-sinh-quyen"
+        ],
+        "topicKeywords": [
+          "khoa học Trái Đất",
+          "kiến tạo mảng",
+          "khí quyển",
+          "đại dương",
+          "thủy triều",
+          "Sơn Đoòng",
+          "bản đồ"
+        ]
+      }
+    },
+    {
+      "id": "book-the-gioi-vi-mo",
+      "slug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "title": "Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "subtitle": "30 khám phá vật lý, hóa học, tế bào và vũ trụ đêm khuya",
+      "description": "30 đêm đi từ giọt nước dưới thấu kính của Leeuwenhoek, phép màu phân tử nước đá nổi, đại sự kiện Oxygen cổ đại, thành phố 30 nghìn tỉ tế bào, mạng lưới sợi nấm ngầm dưới đáy rừng già đến các lực vô hình, bảo toàn năng lượng và dải Ngân Hà.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú + Thế giới hôm nay · Vật chất, Sự sống & Vũ trụ",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 6,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T11:22:57+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.4",
+        "secondaryLines": [
+          "I.3",
+          "I.1"
+        ],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "lich-su-phat-kien",
+        "crossCuttingConcepts": [
+          "quy-luat-mau-hinh",
+          "bien-doi-tien-hoa",
+          "he-thong",
+          "su-that-bang-chung"
+        ],
+        "liberalCompetencies": [
+          "tu-duy-phan-bien",
+          "tu-duy-he-thong"
+        ],
+        "curriculumAnchors": [
+          "KHTN-6:gioi-thieu-khoa-hoc-tu-nhien",
+          "KHTN-6:cac-the-cua-chat",
+          "KHTN-6:te-bao-va-da-dang-sinh-hoc",
+          "KHTN-6:luc-va-nang-luong",
+          "KHTN-6:he-mat-troi-va-ngan-ha"
+        ],
+        "topicKeywords": [
+          "vật lý",
+          "hóa học",
+          "tế bào",
+          "vi sinh vật",
+          "nấm rễ",
+          "năng lượng",
+          "thiên văn học"
+        ]
+      }
+    },
+    {
+      "id": "book-thanh-am-sac-mau",
+      "slug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "title": "Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "subtitle": "10 hồ sơ âm học, hóa học sắc màu, kiến trúc cổ và tâm lý tự chủ",
+      "description": "Nơi nghệ thuật và đời sống gặp gỡ khoa học thực chứng: từ vật lý sóng hài trên sợi dây đàn bầu, cách Beethoven cảm nhận âm thanh qua xương hàm, hóa học màu sò điệp tranh Đông Hồ, khí động học mái nhà cổ Việt Nam đến cáp quang đáy biển và nhịp sinh học giấc ngủ đêm.",
+      "author": "Thư viện Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "12–18 tuổi",
+      "genreTag": "Vườn trí tuệ + Lớn lên mỗi ngày · Âm học, Mỹ thuật & Tâm lý sống",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/thanh-am-sac-mau-va-nghe-thuat-song-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": true,
+      "showEpisodeNumbers": true,
+      "sortOrder": 7,
+      "status": "published",
+      "createdAt": "2026-12-04T11:22:57+07:00",
+      "updatedAt": "2026-12-04T11:22:57+07:00",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VI",
+        "primaryLine": "VI.2",
+        "secondaryLines": [
+          "IV.2",
+          "III.2"
+        ],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong",
+        "crossCuttingConcepts": [
+          "cai-dep-hai-hoa",
+          "ban-sac-coi-nguon",
+          "can-bang-ben-vung",
+          "phat-kien-sang-tao"
+        ],
+        "liberalCompetencies": [
+          "cam-thu-tham-my",
+          "tu-nhan-thuc-cam-xuc",
+          "tu-chu-doi-song"
+        ],
+        "curriculumAnchors": [
+          "NT-6:am-nhac-va-mi-thuat",
+          "CN-6:nha-o-va-vat-lieu",
+          "TIN-6:mang-may-tinh-internet",
+          "GDCD-6:tu-lap-va-tu-nhan-thuc"
+        ],
+        "topicKeywords": [
+          "đàn bầu",
+          "âm học",
+          "tranh Đông Hồ",
+          "kiến trúc cổ Việt Nam",
+          "tơ tằm",
+          "cáp quang",
+          "nhịp sinh học giấc ngủ"
+        ]
+      }
+    },
+    {
       "id": "1001-chuyen-de-nghi",
       "slug": "1001-chuyen-de-nghi",
       "title": "1001 Chuyện Để Nghĩ",
@@ -291,6 +638,213 @@
       "coverUrl": "",
       "sortOrder": 5,
       "createdAt": "2026-12-03T20:22:02+07:00"
+    },
+    {
+      "id": "book-giai-ma-van-minh-part-01",
+      "bookId": "book-giai-ma-van-minh",
+      "title": "Những Bình Minh Bị Lãng Quên & Các Dòng Sông Phương Đông",
+      "description": "8 tập (VM-01 đến VM-08)",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-giai-ma-van-minh-part-02",
+      "bookId": "book-giai-ma-van-minh",
+      "title": "Địa Trung Hải, Sa Mạc Đá, Châu Phi & Bắc Âu",
+      "description": "8 tập (VM-09 đến VM-16)",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-giai-ma-van-minh-part-03",
+      "bookId": "book-giai-ma-van-minh",
+      "title": "Châu Mỹ Rừng Mưa, Đỉnh Núi & Đại Dương Không La Bàn",
+      "description": "8 tập (VM-17 đến VM-24)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-giai-ma-van-minh-part-04",
+      "bookId": "book-giai-ma-van-minh",
+      "title": "Đông Nam Á & Cội Nguồn Việt Nam Dưới Lăng Kính Khảo Cổ Hiện Đại",
+      "description": "8 tập (VM-25 đến VM-32)",
+      "coverUrl": "",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-giai-ma-van-minh-part-05",
+      "bookId": "book-giai-ma-van-minh",
+      "title": "Hồ Sơ Giải Mã Xuyên Văn Minh — Công Nghệ & Bí Ẩn Nhân Loại",
+      "description": "8 tập (VM-33 đến VM-40)",
+      "coverUrl": "",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su-part-01",
+      "bookId": "book-nhung-khuc-quanh-lich-su",
+      "title": "Bình Minh Nhân Loại, Luật Pháp & Những Đế Chế Đầu Tiên",
+      "description": "8 tập (LS-01 đến LS-08)",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su-part-02",
+      "bookId": "book-nhung-khuc-quanh-lich-su",
+      "title": "Địa Trung Hải, Con Đường Tơ Lụa & Bàn Cờ Các Đế Chế Cổ Đại",
+      "description": "8 tập (LS-09 đến LS-16)",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su-part-03",
+      "bookId": "book-nhung-khuc-quanh-lich-su",
+      "title": "Biển Đông Nam Á Gió Mùa & Cội Nguồn Văn Lang – Âu Lạc",
+      "description": "8 tập (LS-17 đến LS-24)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su-part-04",
+      "bookId": "book-nhung-khuc-quanh-lich-su",
+      "title": "Một Nghìn Năm Bắc Thuộc: Cuộc Đấu Tranh Giữ Bản Sắc & Chủ Quyền",
+      "description": "8 tập (LS-25 đến LS-32)",
+      "coverUrl": "",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-nhung-khuc-quanh-lich-su-part-05",
+      "bookId": "book-nhung-khuc-quanh-lich-su",
+      "title": "Khúc Quanh Thế Kỷ X & Những Quy Luật Lịch Sử Xuyên Thời Đại",
+      "description": "8 tập (LS-33 đến LS-40)",
+      "coverUrl": "",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh-part-01",
+      "bookId": "book-mat-ma-hanh-tinh-xanh",
+      "title": "Hệ Tọa Độ Vô Hình & Cơ Học Thiên Thể Của Trái Đất",
+      "description": "6 tập (L6-DIA-01 đến L6-DIA-06)",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh-part-02",
+      "bookId": "book-mat-ma-hanh-tinh-xanh",
+      "title": "Kiến Tạo Mảng & Điêu Khắc Địa Chất Hàng Triệu Năm",
+      "description": "4 tập (L6-DIA-07 đến L6-DIA-10)",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh-part-03",
+      "bookId": "book-mat-ma-hanh-tinh-xanh",
+      "title": "Đại Dương Không Khí & Động Cơ Khí Hậu Toàn Cầu",
+      "description": "5 tập (L6-DIA-11 đến L6-DIA-15)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh-part-04",
+      "bookId": "book-mat-ma-hanh-tinh-xanh",
+      "title": "Thủy Quyển, Dòng Sông Ngầm & Nhịp Đập Đại Dương",
+      "description": "4 tập (L6-DIA-16 đến L6-DIA-19)",
+      "coverUrl": "",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-mat-ma-hanh-tinh-xanh-part-05",
+      "bookId": "book-mat-ma-hanh-tinh-xanh",
+      "title": "Lớp Vỏ Sự Sống & Dấu Chân Nhân Loại Trên Bản Đồ Địa Lí",
+      "description": "6 tập (L6-DIA-20 đến L6-DIA-25)",
+      "coverUrl": "",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-the-gioi-vi-mo-part-01",
+      "bookId": "book-the-gioi-vi-mo",
+      "title": "Phương Pháp Khoa Học & Thước Đo Vũ Trụ",
+      "description": "3 tập (L6-KHTN-01 đến L6-KHTN-03)",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-the-gioi-vi-mo-part-02",
+      "bookId": "book-the-gioi-vi-mo",
+      "title": "Kiến Trúc Vật Chất, Dưỡng Khí & Khoa Học Vật Liệu",
+      "description": "6 tập (L6-KHTN-04 đến L6-KHTN-09)",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-the-gioi-vi-mo-part-03",
+      "bookId": "book-the-gioi-vi-mo",
+      "title": "Tế Bào, Vi Sinh Vật & Mạng Lưới Ngầm Của Rừng Già",
+      "description": "6 tập (L6-KHTN-10 đến L6-KHTN-15)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-the-gioi-vi-mo-part-04",
+      "bookId": "book-the-gioi-vi-mo",
+      "title": "Cuộc Đổ Bộ Của Thực Vật & Tiến Hóa Động Vật",
+      "description": "5 tập (L6-KHTN-16 đến L6-KHTN-20)",
+      "coverUrl": "",
+      "sortOrder": 4,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-the-gioi-vi-mo-part-05",
+      "bookId": "book-the-gioi-vi-mo",
+      "title": "Lực Vô Hình, Bảo Toàn Năng Lượng & Thiên Văn Đêm Khuya",
+      "description": "10 tập (L6-KHTN-21 đến L6-KHTN-30)",
+      "coverUrl": "",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-thanh-am-sac-mau-part-01",
+      "bookId": "book-thanh-am-sac-mau",
+      "title": "Tâm Lý Học Hành Vi, Bản Sắc & Khoa Học Tự Chủ",
+      "description": "3 tập (L6-BT-01 đến L6-BT-03)",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-thanh-am-sac-mau-part-02",
+      "bookId": "book-thanh-am-sac-mau",
+      "title": "Vật Lý Thanh Âm, Hóa Học Sắc Màu & Lịch Sử Mỹ Thuật",
+      "description": "4 tập (L6-BT-04 đến L6-BT-07)",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T11:22:57+07:00"
+    },
+    {
+      "id": "book-thanh-am-sac-mau-part-03",
+      "bookId": "book-thanh-am-sac-mau",
+      "title": "Kiến Trúc Thích Nghi Khí Hậu, Vật Liệu Tự Nhiên & Kỷ Nguyên Số",
+      "description": "3 tập (L6-BT-08 đến L6-BT-10)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T11:22:57+07:00"
     }
   ],
   "episodes": [
