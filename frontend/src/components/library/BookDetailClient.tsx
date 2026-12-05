@@ -19,6 +19,7 @@ import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { BookPlannedOutline, hasPlannedOutline } from '@/components/library/BookPlannedOutline';
 import {
   BookmarkIcon,
   BookOpenIcon,
@@ -717,7 +718,9 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
               </p>
             </div>
 
-            {book.parts.length > 0 && (
+            {hasPlannedOutline(book) ? (
+              <BookPlannedOutline book={book} accentColor={accentColor} />
+            ) : book.parts.length > 0 && (
               <div className="space-y-2">
                 <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
                   Các phần trong bộ sách ({book.parts.length} phần)
@@ -955,6 +958,16 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             </button>
           </div>
         )}
+
+        {/* 4b. Planned outline (Cuốn -> Tập dự kiến) when the book already has live episodes */}
+        {book.episodes.length > 0 &&
+          hasPlannedOutline(book) &&
+          !searchQuery.trim() &&
+          quickFilter === 'none' && (
+            <div className="pt-3">
+              <BookPlannedOutline book={book} accentColor={accentColor} />
+            </div>
+          )}
 
         {/* 5. Cross-Disciplinary Curiosity Trails (Only on Book TOC, never on Episode Reader) */}
         {resolvedCuriosityTrails.length > 0 && !searchQuery.trim() && quickFilter === 'none' && (

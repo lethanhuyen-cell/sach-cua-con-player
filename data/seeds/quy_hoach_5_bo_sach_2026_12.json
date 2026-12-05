@@ -1,0 +1,448 @@
+{
+  "schemaVersion": "1.0",
+  "approvedAt": "2026-12-04",
+  "approvedBy": "Chủ thư viện (duyệt đề cương 5 Bộ · 20 Cuốn · 100 Tập + 5 Tập Mở đầu)",
+  "note": "Nguồn quy hoạch gốc do Thư viện Đồi Mơ ban hành. Thư viện chỉ quy hoạch, chỉ đạo và trưng bày; toàn bộ khâu viết, vẽ, thu âm thuộc 5 xưởng độc lập tại /Users/mac/Desktop/SÁCH NÓI LITI/. Tên Cuốn (partTitle) phải khớp nguyên văn khi xưởng nộp gói qua ./guibai để tập tự gắn đúng Cuốn.",
+  "commonBook": {
+    "author": "Lê Thanh Uyên",
+    "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+    "rightsConfirmed": true,
+    "tocMode": "thematic",
+    "coverFocalPoint": "center",
+    "defaultAutoNext": true,
+    "showEpisodeNumbers": true,
+    "status": "published"
+  },
+  "series": [
+    {
+      "slug": "chiec-la-ban-giua-rung-thong-tin",
+      "studioFolder": "CHIẾC LA BÀN GIỮA RỪNG THÔNG TIN",
+      "studioCode": "LBTT",
+      "title": "Chiếc La Bàn Giữa Rừng Thông Tin",
+      "subtitle": "Thế giới số, trí tuệ nhân tạo, đồng tiền và luật chơi xã hội quanh ta",
+      "description": "20 câu chuyện tình huống giải mã Internet, thuật toán, trí tuệ nhân tạo, kinh tế học đời thường và luật chơi xã hội — để bạn đọc 11–16 tuổi giữ được chiếc la bàn tỉnh táo giữa rừng thông tin.",
+      "ageRange": "11–16 tuổi",
+      "genreTag": "Thế giới hôm nay + Vườn trí tuệ · Thế giới số, Kinh tế & Công dân",
+      "themePreset": "ochre",
+      "coverUrl": "/images/books/chiec-la-ban-giua-rung-thong-tin-cover.jpg",
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.2",
+        "secondaryLines": ["III.1", "V.1", "III.3"],
+        "audienceBand": "teen_11_15",
+        "recommendedGrades": [6, 7, 8, 9, 10],
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong",
+        "crossCuttingConcepts": ["su-that-bang-chung", "he-thong", "cong-bang-trach-nhiem", "nhan-qua"],
+        "liberalCompetencies": ["nang-luc-so-thong-tin", "tu-duy-phan-bien", "tu-chu-doi-song"],
+        "curriculumAnchors": ["TIN-6:mang-may-tinh-internet", "TIN-6:dao-duc-va-van-hoa-so", "GDCD-6:ton-trong-su-that", "GDCD-6:tiet-kiem", "GDCD-6:quyen-tre-em"],
+        "topicKeywords": ["thuật toán", "trí tuệ nhân tạo", "tin giả", "dữ liệu cá nhân", "tiền tệ", "chuỗi cung ứng", "pháp luật", "nghề nghiệp tương lai"]
+      },
+      "artStyle": "Editorial Ink & Watercolor đời thường hiện đại trên giấy cotton #F8F5EE: nét bút sắt mảnh, màu nước Đồng Cổ – Rêu Rừng, ánh đèn bàn chiều tối; bối cảnh học đường, phố phường, chợ, xưởng, trung tâm dữ liệu vẽ như ký họa; KHÔNG thú bông, KHÔNG neon công nghệ, KHÔNG chữ hay giao diện màn hình đọc được trên tranh.",
+      "voices": [
+        { "voiceKey": "thien-minh", "displayName": "Thiện Minh", "role": "Giọng kể chính — tỉnh táo, ngang tầm thiếu niên", "isDefault": true },
+        { "voiceKey": "female_quynh_anh", "displayName": "Nữ · Quỳnh Anh", "role": "Giọng kể song hành — trong trẻo, mạch lạc" }
+      ],
+      "literaryVoice": "Kể chuyện tình huống đa góc nhìn, xưng 'mình – bạn', ngang tầm 11–16 tuổi; mỗi tập mở bằng một tình huống đời thường có thật (nhóm chat, cửa hàng, sân trường), rồi bóc tách cơ chế, dữ kiện kiểm chứng và để người nghe tự rút kết luận. Không thuyết giảng, không hù dọa công nghệ.",
+      "targetMinutes": "15–20",
+      "parts": [
+        {
+          "title": "Lời mở đầu",
+          "description": "Bản đồ 4 cuốn và chiếc la bàn của cả bộ sách",
+          "plannedEpisodes": [
+            { "code": "00", "title": "Lời mở đầu: Khi cả thế giới nằm gọn trong lòng bàn tay" }
+          ]
+        },
+        {
+          "title": "Cuốn 1: Những Sợi Dây Vô Hình Của Thế Giới Số",
+          "description": "Internet, thuật toán và trí tuệ nhân tạo",
+          "plannedEpisodes": [
+            { "code": "01", "title": "Đường đi thật sự của một tin nhắn xuyên đại dương", "summary": "Cáp quang đáy biển, trung tâm dữ liệu và vật lý đằng sau \"đám mây\"" },
+            { "code": "02", "title": "Vì sao màn hình biết chính xác thứ làm mình mải xem?", "summary": "Thuật toán gợi ý, nền kinh tế sự chú ý và cơ chế cuộn vô tận" },
+            { "code": "03", "title": "Trí tuệ nhân tạo học nói tiếng người như thế nào?", "summary": "Xác suất ngôn ngữ, dữ liệu huấn luyện và ranh giới giữa máy tính với sự thấu cảm" },
+            { "code": "04", "title": "Dấu chân số — Những gì còn ở lại khi ta đã tắt màn hình", "summary": "Dữ liệu cá nhân, quyền riêng tư và cách tự bảo vệ mình trên mạng" },
+            { "code": "05", "title": "Khi bức ảnh và giọng nói cũng có thể được dựng giả", "summary": "Nhận diện nội dung tổng hợp Deepfake và giữ đôi mắt tỉnh táo" }
+          ]
+        },
+        {
+          "title": "Cuốn 2: Tỉnh Táo Giữa Chợ Tin Đồn",
+          "description": "Kiểm chứng sự thật và văn hóa đối thoại",
+          "plannedEpisodes": [
+            { "code": "06", "title": "Vì sao một lời đồn thường chạy nhanh hơn sự thật?", "summary": "Tâm lý học lan truyền, nỗi sợ, sự giật gân và thói quen dừng lại ba nhịp" },
+            { "code": "07", "title": "Chiếc buồng vang — Khi ta tưởng ai cũng nghĩ giống hệt mình", "summary": "Bong bóng lọc thông tin và cách lắng nghe góc nhìn trái chiều" },
+            { "code": "08", "title": "Phân biệt một sự kiện có thật, một ý kiến cá nhân và một lời dẫn dắt", "summary": "Cách đọc số liệu, ảnh cắt cúp và nhận diện ngụy biện" },
+            { "code": "09", "title": "Lòng dũng cảm khi nói câu \"Chuyện này mình cần tìm hiểu thêm\"", "summary": "Sự khiêm nhường tri thức và tinh thần tôn trọng bằng chứng" },
+            { "code": "10", "title": "Bất đồng ý kiến trên mạng mà không làm tổn thương người thật", "summary": "Ứng xử văn minh trong nhóm trò chuyện và giữ gìn phẩm giá nhau" }
+          ]
+        },
+        {
+          "title": "Cuốn 3: Câu Chuyện Của Đồng Tiền & Những Chuyến Hàng Xa",
+          "description": "Kinh tế học đời thường",
+          "plannedEpisodes": [
+            { "code": "11", "title": "Từ vỏ ốc biển đến con số trên màn hình — Tiền có giá trị từ đâu?", "summary": "Bản chất niềm tin của tiền tệ, trao đổi hàng hóa và lạm phát dễ hiểu" },
+            { "code": "12", "title": "Hành trình đi qua nhiều quốc gia của một chiếc áo thun", "summary": "Chuỗi cung ứng toàn cầu, sức lao động và giá trị thật đằng sau món đồ" },
+            { "code": "13", "title": "Vì sao bảng hiệu giảm giá lại hay khiến ta tiêu nhiều hơn dự định?", "summary": "Tâm lý học tiêu dùng, mỏ neo giá và khái niệm chi phí cơ hội" },
+            { "code": "14", "title": "Ba chiếc lọ của sự tự chủ — Giữ gìn, sẻ chia và gieo hạt dài hạn", "summary": "Quản lý tiền tiêu vặt, sức mạnh của tích lũy và phân biệt \"cần\" với \"muốn\"" },
+            { "code": "15", "title": "Một tiệm bánh nhỏ đầu phố vận hành như một nền kinh tế thu gọn", "summary": "Doanh thu, chi phí, rủi ro, chữ tín và sự sáng tạo giá trị" }
+          ]
+        },
+        {
+          "title": "Cuốn 4: Luật Chơi Chung & Những Người Mở Đường",
+          "description": "Pháp luật, công dân và nghề nghiệp",
+          "plannedEpisodes": [
+            { "code": "16", "title": "Vì sao một trận bóng hay một đất nước đều cần luật chơi công bằng?", "summary": "Ý nghĩa của pháp luật, quy ước chung và sự bảo vệ kẻ yếu" },
+            { "code": "17", "title": "Quyền được an toàn, được lên tiếng và trách nhiệm đi cùng tự do", "summary": "Quyền trẻ em, ranh giới pháp lý và cách tìm điểm tựa tin cậy" },
+            { "code": "18", "title": "Những hệ thống âm thầm giữ cho thành phố sáng đèn và sạch nước mỗi ngày", "summary": "Hạ tầng công cộng, ngân sách chung và ý thức công dân" },
+            { "code": "19", "title": "Khi những nghề cũ đổi thay và những công việc mới mở ra", "summary": "Bản đồ nghề nghiệp tương lai và những phẩm chất con người không máy móc nào thay thế" },
+            { "code": "20", "title": "Làm một người tử tế và độc lập bắt đầu từ những lựa chọn nhỏ hằng ngày", "summary": "Tổng kết chiếc la bàn tư duy và trách nhiệm khi bước ra xã hội" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mua-cay-thay-la-moi",
+      "studioFolder": "MÙA CÂY THAY LÁ MỚI",
+      "studioCode": "MCTL",
+      "title": "Mùa Cây Thay Lá Mới",
+      "subtitle": "Chuyện cơ thể đang lớn, bộ não tuổi mười hai và những cơn sóng cảm xúc",
+      "description": "20 cuộc trò chuyện khoa học ấm áp, kín đáo về cơ thể dậy thì, bộ não tuổi thiếu niên, giấc ngủ và cảm xúc — người bạn đồng hành cho tuổi 10–14 trong mùa chuyển cấp.",
+      "ageRange": "10–14 tuổi",
+      "genreTag": "Lớn lên mỗi ngày · Cơ thể, Não bộ & Cảm xúc tuổi dậy thì",
+      "themePreset": "rosewood",
+      "coverUrl": "/images/books/mua-cay-thay-la-moi-cover.jpg",
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.1",
+        "secondaryLines": ["IV.2", "IV.3"],
+        "audienceBand": "bridge_8_12",
+        "recommendedGrades": [5, 6, 7, 8],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong",
+        "crossCuttingConcepts": ["bien-doi-tien-hoa", "he-thong", "can-bang-ben-vung", "ban-sac-coi-nguon"],
+        "liberalCompetencies": ["tu-nhan-thuc-cam-xuc", "tu-chu-doi-song", "thau-cam-nhan-van"],
+        "curriculumAnchors": ["KHTN-8:co-the-nguoi", "GDCD-6:tu-nhan-thuc-ban-than", "HDTN-6:thich-ung-moi-truong-moi"],
+        "topicKeywords": ["tuổi dậy thì", "hormone", "não bộ thiếu niên", "giấc ngủ", "dinh dưỡng", "cảm xúc", "tự trọng", "ranh giới cơ thể"]
+      },
+      "artStyle": "Màu nước giao mùa & góc phòng ấm trên giấy cotton #F8F5EE: nét bút sắt mảnh, sắc Gỗ Hồng – xanh xô thơm – kem; ẩn dụ cây non thay lá, cửa sổ, bàn học, sân trường; hình người vẽ kín đáo, tôn trọng, không tả giải phẫu nhạy cảm; KHÔNG hoạt hình trẻ con, KHÔNG chữ trên tranh.",
+      "voices": [
+        { "voiceKey": "female_quynh_anh", "displayName": "Nữ · Quỳnh Anh", "role": "Giọng kể chính — chị bác sĩ/tâm lý học điềm đạm", "isDefault": true },
+        { "voiceKey": "male_thien_tam_duc", "displayName": "Nam · Thiền Tâm Đức", "role": "Giọng kể song hành — anh trai trầm ấm" }
+      ],
+      "literaryVoice": "Tâm tình khoa học ấm áp, kín đáo như người anh/chị làm bác sĩ – tâm lý học; xưng 'mình – bạn'; giải tỏa ngượng ngùng bằng kiến thức chuẩn y học (nguồn Bộ Y tế, WHO, hiệp hội nhi khoa), không phán xét, không hù dọa; tập nhạy cảm (Tập 04, 05, 15, 18) bắt buộc rà soát y khoa và an toàn trẻ em kỹ hơn.",
+      "targetMinutes": "14–18",
+      "parts": [
+        {
+          "title": "Lời mở đầu",
+          "description": "Khu vườn đang âm thầm vươn cành",
+          "plannedEpisodes": [
+            { "code": "00", "title": "Lời mở đầu: Khu vườn đang âm thầm vươn cành trong đêm" }
+          ]
+        },
+        {
+          "title": "Cuốn 1: Bản Giao Hưởng Của Cơ Thể Đang Lớn",
+          "description": "Sinh học dậy thì văn minh, nhẹ nhàng",
+          "plannedEpisodes": [
+            { "code": "01", "title": "Những người đưa thư tí hon mang tên hormone", "summary": "Cách tuyến yên đánh thức mùa lớn khôn của mỗi cơ thể" },
+            { "code": "02", "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?", "summary": "Nhịp sinh học riêng của từng người, sụn tăng trưởng và sự tự tin về vóc dáng" },
+            { "code": "03", "title": "Khi giọng nói trầm xuống, làn da đổi khác và cơ thể cần cách chăm sóc mới", "summary": "Khoa học về vỡ giọng, tuyến mồ hôi, làn da tuổi dậy thì và nếp vệ sinh" },
+            { "code": "04", "title": "Những chu kỳ tự nhiên và tín hiệu sức khỏe cần được lắng nghe", "summary": "Kiến thức sinh lý chuẩn mực, tinh tế, giúp xóa bỏ mặc cảm hay ngượng ngùng" },
+            { "code": "05", "title": "Chiếc khiên ranh giới — Cơ thể này thuộc về sự tôn trọng của chính bạn", "summary": "An toàn thân thể, sự đồng thuận và quyền từ chối dứt khoát" }
+          ]
+        },
+        {
+          "title": "Cuốn 2: Công Trường Đang Xây Trong Bộ Não Tuổi Mười Hai",
+          "description": "Não bộ, giấc ngủ và sức bền",
+          "plannedEpisodes": [
+            { "code": "06", "title": "Bộ não tuổi thiếu niên đang mở lại những con đường nào?", "summary": "Quá trình tỉa gọn khớp thần kinh và thời điểm vàng để hình thành thói quen tốt" },
+            { "code": "07", "title": "Cuộc trò chuyện giữa \"trạm báo động cảm xúc\" và \"người thuyền trưởng lý trí\"", "summary": "Hạch hạnh nhân và vỏ não trước trán — vì sao đôi lúc mình bốc đồng rồi lại tiếc" },
+            { "code": "08", "title": "Bí mật của chiếc đồng hồ ngủ muộn và ca trực đêm dọn dẹp bộ não", "summary": "Melatonin tuổi dậy thì, giấc ngủ sâu củng cố trí nhớ và giải mã giấc mơ" },
+            { "code": "09", "title": "Đĩa thức ăn nuôi lớn cả chiều cao lẫn sự bình tĩnh bên trong", "summary": "Đường huyết, vi chất, hệ trục ruột – não và năng lượng học tập" },
+            { "code": "10", "title": "Khi đôi mắt mỏi vì màn hình và cơ thể thèm được sải bước ngoài nắng", "summary": "Cơ học vận động, ánh sáng tự nhiên và cách giải phóng căng thẳng thể chất" }
+          ]
+        },
+        {
+          "title": "Cuốn 3: Đọc Tên Những Cơn Sóng Bên Trong Mình",
+          "description": "Cảm xúc, sự tự ti và lòng tự trọng",
+          "plannedEpisodes": [
+            { "code": "11", "title": "Cảm giác vừa muốn làm người lớn, vừa ước được bé lại thêm một chút", "summary": "Tâm lý giao thời tuổi 10–14 và nỗi bỡ ngỡ ngày chuyển cấp" },
+            { "code": "12", "title": "Khi cơn giận hay nỗi buồn kéo tới mà chưa kịp gọi thành tên", "summary": "Cơ chế hạ nhiệt cảm xúc bằng hơi thở và khả năng tự quan sát nội tâm" },
+            { "code": "13", "title": "Chiếc đèn sân khấu tưởng tượng — Ngỡ rằng cả lớp đang nhìn vết mực trên áo mình", "summary": "Hiệu ứng Spotlight trong tâm lý học giúp cởi bỏ nỗi sợ bị soi xét" },
+            { "code": "14", "title": "Đừng đem hậu trường lộn xộn của mình so với khung hình đẹp nhất của người khác", "summary": "Áp lực ngoại hình, điểm số và cách đối xử dịu dàng với bản thân" },
+            { "code": "15", "title": "Khi đám mây buồn ở lại quá lâu — Can đảm tìm một bàn tay nâng đỡ", "summary": "Nhận diện dấu hiệu quá tải tâm lý và cách mở lời với người lớn tin cậy" }
+          ]
+        },
+        {
+          "title": "Cuốn 4: Lớn Lên Giữa Mái Nhà & Sân Trường",
+          "description": "Gia đình, bạn bè và nếp tự lập",
+          "plannedEpisodes": [
+            { "code": "16", "title": "Vì sao dạo này mình thích khép cửa phòng nhưng vẫn mong bố mẹ hiểu?", "summary": "Nhu cầu khoảng trời riêng và nghệ thuật trò chuyện cùng cha mẹ" },
+            { "code": "17", "title": "Sức nặng của câu nói \"Trong nhóm ai cũng làm vậy\"", "summary": "Áp lực đồng trang lứa và cách giữ chính kiến mà vẫn hòa đồng" },
+            { "code": "18", "title": "Những rung động đầu đời trong trẻo như nắng sớm sân trường", "summary": "Hiểu về sự quý mến tuổi học trò bằng sự tôn trọng và lành mạnh" },
+            { "code": "19", "title": "Tự xếp lịch ngày, tự chăm góc nhỏ — Niềm vui vững chãi của người tự lập", "summary": "Phương pháp tự học không kiệt sức, chăm sóc không gian sống và an toàn cá nhân" },
+            { "code": "20", "title": "Lá thư gửi chính mình trên hành trình khôn lớn", "summary": "Khép lại bộ sách bằng niềm tin vào nhịp trưởng thành riêng của mỗi người" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "den-long-ke-chuyen-dat-viet",
+      "studioFolder": "ĐÈN LỒNG KỂ CHUYỆN ĐẤT VIỆT",
+      "studioCode": "DLKC",
+      "title": "Đèn Lồng Kể Chuyện Đất Việt",
+      "subtitle": "Đồng thoại mùa màng, nếp làng và những huyền tích dịu dàng cho bé trước giờ ngủ",
+      "description": "20 câu chuyện êm dịu về bốn mùa quê Việt, đôi bàn tay khéo của làng nghề, những tích xưa nhân hậu và dặm dài đất nước — để bé 4–10 tuổi theo ánh đèn lồng đi vào giấc ngủ.",
+      "ageRange": "4–10 tuổi",
+      "genreTag": "Chuyện xưa và thế giới + Vườn trí tuệ · Đồng thoại & Huyền tích Việt",
+      "themePreset": "ochre",
+      "coverUrl": "/images/books/den-long-ke-chuyen-dat-viet-cover.jpg",
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.2",
+        "secondaryLines": ["VI.1", "I.3", "II.3"],
+        "audienceBand": "child_4_10",
+        "recommendedGrades": [1, 2, 3, 4, 5],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "crossCuttingConcepts": ["ban-sac-coi-nguon", "can-bang-ben-vung", "cai-dep-hai-hoa", "tuong-thuoc-ket-noi"],
+        "liberalCompetencies": ["thau-cam-nhan-van", "cam-thu-tham-my"],
+        "curriculumAnchors": ["TNXH-1-3:cong-dong-dia-phuong", "TV-1-5:truyen-co-tich-truyen-thuyet", "LSDL-4:dia-phuong-va-vung-mien"],
+        "topicKeywords": ["bốn mùa", "làng nghề", "huyền tích Việt", "Trung thu", "Tết", "đồng thoại", "quê hương", "biển đảo"]
+      },
+      "artStyle": "Màu nước trên chất giấy dó cảnh sắc làng quê Việt: nét bút sắt mảnh, sắc vàng đèn lồng – chàm hoàng hôn – xanh tre; bối cảnh nhà ngói, lũy tre, ao sen, ruộng bậc thang, phố cổ Việt Nam (KHÔNG nhà châu Âu); góc nhìn ngang tầm mắt bé 30–50 cm; KHÔNG chi tiết dữ dội, KHÔNG chữ trên tranh.",
+      "voices": [
+        { "voiceKey": "female_my_duyen", "displayName": "Nữ · Mỹ Duyên", "role": "Giọng kể chính — ấm ru ngủ", "isDefault": true },
+        { "voiceKey": "male_thien_tam_duc", "displayName": "Nam · Thiền Tâm Đức", "role": "Giọng kể song hành — ông/bố kể chuyện" }
+      ],
+      "literaryVoice": "Đồng thoại – tích xưa giàu chất thơ, câu ngắn, nhịp ru chậm trước giờ ngủ; từ vựng gần gũi lứa 4–10; kể lại huyền tích theo hướng nhân hậu, lọc bỏ chi tiết dữ dằn/bạo lực; tuyệt đối không có tình tiết trẻ dễ bắt chước gây nguy hiểm (nghịch lửa, nếm lá lạ, lội nước một mình). Khác biệt hẳn với thế giới thú rừng ôn đới của Lim và Vacci.",
+      "targetMinutes": "10–14",
+      "parts": [
+        {
+          "title": "Lời mở đầu",
+          "description": "Ngọn đèn giấy dó bên hiên nhà",
+          "plannedEpisodes": [
+            { "code": "00", "title": "Lời mở đầu: Ngọn đèn giấy dó bên hiên nhà ngói cổ" }
+          ]
+        },
+        {
+          "title": "Cuốn 1: Bốn Mùa Thức Dậy Quanh Hiên Nhà",
+          "description": "Đồng thoại thiên nhiên và mùa màng quê Việt",
+          "plannedEpisodes": [
+            { "code": "01", "title": "Mưa bụi tháng Giêng và chiếc búp bàng non mở mắt", "summary": "Hơi ẩm mùa xuân miền Bắc, hạt mầm cựa mình sau giấc ngủ đông" },
+            { "code": "02", "title": "Chú Đom Đóm thắp đèn bên bụi tre đầu hạ", "summary": "Đêm hè bờ ao, tiếng ếch gọi mưa rào và đốm sáng xanh dịu mát" },
+            { "code": "03", "title": "Hạt lúa nếp non tắm sương thu để hóa thành cốm mới", "summary": "Gió heo may, nhịp chày giã cốm khẽ khàng và hương lá sen già" },
+            { "code": "04", "title": "Con nước nổi hiền hòa và bông điên điển vàng bên mũi xuồng", "summary": "Mùa nước về trên đồng bằng phương Nam, cá linh non và đất phù sa" },
+            { "code": "05", "title": "Bếp trấu ấm tháng Chạp và nồi bánh chưng thức nghe giao thừa", "summary": "Hơi ấm mùa đông, tàu lá dong xanh và niềm vui sum họp cuối năm" }
+          ]
+        },
+        {
+          "title": "Cuốn 2: Đôi Bàn Tay Khéo Của Những Làng Nghề Xưa",
+          "description": "Tinh hoa thủ công Việt kể cho trẻ nhỏ",
+          "plannedEpisodes": [
+            { "code": "06", "title": "Hạt đất sét xoay tròn trên bàn gốm bên bờ sông Hồng", "summary": "Hành trình từ đất bùn thành chiếc bát men ngọc ấm tay" },
+            { "code": "07", "title": "Con tằm ăn lá dâu xanh và sợi tơ vàng hong nắng sớm", "summary": "Vòng đời kỳ diệu của tằm và khung cửi dệt lụa mềm như mây" },
+            { "code": "08", "title": "Tờ giấy dó thơm mùi vỏ cây và bức tranh đàn gà bên mẹ", "summary": "Cách làm giấy dó, màu trắng vỏ điệp và sắc vàng hoa hòe dân gian" },
+            { "code": "09", "title": "Mười sáu vòng tre mảnh khâu nên chiếc nón lá che nghiêng", "summary": "Sự kiên nhẫn của người thợ nón và tiếng mưa rơi lộp độp trên tàu lá cọ" },
+            { "code": "10", "title": "Hạt muối trắng kết tinh từ sóng biển và nắng gió miền Trung", "summary": "Ô ruộng muối soi bóng mây trời và vị mặn quý giá của biển cả" }
+          ]
+        },
+        {
+          "title": "Cuốn 3: Những Tích Xưa Hiền Hòa Dưới Ánh Trăng",
+          "description": "Huyền tích Việt kể lại thuần hậu, êm dịu",
+          "plannedEpisodes": [
+            { "code": "11", "title": "Hạt giống đen trên đảo vắng và vị ngọt của quả dưa đỏ lòng", "summary": "Tích Mai An Tiêm kể theo mạch yêu lao động, lắng nghe chim biển và gió cát" },
+            { "code": "12", "title": "Chiếc bánh tròn như bầu trời, chiếc bánh vuông như mặt đất", "summary": "Tích Lang Liêu và tấm lòng thơm thảo gửi vào hạt nếp quê nhà" },
+            { "code": "13", "title": "Tiếng đàn bầu làm yên con sóng và niêu cơm ấm mãi không vơi", "summary": "Tích xưa lọc bỏ chi tiết dữ dằn, giữ trọn lòng nhân ái và thanh âm hòa hiếu" },
+            { "code": "14", "title": "Gốc đa già, chú Cuội và vầng trăng rằm soi sáng sân gạch", "summary": "Đêm Trung thu rước đèn ông sao và trí tưởng tượng trong trẻo nhìn lên cung trăng" },
+            { "code": "15", "title": "Mặt hồ xanh sương sớm và thanh kiếm trả về làn nước yên bình", "summary": "Tích Hồ Gươm kể nhẹ nhàng như khúc ca yêu chuộng sự bình yên" }
+          ]
+        },
+        {
+          "title": "Cuốn 4: Dặm Dài Đất Nước Từ Đỉnh Núi Tới Biển Khơi",
+          "description": "Du ký êm đềm khắp mọi miền Tổ quốc",
+          "plannedEpisodes": [
+            { "code": "16", "title": "Những bậc thang lúa chín chạm mây trên sườn núi cao", "summary": "Mùa vàng vùng cao phía Bắc, tiếng suối reo và làn sương sớm" },
+            { "code": "17", "title": "Dòng sông Hương chảy chậm qua kinh thành rêu phong", "summary": "Nhịp cầu Trường Tiền, tiếng chuông chiều và vẻ trầm mặc cố đô Huế" },
+            { "code": "18", "title": "Rừng thông reo và bếp lửa ấm trong ngôi nhà dài cao nguyên", "summary": "Đất đỏ bazan, hương hoa cà phê trắng và nhịp sống hiền hòa Tây Nguyên" },
+            { "code": "19", "title": "Đêm phố cổ Hội An thả đèn hoa đăng trôi nhẹ trên sông Hoài", "summary": "Mái ngói cổ phủ rêu, đèn lồng lụa và bến thuyền xưa yên ả" },
+            { "code": "20", "title": "Ngọn hải đăng thức canh giấc ngủ nơi đảo xa sóng vỗ", "summary": "Biển đảo quê hương xanh thẳm, cánh chim hải âu và ánh đèn dẫn lối trong đêm" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nhung-ngon-den-ben-kia-bau-troi",
+      "studioFolder": "NHỮNG NGỌN ĐÈN BÊN KIA BẦU TRỜI",
+      "studioCode": "NDBT",
+      "title": "Những Ngọn Đèn Bên Kia Bầu Trời",
+      "subtitle": "Chuyện bầu trời đêm, các hành tinh xa và hành trình của ánh sáng",
+      "description": "20 đêm thiên văn chậm rãi đi từ Mặt Trăng, Hệ Mặt Trời, đời sống các vì sao tới dải Ngân Hà — để cả nhà cùng ngước nhìn bầu trời và thấy mái nhà Trái Đất dịu dàng biết bao.",
+      "ageRange": "8–15 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú · Thiên văn & Vũ trụ",
+      "themePreset": "moss",
+      "coverUrl": "/images/books/nhung-ngon-den-ben-kia-bau-troi-cover.jpg",
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.1",
+        "secondaryLines": ["I.4", "II.1"],
+        "audienceBand": "family_all",
+        "recommendedGrades": [3, 4, 5, 6, 7, 8, 9],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "du-ky-nhap-vai",
+        "crossCuttingConcepts": ["quy-luat-mau-hinh", "he-thong", "phat-kien-sang-tao", "can-bang-ben-vung"],
+        "liberalCompetencies": ["tu-duy-he-thong", "cam-thu-tham-my", "tu-duy-phan-bien"],
+        "curriculumAnchors": ["KHTN-6:trai-dat-va-bau-troi", "KHTN-6:he-mat-troi-ngan-ha", "DIA-6:trai-dat-trong-he-mat-troi"],
+        "topicKeywords": ["Mặt Trăng", "Hệ Mặt Trời", "sao băng", "tinh vân", "lỗ đen", "kính thiên văn", "Ngân Hà", "ô nhiễm ánh sáng"]
+      },
+      "artStyle": "Màu nước bầu trời chàm sâu & ánh sao vàng đồng cổ trên giấy cotton: nét bút sắt mảnh, sắc chàm – rêu đêm – vàng đồng cổ; cảnh người quan sát gần (sân thượng, đồi cỏ, đài thiên văn nhỏ) xen tranh vũ trụ mềm mại; KHÔNG neon sci-fi, KHÔNG kinh dị không gian, KHÔNG chữ trên tranh.",
+      "voices": [
+        { "voiceKey": "male_thien_tam_duc", "displayName": "Nam · Thiền Tâm Đức", "role": "Giọng kể chính — trầm đêm khoan thai", "isDefault": true },
+        { "voiceKey": "female_quynh_anh", "displayName": "Nữ · Quỳnh Anh", "role": "Giọng kể song hành — trong trẻo" }
+      ],
+      "literaryVoice": "Du ký bầu trời giàu hình ảnh, nhịp chậm mênh mang hợp nghe trước giờ ngủ cho cả nhà; mọi số liệu thiên văn kiểm chứng nguồn cấp 1 (NASA, ESA, IAU, Vietnam National Space Center), làm tròn dễ nghe và bung số thành chữ khi thu âm; lỗ đen, va chạm thiên thạch kể kỳ vĩ mà không gây sợ hãi.",
+      "targetMinutes": "15–20",
+      "parts": [
+        {
+          "title": "Lời mở đầu",
+          "description": "Khi bầu trời đêm mở cửa",
+          "plannedEpisodes": [
+            { "code": "00", "title": "Lời mở đầu: Khi đèn phòng ngủ tắt đi, bầu trời đêm mới mở cửa" }
+          ]
+        },
+        {
+          "title": "Cuốn 1: Những Người Láng Giềng Quanh Ngọn Lửa Mặt Trời",
+          "description": "Hệ Mặt Trời",
+          "plannedEpisodes": [
+            { "code": "01", "title": "Mặt Trăng — Người bạn lặng lẽ giữ nhịp thủy triều cho biển cả", "summary": "Nguồn gốc Mặt Trăng, trăng tròn trăng khuyết và bề mặt bụi xám tĩnh mịch" },
+            { "code": "02", "title": "Hành trình vạn năm của một hạt ánh sáng từ lõi Mặt Trời tới hiên nhà", "summary": "Cách ngôi sao mẹ sưởi ấm sự sống suốt bốn tỷ rưỡi năm" },
+            { "code": "03", "title": "Sao Hỏa đỏ màu gỉ sắt và dấu tích những dòng sông cổ đã ngủ quên", "summary": "Thung lũng, núi lửa khổng lồ và những chiếc xe tự hành lăn bánh trong đêm lạnh" },
+            { "code": "04", "title": "Sao Mộc, Sao Thổ và vũ điệu của những vành đai băng lấp lánh", "summary": "Các hành tinh khí khổng lồ và chiếc nhẫn đá băng quay không ngừng nghỉ" },
+            { "code": "05", "title": "Đại dương nước ấm ẩn sâu dưới lớp vỏ băng của những mặt trăng xa", "summary": "Europa, Enceladus và câu hỏi về mầm sống nơi rìa Hệ Mặt Trời" }
+          ]
+        },
+        {
+          "title": "Cuốn 2: Đời Sống Của Những Vì Sao & Bụi Vũ Trụ",
+          "description": "Vật lý thiên văn dịu dàng",
+          "plannedEpisodes": [
+            { "code": "06", "title": "Sao băng thực chất là hạt cát vũ trụ lướt qua tấm chăn khí quyển", "summary": "Sao chổi, mưa sao băng và cách bầu khí quyển che chở giấc ngủ Trái Đất" },
+            { "code": "07", "title": "Vườn ươm tinh vân — Nơi những ngôi sao mới chào đời từ mây bụi lạnh", "summary": "Cách lực hấp dẫn gom bụi khí thắp lên ngọn đèn sao đầu tiên" },
+            { "code": "08", "title": "Vì sao trên bầu trời có ngôi sao xanh trắng, vàng ấm và đỏ thẫm?", "summary": "Màu sắc, nhiệt độ và cuộc đời dài hàng tỷ năm của các vì sao" },
+            { "code": "09", "title": "Nguyên tử sắt trong dòng máu ta từng được rèn từ lòng một ngôi sao cổ", "summary": "Sự hình thành các nguyên tố hóa học nối kết con người với vũ trụ" },
+            { "code": "10", "title": "Lỗ đen — Nơi không gian uốn cong và chiếc đồng hồ trôi chậm lại", "summary": "Giải mã lỗ đen và hấp dẫn bằng hình ảnh dễ hiểu, kỳ vĩ mà không đáng sợ" }
+          ]
+        },
+        {
+          "title": "Cuốn 3: Đôi Mắt Loài Người Ngước Nhìn Đêm Thẳm",
+          "description": "Lịch sử quan sát và thám hiểm không gian",
+          "plannedEpisodes": [
+            { "code": "11", "title": "Khi người đi biển và người làm ruộng xưa đọc lịch trên các chòm sao", "summary": "Sao Bắc Đẩu, sao Hôm – sao Mai và bản đồ bầu trời của người xưa" },
+            { "code": "12", "title": "Đêm Galileo hướng ống kính nhỏ lên trời và thấy bốn mặt trăng quanh Sao Mộc", "summary": "Khoảnh khắc con người nhận ra vũ trụ rộng lớn hơn mọi suy đoán cũ" },
+            { "code": "13", "title": "Chiếc đĩa vàng trên tàu Voyager mang tiếng mưa rơi bay ra khoảng không giữa các vì sao", "summary": "Thông điệp của nhân loại và bức ảnh Trái Đất chỉ nhỏ bằng một chấm xanh mờ" },
+            { "code": "14", "title": "Một ngày trôi bồng bềnh và mười sáu lần ngắm bình minh trên Trạm Vũ trụ", "summary": "Cách phi hành gia ăn, ngủ, làm việc và nhìn xuống Trái Đất trong đêm" },
+            { "code": "15", "title": "Kính thiên văn không gian — Cỗ máy thời gian thu lại ánh sáng từ thuở sơ khai", "summary": "Vì sao nhìn sâu vào vũ trụ cũng chính là nhìn ngược về quá khứ" }
+          ]
+        },
+        {
+          "title": "Cuốn 4: Dải Ngân Hà Rộng Lớn & Ngôi Nhà Xanh Duy Nhất",
+          "description": "Thiên hà và sinh thái bóng đêm",
+          "plannedEpisodes": [
+            { "code": "16", "title": "Dải Ngân Hà — Thành phố bốn trăm tỷ ngôi sao mà ta đang sống ở rìa tĩnh lặng", "summary": "Cấu trúc xoắn ốc của thiên hà và dải sông sao vắt ngang bầu trời mùa hạ" },
+            { "code": "17", "title": "Làm sao nhà thiên văn biết có những hành tinh xa chưa từng ai chụp ảnh trực tiếp?", "summary": "Cái nháy mắt rất khẽ của ngôi sao khi một ngoại hành tinh đi ngang qua" },
+            { "code": "18", "title": "Giữa hàng tỷ thiên hà, vì sao khoảng không vũ trụ vẫn yên ắng đến vậy?", "summary": "Nghịch lý Fermi và sự trân quý đối với sự sống có ý thức" },
+            { "code": "19", "title": "Giữ lại bóng đêm tự nhiên và bầu trời đầy sao cho muôn loài ngủ yên", "summary": "Ô nhiễm ánh sáng đô thị, đàn chim định hướng bằng sao và nhịp sinh học đêm" },
+            { "code": "20", "title": "Ngước lên thật xa để thấy mái nhà Trái Đất dịu dàng biết nhường nào", "summary": "Hiệu ứng Toàn cảnh — Overview Effect — khép lại bộ sách trong sự lắng dịu" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hat-giong-trong-tung-tieng-noi",
+      "studioFolder": "HẠT GIỐNG TRONG TỪNG TIẾNG NÓI",
+      "studioCode": "HGTN",
+      "title": "Hạt Giống Trong Từng Tiếng Nói",
+      "subtitle": "Đời sống kỳ thú của tiếng Việt, ca dao và những câu chuyện nuôi lớn tâm hồn",
+      "description": "20 tản văn – câu chuyện khám phá âm nhạc của tiếng Việt, kho tàng ca dao, thần thoại, văn chương và nghệ thuật lắng nghe — gieo vào tuổi 8–14 tình yêu tự nhiên với tiếng mẹ đẻ.",
+      "ageRange": "8–14 tuổi",
+      "genreTag": "Vườn trí tuệ · Tiếng Việt, Ca dao & Văn chương",
+      "themePreset": "lavender",
+      "coverUrl": "/images/books/hat-giong-trong-tung-tieng-noi-cover.jpg",
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.2",
+        "secondaryLines": ["VI.1", "II.2"],
+        "audienceBand": "bridge_8_12",
+        "recommendedGrades": [3, 4, 5, 6, 7, 8],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "crossCuttingConcepts": ["ban-sac-coi-nguon", "cai-dep-hai-hoa", "tuong-thuoc-ket-noi", "da-goc-nhin"],
+        "liberalCompetencies": ["cam-thu-tham-my", "thau-cam-nhan-van", "tu-nhan-thuc-cam-xuc"],
+        "curriculumAnchors": ["NV-6:tho-luc-bat", "NV-6:truyen-thuyet-co-tich", "NV-6:tu-muon", "NV-6:bien-phap-tu-tu"],
+        "topicKeywords": ["thanh điệu", "từ láy", "từ mượn", "phương ngữ", "chữ Nôm", "lục bát", "ca dao", "thần thoại", "ngụ ngôn", "lắng nghe"]
+      },
+      "artStyle": "Màu nước thư phòng & cảnh sắc văn chương Việt trên giấy cotton: nét bút sắt mảnh, sắc oải hương – kem – xanh mạ – mực tàu; hình ảnh trang sách mở, hạt mầm, bút lông, nghiên mực, hiên nhà, cánh cò, võng trưa; KHÔNG chữ Quốc ngữ/Hán Nôm đọc được trên tranh, KHÔNG sao chép minh họa sách đã xuất bản.",
+      "voices": [
+        { "voiceKey": "female_quynh_anh", "displayName": "Nữ · Quỳnh Anh", "role": "Giọng kể chính — trong trẻo rõ thanh điệu", "isDefault": true },
+        { "voiceKey": "female_my_duyen", "displayName": "Nữ · Mỹ Duyên", "role": "Giọng kể song hành — ấm mượt ca dao, hát ru" }
+      ],
+      "literaryVoice": "Tản văn – kể chuyện văn học tinh tế, không giảng văn, không ngữ pháp nhà trường; trích dẫn ca dao, tục ngữ thuộc kho tàng dân gian; tác phẩm còn bảo hộ (ví dụ Hoàng tử bé bản dịch hiện hành, đồng thoại Việt Nam hiện đại) chỉ được giới thiệu, bình luận và trích ngắn hợp lý có ghi nguồn — tuyệt đối không đọc lại nguyên văn hay phóng tác; ưu tiên tự dịch mới từ nguyên bản đã thuộc phạm vi công cộng (Aesop, La Fontaine).",
+      "targetMinutes": "14–18",
+      "parts": [
+        {
+          "title": "Lời mở đầu",
+          "description": "Tiếng gọi đầu tiên của tiếng mẹ đẻ",
+          "plannedEpisodes": [
+            { "code": "00", "title": "Lời mở đầu: Tiếng \"ơi\" ngân dài bên thềm nhà lúc chiều buông" }
+          ]
+        },
+        {
+          "title": "Cuốn 1: Cuộc Phiêu Lưu Kỳ Lạ Của Chữ Nghĩa Tiếng Việt",
+          "description": "Từ nguyên và vẻ đẹp tiếng mẹ đẻ",
+          "plannedEpisodes": [
+            { "code": "01", "title": "Sáu thanh điệu như sáu nốt nhạc làm nên hơi thở tiếng Việt", "summary": "Âm hưởng trầm bổng bằng – trắc và khả năng gợi thanh điệu độc đáo" },
+            { "code": "02", "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?", "summary": "Sự tinh tế khi người Việt quan sát tự nhiên và lòng người" },
+            { "code": "03", "title": "Những từ \"đi du lịch\" qua đại dương để góp mặt trong bữa cơm hằng ngày", "summary": "Lịch sử giao thoa văn hóa ẩn sau các lớp từ mượn quen thuộc" },
+            { "code": "04", "title": "Giọng Bắc, giọng Trung, giọng Nam — Ba nhánh sông chung một cội nguồn", "summary": "Vẻ đẹp phương ngữ vùng miền và những từ cổ còn lưu giữ trong lời quê" },
+            { "code": "05", "title": "Từ nét khắc trên chuông đồng, chữ Nôm xưa đến mặt chữ Quốc ngữ hôm nay", "summary": "Câu chuyện bao thế hệ nâng niu và ký âm tiếng nói dân tộc" }
+          ]
+        },
+        {
+          "title": "Cuốn 2: Khúc Hát Lục Bát & Kho Tàng Lời Xưa",
+          "description": "Ca dao, thành ngữ và trí tuệ dân gian",
+          "plannedEpisodes": [
+            { "code": "06", "title": "Vì sao nhịp sáu – tám của câu lục bát nghe êm như tiếng võng trưa hè?", "summary": "Cấu trúc nối vần lưng tự nhiên khiến câu thơ dân gian truyền miệng trăm năm" },
+            { "code": "07", "title": "Giải mã đời sống đồng ruộng và bến đò ẩn sau những câu thành ngữ quen miệng", "summary": "Nguồn gốc thực tế của \"chân ướt chân ráo\", \"nước đổ lá khoai\", \"mưa dầm thấm lâu\"" },
+            { "code": "08", "title": "Khi ông bà đọc mây, ngắm trăng và nhìn cánh chuồn chuồn để đoán nắng mưa", "summary": "Khoa học khí tượng kinh nghiệm đúc kết thành tục ngữ ngắn gọn" },
+            { "code": "09", "title": "Những bài đồng dao đánh thức nhịp điệu ngôn ngữ đầu tiên của tuổi thơ", "summary": "Âm vang trong trẻo của đồng dao gắn với trò chơi sân nhà" },
+            { "code": "10", "title": "Khúc hát ru — Thư viện văn chương đầu đời mỗi người nghe từ thuở nằm nôi", "summary": "Tình cảm gia đình và nhịp vỗ về tâm trí trong điệu ru ba miền" }
+          ]
+        },
+        {
+          "title": "Cuốn 3: Những Câu Chuyện Lớn Lên Cùng Nhân Loại",
+          "description": "Thần thoại, ngụ ngôn và văn chương chọn lọc",
+          "plannedEpisodes": [
+            { "code": "11", "title": "Vì sao dân tộc nào thuở ban đầu cũng kể những câu chuyện thần thoại dựng trời đất?", "summary": "Thần Trụ Trời, Prometheus và trí tưởng tượng kỳ vĩ của con người cổ sơ" },
+            { "code": "12", "title": "Chuyện ngụ ngôn từ Aesop đến La Fontaine — Chiếc gương nhỏ soi thấu thói quen con người", "summary": "Trí tuệ hóm hỉnh, sâu sắc không tuổi của thể loại ngụ ngôn" },
+            { "code": "13", "title": "Hoàng tử bé, bông hồng nhỏ và ý nghĩa của việc dành thời gian cho một ai đó", "summary": "Cảm thụ vẻ đẹp của tình bạn, sự gắn bó và đôi mắt biết nhìn bằng trái tim" },
+            { "code": "14", "title": "Bờ cỏ, tiếng dế và lòng nhân hậu trong những trang đồng thoại Việt Nam", "summary": "Điểm lại vẻ đẹp trong sáng của văn học viết cho thiếu nhi nước nhà" },
+            { "code": "15", "title": "Phép màu của ẩn dụ — Khi nhà văn mượn giọt sương mai để nói chuyện kiếp người", "summary": "Cách văn chương mở rộng lòng thấu cảm mà không cần lời thuyết giáo" }
+          ]
+        },
+        {
+          "title": "Cuốn 4: Nghệ Thuật Lắng Nghe & Gieo Hạt Bằng Lời Nói",
+          "description": "Biểu đạt tinh tế và đọc sâu",
+          "plannedEpisodes": [
+            { "code": "16", "title": "Lắng nghe để thấu hiểu khác với nghe chỉ để chờ tới lượt mình đáp trả", "summary": "Thói quen im lặng ấm áp và đặt câu hỏi mở trong trò chuyện" },
+            { "code": "17", "title": "Sức nặng của một lời ghi nhận chân thật và cách góp ý không làm đau lòng nhau", "summary": "Chọn từ ngữ chính xác, điềm đạm trong gia đình và trường lớp" },
+            { "code": "18", "title": "Viết vài dòng tay vào sổ nhỏ cuối ngày — Cuộc trò chuyện trung thực với chính mình", "summary": "Tác dụng làm sáng tỏ suy nghĩ và lắng dịu tâm trí của thói quen viết" },
+            { "code": "19", "title": "Linh hoạt ngôn ngữ thời số hóa mà vẫn giữ được sự trong sáng của tiếng Việt", "summary": "Hiểu đúng ngữ cảnh dùng chữ viết tắt, tiếng lóng và ngôn từ chuẩn mực" },
+            { "code": "20", "title": "Mỗi lời nói dịu dàng và trung thực là một hạt giống lành gieo vào cuộc đời", "summary": "Lời kết toàn bộ sách" }
+          ]
+        }
+      ]
+    }
+  ]
+}

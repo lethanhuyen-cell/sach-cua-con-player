@@ -49,8 +49,10 @@ create table if not exists public.parts (
   description text default '',
   cover_url text default '',
   sort_order integer not null default 0,
+  planned_episodes jsonb not null default '[]'::jsonb,
   created_at timestamptz not null default now()
 );
+alter table public.parts add column if not exists planned_episodes jsonb not null default '[]'::jsonb;
 
 -- 4. Episodes (No end_note / relic fields per GEMINI.md Constitution)
 create table if not exists public.episodes (

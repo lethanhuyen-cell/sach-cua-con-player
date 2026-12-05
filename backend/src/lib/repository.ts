@@ -15,6 +15,7 @@ import {
   KnowledgeMetadata,
   LibraryDatabase,
   Part,
+  PlannedEpisode,
   PendingEpisodeRevision,
   PublishSettings,
   PublishStatus,
@@ -114,6 +115,21 @@ function writeLocalDb(db: LibraryDatabase): void {
       fs.renameSync(mirrorTmp, mirrorPath);
     }
   }
+}
+
+export function sanitizePlannedEpisodes(raw: unknown): PlannedEpisode[] {
+  if (!Array.isArray(raw)) return [];
+  const out: PlannedEpisode[] = [];
+  for (const item of raw.slice(0, 200)) {
+    if (!item || typeof item !== 'object') continue;
+    const r = item as Record<string, unknown>;
+    const code = String(r.code ?? '').normalize('NFC').trim().slice(0, 16);
+    const title = stripOsEmojis(String(r.title ?? '').normalize('NFC')).text.trim().slice(0, 240);
+    if (!code || !title) continue;
+    const summary = stripOsEmojis(String(r.summary ?? '').normalize('NFC')).text.trim().slice(0, 400);
+    out.push(summary ? { code, title, summary } : { code, title });
+  }
+  return out;
 }
 
 function createAutoBackupIfNeeded(): void {
@@ -296,7 +312,8 @@ async function fetchDatabaseFromSupabase(): Promise<LibraryDatabase> {
       description: r.description || '',
       coverUrl: r.cover_url || '',
       sortOrder: r.sort_order || 0,
-      createdAt: r.created_at
+      createdAt: r.created_at,
+      plannedEpisodes: sanitizePlannedEpisodes(r.planned_episodes)
     })),
     episodes: (eRes.data || []).map((r) => ({
       id: r.id,
@@ -609,7 +626,13 @@ export async function upsertBook(input: {
   sortOrder?: number;
   status?: Book['status'];
   knowledgeMeta?: KnowledgeMetadata;
-  parts?: { id?: string; title: string; sortOrder?: number }[];
+  parts?: {
+    id?: string;
+    title: string;
+    sortOrder?: number;
+    description?: string;
+    plannedEpisodes?: PlannedEpisode[];
+  }[];
 }): Promise<Book> {
   const title = (input.title || '').trim();
   if (!title) {
@@ -630,7 +653,14 @@ export async function upsertBook(input: {
     const publishedEps = db.episodes.filter(
       (e) => e.bookId === input.id && e.status === 'published' && !e.deletedAt
     );
-    if (!input.id || publishedEps.length === 0) {
+    const incomingPlanned = (input.parts || []).some(
+      (pt) => sanitizePlannedEpisodes(pt.plannedEpisodes).length > 0
+    );
+    const existingPlanned = db.parts.some(
+      (p) => p.bookId === input.id && (p.plannedEpisodes || []).length > 0
+    );
+    // Cho phép giới thiệu trước Bộ sách khi đã có Mục lục quy hoạch (Cuốn + Tập dự kiến)
+    if (publishedEps.length === 0 && !incomingPlanned && !existingPlanned) {
       throw new Error(
         'Chưa thể xuất bản Bộ sách rỗng. Hãy lưu ở trạng thái Nháp, xuất bản ít nhất 1 Tập rồi bật Xuất bản Bộ sách.'
       );
@@ -680,7 +710,11 @@ export async function upsertBook(input: {
             ...(pt.id ? { id: pt.id } : {}),
             book_id: data.id,
             title: pt.title.trim(),
-            sort_order: pt.sortOrder ?? i
+            sort_order: pt.sortOrder ?? i,
+            ...(pt.description !== undefined ? { description: pt.description.trim() } : {}),
+            ...(pt.plannedEpisodes !== undefined
+              ? { planned_episodes: sanitizePlannedEpisodes(pt.plannedEpisodes) }
+              : {})
           })
           .select('id')
           .single();
@@ -795,14 +829,20 @@ export async function upsertBook(input: {
       const existing = localDb.parts.find((p) => p.id === pt.id && p.bookId === bookRecord.id);
       const id = existing ? existing.id : crypto.randomUUID();
       keepIds.add(id);
+      const planned =
+        pt.plannedEpisodes !== undefined
+          ? sanitizePlannedEpisodes(pt.plannedEpisodes)
+          : existing?.plannedEpisodes || [];
       nextParts.push({
         id,
         bookId: bookRecord.id,
         title: pt.title.trim(),
-        description: existing?.description || '',
+        description:
+          pt.description !== undefined ? pt.description.trim() : existing?.description || '',
         coverUrl: existing?.coverUrl || '',
         sortOrder: pt.sortOrder ?? idx,
-        createdAt: existing?.createdAt || now
+        createdAt: existing?.createdAt || now,
+        ...(planned.length > 0 ? { plannedEpisodes: planned } : {})
       });
     });
     // Detach episodes cleanly without data loss if a Part was removed (AC-10)

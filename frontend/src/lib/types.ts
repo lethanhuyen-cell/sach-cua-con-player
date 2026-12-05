@@ -146,6 +146,13 @@ export interface Illustration {
   createdAt: string;
 }
 
+/** Tập dự kiến trong Mục lục quy hoạch của một Cuốn (chưa phát hành) */
+export interface PlannedEpisode {
+  code: string;
+  title: string;
+  summary?: string;
+}
+
 export interface Part {
   id: string;
   bookId: string;
@@ -154,6 +161,8 @@ export interface Part {
   coverUrl: string;
   sortOrder: number;
   createdAt: string;
+  /** Mục lục dự kiến do Chủ thư viện quy hoạch; tập đã phát hành trùng mã sẽ tự hiện nút Đọc/Nghe */
+  plannedEpisodes?: PlannedEpisode[];
 }
 
 export interface Episode {
