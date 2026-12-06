@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
-import { CoverFocalPoint } from '@/lib/types';
+import { BookPreset, CoverFocalPoint } from '@/lib/types';
 import { focalPointClass } from '@/lib/presets';
 import { BookCover } from '@/components/ui/BookCover';
 import { CloseIcon } from '@/components/ui/Icons';
@@ -12,6 +12,8 @@ interface StorybookHeroStageProps {
   src?: string | null;
   alt: string;
   focalPoint?: CoverFocalPoint;
+  preset?: BookPreset;
+  codeLabel?: string;
   washBg?: string;
   variant?: HeroStageVariant;
   roundedClass?: string;
@@ -32,6 +34,8 @@ export function StorybookHeroStage({
   src,
   alt,
   focalPoint = 'center',
+  preset,
+  codeLabel,
   washBg,
   variant = 'bookplate',
   roundedClass = 'rounded-[9px]',
@@ -108,6 +112,8 @@ export function StorybookHeroStage({
                     src={src || ''}
                     alt={alt}
                     focalPoint={focalPoint}
+                    preset={preset}
+                    codeLabel={codeLabel}
                     className="rounded-[10px] md:rounded-[8px]"
                   />
                 </div>
@@ -156,7 +162,14 @@ export function StorybookHeroStage({
                 />
               </button>
             ) : (
-              <BookCover src={src || ''} alt={alt} focalPoint={focalPoint} className={roundedClass} />
+              <BookCover
+                src={src || ''}
+                alt={alt}
+                focalPoint={focalPoint}
+                preset={preset}
+                codeLabel={codeLabel}
+                className={roundedClass}
+              />
             )}
 
             {children && (
@@ -196,7 +209,14 @@ export function StorybookHeroStage({
                   />
                 </button>
               ) : (
-                <BookCover src={src || ''} alt={alt} focalPoint={focalPoint} className={roundedClass} />
+                <BookCover
+                  src={src || ''}
+                  alt={alt}
+                  focalPoint={focalPoint}
+                  preset={preset}
+                  codeLabel={codeLabel}
+                  className={roundedClass}
+                />
               )}
             </div>
 

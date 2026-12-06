@@ -7,6 +7,7 @@ import { BookCover } from '@/components/ui/BookCover';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import {
+  ChevronDownIcon,
   CloseIcon,
   MoonIcon,
   PlayIcon,
@@ -15,8 +16,10 @@ import {
 } from '@/components/ui/Icons';
 import {
   bookHasPublishedAudio,
-  formatBookDisplayGenre,
+  formatBookAvailabilityLabel,
+  formatBookCompactEyebrow,
   FOYER_HERO_ART,
+  isBookPurelyPlanned,
   LIBRARY_HALLS,
   LibraryHallSlug,
   resolveBookHalls,
@@ -55,6 +58,8 @@ export default function BooksShelfPage() {
   const [query, setQuery] = useState('');
   const [selectedHallSlug, setSelectedHallSlug] = useState<LibraryHallSlug | 'ALL'>('ALL');
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
+  const [audioOnly, setAudioOnly] = useState(false);
+  const [showPlannedSection, setShowPlannedSection] = useState(true);
 
   const activeHalls = useMemo(
     () =>
@@ -69,6 +74,7 @@ export default function BooksShelfPage() {
   const filteredBooks = useMemo(() => {
     return sortBooksAudioFirst(
       books.filter((book) => {
+        if (audioOnly && !bookHasPublishedAudio(book)) return false;
         if (!matchesAudienceFilter(book, audienceFilter)) return false;
         if (
           selectedHallSlug !== 'ALL' &&
@@ -80,7 +86,17 @@ export default function BooksShelfPage() {
         return matchesBookKnowledgeQuery(book, normalizedQuery);
       })
     );
-  }, [books, audienceFilter, normalizedQuery, selectedHallSlug]);
+  }, [audioOnly, audienceFilter, books, normalizedQuery, selectedHallSlug]);
+
+  const openedBooks = useMemo(
+    () => filteredBooks.filter((b) => !isBookPurelyPlanned(b)),
+    [filteredBooks]
+  );
+
+  const plannedBooks = useMemo(
+    () => filteredBooks.filter((b) => isBookPurelyPlanned(b)),
+    [filteredBooks]
+  );
 
   const matchedEpisodes = useMemo(() => {
     if (!normalizedQuery) return [];
@@ -187,8 +203,8 @@ export default function BooksShelfPage() {
         )}
       </div>
 
-      {/* Audience Filter Pills */}
-      <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+      {/* Audience & Audio Filter Pills */}
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
         {AUDIENCE_FILTER_PILLS.map((pill) => {
           const active = audienceFilter === pill.key;
           return (
@@ -204,51 +220,72 @@ export default function BooksShelfPage() {
                   ? '1.5px solid var(--accent-primary)'
                   : '1px solid var(--border-hairline)'
               }}
-              className="h-8 px-3 rounded-full text-[11.5px] font-medium shrink-0"
+              className="h-9 px-3.5 rounded-full text-[11.5px] font-medium shrink-0 transition"
             >
               {pill.label}
             </button>
           );
         })}
+        <button
+          type="button"
+          aria-pressed={audioOnly}
+          onClick={() => setAudioOnly((v) => !v)}
+          style={{
+            backgroundColor: audioOnly ? 'var(--accent-warm)' : 'var(--bg-surface)',
+            color: audioOnly ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
+            border: audioOnly
+              ? '1px solid var(--accent-warm)'
+              : '1px solid var(--border-hairline)'
+          }}
+          className="h-9 px-3.5 rounded-full text-[11.5px] font-medium shrink-0 transition"
+        >
+          Đã có Audio
+        </button>
       </div>
 
       {/* Hall Filter Pills */}
       {activeHalls.length > 1 && (
-        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-          <button
-            type="button"
-            aria-pressed={selectedHallSlug === 'ALL'}
-            onClick={() => setSelectedHallSlug('ALL')}
-            style={{
-              backgroundColor:
-                selectedHallSlug === 'ALL' ? 'var(--accent-primary)' : 'var(--bg-surface)',
-              color:
-                selectedHallSlug === 'ALL' ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
-              border: '1px solid var(--border-hairline)'
-            }}
-            className="h-8 px-3 rounded-[7px] text-[11.5px] font-medium shrink-0"
-          >
-            Tất cả
-          </button>
-          {activeHalls.map((hall) => {
-            const active = selectedHallSlug === hall.slug;
-            return (
-              <button
-                key={hall.slug}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setSelectedHallSlug(hall.slug)}
-                style={{
-                  backgroundColor: active ? 'var(--accent-primary)' : 'var(--bg-surface)',
-                  color: active ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
-                  border: '1px solid var(--border-hairline)'
-                }}
-                className="h-8 px-3 rounded-[7px] text-[11.5px] font-medium shrink-0"
-              >
-                {hall.shortTitle}
-              </button>
-            );
-          })}
+        <div className="relative">
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 pr-7 md:pr-0 md:flex-wrap md:overflow-visible">
+            <button
+              type="button"
+              aria-pressed={selectedHallSlug === 'ALL'}
+              onClick={() => setSelectedHallSlug('ALL')}
+              style={{
+                backgroundColor:
+                  selectedHallSlug === 'ALL' ? 'var(--accent-primary)' : 'var(--bg-surface)',
+                color:
+                  selectedHallSlug === 'ALL' ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
+                border: '1px solid var(--border-hairline)'
+              }}
+              className="h-9 px-3 rounded-[7px] text-[11.5px] font-medium shrink-0 transition"
+            >
+              Tất cả
+            </button>
+            {activeHalls.map((hall) => {
+              const active = selectedHallSlug === hall.slug;
+              return (
+                <button
+                  key={hall.slug}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setSelectedHallSlug(hall.slug)}
+                  style={{
+                    backgroundColor: active ? 'var(--accent-primary)' : 'var(--bg-surface)',
+                    color: active ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
+                    border: '1px solid var(--border-hairline)'
+                  }}
+                  className="h-9 px-3 rounded-[7px] text-[11.5px] font-medium shrink-0 transition"
+                >
+                  {hall.shortTitle}
+                </button>
+              );
+            })}
+          </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute right-0 top-0 bottom-0 w-7 bg-gradient-to-l from-[var(--bg-canvas)] to-transparent md:hidden"
+          />
         </div>
       )}
 
@@ -263,7 +300,9 @@ export default function BooksShelfPage() {
           className="rounded-[10px] p-6 text-center space-y-2"
         >
           <p className="text-sm font-editorial">
-            Không tìm thấy bộ sách hoặc tập truyện nào khớp với &ldquo;{query}&rdquo;.
+            {query.trim()
+              ? `Không tìm thấy bộ sách hoặc tập truyện nào khớp với “${query}”.`
+              : 'Chưa có bộ sách nào khớp với bộ lọc hiện tại.'}
           </p>
           <button
             type="button"
@@ -271,6 +310,7 @@ export default function BooksShelfPage() {
               setQuery('');
               setSelectedHallSlug('ALL');
               setAudienceFilter('ALL');
+              setAudioOnly(false);
             }}
             style={{ color: 'var(--accent-primary)' }}
             className="text-xs font-semibold underline"
@@ -279,63 +319,169 @@ export default function BooksShelfPage() {
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-3.5">
-          {filteredBooks.map((book) => {
-            const isAudioBook = book.episodes.some((ep) => !isEpisodeReadingOnly(ep));
-            const completedAudioCount = book.episodes.filter(
-              (ep) => progressMap[ep.id]?.completed
-            ).length;
-            const completedReadCount = book.episodes.filter(
-              (ep) => readingProgressMap[ep.id]?.completed
-            ).length;
-            const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
-            const latestNewEp =
-              unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
-            return (
-              <Link
-                key={book.id}
-                href={`/books/${book.slug}`}
-                className="block space-y-1.5"
-              >
-                <BookCover
-                  src={book.coverUrl}
-                  alt={book.title}
-                  focalPoint={book.coverFocalPoint}
-                />
-                <div>
-                  <span
-                    className="text-[10px] font-semibold uppercase tracking-[0.05em] block truncate"
-                    style={{ color: 'var(--accent-primary)' }}
-                  >
-                    {formatBookDisplayGenre(book)} · {book.ageRange}
-                  </span>
-                  <h2 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2 mt-0.5">
-                    {book.title}
+        <div className="space-y-6">
+          {openedBooks.length > 0 && (
+            <section aria-label="Bộ sách đang phục vụ nghe và đọc" className="space-y-3">
+              {plannedBooks.length > 0 && (
+                <div className="flex items-baseline justify-between gap-2">
+                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                    Đang phục vụ nghe &amp; đọc
                   </h2>
-                  <p
-                    className="text-[11px] mt-0.5 tabular-nums truncate"
-                    style={{ color: 'var(--text-secondary)' }}
+                  <span
+                    className="text-[11px] font-medium tabular-nums"
+                    style={{ color: 'var(--accent-warm-text)' }}
                   >
-                    {!bookHasPublishedAudio(book)
-                      ? 'Đang biên tập'
-                      : completedAudioCount > 0
-                        ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
-                        : `${book.episodes.length} tập`}
-                  </p>
-                  {latestNewEp && (
-                    <p
-                      className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
-                      style={{ color: 'var(--accent-warm-text)' }}
-                    >
-                      {unreadNewEps.length > 1
-                        ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
-                        : `Mới: Tập ${latestNewEp.episodeCode}`}
-                    </p>
-                  )}
+                    {openedBooks.length} bộ
+                  </span>
                 </div>
-              </Link>
-            );
-          })}
+              )}
+
+              <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-3.5">
+                {openedBooks.map((book) => {
+                  const completedAudioCount = book.episodes.filter(
+                    (ep) => progressMap[ep.id]?.completed
+                  ).length;
+                  const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
+                  const latestNewEp =
+                    unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
+                  return (
+                    <Link
+                      key={book.id}
+                      href={`/books/${book.slug}`}
+                      className="block space-y-1.5"
+                    >
+                      <BookCover
+                        src={book.coverUrl}
+                        alt={book.title}
+                        focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
+                      />
+                      <div>
+                        <span
+                          className="text-[10px] font-semibold uppercase tracking-[0.05em] block truncate tabular-nums"
+                          style={{ color: 'var(--accent-primary)' }}
+                        >
+                          {formatBookCompactEyebrow(book)}
+                        </span>
+                        <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2 mt-0.5">
+                          {book.title}
+                        </h3>
+                        {!book.coverUrl && book.subtitle && (
+                          <p
+                            className="text-[11px] line-clamp-1 mt-0.5"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {book.subtitle}
+                          </p>
+                        )}
+                        <p
+                          className="text-[11px] mt-0.5 tabular-nums truncate"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {formatBookAvailabilityLabel(book, completedAudioCount)}
+                        </p>
+                        {latestNewEp && (
+                          <p
+                            className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
+                            style={{ color: 'var(--accent-warm-text)' }}
+                          >
+                            {unreadNewEps.length > 1
+                              ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
+                              : `Mới: Tập ${latestNewEp.episodeCode}`}
+                          </p>
+                        )}
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {plannedBooks.length > 0 && (
+            <section
+              aria-label="Danh mục quy hoạch sắp biên tập"
+              style={
+                openedBooks.length > 0
+                  ? { borderTop: '1px solid var(--border-hairline)' }
+                  : undefined
+              }
+              className={openedBooks.length > 0 ? 'pt-5 space-y-3' : 'space-y-3'}
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-baseline gap-2 min-w-0">
+                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                    Danh mục quy hoạch sắp biên tập
+                  </h2>
+                  <span
+                    className="text-[11px] font-medium tabular-nums shrink-0"
+                    style={{ color: 'var(--accent-warm-text)' }}
+                  >
+                    {plannedBooks.length} bộ
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  aria-expanded={showPlannedSection}
+                  onClick={() => setShowPlannedSection((v) => !v)}
+                  style={{ color: 'var(--text-secondary)' }}
+                  className="h-9 px-2.5 rounded-[7px] hover:bg-[var(--bg-surface)] inline-flex items-center gap-1 text-[11.5px] font-medium shrink-0 transition"
+                >
+                  <span>{showPlannedSection ? 'Thu gọn' : 'Mở xem'}</span>
+                  <ChevronDownIcon
+                    size={13}
+                    className={`transition-transform ${showPlannedSection ? 'rotate-180' : ''}`}
+                  />
+                </button>
+              </div>
+
+              {showPlannedSection && (
+                <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-3.5">
+                  {plannedBooks.map((book) => (
+                    <Link
+                      key={book.id}
+                      href={`/books/${book.slug}`}
+                      className="block space-y-1.5"
+                    >
+                      <BookCover
+                        src={book.coverUrl}
+                        alt={book.title}
+                        focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
+                      />
+                      <div>
+                        <span
+                          className="text-[10px] font-semibold uppercase tracking-[0.05em] block truncate tabular-nums"
+                          style={{ color: 'var(--accent-primary)' }}
+                        >
+                          {formatBookCompactEyebrow(book)}
+                        </span>
+                        <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2 mt-0.5">
+                          {book.title}
+                        </h3>
+                        {book.subtitle && (
+                          <p
+                            className="text-[11px] line-clamp-1 mt-0.5"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {book.subtitle}
+                          </p>
+                        )}
+                        <p
+                          className="text-[11px] mt-0.5 tabular-nums truncate"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {formatBookAvailabilityLabel(book)}
+                        </p>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </section>
+          )}
         </div>
       )}
 

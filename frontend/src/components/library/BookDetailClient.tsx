@@ -392,6 +392,8 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             src={book.coverUrl}
             alt={book.title}
             focalPoint={book.coverFocalPoint}
+            preset={book.themePreset}
+            codeLabel={book.knowledgeMeta?.primaryLine}
             washBg={washBg}
             variant="bookplate"
             roundedClass="rounded-[8px]"

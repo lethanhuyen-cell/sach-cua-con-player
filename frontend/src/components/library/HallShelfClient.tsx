@@ -4,7 +4,8 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { HydratedBook } from '@/lib/types';
 import {
-  bookHasPublishedAudio,
+  formatBookAvailabilityLabel,
+  isBookPurelyPlanned,
   LIBRARY_HALLS,
   LibraryHallDefinition,
   sortBooksAudioFirst
@@ -143,12 +144,22 @@ export function HallShelfClient({
     );
   }, [isNewArrivalsHall, newArrivalsData, booksInHall, audienceFilter]);
 
-  const shelfRows = useMemo(() => {
-    const rows: HydratedBook[][] = [];
-    for (let i = 0; i < filteredBooksInHall.length; i += 3) {
-      rows.push(filteredBooksInHall.slice(i, i + 3));
-    }
-    return rows;
+  const { openedBooksInHall, plannedBooksInHall, openedShelfRows, plannedShelfRows } = useMemo(() => {
+    const opened = filteredBooksInHall.filter((b) => !isBookPurelyPlanned(b));
+    const planned = filteredBooksInHall.filter((b) => isBookPurelyPlanned(b));
+    const toRows = (list: HydratedBook[]) => {
+      const rows: HydratedBook[][] = [];
+      for (let i = 0; i < list.length; i += 3) {
+        rows.push(list.slice(i, i + 3));
+      }
+      return rows;
+    };
+    return {
+      openedBooksInHall: opened,
+      plannedBooksInHall: planned,
+      openedShelfRows: toRows(opened),
+      plannedShelfRows: toRows(planned)
+    };
   }, [filteredBooksInHall]);
 
   const newArrivalBookRows = useMemo(() => {
@@ -163,15 +174,10 @@ export function HallShelfClient({
   }, [newArrivalsData]);
 
   const formatBookStats = (book: HydratedBook): string => {
-    if (!bookHasPublishedAudio(book)) {
-      return 'Đang biên tập';
-    }
     const completedAudioCount = book.episodes.filter(
       (ep) => progressMap[ep.id]?.completed
     ).length;
-    return completedAudioCount > 0
-      ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
-      : `${book.episodes.length} tập`;
+    return formatBookAvailabilityLabel(book, completedAudioCount);
   };
 
   const oakShelfStyle: React.CSSProperties = isNight
@@ -297,7 +303,7 @@ export function HallShelfClient({
 
         <section aria-label="Kệ sách" className="px-3.5 md:px-0 pt-3.5 md:pt-0 space-y-5 min-w-0">
         {booksInHall.length > 0 && (
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
             {AUDIENCE_FILTER_PILLS.map((pill) => {
               const active = audienceFilter === pill.key;
               return (
@@ -313,7 +319,7 @@ export function HallShelfClient({
                       ? '1.5px solid var(--accent-primary)'
                       : '1px solid var(--border-hairline)'
                   }}
-                  className="h-8 px-3 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0"
+                  className="h-9 px-3.5 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0 transition"
                 >
                   {pill.label}
                 </button>
@@ -417,6 +423,8 @@ export function HallShelfClient({
                             src={book.coverUrl}
                             alt={book.title}
                             focalPoint={book.coverFocalPoint}
+                            preset={book.themePreset}
+                            codeLabel={book.knowledgeMeta?.primaryLine}
                           />
                         </Link>
                       ))}
@@ -563,78 +571,167 @@ export function HallShelfClient({
             )}
           </div>
         ) : (
-          shelfRows.map((row, rowIdx) => (
-            <div key={rowIdx}>
-              <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
-                {row.map((book) => (
-                  <Link
-                    key={book.id}
-                    href={`/books/${book.slug}`}
-                    className="block transition active:scale-[0.98]"
-                  >
-                    <BookCover
-                      src={book.coverUrl}
-                      alt={book.title}
-                      focalPoint={book.coverFocalPoint}
+          <div className="space-y-6">
+            {openedShelfRows.length > 0 && (
+              <div className="space-y-5">
+                {openedShelfRows.map((row, rowIdx) => (
+                  <div key={`opened-${rowIdx}`}>
+                    <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
+                      {row.map((book) => (
+                        <Link
+                          key={book.id}
+                          href={`/books/${book.slug}`}
+                          className="block transition active:scale-[0.98]"
+                        >
+                          <BookCover
+                            src={book.coverUrl}
+                            alt={book.title}
+                            focalPoint={book.coverFocalPoint}
+                            preset={book.themePreset}
+                            codeLabel={book.knowledgeMeta?.primaryLine}
+                          />
+                        </Link>
+                      ))}
+                      {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                        <div key={`empty-cover-o-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                      ))}
+                    </div>
+
+                    <div
+                      aria-hidden="true"
+                      style={oakShelfStyle}
+                      className="h-[8px] rounded-[4px] mt-0.5"
                     />
-                  </Link>
-                ))}
-                {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
-                  <div key={`empty-cover-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+
+                    <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
+                      {row.map((book) => {
+                        const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
+                        const latestNewEp =
+                          unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
+                        const progressText = formatBookStats(book);
+
+                        return (
+                          <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
+                            <h2 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
+                              {book.title}
+                            </h2>
+                            {book.author && (
+                              <p
+                                className="text-[11px] truncate mt-0.5"
+                                style={{ color: 'var(--text-secondary)' }}
+                              >
+                                {book.author}
+                              </p>
+                            )}
+                            <p
+                              className="text-[11px] mt-0.5 tabular-nums truncate"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              {progressText}
+                            </p>
+                            {latestNewEp && (
+                              <p
+                                className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
+                                style={{ color: 'var(--accent-warm-text)' }}
+                              >
+                                {unreadNewEps.length > 1
+                                  ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
+                                  : `Mới: Tập ${latestNewEp.episodeCode}`}
+                              </p>
+                            )}
+                          </Link>
+                        );
+                      })}
+                      {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                        <div key={`empty-meta-o-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                      ))}
+                    </div>
+                  </div>
                 ))}
               </div>
+            )}
 
+            {plannedShelfRows.length > 0 && (
               <div
-                aria-hidden="true"
-                style={oakShelfStyle}
-                className="h-[8px] rounded-[4px] mt-0.5"
-              />
+                style={
+                  openedBooksInHall.length > 0
+                    ? { borderTop: '1px solid var(--border-hairline)' }
+                    : undefined
+                }
+                className={openedBooksInHall.length > 0 ? 'pt-5 space-y-4' : 'space-y-4'}
+              >
+                <div className="flex items-baseline justify-between gap-2 px-1">
+                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                    Dự kiến biên tập trên kệ này
+                  </h2>
+                  <span
+                    className="text-[11px] font-medium tabular-nums"
+                    style={{ color: 'var(--accent-warm-text)' }}
+                  >
+                    {plannedBooksInHall.length} bộ
+                  </span>
+                </div>
 
-              <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                {row.map((book) => {
-                  const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
-                  const latestNewEp =
-                    unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
-                  const progressText = formatBookStats(book);
+                {plannedShelfRows.map((row, rowIdx) => (
+                  <div key={`planned-${rowIdx}`}>
+                    <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
+                      {row.map((book) => (
+                        <Link
+                          key={book.id}
+                          href={`/books/${book.slug}`}
+                          className="block transition active:scale-[0.98]"
+                        >
+                          <BookCover
+                            src={book.coverUrl}
+                            alt={book.title}
+                            focalPoint={book.coverFocalPoint}
+                            preset={book.themePreset}
+                            codeLabel={book.knowledgeMeta?.primaryLine}
+                          />
+                        </Link>
+                      ))}
+                      {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                        <div key={`empty-cover-p-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                      ))}
+                    </div>
 
-                  return (
-                    <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
-                      <h2 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
-                        {book.title}
-                      </h2>
-                      {book.author && (
-                        <p
-                          className="text-[11px] truncate mt-0.5"
-                          style={{ color: 'var(--text-secondary)' }}
-                        >
-                          {book.author}
-                        </p>
-                      )}
-                      <p
-                        className="text-[11px] mt-0.5 tabular-nums truncate"
-                        style={{ color: 'var(--text-secondary)' }}
-                      >
-                        {progressText}
-                      </p>
-                      {latestNewEp && (
-                        <p
-                          className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
-                          style={{ color: 'var(--accent-warm-text)' }}
-                        >
-                          {unreadNewEps.length > 1
-                            ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
-                            : `Mới: Tập ${latestNewEp.episodeCode}`}
-                        </p>
-                      )}
-                    </Link>
-                  );
-                })}
-                {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
-                  <div key={`empty-meta-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                    <div
+                      aria-hidden="true"
+                      style={oakShelfStyle}
+                      className="h-[8px] rounded-[4px] mt-0.5"
+                    />
+
+                    <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
+                      {row.map((book) => (
+                        <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
+                          <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
+                            {book.title}
+                          </h3>
+                          {book.ageRange && (
+                            <p
+                              className="text-[11px] truncate mt-0.5 tabular-nums"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              {book.ageRange}
+                            </p>
+                          )}
+                          <p
+                            className="text-[11px] mt-0.5 tabular-nums truncate"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {formatBookStats(book)}
+                          </p>
+                        </Link>
+                      ))}
+                      {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                        <div key={`empty-meta-p-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
+                      ))}
+                    </div>
+                  </div>
                 ))}
               </div>
-            </div>
-          ))
+            )}
+          </div>
         )}
         </section>
       </div>

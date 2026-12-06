@@ -29,7 +29,9 @@ import {
 } from '@/components/ui/Icons';
 import {
   bookHasPublishedAudio,
+  formatBookAvailabilityLabel,
   FOYER_HERO_ART,
+  isBookPurelyPlanned,
   LIBRARY_HALLS,
   LibraryHallSlug,
   NEW_ARRIVALS_HALL_SLUG,
@@ -164,6 +166,11 @@ export default function HomeLibraryPage() {
     () => sortBooksAudioFirst(books.filter((b) => matchesAudienceFilter(b, audienceFilter))),
     [books, audienceFilter]
   );
+
+  const foyerShowcaseBooks = useMemo(() => {
+    const nonPlanned = visibleBooks.filter((b) => !isBookPurelyPlanned(b));
+    return nonPlanned.length > 0 ? nonPlanned : visibleBooks.slice(0, 14);
+  }, [visibleBooks]);
 
   const activeResumes = useMemo(() => continueItems.slice(0, 2), [continueItems]);
 
@@ -599,7 +606,7 @@ export default function HomeLibraryPage() {
                     color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
                     border: active ? '1px solid var(--border-hairline)' : '1px solid transparent'
                   }}
-                  className={`h-[32px] px-3 rounded-full text-[11.5px] whitespace-nowrap transition ${
+                  className={`h-[36px] px-3.5 rounded-full text-[11.5px] whitespace-nowrap transition ${
                     active ? 'font-semibold shadow-sm' : 'font-medium hover:opacity-85'
                   }`}
                 >
@@ -700,7 +707,7 @@ export default function HomeLibraryPage() {
                       aria-expanded={isResumeOpen}
                       onClick={() => setIsResumeOpen((prev) => !prev)}
                       style={{ color: 'var(--text-secondary)' }}
-                      className="h-[26px] px-2.5 rounded-full text-[11px] font-medium inline-flex items-center gap-1 transition hover:opacity-85"
+                      className="min-h-[36px] px-3 rounded-full text-[11px] font-medium inline-flex items-center gap-1 transition hover:opacity-85"
                     >
                       <span className="truncate max-w-[280px] sm:max-w-[380px]">
                         {secondaryResumeItem.mode === 'reading' ? 'Đang đọc dở' : 'Bộ đang mở khác'}: Tập{' '}
@@ -993,7 +1000,6 @@ export default function HomeLibraryPage() {
             {THEMATIC_HALLS.map((hall) => {
               const hallBooks = booksByHall.get(hall.slug) || [];
               const isLit = hallBooks.length > 0;
-              const audioBooksInHall = hallBooks.filter((b) => bookHasPublishedAudio(b));
               const totalEps = hallBooks.reduce((sum, b) => sum + b.episodes.length, 0);
               const preset = BOOK_PRESETS[hall.preset];
               const accentColor = isNight ? preset.nightAccent : preset.dayAccent;
@@ -1059,9 +1065,9 @@ export default function HomeLibraryPage() {
                         }}
                       >
                         {isLit
-                          ? audioBooksInHall.length > 0 && totalEps > 0
+                          ? totalEps > 0
                             ? `${hallBooks.length} bộ · ${totalEps} tập`
-                            : `${hallBooks.length} bộ · Đang biên tập`
+                            : `${hallBooks.length} bộ quy hoạch`
                           : 'Sắp có sách'}
                       </span>
 
@@ -1144,7 +1150,7 @@ export default function HomeLibraryPage() {
               <div className="inline-flex flex-col min-w-full">
                 {/* Hàng 1: Dãy bìa sách 3:4 đứng trên kệ */}
                 <div className="flex items-end gap-3 md:gap-4 px-0.5">
-                  {visibleBooks.map((book) => (
+                  {foyerShowcaseBooks.map((book) => (
                     <Link
                       key={`strip-cover-${book.id}`}
                       href={`/books/${book.slug}`}
@@ -1154,9 +1160,46 @@ export default function HomeLibraryPage() {
                         src={book.coverUrl}
                         alt={book.title}
                         focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
                       />
                     </Link>
                   ))}
+                  {visibleBooks.length > foyerShowcaseBooks.length && (
+                    <Link
+                      href="/books"
+                      className="w-[96px] sm:w-[108px] md:w-[116px] shrink-0 snap-start block transition active:scale-[0.98]"
+                    >
+                      <div
+                        style={{
+                          backgroundColor: 'var(--bg-elevated)',
+                          border: '1px solid var(--border-hairline)',
+                          color: 'var(--text-primary)'
+                        }}
+                        className="aspect-[3/4] w-full rounded-[7px] p-2.5 flex flex-col items-center justify-center text-center gap-1.5"
+                      >
+                        <span
+                          className="w-7 h-7 rounded-full flex items-center justify-center"
+                          style={{
+                            backgroundColor: 'var(--bg-surface)',
+                            color: 'var(--accent-warm-text)',
+                            border: '1px solid var(--border-hairline)'
+                          }}
+                        >
+                          <ChevronRightIcon size={14} />
+                        </span>
+                        <span className="text-[11.5px] font-editorial font-semibold leading-snug">
+                          Xem trọn bộ {visibleBooks.length} đầu sách
+                        </span>
+                        <span
+                          className="text-[9.5px] tabular-nums"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          8 kệ · 30 dòng
+                        </span>
+                      </div>
+                    </Link>
+                  )}
                 </div>
 
                 {/* Hàng 2: Thanh gỗ sồi liền mạch */}
@@ -1168,7 +1211,7 @@ export default function HomeLibraryPage() {
 
                 {/* Hàng 3: Tên bộ sách & số tập */}
                 <div className="flex items-start gap-3 md:gap-4 px-0.5 pt-2">
-                  {visibleBooks.map((book) => (
+                  {foyerShowcaseBooks.map((book) => (
                     <Link
                       key={`strip-meta-${book.id}`}
                       href={`/books/${book.slug}`}
@@ -1181,12 +1224,29 @@ export default function HomeLibraryPage() {
                         className="text-[10.5px] mt-0.5 tabular-nums truncate"
                         style={{ color: 'var(--text-secondary)' }}
                       >
-                        {bookHasPublishedAudio(book)
-                          ? `${book.episodes.length} tập`
-                          : 'Đang biên tập'}
+                        {formatBookAvailabilityLabel(book)}
                       </p>
                     </Link>
                   ))}
+                  {visibleBooks.length > foyerShowcaseBooks.length && (
+                    <Link
+                      href="/books"
+                      className="w-[96px] sm:w-[108px] md:w-[116px] shrink-0 block min-w-0"
+                    >
+                      <h3
+                        className="text-[12.5px] md:text-[13px] font-semibold font-editorial leading-snug"
+                        style={{ color: 'var(--accent-primary)' }}
+                      >
+                        Toàn bộ tủ sách
+                      </h3>
+                      <p
+                        className="text-[10.5px] mt-0.5 tabular-nums truncate"
+                        style={{ color: 'var(--text-secondary)' }}
+                      >
+                        +{visibleBooks.length - foyerShowcaseBooks.length} bộ quy hoạch
+                      </p>
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>

@@ -494,3 +494,52 @@ export function sortBooksAudioFirst<
     return a.sortOrder - b.sortOrder;
   });
 }
+
+export function isBookPurelyPlanned(
+  book: Pick<HydratedBook, 'episodes' | 'parts' | 'coverUrl'>
+): boolean {
+  return (
+    book.episodes.length === 0 &&
+    !book.coverUrl &&
+    !book.parts.some((p) => (p.plannedEpisodes || []).length > 0)
+  );
+}
+
+export function formatBookCompactEyebrow(
+  book: Pick<Book, 'genreTag' | 'title' | 'subtitle' | 'ageRange'> &
+    Partial<Pick<Book, 'knowledgeMeta'>>
+): string {
+  const halls = resolveBookHalls(book);
+  const hallLabel = halls[0]?.shortTitle || 'Đồi Mơ';
+  const age = (book.ageRange || '').trim();
+  return age ? `${age} · ${hallLabel}` : hallLabel;
+}
+
+export function formatBookAvailabilityLabel(
+  book: Pick<HydratedBook, 'episodes' | 'parts'>,
+  completedAudioCount = 0
+): string {
+  if (bookHasPublishedAudio(book)) {
+    const audioCount = book.episodes.filter(
+      (ep) => !ep.isTextOnly && ep.audioTracks && ep.audioTracks.length > 0
+    ).length;
+    if (completedAudioCount > 0) {
+      return `${completedAudioCount}/${audioCount} tập đã nghe`;
+    }
+    if (book.episodes.length > audioCount) {
+      return `${audioCount} tập nghe · ${book.episodes.length} tập`;
+    }
+    return `${audioCount} tập nghe`;
+  }
+  if (book.episodes.length > 0) {
+    return `${book.episodes.length} tập đọc`;
+  }
+  const plannedTotal = book.parts.reduce(
+    (sum, p) => sum + (p.plannedEpisodes?.length || 0),
+    0
+  );
+  if (plannedTotal > 0) {
+    return `Đề cương ${plannedTotal} tập`;
+  }
+  return 'Dự kiến biên tập';
+}

@@ -35,6 +35,55 @@ html.dark {
   --accent-berry: #CE7E6F;
 }
 
+.cover-tone-moss {
+  --cover-wash: #E7EDE4;
+  --cover-plate: #F9FAF7;
+  --cover-accent: #354F3E;
+  --cover-rule: rgba(53, 79, 62, 0.24);
+}
+html.dark .cover-tone-moss {
+  --cover-wash: #16201A;
+  --cover-plate: #1D2821;
+  --cover-accent: #89A892;
+  --cover-rule: rgba(137, 168, 146, 0.28);
+}
+.cover-tone-ochre {
+  --cover-wash: #F2E8D5;
+  --cover-plate: #FCF9F2;
+  --cover-accent: #7C5C2B;
+  --cover-rule: rgba(138, 99, 45, 0.25);
+}
+html.dark .cover-tone-ochre {
+  --cover-wash: #231D14;
+  --cover-plate: #2B241A;
+  --cover-accent: #D6A14E;
+  --cover-rule: rgba(214, 161, 78, 0.28);
+}
+.cover-tone-rosewood {
+  --cover-wash: #EFE2DD;
+  --cover-plate: #FCF8F6;
+  --cover-accent: #8C493D;
+  --cover-rule: rgba(145, 77, 65, 0.24);
+}
+html.dark .cover-tone-rosewood {
+  --cover-wash: #251917;
+  --cover-plate: #2E201E;
+  --cover-accent: #CE7E6F;
+  --cover-rule: rgba(206, 126, 111, 0.28);
+}
+.cover-tone-lavender {
+  --cover-wash: #E8E5F0;
+  --cover-plate: #FAF9FC;
+  --cover-accent: #534D6B;
+  --cover-rule: rgba(88, 82, 112, 0.24);
+}
+html.dark .cover-tone-lavender {
+  --cover-wash: #1D1C26;
+  --cover-plate: #252430;
+  --cover-accent: #A69EC2;
+  --cover-rule: rgba(166, 158, 194, 0.28);
+}
+
 * {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;
@@ -122,10 +171,11 @@ h3.font-editorial {
 .truncate,
 .line-clamp-1,
 .line-clamp-2,
-.line-clamp-3 {
+.line-clamp-3,
+.line-clamp-4 {
   padding-top: 1px;
   padding-bottom: 2px;
-  line-height: 1.48;
+  line-height: 1.46;
 }
 
 .tabular-nums {
