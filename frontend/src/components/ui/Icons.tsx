@@ -378,3 +378,28 @@ export function CuratedSparkIcon({ size = 16, strokeWidth, className }: IconProp
     </svg>
   );
 }
+
+export function ThoughtScaleIcon({ size = 16, strokeWidth, className }: IconProps) {
+  return (
+    <svg {...baseProps(size, false, strokeWidth)} className={className}>
+      <circle cx="12" cy="5" r="2" />
+      <line x1="12" y1="7" x2="12" y2="20" />
+      <line x1="5" y1="9" x2="19" y2="9" />
+      <path d="M5 9 2.5 14.5a3 3 0 0 0 5 0L5 9Z" />
+      <path d="m19 9-2.5 5.5a3 3 0 0 0 5 0L19 9Z" />
+      <line x1="8.5" y1="20" x2="15.5" y2="20" />
+    </svg>
+  );
+}
+
+export function StarConstellationIcon({ size = 16, strokeWidth, className }: IconProps) {
+  return (
+    <svg {...baseProps(size, false, strokeWidth)} className={className}>
+      <circle cx="5" cy="18" r="1.6" />
+      <circle cx="10.5" cy="11" r="1.6" />
+      <circle cx="18.5" cy="13.5" r="1.6" />
+      <circle cx="16.5" cy="5.5" r="1.8" />
+      <path d="M6.1 16.7 9.4 12.3M12 11.4l4.9 1.6M17.9 12l-1-4.8" />
+    </svg>
+  );
+}

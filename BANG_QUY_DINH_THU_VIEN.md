@@ -1,9 +1,9 @@
 # BẢNG QUY ĐỊNH DÀNH CHO DỮ LIỆU & AGENT BÊN NGOÀI — THƯ VIỆN ĐỒI MƠ
 
 > **ĐỌC NGAY KHI BƯỚC VÀO THƯ VIỆN:**
-> Thư viện Đồi Mơ (*Copyright © Nancy & Liti*) là nền tảng **giới thiệu, lưu trữ và phát sách nói / sách đọc**. Mọi agent hoặc pipeline dữ liệu từ các xưởng sản xuất bên ngoài chỉ được phép **gửi gói thành phẩm 1 chiều qua Cửa Kiểm Soát (`/api/submissions`, `./guibai`, `_inbox/`)** và bị **cấm tuyệt đối** can thiệp vào mã nguồn, hiến pháp, cơ sở dữ liệu hay quyền điều hành của Thư viện.
+> Thư viện Đồi Mơ (*Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti*) là nền tảng **nghe trước giờ đi ngủ (Audio-first & Bedtime-first)** xây dựng trên triết lý **giáo dục khai phóng kết hợp đời sống thực hành và giải trí lành mạnh** cho độ tuổi `8–18` (trọng tâm nguồn lực `9–15 tuổi`). Mọi agent hoặc pipeline dữ liệu từ các xưởng sản xuất bên ngoài chỉ được phép **gửi gói thành phẩm 1 chiều qua Cửa Kiểm Soát (`/api/submissions`, `./guibai`, `_inbox/`)** và bị **cấm tuyệt đối** can thiệp vào mã nguồn, hiến pháp, cơ sở dữ liệu hay quyền điều hành của Thư viện.
 >
-> Tài liệu đối chiếu đầy đủ: [GEMINI.md](./GEMINI.md) (Hiến pháp) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./docs/handbook/QUY_TRINH_THU_VIEN_DOI_MO.md) · [CAM_NANG_THU_VIEN_DOI_MO.md](./docs/handbook/CAM_NANG_THU_VIEN_DOI_MO.md) · [_inbox/README.md](./_inbox/README.md)
+> Tài liệu đối chiếu đầy đủ: [GEMINI.md](./GEMINI.md) (Hiến pháp) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./docs/handbook/CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) (Pháp chế) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./docs/handbook/QUY_TRINH_THU_VIEN_DOI_MO.md) · [CAM_NANG_THU_VIEN_DOI_MO.md](./docs/handbook/CAM_NANG_THU_VIEN_DOI_MO.md) · [_inbox/README.md](./_inbox/README.md)
 
 ---
 
@@ -12,7 +12,7 @@
 | Hạng mục | Quyền được phép (`Studio-Scoped Self-Service` / `Submit-Only`) | Vùng Cấm tuyệt đối (`Admin-Only` / Hệ thống) | Hậu quả vi phạm |
 | :--- | :--- | :--- | :--- |
 | **Vai trò** | Toàn quyền **tạo mới, tự chỉnh sửa, đổi mã tập (gộp bản cũ) và xóa tập trùng/nháp cũ** thuộc **chính bộ sách được cấp thẻ** (`bookSlug` khớp `X-Studio-Token`). | Điều hành Thư viện, duyệt xuất bản, sắp xếp tủ sách chung, gắn nhãn khuyên đọc, can thiệp bộ sách khác. | Chặn `403 Forbidden`. |
-| **Tệp hệ thống & Mã nguồn** | Chỉ đọc tài liệu hướng dẫn và thao tác qua `./guibai`, `/api/submissions*` hoặc thả thư mục vào `_inbox/`. | Đọc/sửa/xóa `GEMINI.md`, `data/library_db.json`, `frontend/**`, `backend/**`, ghi trực tiếp vào `public/**`. | Hủy phiên & báo lỗi toàn vẹn Hiến pháp (`503` nếu `GEMINI.md` bị sửa). |
+| **Tệp hệ thống & Mã nguồn** | Chỉ đọc tài liệu hướng dẫn và thao tác qua `./guibai`, `/api/submissions*` hoặc thả thư mục vào `_inbox/`. | Đọc/sửa/xóa `GEMINI.md`, `docs/handbook/SO_NHAC_VIEC_DOI_MO.md`, `data/library_db.json`, `frontend/**`, `backend/**`, ghi trực tiếp vào `public/**`. | Hủy phiên & báo lỗi toàn vẹn Hiến pháp (`503` nếu `GEMINI.md` bị sửa). |
 | **API Endpoint** | `GET /api/submissions/rules`, `POST /api/submissions/upload`, `POST /api/submissions` (kèm `action: "delete_episode"`), `DELETE /api/submissions/episodes`. | Mọi route `/api/admin/*`, `POST /api/auth/*` hoặc thao tác ghi đè cấu hình xuất bản chung. | Chặn `401` / `403`. |
 | **Phạm vi dữ liệu** | Tự do cập nhật thông tin nội bộ của đúng `bookSlug` sở hữu: `title`, `summary`, `contentMarkdown`, `partTitle`, `sortOrder` (của tập trong bộ), `coverUrl`, `bookCoverFile`, `illustrations`, `audioTracks`, `isTextOnly`, `replacesEpisodeCode`, `replaceAudioTracks`, và xóa tập trùng thuộc chính bộ sách đó. | Sửa sang `bookSlug` khác; thay đổi cờ tuyển chọn cấp Thư viện (`isRecommended`, `recommendedNote`, `recommendedOrder`), `genreTag`, `themePreset`, `sortOrder` (của bộ sách), `heroTagline`. | Chặn `403 Forbidden` (sai phạm vi `StudioBinding`) hoặc bị Bộ lọc tự động tước bỏ/giữ nguyên cấu hình Thư viện. |
 
@@ -22,9 +22,9 @@
 
 | Thành phần | Quy chuẩn Bắt buộc | Thành phần Bị Cấm / Tự Động Lọc Bỏ |
 | :--- | :--- | :--- |
-| **Văn bản Markdown (`story.md`)** | Chuẩn hóa Unicode **NFC**; bảo toàn **134/134** ký tự dấu tiếng Việt; độ dài `<= 30.000` từ/tập; tiêu đề `title` phải là chuỗi hợp lệ; trình bày văn học liền mạch (`Text-First Continuity`). | Cấm 100% **emoji hệ điều hành**; tự động cắt bỏ **"Kỷ vật trong túi da"**, **"Ghi chú cuối tập"**, `EndNoteBox`, hộp bài học, lời chào kết MC (*"Hẹn gặp lại các bé..."*, *"Cảm ơn các bạn đã lắng nghe..."*), dòng chú thích ảnh (`caption`) và thẻ HTML nguy hiểm. |
-| **Tranh Bìa & Minh họa (`3:4`)** | Định dạng thật **JPG, PNG, WebP** (kiểm tra `Magic Bytes` nhị phân); tỷ lệ dọc **3:4**; dung lượng **`<= 5 MB`/ảnh**; tối đa **20 tranh minh họa/tập**; `illustrations` tự động đan xen đều vào mạch đọc (hoặc giữ nguyên vị trí ảnh Markdown hợp lệ). | Cấm dán chữ, sticker, huy hiệu (`badge`) lên mặt tranh bìa `3:4`; cấm sinh hộp chú thích ảnh; chặn tệp giả mạo phần mở rộng (`Magic Bytes` sai `-> 400`); tên tệp tự động khóa trong ngăn `Path Jail` + hậu tố `SHA-8`. |
-| **Âm thanh Sách nói (`audioTracks`)** | Định dạng thật **MP3, M4A, AAC, WAV** (khuyến nghị `48kHz`); dung lượng **`<= 60 MB`/tệp**; tối đa **5 bản giọng/tập**; nếu là tập *"Chỉ đọc chữ"* thì đặt `isReadOnly: true` và để `audioTracks: []`. | Chặn tệp âm thanh rỗng, giả mạo định dạng hoặc vượt quá 60 MB (`400`); không chèn đường dẫn nội bộ máy trạm vào URL cuối cùng. |
+| **Văn bản Markdown (`story.md`)** | Chuẩn hóa Unicode **NFC**; bảo toàn **134/134** ký tự dấu tiếng Việt; độ dài khuyến nghị `1.800 – 3.400` từ/tập (`14–22 phút` nghe, trần tối đa `<= 30.000` từ); viết cho tai nghe trong phòng tối, có **Đường cong Năng lượng 3 Chặng** và **kết thúc trọn vẹn (`Zero Cliffhanger`)** — **không ép công thức ru ngủ máy móc**. | Cấm 100% **emoji hệ điều hành**; tự động cắt bỏ **"Kỷ vật trong túi da"**, **"Ghi chú cuối tập"**, `EndNoteBox`, hộp bài học, lời giáo huấn cuối bài, lời chào kết MC (*"Hẹn gặp lại các bé..."*, *"Cảm ơn các bạn đã lắng nghe..."*), dòng chú thích ảnh (`caption`) và thẻ HTML nguy hiểm. |
+| **Tranh Bìa & Minh họa (`3:4` Dual-Track)** | Định dạng thật **JPG, PNG, WebP** (`Magic Bytes` nhị phân); tỷ lệ dọc **3:4**; tại thư mục gốc của xưởng, giữ nguyên **ảnh gốc chuẩn in ấn (`300 DPI`, dung lượng nguồn `<= 25 MB`/ảnh)** — khi đẩy qua Cửa Kiểm Soát vào Thư viện, hệ thống Thư viện tự động tạo bản thu gọn kích thước (`<= 1200×1600px`) & nén chuẩn Web mà không làm thay đổi tệp gốc của xưởng; vận hành **2 Track mỹ thuật**: *Track A* (Đồng thoại nhỏ tuổi: `1` bìa + `6–8` tranh góc nhìn nhân vật) và *Track B* (Khai phóng & Giải trí `9–18t`: ưu tiên `Audio-first`, bắt buộc `01` bìa `3:4` xuất sắc + tùy chọn `1–3` tranh khắc bút sắt/màu nước nhân văn, không ép vẽ thú rừng). | Cấm dán chữ, sticker, huy hiệu (`badge`) lên mặt tranh bìa `3:4`; cấm sinh hộp chú thích ảnh; chặn tệp giả mạo phần mở rộng (`Magic Bytes` sai `-> 400`); tên tệp tự động khóa trong ngăn `Path Jail` + hậu tố `SHA-8`. |
+| **Âm thanh Sách nói (`audioTracks` — Trung tâm)** | Định dạng thật **MP3, M4A, AAC, WAV** (chuẩn `48kHz`, âm lượng êm `-16 LUFS` đến `-18 LUFS`, không SFX chói gắt giật mình, hạ âm `8s` cuối bài); dung lượng **`<= 60 MB`/tệp**; tối đa **5 bản giọng/tập**; ưu tiên bắt buộc có Audio trước khi xuất bản lên kệ chính. | Chặn tệp âm thanh rỗng, giả mạo định dạng hoặc vượt quá 60 MB (`400`); không chèn đường dẫn nội bộ máy trạm vào URL cuối cùng. |
 
 ---
 
@@ -36,7 +36,7 @@ Một gói thành phẩm hợp lệ đưa qua `./guibai --bundle "<path>"` hoặ
 Goi_Thanh_Pham/
 ├── manifest.json          # Khai báo bookSlug, episodeCode, title, summary, partTitle, sortOrder, replacesEpisodeCode (tùy chọn), replaceAudioTracks (tùy chọn), isTextOnly, voices[]
 ├── story.md               # Toàn văn tập truyện (Unicode NFC, không có Kỷ vật / Ghi chú cuối tập)
-├── cover.jpg              # (Tùy chọn) Ảnh bìa tập 3:4 <= 5MB
+├── cover.jpg              # (Tùy chọn) Ảnh bìa tập 3:4 (giữ chất lượng gốc tại xưởng <= 25MB; Thư viện tự nén bản Web)
 ├── illustrations/         # (Tùy chọn) Bộ tranh 3:4 đánh số thứ tự scene_01.jpg, scene_02.jpg...
 └── audio/                 # (Tùy chọn) Tệp đọc gắn voiceKey chuẩn
 ```
@@ -68,11 +68,22 @@ Goi_Thanh_Pham/
 | Mã HTTP / Công cụ | Ý nghĩa & Hành động Agent bên ngoài phải thực hiện |
 | :--- | :--- |
 | **`200 OK`** | Thao tác thành công qua Cửa Kiểm Soát. Kiểm tra `actionType` trong JSON (`created`, `updated`, `staged_revision`, `deleted`) để ghi nhật ký xưởng. |
-| **`400 Bad Request`** | Lỗi cấu trúc gói, vượt dung lượng (`60MB` audio / `5MB` ảnh), quá `30.000` từ, thiếu `bookSlug`/`title`, hoặc `Magic Bytes` tệp không hợp lệ. Phải sửa gói trước khi gửi lại. |
+| **`400 Bad Request`** | Lỗi cấu trúc gói, vượt dung lượng (`60MB` audio / `25MB` ảnh gốc đầu vào), quá `30.000` từ, thiếu `bookSlug`/`title`, hoặc `Magic Bytes` tệp không hợp lệ. Phải sửa gói trước khi gửi lại. |
 | **`401 Unauthorized`** | Thiếu hoặc sai `X-Submit-Key` / `Authorization: Bearer <SUBMIT_API_KEY>`. Kiểm tra lại cấu hình khóa nộp bài. |
 | **`403 Forbidden`** | Thiếu hoặc sai `X-Studio-Token`, dùng nhầm token của bộ sách khác, hoặc agent cố chạm vào `/api/admin/*`. **Dừng ngay**, không thử vượt quyền. |
 | **`404 Not Found`** | Không tìm thấy `bookSlug` hoặc `episodeCode`/`episodeId` cần xóa trong phạm vi bộ sách sở hữu. |
 | **`503 Service Unavailable`** | Cửa Kiểm Soát phát hiện `GEMINI.md` bị sửa đổi trái phép hoặc thiếu biến môi trường hệ thống. Ngưng nộp và báo Chủ thư viện kiểm tra. |
+
+---
+
+## Bảng 6. Kỷ luật Pháp chế, Bản quyền, Giọng đọc AI & An toàn Trẻ em (Bắt buộc theo Điều 6 `GEMINI.md`)
+
+| Khâu tại Xưởng sản xuất | Quy chuẩn Bắt buộc (Cổng Đưa vào Thư viện) | Hành vi Bị Cấm Tuyệt đối |
+| :--- | :--- | :--- |
+| **1. Tác quyền Văn bản & *Public Domain*** | Sáng tác gốc có đóng góp sáng tạo chủ đạo của thể nhân (qua tối thiểu 03 vòng rà soát điểm mù, lưu dấu `SHA-256` & ánh xạ tên tác giả thật). Với tác phẩm *Public Domain* (tác giả mất > 50 năm), tự dịch mới hoặc dùng bản dịch hết hạn bảo hộ và giữ nguyên tên tác giả gốc. | Cấm nộp bản thảo sinh tự động 100% từ AI thiếu biên tập con người; cấm thu âm, phóng tác hoặc dùng AI *"viết lại / đổi tên nhân vật"* từ sách thương mại còn bản quyền; cấm sao chép bố cục chương sách dịch của người khác. |
+| **2. Dữ liệu Sinh trắc học Giọng nói & TTS** | Chỉ sử dụng checkpoint thương mại **`VieNeu-TTS-v3-Turbo` (`Apache-2.0`)** hoặc giọng thu mẫu người thật có **văn bản đồng ý riêng biệt** (trẻ `< 16` tuổi cần chữ ký cha mẹ; trẻ `>= 07` tuổi cần chữ ký của **cả trẻ và cha mẹ**). | Cấm dùng các nhánh `CC BY-NC` phi thương mại cho sản phẩm công cộng; cấm cắt ghép giọng nói từ YouTube/radio/podcast làm mẫu `Voice Cloning`; cấm đặt `narratorName` trùng nghệ sĩ thật khi chưa có hợp đồng. |
+| **3. Sạch Bản quyền Mỹ thuật (`3:4`)** | Mô tả prompt bằng ngôn ngữ kỹ thuật mỹ thuật chung (*botanical watercolor, fine cross-hatching*); hậu kiểm xóa sạch chữ ký ảo, watermark lạ trước khi đóng gói. | Cấm đưa tên họa sĩ còn sống, thương hiệu hoặc tên nhân vật có bản quyền vào câu lệnh sinh ảnh; cấm `img2img` đè lên tranh có bản quyền. |
+| **4. An toàn Thực chứng cho Trẻ em** | Kiểm chứng tri thức từ nguồn khoa học cấp 1; giữ nội dung phù hợp đúng lứa tuổi `ageRange` và nhịp thư giãn trước giờ ngủ. | Cấm tình tiết nguy hiểm trẻ dễ bắt chước ngoài đời thực (nếm nấm rừng/quả dại/lá lạ có độc, nghịch lửa/điện, mẹo dân gian phản y học) và chi tiết hù dọa kinh dị. |
 
 ### Lệnh chuẩn dành cho Agent & Pipeline bên ngoài (Khép kín 100%)
 

@@ -15,6 +15,7 @@ import {
   CompassIcon,
   CuratedSparkIcon,
   FeatherIcon,
+  HearthCupIcon,
   InventionSparkIcon,
   LanternIcon,
   LeafIcon,
@@ -22,17 +23,24 @@ import {
   PauseIcon,
   PlayIcon,
   SearchIcon,
-  SunIcon
+  StarConstellationIcon,
+  SunIcon,
+  ThoughtScaleIcon
 } from '@/components/ui/Icons';
 import {
+  bookHasPublishedAudio,
   FOYER_HERO_ART,
   LIBRARY_HALLS,
   LibraryHallSlug,
-  resolveBookHalls
+  NEW_ARRIVALS_HALL_SLUG,
+  resolveBookHalls,
+  sortBooksAudioFirst,
+  THEMATIC_HALLS
 } from '@/lib/halls';
 import {
   buildLibraryRecommendations,
-  buildNewArrivalsShelfData
+  buildNewArrivalsShelfData,
+  pickTonightStarterEpisode
 } from '@/lib/recommendations';
 import {
   BOOK_PRESETS,
@@ -43,7 +51,8 @@ import {
 import {
   AUDIENCE_FILTER_PILLS,
   AudienceFilterKey,
-  matchesAudienceFilter
+  matchesAudienceFilter,
+  parseSavedAudienceFilter
 } from '@/lib/knowledge';
 
 function getContinuePercent(item: ContinueSuggestion): number {
@@ -61,16 +70,22 @@ function getContinuePercent(item: ContinueSuggestion): number {
 
 function HallIcon({ slug, size = 16 }: { slug: LibraryHallSlug; size?: number }) {
   switch (slug) {
-    case 'thien-nhien-ky-thu':
+    case 'thien-nhien-vu-tru':
       return <LeafIcon size={size} />;
-    case 'chuyen-xua-va-the-gioi':
+    case 'dong-chay-nhan-loai':
       return <CompassIcon size={size} />;
     case 'the-gioi-hom-nay':
       return <InventionSparkIcon size={size} />;
-    case 'lon-len-moi-ngay':
+    case 'hieu-minh-truong-thanh':
       return <LanternIcon size={size} />;
-    case 'vuon-tri-tue':
+    case 'doi-song-thuc-hanh':
+      return <HearthCupIcon size={size} />;
+    case 'tu-duy-triet-hoc':
+      return <ThoughtScaleIcon size={size} />;
+    case 'van-chuong-nghe-thuat':
       return <FeatherIcon size={size} />;
+    case 'giai-tri-ky-thu':
+      return <StarConstellationIcon size={size} />;
     case 'moi-len-ke':
       return <CuratedSparkIcon size={size} />;
   }
@@ -110,8 +125,8 @@ export default function HomeLibraryPage() {
   useEffect(() => {
     try {
       const saved = localStorage.getItem('litibook_audience_filter_v1');
-      if (saved === 'ALL' || saved === 'CHILD' || saved === 'TEEN') {
-        setAudienceFilter(saved);
+      if (saved) {
+        setAudienceFilter(parseSavedAudienceFilter(saved));
       }
     } catch {}
   }, []);
@@ -146,11 +161,40 @@ export default function HomeLibraryPage() {
   }, [isHeroZoomOpen]);
 
   const visibleBooks = useMemo(
-    () => books.filter((b) => matchesAudienceFilter(b, audienceFilter)),
+    () => sortBooksAudioFirst(books.filter((b) => matchesAudienceFilter(b, audienceFilter))),
     [books, audienceFilter]
   );
 
   const activeResumes = useMemo(() => continueItems.slice(0, 2), [continueItems]);
+
+  const primaryAudioResume = useMemo(
+    () =>
+      continueItems.find(
+        (item) =>
+          item.mode === 'audio' &&
+          !isEpisodeReadingOnly(item.episode) &&
+          matchesAudienceFilter(item.book, audienceFilter)
+      ) ||
+      continueItems.find((item) => item.mode === 'audio' && !isEpisodeReadingOnly(item.episode)) ||
+      null,
+    [continueItems, audienceFilter]
+  );
+
+  const secondaryResumeItem = useMemo(
+    () =>
+      activeResumes.find(
+        (item) =>
+          !primaryAudioResume ||
+          item.episode.id !== primaryAudioResume.episode.id ||
+          item.mode !== primaryAudioResume.mode
+      ) || null,
+    [activeResumes, primaryAudioResume]
+  );
+
+  const tonightStarter = useMemo(
+    () => pickTonightStarterEpisode(books, audienceFilter),
+    [books, audienceFilter]
+  );
 
   // Group visible published books into the 5 thematic Halls
   const booksByHall = useMemo(() => {
@@ -368,7 +412,7 @@ export default function HomeLibraryPage() {
             Thư viện Đồi Mơ
           </h1>
           <p className="text-[13px] sm:text-[14px] md:text-[15.5px] mt-1 text-[#EFE9DC]/90 font-medium tracking-wide drop-shadow-[0_1px_8px_rgba(0,0,0,0.45)]">
-            Sách đọc và nghe trước giờ đi ngủ
+            Thư viện nghe và đọc trước giờ đi ngủ
           </p>
 
           <button
@@ -529,13 +573,13 @@ export default function HomeLibraryPage() {
             className="text-[11.5px] mt-0.5 tabular-nums"
             style={{ color: 'var(--text-secondary)' }}
           >
-            {visibleBooks.length} bộ sách · {LIBRARY_HALLS.length} kệ sách · {totalPublishedEpisodes} tập
+            {visibleBooks.length} bộ sách · {THEMATIC_HALLS.length} kệ sách · {totalPublishedEpisodes} tập
           </p>
 
-          {/* Subtle Age-Tier Filter Bar (4–10 vs 11–15) */}
+          {/* Thanh lọc chiều sâu tiếp nhận (Tất cả · Khởi mở 8–11 · Suy tưởng 12–18) */}
           <div
             role="group"
-            aria-label="Lọc tủ sách theo độ tuổi"
+            aria-label="Lọc tủ sách theo chiều sâu tiếp nhận"
             style={{
               backgroundColor: 'var(--bg-surface)',
               border: '1px solid var(--border-hairline)'
@@ -565,129 +609,177 @@ export default function HomeLibraryPage() {
             })}
           </div>
 
-          {/* Ultra-Minimalist 1-Line Collapsible "Đang đọc / Đang nghe" Trigger */}
-          {isHydrated && activeResumes.length > 0 && (
-            <div className="mt-2 w-full max-w-[720px] flex flex-col items-center">
-              <button
-                type="button"
-                aria-expanded={isResumeOpen}
-                onClick={() => setIsResumeOpen((prev) => !prev)}
-                style={{
-                  backgroundColor: 'var(--bg-elevated)',
-                  border: '1px solid var(--border-hairline)',
-                  color: 'var(--accent-primary)'
-                }}
-                className="h-[30px] px-3.5 rounded-full text-[11.5px] font-semibold inline-flex items-center gap-1.5 max-w-[min(100%,500px)] shadow-sm transition hover:opacity-90"
-              >
-                <span
-                  aria-hidden="true"
-                  style={{ backgroundColor: 'var(--accent-warm)' }}
-                  className="w-1.5 h-1.5 rounded-full shrink-0"
-                />
-                <span className="truncate">{resumeSummaryLabel}</span>
-                <ChevronDownIcon
-                  size={13}
-                  strokeWidth={1.9}
-                  className={`shrink-0 transition-transform ${isResumeOpen ? 'rotate-180' : ''}`}
-                />
-              </button>
+          {/* THẺ NGHE TỐI NAY 1 CHẠM (Audio-first & Bedtime-first · Mặc định Hết tập dừng êm) */}
+          {(() => {
+            const activeResumeTarget = isHydrated ? primaryAudioResume : null;
+            const cardBook = activeResumeTarget?.book || tonightStarter?.book || null;
+            const cardEpisode = activeResumeTarget?.episode || tonightStarter?.episode || null;
+            if (!cardBook || !cardEpisode) return null;
 
-              {isResumeOpen && (
-                <div className="mt-2.5 w-full grid grid-cols-1 md:grid-cols-2 gap-2.5 text-left">
-                  {activeResumes.map((resumeItem) => {
-                    const isResumeAudio = resumeItem.mode === 'audio';
-                    const isResumePlaying = Boolean(
-                      isResumeAudio && activeEpisode?.id === resumeItem.episode.id && isPlaying
-                    );
-                    const resumePct = getContinuePercent(resumeItem);
-                    const epHasAudio = !isEpisodeReadingOnly(resumeItem.episode);
-                    const modeTag =
-                      resumeItem.kind === 'next_up'
-                        ? 'Tập tiếp theo'
-                        : resumeItem.mode === 'reading'
-                          ? `Đang đọc · ${resumePct}%`
-                          : `Đang nghe · ${resumePct}%`;
+            const isCardPlaying = Boolean(activeEpisode?.id === cardEpisode.id && isPlaying);
+            const resumePct = activeResumeTarget ? getContinuePercent(activeResumeTarget) : 0;
+            const eyebrowLabel = activeResumeTarget
+              ? activeResumeTarget.kind === 'next_up'
+                ? 'Tập tiếp theo tối nay · Hết tập dừng êm'
+                : `Đang nghe · ${resumePct}% · Hết tập dừng êm`
+              : 'Gợi ý nghe tối nay · Hết tập dừng êm';
 
-                    return (
-                      <div
-                        key={`${resumeItem.mode}-${resumeItem.book.id}-${resumeItem.episode.id}`}
-                        style={{
-                          backgroundColor: 'var(--bg-elevated)',
-                          border: '1px solid var(--border-hairline)'
-                        }}
-                        className="rounded-[10px] p-2.5 flex items-center gap-2.5 shadow-sm"
-                      >
-                        <Link
-                          href={`/episodes/${resumeItem.episode.id}`}
-                          className="w-[44px] shrink-0 block"
-                        >
-                          <BookCover
-                            src={resumeItem.episode.effectiveCoverUrl}
-                            alt={resumeItem.episode.title}
-                            focalPoint={resumeItem.book.coverFocalPoint}
-                          />
-                        </Link>
+            const durationSubtitle =
+              activeResumeTarget && activeResumeTarget.kind === 'in_progress'
+                ? `${formatClock(activeResumeTarget.progressSeconds)} / ${formatClock(
+                    activeResumeTarget.durationSeconds
+                  )}`
+                : getEpisodeDurationLabel(cardEpisode, {
+                    preferredDurationSeconds: activeResumeTarget?.durationSeconds
+                  });
 
-                        <div className="flex-1 min-w-0">
-                          <span
-                            className="text-[10px] font-bold uppercase tracking-wider block truncate tabular-nums"
-                            style={{ color: 'var(--accent-warm-text)' }}
-                          >
-                            {modeTag}
-                          </span>
-                          <Link href={`/episodes/${resumeItem.episode.id}`}>
-                            <h2 className="text-[13.5px] font-semibold font-editorial truncate mt-0.5">
-                              Tập {resumeItem.episode.episodeCode}: {resumeItem.episode.title}
-                            </h2>
-                          </Link>
-                          <p
-                            className="text-[11px] truncate tabular-nums"
-                            style={{ color: 'var(--text-secondary)' }}
-                          >
-                            {resumeItem.book.title} ·{' '}
-                            {isResumeAudio && resumeItem.kind === 'in_progress'
-                              ? `${formatClock(resumeItem.progressSeconds)} / ${formatClock(
-                                  resumeItem.durationSeconds
-                                )}`
-                              : getEpisodeDurationLabel(resumeItem.episode, {
-                                  preferredDurationSeconds: resumeItem.durationSeconds
-                                })}
-                          </p>
-                        </div>
+            return (
+              <div className="mt-2.5 w-full max-w-[560px] flex flex-col items-center">
+                <div
+                  style={{
+                    backgroundColor: 'var(--bg-elevated)',
+                    border: '1px solid var(--border-hairline)'
+                  }}
+                  className="w-full rounded-[11px] p-2.5 md:p-3 flex items-center gap-3 text-left shadow-sm"
+                >
+                  <Link
+                    href={`/episodes/${cardEpisode.id}`}
+                    className="w-[46px] sm:w-[50px] shrink-0 block transition active:scale-[0.98]"
+                  >
+                    <BookCover
+                      src={cardEpisode.effectiveCoverUrl}
+                      alt={cardEpisode.title}
+                      focalPoint={cardBook.coverFocalPoint}
+                    />
+                  </Link>
 
-                        {isResumeAudio && epHasAudio ? (
-                          <button
-                            type="button"
-                            aria-label={isResumePlaying ? 'Tạm dừng' : 'Nghe tiếp'}
-                            onClick={() => playEpisode(resumeItem.book, resumeItem.episode)}
-                            style={{
-                              backgroundColor: 'var(--accent-primary)',
-                              color: 'var(--accent-primary-fg)'
-                            }}
-                            className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
-                          >
-                            {isResumePlaying ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
-                          </button>
-                        ) : (
-                          <Link
-                            href={`/episodes/${resumeItem.episode.id}`}
-                            aria-label={`Đọc tiếp ${resumeItem.episode.title}`}
-                            style={{
-                              backgroundColor: 'var(--accent-primary)',
-                              color: 'var(--accent-primary-fg)'
-                            }}
-                            className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
-                          >
-                            <BookOpenIcon size={14} />
-                          </Link>
-                        )}
-                      </div>
-                    );
-                  })}
+                  <div className="flex-1 min-w-0">
+                    <span
+                      suppressHydrationWarning
+                      className="text-[10px] font-bold uppercase tracking-wider block truncate tabular-nums"
+                      style={{ color: 'var(--accent-warm-text)' }}
+                    >
+                      {eyebrowLabel}
+                    </span>
+                    <Link href={`/episodes/${cardEpisode.id}`}>
+                      <h2 className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial truncate mt-0.5">
+                        Tập {cardEpisode.episodeCode}: {cardEpisode.title}
+                      </h2>
+                    </Link>
+                    <p
+                      suppressHydrationWarning
+                      className="text-[11px] truncate tabular-nums"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      {cardBook.title} · {durationSubtitle}
+                    </p>
+                  </div>
+
+                  <button
+                    type="button"
+                    aria-label={
+                      isCardPlaying
+                        ? `Tạm dừng ${cardEpisode.title}`
+                        : `Nghe ngay ${cardEpisode.title}`
+                    }
+                    onClick={() => playEpisode(cardBook, cardEpisode)}
+                    style={{
+                      backgroundColor: 'var(--accent-primary)',
+                      color: 'var(--accent-primary-fg)'
+                    }}
+                    className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 shadow-sm transition hover:opacity-90 active:scale-[0.96]"
+                  >
+                    {isCardPlaying ? <PauseIcon size={15} /> : <PlayIcon size={15} />}
+                  </button>
                 </div>
-              )}
-            </div>
-          )}
+
+                {isHydrated && secondaryResumeItem && (
+                  <div className="mt-1.5 w-full flex justify-center">
+                    <button
+                      type="button"
+                      aria-expanded={isResumeOpen}
+                      onClick={() => setIsResumeOpen((prev) => !prev)}
+                      style={{ color: 'var(--text-secondary)' }}
+                      className="h-[26px] px-2.5 rounded-full text-[11px] font-medium inline-flex items-center gap-1 transition hover:opacity-85"
+                    >
+                      <span className="truncate max-w-[280px] sm:max-w-[380px]">
+                        {secondaryResumeItem.mode === 'reading' ? 'Đang đọc dở' : 'Bộ đang mở khác'}: Tập{' '}
+                        {secondaryResumeItem.episode.episodeCode} · {secondaryResumeItem.episode.title}
+                      </span>
+                      <ChevronDownIcon
+                        size={12}
+                        strokeWidth={1.85}
+                        className={`shrink-0 transition-transform ${isResumeOpen ? 'rotate-180' : ''}`}
+                      />
+                    </button>
+                  </div>
+                )}
+
+                {isHydrated && secondaryResumeItem && isResumeOpen && (
+                  <div
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="mt-1.5 w-full rounded-[10px] p-2.5 flex items-center gap-2.5 text-left shadow-sm"
+                  >
+                    <Link
+                      href={`/episodes/${secondaryResumeItem.episode.id}`}
+                      className="w-[40px] shrink-0 block"
+                    >
+                      <BookCover
+                        src={secondaryResumeItem.episode.effectiveCoverUrl}
+                        alt={secondaryResumeItem.episode.title}
+                        focalPoint={secondaryResumeItem.book.coverFocalPoint}
+                      />
+                    </Link>
+                    <div className="flex-1 min-w-0">
+                      <Link href={`/episodes/${secondaryResumeItem.episode.id}`}>
+                        <h3 className="text-[13px] font-semibold font-editorial truncate">
+                          Tập {secondaryResumeItem.episode.episodeCode}: {secondaryResumeItem.episode.title}
+                        </h3>
+                      </Link>
+                      <p
+                        className="text-[11px] truncate tabular-nums"
+                        style={{ color: 'var(--text-secondary)' }}
+                      >
+                        {secondaryResumeItem.book.title} · {getContinuePercent(secondaryResumeItem)}%
+                      </p>
+                    </div>
+                    {secondaryResumeItem.mode === 'audio' &&
+                    !isEpisodeReadingOnly(secondaryResumeItem.episode) ? (
+                      <button
+                        type="button"
+                        aria-label={`Nghe tiếp ${secondaryResumeItem.episode.title}`}
+                        onClick={() =>
+                          playEpisode(secondaryResumeItem.book, secondaryResumeItem.episode)
+                        }
+                        style={{
+                          backgroundColor: 'var(--accent-primary)',
+                          color: 'var(--accent-primary-fg)'
+                        }}
+                        className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
+                      >
+                        <PlayIcon size={13} />
+                      </button>
+                    ) : (
+                      <Link
+                        href={`/episodes/${secondaryResumeItem.episode.id}`}
+                        aria-label={`Đọc tiếp ${secondaryResumeItem.episode.title}`}
+                        style={{
+                          backgroundColor: 'var(--accent-primary)',
+                          color: 'var(--accent-primary-fg)'
+                        }}
+                        className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
+                      >
+                        <BookOpenIcon size={14} />
+                      </Link>
+                    )}
+                  </div>
+                )}
+              </div>
+            );
+          })()}
         </div>
       </section>
 
@@ -874,54 +966,46 @@ export default function HomeLibraryPage() {
           </section>
         )}
 
-        {/* TẦNG 2: CÁC KỆ SÁCH (Kệ số 1 "Mới lên kệ" + 5 Kệ chủ đề) */}
+        {/* TẦNG 2: 8 KỆ TOÀN DIỆN (Lưới 2×4 di động / 4×2 máy tính cân đối + lối vào Mới lên kệ) */}
         <section aria-label="Các kệ sách">
-          <div className="mb-2.5">
-            <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
-              Các kệ sách
-            </h2>
-            <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
-              Kệ sách mới cập nhật và 5 không gian chủ đề
-            </p>
+          <div className="flex items-end justify-between gap-2 mb-2.5">
+            <div className="min-w-0">
+              <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
+                Các kệ sách
+              </h2>
+              <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                8 không gian tri thức, trưởng thành, đời sống và giải trí
+              </p>
+            </div>
+
+            <Link
+              href={`/halls/${NEW_ARRIVALS_HALL_SLUG}`}
+              style={{ color: 'var(--accent-warm-text)' }}
+              className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
+            >
+              <CuratedSparkIcon size={13} />
+              <span>Mới lên kệ</span>
+              <ChevronRightIcon size={12} />
+            </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 md:gap-3.5">
-            {LIBRARY_HALLS.map((hall) => {
-              const isNewArrivals = hall.kind === 'new_arrivals';
-              const hallBooks = isNewArrivals
-                ? newArrivalsShelfData.books.map((item) => item.book)
-                : booksByHall.get(hall.slug) || [];
-              const isLit = isNewArrivals
-                ? newArrivalsShelfData.books.length > 0 || newArrivalsShelfData.episodes.length > 0
-                : hallBooks.length > 0;
-              const totalEps = isNewArrivals
-                ? newArrivalsShelfData.episodes.length
-                : hallBooks.reduce((sum, b) => sum + b.episodes.length, 0);
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 md:gap-3.5">
+            {THEMATIC_HALLS.map((hall) => {
+              const hallBooks = booksByHall.get(hall.slug) || [];
+              const isLit = hallBooks.length > 0;
+              const audioBooksInHall = hallBooks.filter((b) => bookHasPublishedAudio(b));
+              const totalEps = hallBooks.reduce((sum, b) => sum + b.episodes.length, 0);
               const preset = BOOK_PRESETS[hall.preset];
-              const accentColor = isNewArrivals
-                ? 'var(--accent-warm-text)'
-                : isNight
-                  ? preset.nightAccent
-                  : preset.dayAccent;
+              const accentColor = isNight ? preset.nightAccent : preset.dayAccent;
               const hallArtSrc = isNight ? hall.nightHeroUrl : hall.dayHeroUrl;
-              const cardBg = isNewArrivals
-                ? isNight
-                  ? '#242019'
-                  : '#FBF6EC'
-                : 'var(--bg-elevated)';
-              const cardBorder = isNewArrivals
-                ? isNight
-                  ? '1.5px solid rgba(212, 172, 110, 0.42)'
-                  : '1.5px solid rgba(158, 123, 67, 0.45)'
-                : '1px solid var(--border-hairline)';
 
               return (
                 <Link
                   key={hall.slug}
                   href={`/halls/${hall.slug}`}
                   style={{
-                    backgroundColor: cardBg,
-                    border: cardBorder
+                    backgroundColor: 'var(--bg-elevated)',
+                    border: '1px solid var(--border-hairline)'
                   }}
                   className="group rounded-[10px] overflow-hidden flex flex-col shadow-sm transition hover:shadow-md active:scale-[0.99]"
                 >
@@ -975,11 +1059,9 @@ export default function HomeLibraryPage() {
                         }}
                       >
                         {isLit
-                          ? isNewArrivals
-                            ? `${newArrivalsShelfData.books.length} bộ · ${totalEps} tập mới`
-                            : totalEps > 0
-                              ? `${hallBooks.length} bộ · ${totalEps} tập`
-                              : `${hallBooks.length} bộ · Mới mở kệ`
+                          ? audioBooksInHall.length > 0 && totalEps > 0
+                            ? `${hallBooks.length} bộ · ${totalEps} tập`
+                            : `${hallBooks.length} bộ · Đang biên tập`
                           : 'Sắp có sách'}
                       </span>
 
@@ -1099,9 +1181,9 @@ export default function HomeLibraryPage() {
                         className="text-[10.5px] mt-0.5 tabular-nums truncate"
                         style={{ color: 'var(--text-secondary)' }}
                       >
-                        {book.episodes.length > 0
+                        {bookHasPublishedAudio(book)
                           ? `${book.episodes.length} tập`
-                          : 'Sắp lên kệ'}
+                          : 'Đang biên tập'}
                       </p>
                     </Link>
                   ))}

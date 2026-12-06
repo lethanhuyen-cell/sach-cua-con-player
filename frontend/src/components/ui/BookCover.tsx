@@ -38,10 +38,28 @@ export function BookCover({
         />
       ) : (
         <div
-          style={{ color: 'var(--text-secondary)' }}
-          className="w-full h-full flex items-center justify-center p-4 text-center text-xs font-editorial italic"
+          style={{ backgroundColor: 'var(--bg-surface)', color: 'var(--text-primary)' }}
+          className="w-full h-full p-2 flex flex-col"
         >
-          {alt}
+          <div
+            style={{ border: '1px solid var(--border-hairline)', backgroundColor: 'var(--bg-elevated)' }}
+            className="w-full h-full rounded-[4px] px-2 py-2.5 flex flex-col items-center justify-between text-center"
+          >
+            <span
+              aria-hidden="true"
+              style={{ backgroundColor: 'var(--accent-warm)', opacity: 0.55 }}
+              className="w-5 h-[1.5px] rounded-full shrink-0"
+            />
+            <span className="font-editorial font-semibold text-[11px] sm:text-[12px] leading-[1.42] line-clamp-4 px-0.5">
+              {alt}
+            </span>
+            <span
+              style={{ color: 'var(--accent-warm-text)', opacity: 0.85 }}
+              className="text-[8.5px] tracking-[0.12em] uppercase font-medium shrink-0"
+            >
+              Đồi Mơ
+            </span>
+          </div>
         </div>
       )}
     </div>

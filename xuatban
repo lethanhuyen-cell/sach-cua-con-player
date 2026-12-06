@@ -55,6 +55,28 @@ case "$CMD" in
     fi
     exec /usr/bin/python3 "$ROOT_DIR/scripts/publish_to_library.py" --revoke-studio "$SLUG_ARG"
     ;;
+  nhac-viec|remind|todo)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/check_reminders.py" "$@"
+    ;;
+  audit|kiem-toan)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/audit_library.py" "$@"
+    ;;
+  r2-status)
+    cd "$ROOT_DIR/backend"
+    exec ./node_modules/.bin/tsx src/cli/r2MigrateCli.ts status "$@"
+    ;;
+  r2-migrate)
+    cd "$ROOT_DIR/backend"
+    exec ./node_modules/.bin/tsx src/cli/r2MigrateCli.ts migrate "$@"
+    ;;
+  supabase-status)
+    cd "$ROOT_DIR/backend"
+    exec ./node_modules/.bin/tsx src/cli/supabaseMigrateCli.ts status "$@"
+    ;;
+  supabase-migrate)
+    cd "$ROOT_DIR/backend"
+    exec ./node_modules/.bin/tsx src/cli/supabaseMigrateCli.ts migrate "$@"
+    ;;
   lock-constitution)
     chflags uchg "$ROOT_DIR/GEMINI.md"
     echo "Đã khóa bất biến Hiến pháp GEMINI.md (chflags uchg). Không tiến trình nào có thể sửa hoặc xóa nhầm."
@@ -77,6 +99,14 @@ Các lệnh quản trị:
   ./xuatban sync-cloud                               Đẩy dữ liệu & media mới lên Vercel Cloud
   ./xuatban grant-studio <book-slug> [Tên dự án]     Cấp/đổi mã dự án riêng cho từng bộ sách
   ./xuatban revoke-studio <book-slug>                Thu hồi/mở khóa mã dự án của bộ sách
+  ./xuatban nhac-viec                                Bản điểm việc cần nhớ + đối soát dữ liệu thật
+  ./xuatban nhac-viec --add "Nội dung" --priority P0 Ghi thêm việc mới vào Sổ Nhắc Việc
+  ./xuatban nhac-viec --done NV-01                   Đánh dấu một việc đã hoàn tất
+  ./xuatban audit                                    Kiểm toán dung lượng, media mồ côi & liên kết tài liệu
+  ./xuatban r2-status                                Kiểm tra kết nối Cloudflare R2 & thống kê kho Media
+  ./xuatban r2-migrate [--dry-run | --apply]         Di trú kho Audio/Media từ public/ sang Cloudflare R2 CDN
+  ./xuatban supabase-status                          Kiểm tra kết nối Supabase PostgreSQL & thống kê DB
+  ./xuatban supabase-migrate [--dry-run | --apply]   Nạp dữ liệu từ library_db.json lên Supabase Cloud
   ./xuatban lock-constitution                        Khóa cứng tệp GEMINI.md ở mức hệ điều hành macOS
   ./xuatban unlock-constitution                      Mở khóa GEMINI.md khi Chủ thư viện cần cập nhật
 EOF

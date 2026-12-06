@@ -1,10 +1,10 @@
-# ARCHITECTURE — Litibook (Phiên bản 2.0 — Tách biệt Frontend & Backend)
+# ARCHITECTURE — Thư viện Đồi Mơ (Phiên bản 3.0 — Tách biệt Frontend & Backend · Dual-Engine R2)
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
-| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) Release 1.0 · Kiến trúc v2.0 (Decoupled) |
-| **Mục tiêu kiến trúc** | Cô lập lỗi tuyệt đối giữa Frontend & Backend, triển khai độc lập từng dịch vụ, mở thẳng không cổng mã mời, tương thích tốt iOS Safari/Android Chrome |
-| **Trạng thái** | Đã đồng bộ theo Hiến pháp [GEMINI.md](../../GEMINI.md) Điều 4 |
+| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) (Điều 1–7) · [PRD.md](./PRD.md) Release 2.0 · [DAU_NOI_CLOUDFLARE_R2_CDN.md](../handbook/DAU_NOI_CLOUDFLARE_R2_CDN.md) |
+| **Mục tiêu kiến trúc** | Cô lập lỗi tuyệt đối giữa Frontend & Backend, tự động nén ảnh Web tại cổng nộp (bảo toàn ảnh gốc chuẩn in tại xưởng), tách kho Media sang Cloudflare R2 (`0 USD` egress), tương thích tốt iOS Safari/Android Chrome |
+| **Trạng thái** | Đã đồng bộ theo Hiến pháp [GEMINI.md](../../GEMINI.md) Điều 4, Điều 5 & Kiến trúc v3.0 |
 
 ---
 
@@ -117,7 +117,7 @@ books (1) ──< parts (0..N) ──< episodes (1..N) ──< audio_tracks (0..
    - `file_size_bytes` (bigint — trần `≤ 60MB`), `mime_type` (text)
    - `is_default` (boolean, default false), `sort_order` (int), `updated_at` (phát hiện bản thu thay thế cho `PUB-003`)
 
-6. **`illustrations`** (Tranh minh họa gắn với tập — tối đa `20` tranh/tập, `≤ 5MB`/ảnh)
+6. **`illustrations`** (Tranh minh họa gắn với tập — tối đa `20` tranh/tập, nguồn ảnh gốc chuẩn in tại xưởng `≤ 25 MB`/ảnh, Thư viện tự thu gọn bản Web `≤ 1200×1600px` JPEG 84%)
    - `id` (UUID, PK), `episode_id` (UUID, FK → `episodes.id`)
    - `image_url` (text), `alt_text` (text — phục vụ trợ năng; trên trang đọc, ảnh `![alt](url)` hiển thị gọn theo chiều dọc trang, giới hạn chiều cao hợp lý mà không cắt xén hình và **0 hộp chú thích**)
    - `sort_order` (int, default 0)
@@ -147,21 +147,20 @@ books (1) ──< parts (0..N) ──< episodes (1..N) ──< audio_tracks (0..
 4. **Lưu tiến độ cục bộ (`OPD-02`, `PLY-004`, `DEC-04`):**
    - Lưu vào `localStorage` (throttle 5 giây/lần và ngay khi `pause` / `pagehide`): `{ episodeId, voiceKey, trackUpdatedAt, positionSeconds, durationSeconds, completed, updatedAt }`.
    - Tập đang dở (< 95%) phát tiếp lùi lại `2–3 giây`; tập đã xong (`completed = true` hoặc `≥ 95%`) bấm Phát lại tự về `00:00`. Nếu `trackUpdatedAt` thay đổi và vị trí cũ vượt quá thời lượng bản thu mới (hoặc lệch `> 10%`), tự đặt lại `00:00`.
-5. **Tải tệp bền bỉ & Dọn tệp mồ côi phía Admin (`ADM-006`, `ADM-007`, `DEC-06`):**
-   - Kiểm tra sớm giới hạn tệp ngay trên trình duyệt: Audio `≤ 60MB` (`MP3/M4A`), Hình ảnh `≤ 5MB` (`JPG/PNG/WebP`), tối đa `5` giọng/tập, `20` tranh/tập, `30.000` từ/tập.
-   - Tải trực tiếp từ trình duyệt lên R2 bằng Presigned URL (XMLHttpRequest để đọc tiến độ `%` chính xác); tự động lưu nháp form soạn thảo vào `localStorage` mỗi 3 giây (`draft:{episodeId}`).
+5. **Tải tệp bền bỉ, Tự động Tối ưu Ảnh Web & Đồng bộ R2 (`ADM-006`, `ADM-007`, `DEC-06`):**
+   - Kiểm tra sớm giới hạn tệp: Audio `≤ 60MB` (`MP3/M4A`), Hình ảnh nguồn `≤ 25MB` (`JPG/PNG/WebP` — giữ nguyên bản gốc chuẩn in tại xưởng, Cửa Kiểm Soát Thư viện tự sinh bản nén chuẩn Web `≤ 1200×1600px` JPEG 84%), tối đa `5` giọng/tập, `20` tranh/tập, `30.000` từ/tập.
+   - Tải trực tiếp lên Cloudflare R2 bằng Presigned URL hoặc Server-side `PutObject` (`r2.ts`, kèm `Cache-Control: immutable` và hậu tố `SHA-8`); tự động lưu nháp form soạn thảo vào `localStorage` mỗi 3 giây (`draft:{episodeId}`).
    - Thay Crop canvas phức tạp bằng **khung xem trước `3:4` chọn điểm căn (`top` | `center` | `bottom`)** (`MAJ-08`).
-   - Tệp media bị thay thế hoặc thuộc tập/bộ sách xóa vĩnh viễn khỏi Thùng rác được đánh dấu dọn dẹp khỏi R2 sau thời gian đệm an toàn `24–48 giờ` (`MAJ-09`).
+   - Tệp media không còn tham chiếu được phát hiện tức thì qua `./xuatban audit` và lưu trữ an toàn vào `_archive/`.
 
 ---
 
-## 5. Di chuyển Dữ liệu hiện có (`OPD-05`) & Sao lưu (`BKP-001`)
+## 5. Công cụ Di trú Cloudflare R2 (`r2MigrateCli.ts`) & Sao lưu Xoay Vòng (`BKP-001`)
 
-- **Script di chuyển 1 lần (`scripts/migrate_lim_vacci.ts`):**
-  - Đọc `data/episodes.json` hiện tại, tạo Bộ sách đầu tiên (*"Lim và Mẹ Vacci — 365 Đêm Khám Phá Thiên Nhiên"*).
-  - Tải toàn bộ audio song giọng (`audio_female`, `audio_male`) và ảnh minh họa (`images/episodes/`) lên R2, tự đo thời lượng audio và chèn đầy đủ bản ghi vào PostgreSQL ở trạng thái `published`.
-- **Sao lưu 1 chạm (`BKP-001`):**
-  - Nút **"Xuất dữ liệu thư viện (.json)"** trong `/admin/settings` tạo file JSON đầy đủ gồm toàn bộ `books`, `parts`, `episodes` (kèm `content_markdown`), `voice_profiles`, `audio_tracks`, `illustrations` và danh sách URL tải tệp gốc.
+- **Di trú kho Media sang Cloudflare R2 (`./xuatban r2-status` & `./xuatban r2-migrate`):**
+  - Thực thi qua `backend/src/cli/r2MigrateCli.ts`: kiểm tra kết nối trực tiếp tới R2, đẩy toàn bộ bản thu `48kHz` (và tùy chọn tranh minh họa) từ `public/` lên R2 CDN với chống tải trùng (`HeadObject`), tự tạo bản backup an toàn trước khi cập nhật URL trong `data/library_db.json` và hỗ trợ rút tệp cũ vào `_archive/migrated-to-r2/`.
+- **Sao lưu 1 chạm & Van chống phình (`BKP-001`):**
+  - Nút **"Sao lưu JSON"** trong `/admin` xuất file JSON toàn bộ thư viện; khi chạy cục bộ, `repository.ts` tự động xoay vòng tối đa **5 bản sao lưu** trong `data/backups/` (gitignored) để thư mục `data/` luôn gọn sạch.
 
 ---
 

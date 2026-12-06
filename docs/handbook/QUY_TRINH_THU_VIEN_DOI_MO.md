@@ -2,9 +2,9 @@
 
 | Thuộc tính | Thông tin định chuẩn |
 | :--- | :--- |
-| **Sản phẩm** | **Thư viện Đồi Mơ** (*Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti*) |
-| **Hiến pháp bất biến** | [GEMINI.md](../../GEMINI.md) |
-| **Tài liệu song hành** | [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) · [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) |
+| **Sản phẩm** | **Thư viện Đồi Mơ** (*Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti*) |
+| **Hiến pháp bất biến** | [GEMINI.md](../../GEMINI.md) (Điều 1–7) |
+| **Tài liệu song hành** | [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) |
 | **Mục đích** | Đóng gói trọn bộ 4 quy trình chuẩn mực, khép kín từ khâu tiếp nhận bản thảo, quản trị xuất bản `/admin`, điều hướng không gian 5 nấc đến quy chuẩn nâng cấp kỹ thuật cùng AI Agent. |
 
 ---
@@ -25,7 +25,7 @@ Quy trình này định hình toàn bộ trải nghiệm của bạn đọc thi�
 ```mermaid
 flowchart TD
     OPEN(["Mở đường dẫn Thư viện Đồi Mơ"]) --> SENSE["Nhận diện Nhịp Sinh học<br/>19:30 - 05:30: Tự bật Đêm ấm #111613"]
-    SENSE --> L2["Lớp 2: Sảnh sách vào thẳng SSR (/)<br/>Đang đọc / Đang nghe • Mới lên kệ • 6 Cửa vòm Kệ sách"]
+    SENSE --> L2["Lớp 2: Sảnh sách vào thẳng SSR (/)<br/>Thẻ Nghe Tối Nay 1 chạm • Mới lên kệ + 8 Kệ chủ đề cân đối"]
     L2 <-->|"Chạm CỔNG / 'Mời vào!'"| L1["Lớp 1: Cổng Đồi Mơ<br/>Vòm sồi đại thụ • Đèn lồng ấm"]
     L2 -->|"Chạm thẻ Đang đọc/nghe"| L6["Lớp 6: Trang đọc & Trình phát (/episodes/[id])"]
 
@@ -46,10 +46,11 @@ flowchart TD
    - Mặc định khi mở đường dẫn `/`, người đọc **vào thẳng Không gian chung (Lớp 2)** ngay từ SSR (0ms chờ trắng, đúng Điều 2.1 `GEMINI.md`), không bị chặn bởi cổng chờ hay tự đóng cổng sau 45 phút.
    - Tranh vòm Ngày/Đêm (`doi-mo-day.jpg` / `doi-mo-night.jpg`) vòm sồi sum suê, vầng trăng ngoài tán lá, cột biển gỗ có đèn lồng nhỏ, mẹ con nhà cáo ngủ bên sách mở.
    - Bất kỳ lúc nào ở bên trong, người đọc có thể chạm biểu tượng `CỔNG` / `Ra Cổng` trên Wayfinder để ngắm Cổng Đồi Mơ, rồi nhấn **`Mời vào!`** quay lại Sảnh sách (`480ms`).
-2. **Lớp 2 — Sảnh sách (`/` mặc định):**
-   - **Thẻ Đang đọc / Đang nghe:** Hiển thị tối đa `2` bộ sách mở dở gần nhất, khôi phục chính xác từng giây âm thanh hoặc đúng vị trí `%` cuộn trang đọc.
-   - **Kệ Mới lên kệ:** Tự động gom tối đa `3` tập mới xuất bản trong `14 ngày`, tự ẩn sau khi bạn đọc đã mở xem.
-   - **Lối rẽ 6 Kệ sách:** 6 cửa vòm phân loại, kệ đã có sách thắp đèn ấm và ghi rõ số bộ/số tập; kệ trống ghi nhẹ *Sắp có sách*.
+2. **Lớp 2 — Sảnh sách (`/` mặc định — `Audio-First & Bedtime-First`):**
+   - **Thẻ Nghe Tối Nay (1 chạm):** Luôn mở sẵn ngay màn hình đầu tiên — tự động khôi phục tập đang nghe/đọc dở hoặc chọn sẵn `01` tập có Audio phù hợp buổi tối cho khách mới vào lần đầu.
+   - **Bộ lọc biên độ tuổi:** `Tất cả · Khởi mở (8–11) · Suy tưởng (12–18)`.
+   - **Slide Gợi ý Buổi tối (*Có thể bạn sẽ thích*):** Tối đa `5` tập **100% đã có bản thu Audio**, đa dạng hóa xuyên các bộ sách.
+   - **Lưới Kệ sách (`Mới lên kệ` + 8 Kệ chủ đề cân đối `2×4` Mobile / `4×2` Desktop) & Dải Kệ gỗ `Tủ sách Đồi Mơ`:** Ưu tiên xếp các bộ đã có Audio lên đầu; các bộ chưa có bản thu chỉ hiển thị dòng chữ mảnh `Đang biên tập` bên dưới tên sách (không đè nhãn lên mặt bìa).
 3. **Lớp 3 & 4 — Kệ sách gỗ sồi (`/halls/[slug]`):**
    - Khung tranh `StorybookHeroStage` 2/3 màn hình đầu tiên đặc trưng cho từng Kệ.
    - Sắc màu nước Preset (`Moss`, `Ochre`, `Rosewood`, `Lavender`) phủ dịu dàng.
@@ -79,7 +80,7 @@ sequenceDiagram
 
     Studio->>Admin: Bàn giao Bìa 3:4, Markdown sạch, Tranh dọc, Audio 48kHz
     Admin->>CMS: 1. Tạo/chọn Hồ sơ Giọng đọc (VoiceProfile)
-    Admin->>CMS: 2. Tạo Bộ sách mới, chọn Kệ sách (1 trong 6 Kệ), tải Bìa 3:4
+    Admin->>CMS: 2. Tạo Bộ sách mới, gắn Dòng tri thức & Kệ sách (1 trong 8 Kệ chủ đề), tải Bìa 3:4
     Admin->>CMS: 3. Thêm Tập: Dán Markdown, gắn Audio, tải Tranh minh họa
     Admin->>CMS: 4. Bật chế độ "Xem trước 390px" & Đối soát Checklist
     CMS->>Cloud: 5. Nhấn Xuất bản (Lưu DB & Đồng bộ Cloudflare R2)
@@ -91,7 +92,7 @@ sequenceDiagram
 | STT | Hạng mục kiểm tra | Tiêu chuẩn bắt buộc | Đạt / Không đạt |
 | :-: | :--- | :--- | :-: |
 | 1 | **Tỷ lệ ảnh bìa** | Chuẩn khổ dọc `3:4`, không có chữ hay nút phát đè góc | [ ] |
-| 2 | **Kệ sách chính** | Chọn đúng 1 trong 6 Kệ (hoặc Kệ giao thoa dạng `A + B`) | [ ] |
+| 2 | **Kệ & Dòng tri thức** | Gắn đúng Dòng nội dung (`I.1`–`VIII.4`) và 1 trong 8 Kệ chủ đề (`defaultAutoNext: false`) | [ ] |
 | 3 | **Bản văn Markdown** | Lọc sạch 100% hộp "Kỷ vật túi da", lời chào MC hay bài học | [ ] |
 | 4 | **Dấu tiếng Việt** | Đầy đủ 134/134 ký tự có dấu, không biến dạng dấu mũ | [ ] |
 | 5 | **Tệp âm thanh** | Chuẩn MP3 48kHz, gán đúng Giọng đọc, không rè xước | [ ] |
@@ -106,21 +107,18 @@ sequenceDiagram
 
 ## QUY TRÌNH 3: TIÊU CHUẨN MEDIA & ĐỒNG BỘ DỮ LIỆU
 
-### 3.1. Tiêu Chuẩn Tranh Bìa & Minh Họa
-- **Bìa sách & Bìa tập:** Khổ dọc `3:4` phẳng sạch, bo nhẹ góc `6px–8px` trên giao diện, giữ tinh thần màu nước mộc mạc của *Miền Dâu Dại*. Dung lượng tối ưu `≤ 2MB`.
-- **Tranh minh họa trong bài:** Tỷ lệ dọc `3:4`, phong cách nét bút sắt mảnh (fine cross-hatching), màu nước thực vật ấm áp không ám vàng, góc nhìn ngang tầm mắt nhân vật (`30–50 cm`), không bao giờ lùi góc máy xa làm mất cảm xúc.
+### 3.1. Tiêu Chuẩn Tranh Bìa & Minh Họa (`Dual-Track` & Tự động Nén Cổng Vào)
+- **Bảo toàn bản gốc chuẩn in tại Xưởng:** Tại thư mục gốc của từng dự án sách, hình ảnh luôn giữ chất lượng chuẩn in sách (`300 DPI`, nguồn đầu vào `≤ 25 MB/ảnh`). Khi đẩy vào Thư viện qua Cửa Kiểm Soát, hệ thống tự động tạo bản nén nhẹ chuẩn Web (`≤ 1200×1600px`, `JPEG quality 84`) mà không chạm vào tệp gốc của xưởng.
+- **Hai chế độ mỹ thuật (`Dual-Track`):** *Track A* (Đồng thoại nhỏ tuổi: `1` bìa + `6–8` tranh góc nhìn nhân vật `30–50 cm`) và *Track B* (Sách nghe Khai phóng & Giải trí `9–18t`: bắt buộc `01` bìa `3:4` xuất sắc + tùy chọn `1–3` tranh khắc bút sắt & màu nước nhân văn, không ép vẽ thú rừng cơ học).
 
-### 3.2. Tiêu Chuẩn Âm Thanh 48kHz
-- **Định dạng file:** `MP3` hoặc `M4A` tần số mẫu `48,000 Hz` (48kHz), bitrate `128 kbps – 192 kbps`.
-- **Đặt tên file chuẩn hóa:** `[Số tập]_[Mã bộ]_[Số thứ tự tập]_[Tên giọng đọc]_48kHz.mp3`  
-  *(Ví dụ: `01_THD_001_Thien_Tam_Duc_48kHz.mp3`)*.
-- **Hạ tầng phân phối:** Lưu trữ tại thư mục `public/audio/[slug]/` hoặc Cloudflare R2, đảm bảo hỗ trợ `HTTP 206 Range Requests`.
+### 3.2. Tiêu Chuẩn Âm Thanh 48kHz & Phân Phối R2
+- **Định dạng file:** `MP3` hoặc `M4A` tần số mẫu `48,000 Hz` (`48kHz`), bitrate `128 kbps – 192 kbps`, âm lượng êm `-16 LUFS` đến `-18 LUFS`, trần `≤ 60 MB`/tệp.
+- **Đặt tên file chuẩn hóa:** `[Số tập]_[Mã bộ]_[Số thứ tự tập]_[Tên giọng đọc]_48kHz.mp3` *(Ví dụ: `01_THD_001_Thien_Tam_Duc_48kHz.mp3`)*.
+- **Hạ tầng phân phối:** Hỗ trợ `public/audio/[slug]/` và tự động đẩy thẳng lên **Cloudflare R2 CDN** (`0 USD` phí băng thông egress, hỗ trợ `HTTP 206 Range Requests`) ngay khi cấu hình `R2_*` trong `backend/.env` (`./xuatban r2-status`, `./xuatban r2-migrate`).
 
-### 3.3. Cơ Chế Sao Lưu & Đồng Bộ Dữ Liệu
-- Hệ thống hỗ trợ chế độ kép (Dual-Engine):
-  - Khi chạy cục bộ: Đọc/ghi trực tiếp vào file `data/library_db.json`.
-  - Khi triển khai môi trường máy chủ: Tự động kết nối Supabase PostgreSQL và Cloudflare R2.
-- **Quy trình sao lưu định kỳ:** Hàng tuần, Chủ thư viện truy cập `/admin` và bấm **Sao lưu JSON** để tải tệp `library_db_backup_[timestamp].json` về máy tính an toàn.
+### 3.3. Cơ Chế Sao Lưu Xoay Vòng & Kiểm Toán Chống Quá Tải
+- Hệ thống vận hành chế độ kép (Dual-Engine): đọc/ghi `data/library_db.json` khi chạy cục bộ (kèm van sao lưu tự động tối đa **5 bản xoay vòng** trong `data/backups/` để chống phình thư mục), hoặc kết nối Supabase PostgreSQL + Cloudflare R2 trên đám mây.
+- Chủ thư viện có thể xuất sao lưu JSON 1 chạm trên `/admin` và chạy `./xuatban audit` bất cứ lúc nào để kiểm tra dung lượng, phát hiện media mồ côi và rà soát liên kết tài liệu.
 
 ---
 
@@ -135,8 +133,10 @@ Khi cần bổ sung tính năng mới hoặc điều chỉnh giao diện, mọi 
 3. **Cổng 3 — Thiết kế Thử nghiệm (nếu có màn hình mới):**
    - Tạo mockup giao diện điện thoại qua công cụ Google Stitch MCP (`deviceType: "MOBILE"`), kiểm tra trực quan trên màn hình `390px` trước khi viết code.
 4. **Cổng 4 — Lập trình & Đóng gói Kiểm thử:**
-   - Thi công code trong `src/**`, bảo toàn `LibraryWayfinder` 5 nấc và tính tương thích ngược của dữ liệu.
-   - Chạy lệnh kiểm tra tính toàn vẹn bắt buộc trước khi bàn giao:
+   - Thi công tách biệt rõ `frontend/src/**` và `backend/src/**`, bảo toàn `LibraryWayfinder` 5 nấc và tính tương thích ngược của dữ liệu.
+   - Chạy bộ lệnh kiểm tra tính toàn vẹn bắt buộc trước khi bàn giao:
      ```bash
-     npm run typecheck && npm run build
+     cd backend && pnpm run typecheck && pnpm run build
+     cd frontend && pnpm run typecheck && pnpm run build
+     ./xuatban audit
      ```

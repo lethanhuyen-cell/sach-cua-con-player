@@ -6,6 +6,7 @@ out/
 backend/data/
 frontend/data/
 backend/storage/uploads/
+data/backups/
 data/library_db_backup_*.json
 .env
 .env.local

@@ -86,7 +86,12 @@ function hydratePublished(db: LibraryDatabase): HydratedBook[] {
 }
 
 export function getPublishedLibraryLocal(): HydratedBook[] {
-  return hydratePublished(readLibraryDb());
+  return hydratePublished(readLibraryDb()).filter(
+    (b) =>
+      b.episodes.length > 0 ||
+      b.parts.some((p) => (p.plannedEpisodes || []).length > 0) ||
+      Boolean(b.description?.trim())
+  );
 }
 
 export function getEpisodeWithContextLocal(episodeId: string): {

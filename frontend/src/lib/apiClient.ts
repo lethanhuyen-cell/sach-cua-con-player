@@ -10,6 +10,9 @@ import type {
 } from './types';
 
 export function getPublicApiBaseUrl(): string {
+  if (process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview') {
+    return '';
+  }
   if (process.env.NEXT_PUBLIC_API_URL) {
     return process.env.NEXT_PUBLIC_API_URL.replace(/\/$/, '');
   }
@@ -24,6 +27,9 @@ export function getPublicApiBaseUrl(): string {
 }
 
 export function getServerApiBaseUrl(): string {
+  if (process.env.VERCEL_ENV === 'preview' && process.env.VERCEL_URL) {
+    return `https://${process.env.VERCEL_URL}`;
+  }
   if (process.env.INTERNAL_API_URL) {
     return process.env.INTERNAL_API_URL.replace(/\/$/, '');
   }

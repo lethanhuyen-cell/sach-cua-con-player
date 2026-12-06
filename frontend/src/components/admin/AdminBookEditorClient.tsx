@@ -14,6 +14,7 @@ import {
   KnowledgeMetadata,
   ListeningRhythm,
   NarrativeForm,
+  PlannedEpisode,
   PublishStatus,
   TocMode
 } from '@/lib/types';
@@ -60,7 +61,7 @@ export function AdminBookEditorClient({
   const [subtitle, setSubtitle] = useState(initialBook?.subtitle || '');
   const [author, setAuthor] = useState(initialBook?.author || '');
   const [illustrator, setIllustrator] = useState(initialBook?.illustrator || '');
-  const [ageRange, setAgeRange] = useState(initialBook?.ageRange || '3–9 tuổi');
+  const [ageRange, setAgeRange] = useState(initialBook?.ageRange || '9–15 tuổi');
   const initialHallInfo = parseAdminHallGenre(initialBook?.genreTag || '');
   const [selectedHallSlug, setSelectedHallSlug] = useState<ThematicHallSlug>(
     initialHallInfo.hallSlug
@@ -85,9 +86,7 @@ export function AdminBookEditorClient({
   const [tocMode, setTocMode] = useState<TocMode>(
     initialBook?.tocMode || 'thematic'
   );
-  const [defaultAutoNext, setDefaultAutoNext] = useState(
-    initialBook?.defaultAutoNext ?? false
-  );
+  const [defaultAutoNext] = useState(false);
   const [showEpisodeNumbers, setShowEpisodeNumbers] = useState(
     initialBook?.showEpisodeNumbers ?? true
   );
@@ -95,8 +94,22 @@ export function AdminBookEditorClient({
     initialBook?.rightsConfirmed ?? false
   );
   const [status, setStatus] = useState<PublishStatus>(initialBook?.status || 'draft');
-  const [parts, setParts] = useState<{ id?: string; title: string }[]>(
-    (initialBook?.parts || []).map((p) => ({ id: p.id, title: p.title }))
+  const [parts, setParts] = useState<
+    {
+      id?: string;
+      title: string;
+      description?: string;
+      coverUrl?: string;
+      plannedEpisodes?: PlannedEpisode[];
+    }[]
+  >(
+    (initialBook?.parts || []).map((p) => ({
+      id: p.id,
+      title: p.title,
+      description: p.description,
+      coverUrl: p.coverUrl,
+      plannedEpisodes: p.plannedEpisodes
+    }))
   );
 
   // Knowledge Architecture v2.0 (7-Facet Interdisciplinary Metadata)
@@ -110,7 +123,7 @@ export function AdminBookEditorClient({
     initialBook?.knowledgeMeta?.secondaryLines || []
   );
   const [audienceBand, setAudienceBand] = useState<AudienceBand>(() =>
-    initialBook ? inferBookAudienceBand(initialBook) : 'teen_11_15'
+    initialBook ? inferBookAudienceBand(initialBook) : 'core_9_15'
   );
   const [listeningRhythm, setListeningRhythm] = useState<ListeningRhythm | ''>(
     initialBook?.knowledgeMeta?.listeningRhythm || ''
@@ -233,14 +246,23 @@ export function AdminBookEditorClient({
           coverFocalPoint,
           themePreset,
           tocMode,
-          defaultAutoNext,
+          defaultAutoNext: false,
           showEpisodeNumbers,
           rightsConfirmed,
           status: targetStatus,
           knowledgeMeta: knowledgeMetaPayload,
           parts: parts
             .filter((p) => p.title.trim())
-            .map((p, idx) => ({ id: p.id, title: p.title.trim(), sortOrder: idx }))
+            .map((p, idx) => ({
+              id: p.id,
+              title: p.title.trim(),
+              sortOrder: idx,
+              ...(p.description !== undefined ? { description: p.description } : {}),
+              ...(p.coverUrl !== undefined ? { coverUrl: p.coverUrl } : {}),
+              ...(p.plannedEpisodes !== undefined
+                ? { plannedEpisodes: p.plannedEpisodes }
+                : {})
+            }))
         })
       });
       const data = await res.json();
@@ -741,7 +763,7 @@ export function AdminBookEditorClient({
 
             <div>
               <label className="block font-medium mb-1">
-                Dòng sách chính (18 Dòng xuất bản khai phóng)
+                Dòng sách chính (30 Dòng nội dung Đồi Mơ)
               </label>
               <select
                 value={primaryLine}
@@ -1020,15 +1042,9 @@ export function AdminBookEditorClient({
           })}
         </div>
 
-        <label className="flex items-center gap-2.5 pt-1 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={defaultAutoNext}
-            onChange={(e) => setDefaultAutoNext(e.target.checked)}
-            className="w-4 h-4"
-          />
-          <span>Mặc định tự chuyển sang tập kế tiếp khi nghe hết tập</span>
-        </label>
+        <p className="pt-1 text-[11px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+          Chế độ phát mặc định theo Hiến pháp Điều 1.1: <strong>Hết tập dừng êm</strong> (<code>defaultAutoNext: false</code> — không tự phát liên hoàn gây thức khuya).
+        </p>
 
         <label className="flex items-center gap-2.5 cursor-pointer">
           <input
@@ -1100,34 +1116,60 @@ export function AdminBookEditorClient({
           </button>
         </div>
 
-        {parts.map((part, idx) => (
-          <div key={part.id || idx} className="flex items-center gap-2">
-            <input
-              type="text"
-              value={part.title}
-              onChange={(e) =>
-                setParts((prev) =>
-                  prev.map((item, i) => (i === idx ? { ...item, title: e.target.value } : item))
-                )
-              }
-              placeholder={`Phần ${idx + 1}: Tên phần...`}
-              style={{
-                backgroundColor: 'var(--bg-canvas)',
-                border: '1px solid var(--border-hairline)'
-              }}
-              className="flex-1 h-9 px-3 rounded-[7px] outline-none"
-            />
-            <button
-              type="button"
-              aria-label="Xóa phần này"
-              onClick={() => setParts((prev) => prev.filter((_, i) => i !== idx))}
-              style={{ color: 'var(--accent-berry)' }}
-              className="w-9 h-9 flex items-center justify-center"
-            >
-              <TrashIcon size={15} />
-            </button>
-          </div>
-        ))}
+        {parts.map((part, idx) => {
+          const plannedCount = part.plannedEpisodes?.length || 0;
+          const hasCover = Boolean(part.coverUrl);
+          return (
+            <div key={part.id || idx} className="space-y-1">
+              <div className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={part.title}
+                  onChange={(e) =>
+                    setParts((prev) =>
+                      prev.map((item, i) => (i === idx ? { ...item, title: e.target.value } : item))
+                    )
+                  }
+                  placeholder={`Phần ${idx + 1}: Tên phần...`}
+                  style={{
+                    backgroundColor: 'var(--bg-canvas)',
+                    border: '1px solid var(--border-hairline)'
+                  }}
+                  className="flex-1 h-9 px-3 rounded-[7px] outline-none"
+                />
+                <button
+                  type="button"
+                  aria-label="Xóa phần này"
+                  onClick={() => {
+                    if (
+                      (plannedCount > 0 || hasCover) &&
+                      !window.confirm(
+                        `Phần "${part.title || `Phần ${idx + 1}`}" đang giữ ${plannedCount} tập dự kiến${hasCover ? ' và ảnh bìa riêng' : ''}. Bạn chắc chắn muốn xóa?`
+                      )
+                    ) {
+                      return;
+                    }
+                    setParts((prev) => prev.filter((_, i) => i !== idx));
+                  }}
+                  style={{ color: 'var(--accent-berry)' }}
+                  className="w-9 h-9 flex items-center justify-center"
+                >
+                  <TrashIcon size={15} />
+                </button>
+              </div>
+              {(plannedCount > 0 || hasCover) && (
+                <p className="text-[11px] pl-1" style={{ color: 'var(--text-secondary)' }}>
+                  {[
+                    plannedCount > 0 ? `Đang giữ ${plannedCount} tập dự kiến` : '',
+                    hasCover ? 'Có ảnh bìa riêng' : ''
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </p>
+              )}
+            </div>
+          );
+        })}
       </section>
 
       {/* Rights Confirmation & Trash */}

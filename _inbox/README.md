@@ -11,9 +11,9 @@ Thư mục này là **cửa tiếp nhận 1 chiều** dành cho các dự án s�
 _inbox/
 └── Tap_016_Bac_Cu_Ke_Chuyen/
     ├── manifest.json          # Copy & sửa từ _TEMPLATE_GOI_THANH_PHAM/manifest.example.json
-    ├── story.md               # Bản thảo Markdown
-    ├── cover.jpg              # Bìa tập 3:4 (tùy chọn)
-    ├── illustrations/         # Tranh dọc 3:4 (scene_01.jpg, scene_02.jpg...)
+    ├── story.md               # Bản thảo Markdown (Unicode NFC, 0 emoji, 0 hộp phụ cuối tập)
+    ├── cover.jpg              # Bìa tập 3:4 (giữ chất lượng gốc chuẩn in tại xưởng <= 25MB; Thư viện tự nén bản Web)
+    ├── illustrations/         # Tranh dọc 3:4 (scene_01.jpg...; Thư viện tự thu gọn bản Web khi tiếp nhận)
     └── audio/                 # Bản thu 48kHz (1 hoặc nhiều giọng đọc)
         ├── female_my_duyen.mp3
         └── male_thien_tam_duc.mp3

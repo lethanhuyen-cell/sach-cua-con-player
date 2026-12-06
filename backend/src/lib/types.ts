@@ -56,7 +56,7 @@ export interface IngestLogEntry {
   cloudSynced?: boolean;
 }
 
-export type PillarCode = 'I' | 'II' | 'III' | 'IV' | 'V' | 'VI';
+export type PillarCode = 'I' | 'II' | 'III' | 'IV' | 'V' | 'VI' | 'VII' | 'VIII';
 
 export type BookLineCode =
   | 'I.1'
@@ -66,9 +66,12 @@ export type BookLineCode =
   | 'II.1'
   | 'II.2'
   | 'II.3'
+  | 'II.4'
+  | 'II.5'
   | 'III.1'
   | 'III.2'
   | 'III.3'
+  | 'III.4'
   | 'IV.1'
   | 'IV.2'
   | 'IV.3'
@@ -76,10 +79,31 @@ export type BookLineCode =
   | 'V.1'
   | 'V.2'
   | 'V.3'
+  | 'V.4'
   | 'VI.1'
-  | 'VI.2';
+  | 'VI.2'
+  | 'VI.3'
+  | 'VII.1'
+  | 'VII.2'
+  | 'VII.3'
+  | 'VII.4'
+  | 'VII.5'
+  | 'VIII.1'
+  | 'VIII.2'
+  | 'VIII.3'
+  | 'VIII.4';
 
-export type AudienceBand = 'child_4_10' | 'bridge_8_12' | 'teen_11_15' | 'family_all';
+export type AudienceBand =
+  | 'foundation_8_11'
+  | 'core_9_15'
+  | 'mature_12_18'
+  | 'cross_age'
+  // Tương thích ngược dữ liệu v2.0
+  | 'child_4_10'
+  | 'bridge_8_12'
+  | 'teen_11_15'
+  | 'family_all';
+
 export type ListeningRhythm = 'wind_down' | 'curious_evening';
 export type CognitiveDensity = 'gentle' | 'balanced' | 'deep';
 
@@ -89,7 +113,10 @@ export type NarrativeForm =
   | 'chan-dung-nghe-nghiep'
   | 'doi-thoai-suy-tuong'
   | 'giai-ma-doi-thuong'
-  | 'van-chuong-huyen-thoai';
+  | 'van-chuong-huyen-thoai'
+  | 'hai-huoc-di-dom'
+  | 'trinh-tham-bi-an'
+  | 'bieu-tuong-van-hoa';
 
 export interface CuriosityTrailLink {
   targetEpisodeId: string;

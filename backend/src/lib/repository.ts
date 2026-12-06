@@ -104,15 +104,20 @@ function writeLocalDb(db: LibraryDatabase): void {
   fs.writeFileSync(tmpPath, JSON.stringify(db, null, 2), 'utf8');
   fs.renameSync(tmpPath, LOCAL_DB_PATH);
 
-  // Keep frontend/data/library_db.json in sync when running inside the monorepo
+  // Keep frontend/data/library_db.json and backend/data/library_db.json in sync when running inside the monorepo
   if (!process.env.LOCAL_DB_PATH) {
     const repoRoot = path.resolve(path.dirname(LOCAL_DB_PATH), '..');
-    const frontendDataDir = path.join(repoRoot, 'frontend', 'data');
-    if (fs.existsSync(frontendDataDir)) {
-      const mirrorPath = path.join(frontendDataDir, 'library_db.json');
-      const mirrorTmp = `${mirrorPath}.tmp`;
-      fs.writeFileSync(mirrorTmp, JSON.stringify(db, null, 2), 'utf8');
-      fs.renameSync(mirrorTmp, mirrorPath);
+    const serialized = JSON.stringify(db, null, 2);
+    for (const mirrorDir of [
+      path.join(repoRoot, 'frontend', 'data'),
+      path.join(repoRoot, 'backend', 'data')
+    ]) {
+      if (fs.existsSync(mirrorDir)) {
+        const mirrorPath = path.join(mirrorDir, 'library_db.json');
+        const mirrorTmp = `${mirrorPath}.tmp`;
+        fs.writeFileSync(mirrorTmp, serialized, 'utf8');
+        fs.renameSync(mirrorTmp, mirrorPath);
+      }
     }
   }
 }
@@ -136,13 +141,16 @@ function createAutoBackupIfNeeded(): void {
   if (process.env.LOCAL_DB_PATH || !fs.existsSync(LOCAL_DB_PATH)) return;
   try {
     const dataDir = path.dirname(LOCAL_DB_PATH);
+    const backupsDir = path.join(dataDir, 'backups');
+    fs.mkdirSync(backupsDir, { recursive: true });
+
     const existing = fs
-      .readdirSync(dataDir)
+      .readdirSync(backupsDir)
       .filter((f) => /^library_db_backup_\d{8}_\d{6}\.json$/.test(f))
       .sort();
 
     if (existing.length > 0) {
-      const latestStat = fs.statSync(path.join(dataDir, existing[existing.length - 1]));
+      const latestStat = fs.statSync(path.join(backupsDir, existing[existing.length - 1]));
       if (Date.now() - latestStat.mtimeMs < 10 * 60 * 1000) {
         return;
       }
@@ -151,18 +159,18 @@ function createAutoBackupIfNeeded(): void {
     const now = new Date();
     const pad = (n: number) => String(n).padStart(2, '0');
     const tag = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
-    const backupPath = path.join(dataDir, `library_db_backup_${tag}.json`);
+    const backupPath = path.join(backupsDir, `library_db_backup_${tag}.json`);
     fs.copyFileSync(LOCAL_DB_PATH, backupPath);
 
-    // Keep at most 15 rolling backups
+    // Van chống phình: chỉ giữ tối đa 5 bản sao lưu xoay vòng tự động trong data/backups/
     const updated = fs
-      .readdirSync(dataDir)
+      .readdirSync(backupsDir)
       .filter((f) => /^library_db_backup_\d{8}_\d{6}\.json$/.test(f))
       .sort();
-    while (updated.length > 15) {
+    while (updated.length > 5) {
       const oldest = updated.shift();
       if (oldest) {
-        fs.unlinkSync(path.join(dataDir, oldest));
+        fs.unlinkSync(path.join(backupsDir, oldest));
       }
     }
   } catch {
@@ -367,9 +375,12 @@ export async function getRawDatabase(): Promise<LibraryDatabase> {
 
 export async function getPublishedLibrary(): Promise<HydratedBook[]> {
   const db = await getRawDatabase();
-  // Only return published books that actually contain >= 1 published episode (ADM-003)
+  // Return published books that have >= 1 published episode, planned episodes, or planned shelf description
   return hydrateLibrary(db, { includeUnpublished: false, includeTrash: false }).filter(
-    (b) => b.episodes.length > 0
+    (b) =>
+      b.episodes.length > 0 ||
+      b.parts.some((p) => (p.plannedEpisodes || []).length > 0) ||
+      Boolean(b.description?.trim())
   );
 }
 
@@ -1328,6 +1339,9 @@ export async function buildBackupExportPayload(): Promise<Record<string, unknown
   db.books.forEach((b) => {
     if (b.coverUrl) mediaManifest.push({ type: 'book_cover', ownerId: b.id, url: b.coverUrl });
   });
+  db.parts.forEach((p) => {
+    if (p.coverUrl) mediaManifest.push({ type: 'part_cover', ownerId: p.id, url: p.coverUrl });
+  });
   db.episodes.forEach((e) => {
     if (e.coverUrl) mediaManifest.push({ type: 'episode_cover', ownerId: e.id, url: e.coverUrl });
   });
@@ -1339,7 +1353,7 @@ export async function buildBackupExportPayload(): Promise<Record<string, unknown
   });
 
   return {
-    product: 'Thư viện Đồi Mơ — Sách đọc và nghe trước giờ ngủ',
+    product: 'Thư viện Đồi Mơ — Thư viện nghe và đọc trước giờ đi ngủ',
     copyright: 'Copyright © Nancy & Liti',
     schemaVersion: '1.3',
     exportedAt: new Date().toISOString(),

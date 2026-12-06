@@ -1,12 +1,15 @@
-import { Book, BookPreset } from './types';
+import { Book, BookPreset, HydratedBook } from './types';
 import { getBookLineByCode } from './knowledge';
 
 export type ThematicHallSlug =
-  | 'thien-nhien-ky-thu'
-  | 'chuyen-xua-va-the-gioi'
+  | 'thien-nhien-vu-tru'
+  | 'dong-chay-nhan-loai'
   | 'the-gioi-hom-nay'
-  | 'lon-len-moi-ngay'
-  | 'vuon-tri-tue';
+  | 'hieu-minh-truong-thanh'
+  | 'doi-song-thuc-hanh'
+  | 'tu-duy-triet-hoc'
+  | 'van-chuong-nghe-thuat'
+  | 'giai-tri-ky-thu';
 
 export const NEW_ARRIVALS_HALL_SLUG = 'moi-len-ke' as const;
 
@@ -35,20 +38,20 @@ export const FOYER_HERO_ART = {
 
 export const THEMATIC_HALLS: ThematicHallDefinition[] = [
   {
-    slug: 'thien-nhien-ky-thu',
-    title: 'Kệ Thiên nhiên kỳ thú',
-    shortTitle: 'Thiên nhiên kỳ thú',
-    epigraph: 'Vũ trụ, Trái Đất, muôn loài, khoa học',
+    slug: 'thien-nhien-vu-tru',
+    title: 'Kệ Thiên nhiên & Vũ trụ',
+    shortTitle: 'Thiên nhiên & Vũ trụ',
+    epigraph: 'Vũ trụ, Trái Đất, muôn loài, khám phá khoa học',
     preset: 'moss',
     dayHeroUrl: '/images/halls/thien-nhien-ky-thu-day.jpg',
     nightHeroUrl: '/images/halls/thien-nhien-ky-thu-night.jpg',
     kind: 'thematic'
   },
   {
-    slug: 'chuyen-xua-va-the-gioi',
-    title: 'Kệ Chuyện xưa và thế giới',
-    shortTitle: 'Chuyện xưa và thế giới',
-    epigraph: 'Lịch sử, Việt Nam, các nền văn hóa',
+    slug: 'dong-chay-nhan-loai',
+    title: 'Kệ Dòng chảy Nhân loại',
+    shortTitle: 'Dòng chảy Nhân loại',
+    epigraph: 'Văn minh, lịch sử, Đất Việt, người mở đường',
     preset: 'ochre',
     dayHeroUrl: '/images/halls/chuyen-xua-va-the-gioi-day.jpg',
     nightHeroUrl: '/images/halls/chuyen-xua-va-the-gioi-night.jpg',
@@ -56,32 +59,62 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
   },
   {
     slug: 'the-gioi-hom-nay',
-    title: 'Kệ Thế giới hôm nay',
-    shortTitle: 'Thế giới hôm nay',
-    epigraph: 'Kinh tế, xã hội, phát minh, công nghệ',
+    title: 'Kệ Thế giới Hôm nay',
+    shortTitle: 'Thế giới Hôm nay',
+    epigraph: 'Thế giới số, kinh tế, luật lệ, nghề nghiệp',
     preset: 'ochre',
     dayHeroUrl: '/images/halls/the-gioi-hom-nay-day.jpg',
     nightHeroUrl: '/images/halls/the-gioi-hom-nay-night.jpg',
     kind: 'thematic'
   },
   {
-    slug: 'lon-len-moi-ngay',
-    title: 'Kệ Lớn lên mỗi ngày',
-    shortTitle: 'Lớn lên mỗi ngày',
-    epigraph: 'Cơ thể, cảm xúc, tình bạn, kỹ năng sống',
+    slug: 'hieu-minh-truong-thanh',
+    title: 'Kệ Hiểu mình & Trưởng thành',
+    shortTitle: 'Hiểu mình & Trưởng thành',
+    epigraph: 'Cơ thể, nội tâm, tình bạn, nghệ thuật tự chủ',
     preset: 'rosewood',
     dayHeroUrl: '/images/halls/lon-len-moi-ngay-day.jpg',
     nightHeroUrl: '/images/halls/lon-len-moi-ngay-night.jpg',
     kind: 'thematic'
   },
   {
-    slug: 'vuon-tri-tue',
-    title: 'Kệ Vườn trí tuệ',
-    shortTitle: 'Vườn trí tuệ',
-    epigraph: 'Văn học, nghệ thuật, triết học, tư duy',
+    slug: 'doi-song-thuc-hanh',
+    title: 'Kệ Đời sống & Thực hành',
+    shortTitle: 'Đời sống & Thực hành',
+    epigraph: 'Ẩm thực, nếp nhà, sáng tạo thủ công, an toàn sống',
+    preset: 'ochre',
+    dayHeroUrl: '/images/halls/am-thuc-nep-nha-day.jpg',
+    nightHeroUrl: '/images/halls/am-thuc-nep-nha-night.jpg',
+    kind: 'thematic'
+  },
+  {
+    slug: 'tu-duy-triet-hoc',
+    title: 'Kệ Tư duy & Triết học',
+    shortTitle: 'Tư duy & Triết học',
+    epigraph: 'Câu hỏi lớn, tư duy phản biện, xác suất, nhân sinh',
     preset: 'lavender',
     dayHeroUrl: '/images/halls/vuon-tri-tue-day.jpg',
     nightHeroUrl: '/images/halls/vuon-tri-tue-night.jpg',
+    kind: 'thematic'
+  },
+  {
+    slug: 'van-chuong-nghe-thuat',
+    title: 'Kệ Văn chương & Nghệ thuật',
+    shortTitle: 'Văn chương & Nghệ thuật',
+    epigraph: 'Thần thoại, kinh điển, tiếng Việt, âm nhạc, cái đẹp',
+    preset: 'lavender',
+    dayHeroUrl: '/images/halls/nghe-thuat-tho-nhac-day.jpg',
+    nightHeroUrl: '/images/halls/nghe-thuat-tho-nhac-night.jpg',
+    kind: 'thematic'
+  },
+  {
+    slug: 'giai-tri-ky-thu',
+    title: 'Kệ Giải trí & Kỳ thú',
+    shortTitle: 'Giải trí & Kỳ thú',
+    epigraph: 'Chuyện cười, trinh thám, chòm sao, chuyện lạ có thật',
+    preset: 'rosewood',
+    dayHeroUrl: '/images/halls/van-hoc-dong-thoai-day.jpg',
+    nightHeroUrl: '/images/halls/van-hoc-dong-thoai-night.jpg',
     kind: 'thematic'
   }
 ];
@@ -90,7 +123,7 @@ export const NEW_ARRIVALS_HALL: LibraryHallDefinition = {
   slug: NEW_ARRIVALS_HALL_SLUG,
   title: 'Kệ Mới lên kệ',
   shortTitle: 'Mới lên kệ',
-  epigraph: 'Sách và tập truyện vừa cập nhật',
+  epigraph: 'Sách và tập nghe vừa cập nhật',
   preset: 'ochre',
   dayHeroUrl: '/images/halls/van-hoc-dong-thoai-day.jpg',
   nightHeroUrl: '/images/halls/van-hoc-dong-thoai-night.jpg',
@@ -106,12 +139,16 @@ export function isNewArrivalsHallSlug(slug: string): boolean {
 const LEGACY_SLUG_MAP: Record<string, LibraryHallSlug> = {
   'co-the-ban-se-thich': NEW_ARRIVALS_HALL_SLUG,
   'sach-moi-len-ke': NEW_ARRIVALS_HALL_SLUG,
-  'khoa-hoc-tu-nhien': 'thien-nhien-ky-thu',
-  'lich-su-van-hoa': 'chuyen-xua-va-the-gioi',
-  'am-thuc-nep-nha': 'lon-len-moi-ngay',
-  'ky-nang-lon-khon': 'lon-len-moi-ngay',
-  'van-hoc-dong-thoai': 'vuon-tri-tue',
-  'nghe-thuat-tho-nhac': 'vuon-tri-tue'
+  'thien-nhien-ky-thu': 'thien-nhien-vu-tru',
+  'khoa-hoc-tu-nhien': 'thien-nhien-vu-tru',
+  'chuyen-xua-va-the-gioi': 'dong-chay-nhan-loai',
+  'lich-su-van-hoa': 'dong-chay-nhan-loai',
+  'lon-len-moi-ngay': 'hieu-minh-truong-thanh',
+  'ky-nang-lon-khon': 'hieu-minh-truong-thanh',
+  'am-thuc-nep-nha': 'doi-song-thuc-hanh',
+  'vuon-tri-tue': 'tu-duy-triet-hoc',
+  'van-hoc-dong-thoai': 'van-chuong-nghe-thuat',
+  'nghe-thuat-tho-nhac': 'van-chuong-nghe-thuat'
 };
 
 export function getHallBySlug(slug: string): LibraryHallDefinition | undefined {
@@ -127,20 +164,22 @@ export function resolveLegacyHallSlug(slug: string): LibraryHallSlug | undefined
 }
 
 const LEGACY_HALL_PREFIXES: Record<ThematicHallSlug, string[]> = {
-  'thien-nhien-ky-thu': [
+  'thien-nhien-vu-tru': [
+    'thiên nhiên & vũ trụ',
+    'kệ thiên nhiên & vũ trụ',
     'thiên nhiên kỳ thú',
     'kệ thiên nhiên kỳ thú',
     'gian thiên nhiên kỳ thú',
     'khoa học & tự nhiên',
-    'gian khoa học & tự nhiên',
     'kệ khoa học & tự nhiên'
   ],
-  'chuyen-xua-va-the-gioi': [
+  'dong-chay-nhan-loai': [
+    'dòng chảy nhân loại',
+    'kệ dòng chảy nhân loại',
     'chuyện xưa và thế giới',
     'kệ chuyện xưa và thế giới',
     'gian chuyện xưa và thế giới',
     'lịch sử & văn hóa',
-    'gian lịch sử & văn hóa',
     'kệ lịch sử & văn hóa'
   ],
   'the-gioi-hom-nay': [
@@ -150,22 +189,34 @@ const LEGACY_HALL_PREFIXES: Record<ThematicHallSlug, string[]> = {
     'kinh tế & công nghệ',
     'phát minh & công nghệ'
   ],
-  'lon-len-moi-ngay': [
+  'hieu-minh-truong-thanh': [
+    'hiểu mình & trưởng thành',
+    'kệ hiểu mình & trưởng thành',
     'lớn lên mỗi ngày',
     'kệ lớn lên mỗi ngày',
     'gian lớn lên mỗi ngày',
     'kỹ năng sống',
     'kỹ năng & lớn khôn',
-    'gian kỹ năng sống',
-    'kệ kỹ năng sống',
+    'kệ kỹ năng sống'
+  ],
+  'doi-song-thuc-hanh': [
+    'đời sống & thực hành',
+    'kệ đời sống & thực hành',
+    'đời sống & sáng tạo',
     'ẩm thực & nếp nhà',
     'gian ẩm thực & nếp nhà',
     'kệ ẩm thực & nếp nhà'
   ],
-  'vuon-tri-tue': [
+  'tu-duy-triet-hoc': [
+    'tư duy & triết học',
+    'kệ tư duy & triết học',
+    'triết học & tư duy',
     'vườn trí tuệ',
-    'kệ vườn trí tuệ',
-    'gian vườn trí tuệ',
+    'kệ vườn trí tuệ'
+  ],
+  'van-chuong-nghe-thuat': [
+    'văn chương & nghệ thuật',
+    'kệ văn chương & nghệ thuật',
     'văn học',
     'văn học & đồng thoại',
     'gian văn học',
@@ -174,6 +225,12 @@ const LEGACY_HALL_PREFIXES: Record<ThematicHallSlug, string[]> = {
     'nghệ thuật & thơ nhạc',
     'gian nghệ thuật',
     'kệ nghệ thuật'
+  ],
+  'giai-tri-ky-thu': [
+    'giải trí & kỳ thú',
+    'kệ giải trí & kỳ thú',
+    'thư giãn & kỳ thú',
+    'chuyện cười & kỳ thú'
   ]
 };
 
@@ -193,17 +250,9 @@ function matchHallPrefix(raw: string): ThematicHallDefinition | undefined {
   return undefined;
 }
 
-/**
- * Tự động ánh xạ mỗi Bộ sách (tương thích cả nhãn cũ và 5 kệ chủ đề) vào Kệ chính.
- */
 export function resolveBookHall(
   book: Pick<Book, 'genreTag' | 'title' | 'subtitle'> & Partial<Pick<Book, 'knowledgeMeta'>>
 ): ThematicHallDefinition {
-  const genreNorm = (book.genreTag || '').normalize('NFC').trim();
-  const mainSegment = genreNorm.split('·')[0].split('+')[0].trim();
-  const matchedMain = matchHallPrefix(mainSegment);
-  if (matchedMain) return matchedMain;
-
   if (book.knowledgeMeta?.primaryLine) {
     const lineDef = getBookLineByCode(book.knowledgeMeta.primaryLine);
     const hallFromLine = lineDef
@@ -211,6 +260,11 @@ export function resolveBookHall(
       : undefined;
     if (hallFromLine) return hallFromLine;
   }
+
+  const genreNorm = (book.genreTag || '').normalize('NFC').trim();
+  const mainSegment = genreNorm.split('·')[0].split('+')[0].trim();
+  const matchedMain = matchHallPrefix(mainSegment);
+  if (matchedMain) return matchedMain;
 
   const genreLower = genreNorm.toLowerCase();
   for (const h of THEMATIC_HALLS) {
@@ -224,11 +278,49 @@ export function resolveBookHall(
     .toLowerCase();
 
   if (
+    hay.includes('hài hước') ||
+    hay.includes('chuyện cười') ||
+    hay.includes('trinh thám') ||
+    hay.includes('chòm sao') ||
+    hay.includes('hoàng đạo') ||
+    hay.includes('cung mệnh') ||
+    hay.includes('chuyện lạ') ||
+    hay.includes('giải trí')
+  ) {
+    return THEMATIC_HALLS[7];
+  }
+
+  if (
+    hay.includes('ẩm thực') ||
+    hay.includes('bếp') ||
+    hay.includes('nếp nhà') ||
+    hay.includes('ăn vụng') ||
+    hay.includes('món ăn') ||
+    hay.includes('thực hành') ||
+    hay.includes('thủ công') ||
+    hay.includes('sinh tồn')
+  ) {
+    return THEMATIC_HALLS[4];
+  }
+
+  if (
+    hay.includes('triết học') ||
+    hay.includes('tư duy') ||
+    hay.includes('phản biện') ||
+    hay.includes('ngụy biện') ||
+    hay.includes('xác suất') ||
+    hay.includes('chuyện để nghĩ')
+  ) {
+    return THEMATIC_HALLS[5];
+  }
+
+  if (
     hay.includes('thiên nhiên') ||
     hay.includes('khoa học') ||
     hay.includes('tự nhiên') ||
     hay.includes('sinh học') ||
     hay.includes('vũ trụ') ||
+    hay.includes('bầu trời') ||
     hay.includes('trái đất') ||
     hay.includes('muôn loài')
   ) {
@@ -236,58 +328,44 @@ export function resolveBookHall(
   }
 
   if (
+    hay.includes('dòng chảy') ||
     hay.includes('chuyện xưa') ||
     hay.includes('lịch sử') ||
-    hay.includes('văn hóa') ||
+    hay.includes('văn minh') ||
+    hay.includes('đất việt') ||
     hay.includes('việt nam') ||
-    hay.includes('danh nhân')
+    hay.includes('danh nhân') ||
+    hay.includes('mở đường')
   ) {
     return THEMATIC_HALLS[1];
   }
 
   if (
     hay.includes('thế giới hôm nay') ||
+    hay.includes('thông tin') ||
+    hay.includes('thuật toán') ||
     hay.includes('kinh tế') ||
     hay.includes('xã hội') ||
-    hay.includes('phát minh') ||
+    hay.includes('pháp luật') ||
     hay.includes('công nghệ')
   ) {
     return THEMATIC_HALLS[2];
   }
 
   if (
+    hay.includes('hiểu mình') ||
+    hay.includes('trưởng thành') ||
     hay.includes('lớn lên') ||
     hay.includes('cơ thể') ||
+    hay.includes('dậy thì') ||
     hay.includes('cảm xúc') ||
     hay.includes('tình bạn') ||
-    hay.includes('kỹ năng') ||
-    hay.includes('lớn khôn') ||
-    hay.includes('thói quen') ||
-    hay.includes('ẩm thực') ||
-    hay.includes('bếp') ||
-    hay.includes('nếp nhà') ||
-    hay.includes('ăn vụng') ||
-    hay.includes('món ăn') ||
-    hay.includes('đời sống')
+    hay.includes('tự chủ')
   ) {
     return THEMATIC_HALLS[3];
   }
 
-  if (
-    hay.includes('vườn trí tuệ') ||
-    hay.includes('văn học') ||
-    hay.includes('nghệ thuật') ||
-    hay.includes('triết học') ||
-    hay.includes('tư duy') ||
-    hay.includes('thơ') ||
-    hay.includes('nhạc') ||
-    hay.includes('hội họa') ||
-    hay.includes('đồng thoại')
-  ) {
-    return THEMATIC_HALLS[4];
-  }
-
-  return THEMATIC_HALLS[4];
+  return THEMATIC_HALLS[6];
 }
 
 export function parseAdminHallGenre(genreTag: string): {
@@ -388,4 +466,25 @@ export function formatBookDisplayGenre(
     return `${halls[0].shortTitle} · ${halls[1].shortTitle}`;
   }
   return halls[0].shortTitle;
+}
+
+export function bookHasPublishedAudio(book: Pick<HydratedBook, 'episodes'>): boolean {
+  return book.episodes.some((ep) => !ep.isTextOnly && ep.audioTracks && ep.audioTracks.length > 0);
+}
+
+export function sortBooksAudioFirst<
+  T extends Pick<HydratedBook, 'episodes' | 'sortOrder'> & Partial<Pick<HydratedBook, 'coverUrl'>>
+>(list: T[]): T[] {
+  return [...list].sort((a, b) => {
+    const aAudio = bookHasPublishedAudio(a) ? 1 : 0;
+    const bAudio = bookHasPublishedAudio(b) ? 1 : 0;
+    if (bAudio !== aAudio) return bAudio - aAudio;
+    const aEps = a.episodes.length > 0 ? 1 : 0;
+    const bEps = b.episodes.length > 0 ? 1 : 0;
+    if (bEps !== aEps) return bEps - aEps;
+    const aCover = Boolean(a.coverUrl) ? 1 : 0;
+    const bCover = Boolean(b.coverUrl) ? 1 : 0;
+    if (bCover !== aCover) return bCover - aCover;
+    return a.sortOrder - b.sortOrder;
+  });
 }

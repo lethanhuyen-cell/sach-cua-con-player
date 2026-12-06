@@ -4,11 +4,13 @@ import path from 'path';
 import { Hono } from 'hono';
 import { isSubmissionAuthenticated } from '../lib/auth';
 import { syncLibraryToVercelGit } from '../lib/cloudSync';
+import { optimizeImageBufferForWeb } from '../lib/imageOptimizer';
 import {
   createR2PresignedUpload,
   isR2Configured,
   MAX_AUDIO_BYTES,
   MAX_IMAGE_BYTES,
+  uploadBufferToR2,
   validateMediaUpload
 } from '../lib/r2';
 import {
@@ -190,15 +192,26 @@ submissionRoutes.post('/upload', async (c) => {
       return c.json({ error: check.error }, 400);
     }
 
-    const buffer = Buffer.from(await file.arrayBuffer());
-    const magicCheck = verifyMediaMagicBytes(buffer, kind);
+    const rawBuffer = Buffer.from(await file.arrayBuffer());
+    const magicCheck = verifyMediaMagicBytes(rawBuffer, kind);
     if (!magicCheck.valid) {
       return c.json({ error: magicCheck.error }, 400);
     }
 
-    const ext = (file.name.split('.').pop() || (kind === 'audio' ? 'mp3' : 'jpg'))
+    const rawExt = (file.name.split('.').pop() || (kind === 'audio' ? 'mp3' : 'jpg'))
       .toLowerCase()
       .replace(/[^a-z0-9]/g, '');
+
+    let buffer: Buffer = rawBuffer;
+    let ext = rawExt;
+    let finalMimeType = file.type;
+
+    if (kind === 'image') {
+      const optimized = optimizeImageBufferForWeb(rawBuffer, rawExt, file.type);
+      buffer = optimized.buffer;
+      ext = optimized.ext;
+      finalMimeType = optimized.mimeType;
+    }
 
     const baseNameNoExt =
       path
@@ -209,6 +222,28 @@ submissionRoutes.post('/upload', async (c) => {
         .replace(/Đ/g, 'D')
         .replace(/[^a-zA-Z0-9._-]+/g, '_')
         .replace(/^_+|_+$/g, '') || `${kind}_${Date.now()}`;
+
+    // Khi đã cấu hình Cloudflare R2, đẩy thẳng lên R2 CDN ($0 phí băng thông egress, không làm phình Git)
+    if (isR2Configured() && !process.env.LOCAL_DB_PATH) {
+      const uploaded = await uploadBufferToR2({
+        buffer,
+        mimeType: finalMimeType,
+        kind,
+        bookSlug,
+        episodeCode,
+        role,
+        fileName: `${baseNameNoExt}.${ext}`
+      });
+      return c.json({
+        ok: true,
+        mode: 'r2',
+        publicUrl: uploaded.publicUrl,
+        repoRelativePath: null,
+        fileSizeBytes: buffer.byteLength,
+        mimeType: finalMimeType,
+        sha256: uploaded.sha256
+      });
+    }
 
     const sha256 = crypto.createHash('sha256').update(buffer).digest('hex');
 
@@ -267,8 +302,8 @@ submissionRoutes.post('/upload', async (c) => {
       ok: true,
       publicUrl: `/${relSubPath}`,
       repoRelativePath: path.posix.join('public', relSubPath),
-      fileSizeBytes: file.size,
-      mimeType: file.type,
+      fileSizeBytes: buffer.byteLength,
+      mimeType: finalMimeType,
       sha256
     });
   } catch (err) {

@@ -714,7 +714,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                 Sách mới mở kệ
               </p>
               <p className="text-xs leading-relaxed">
-                Các tập đầu tiên của bộ sách đang được biên tập và sẽ lần lượt lên kệ mỗi ngày.
+                Các tập đầu tiên của bộ sách đang được biên tập và chuẩn bị lên kệ.
               </p>
             </div>
 

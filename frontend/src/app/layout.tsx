@@ -22,8 +22,9 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: 'Thư viện Đồi Mơ — Sách đọc và nghe trước giờ ngủ',
-  description: 'Thư viện Đồi Mơ — Sách đọc và nghe trước giờ ngủ. Copyright © Nancy & Liti.',
+  title: 'Thư viện Đồi Mơ — Thư viện nghe và đọc trước giờ đi ngủ',
+  description:
+    'Thư viện Đồi Mơ — Thư viện nghe và đọc trước giờ đi ngủ. Copyright © Nancy & Liti.',
   manifest: '/manifest.webmanifest',
   icons: {
     icon: [
@@ -43,8 +44,9 @@ export const metadata: Metadata = {
     telephone: false
   },
   openGraph: {
-    title: 'Thư viện Đồi Mơ — Sách đọc và nghe trước giờ ngủ',
-    description: 'Tủ sách đọc và sách nói gia đình trước giờ ngủ. Copyright © Nancy & Liti.',
+    title: 'Thư viện Đồi Mơ — Thư viện nghe và đọc trước giờ đi ngủ',
+    description:
+      'Thư viện nghe và đọc trước giờ đi ngủ trên nền tảng giáo dục khai phóng. Copyright © Nancy & Liti.',
     images: ['/images/doi-mo-cover.jpg']
   },
   robots: {

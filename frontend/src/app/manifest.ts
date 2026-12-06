@@ -2,9 +2,9 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Thư viện Đồi Mơ — Sách đọc và nghe trước giờ ngủ',
+    name: 'Thư viện Đồi Mơ — Thư viện nghe và đọc trước giờ đi ngủ',
     short_name: 'Đồi Mơ',
-    description: 'Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti',
+    description: 'Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti',
     start_url: '/',
     scope: '/',
     display: 'standalone',

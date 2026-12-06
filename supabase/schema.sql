@@ -1,13 +1,13 @@
 -- ============================================================================
--- LITIBOOK — SUPABASE POSTGRESQL SCHEMA (v1.2 — Aligned with GEMINI.md & PRD v1.3)
--- 6 Clean Tables: voice_profiles, books, parts, episodes, audio_tracks, illustrations
+-- LITIBOOK — SUPABASE POSTGRESQL SCHEMA (v1.3 — TEXT IDs for Slug + UUID compatibility)
+-- 7 Clean Tables: voice_profiles, books, parts, episodes, audio_tracks, illustrations, app_settings
 -- ============================================================================
 
 create extension if not exists "pgcrypto";
 
 -- 1. Global Reusable Voice Profiles
 create table if not exists public.voice_profiles (
-  id uuid primary key default gen_random_uuid(),
+  id text primary key default (gen_random_uuid())::text,
   voice_key text not null unique,
   display_name text not null,
   narrator_name text default '',
@@ -17,14 +17,14 @@ create table if not exists public.voice_profiles (
 
 -- 2. Books / Series
 create table if not exists public.books (
-  id uuid primary key default gen_random_uuid(),
+  id text primary key default (gen_random_uuid())::text,
   slug text not null unique,
   title text not null,
   subtitle text default '',
   description text default '',
   author text default '',
   illustrator text default '',
-  age_range text default '3–9 tuổi',
+  age_range text default '8–18 tuổi',
   genre_tag text default 'Thiên nhiên',
   rights_confirmed boolean not null default false,
   cover_url text default '',
@@ -43,8 +43,8 @@ create table if not exists public.books (
 
 -- 3. Optional Parts / Seasons inside a Book
 create table if not exists public.parts (
-  id uuid primary key default gen_random_uuid(),
-  book_id uuid not null references public.books(id) on delete cascade,
+  id text primary key default (gen_random_uuid())::text,
+  book_id text not null references public.books(id) on delete cascade,
   title text not null,
   description text default '',
   cover_url text default '',
@@ -56,9 +56,9 @@ alter table public.parts add column if not exists planned_episodes jsonb not nul
 
 -- 4. Episodes (No end_note / relic fields per GEMINI.md Constitution)
 create table if not exists public.episodes (
-  id uuid primary key default gen_random_uuid(),
-  book_id uuid not null references public.books(id) on delete cascade,
-  part_id uuid references public.parts(id) on delete set null,
+  id text primary key default (gen_random_uuid())::text,
+  book_id text not null references public.books(id) on delete cascade,
+  part_id text references public.parts(id) on delete set null,
   episode_code text not null default '01',
   title text not null,
   summary text default '',
@@ -78,9 +78,9 @@ create table if not exists public.episodes (
 
 -- 5. Multi-Voice Audio Tracks (<= 5 tracks/episode, <= 60MB each)
 create table if not exists public.audio_tracks (
-  id uuid primary key default gen_random_uuid(),
-  episode_id uuid not null references public.episodes(id) on delete cascade,
-  voice_profile_id uuid not null references public.voice_profiles(id) on delete restrict,
+  id text primary key default (gen_random_uuid())::text,
+  episode_id text not null references public.episodes(id) on delete cascade,
+  voice_profile_id text not null references public.voice_profiles(id) on delete restrict,
   audio_url text not null,
   duration_seconds integer not null default 0,
   file_size_bytes bigint not null default 0,
@@ -92,8 +92,8 @@ create table if not exists public.audio_tracks (
 
 -- 6. Portrait 3:4 Episode Illustrations (<= 20 illustrations/episode, <= 5MB each, NO caption)
 create table if not exists public.illustrations (
-  id uuid primary key default gen_random_uuid(),
-  episode_id uuid not null references public.episodes(id) on delete cascade,
+  id text primary key default (gen_random_uuid())::text,
+  episode_id text not null references public.episodes(id) on delete cascade,
   image_url text not null,
   alt_text text default '',
   sort_order integer not null default 0,

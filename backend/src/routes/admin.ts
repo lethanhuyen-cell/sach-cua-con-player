@@ -15,7 +15,13 @@ import {
   recordLoginFailure
 } from '../lib/auth';
 import { getCloudSyncStatus, syncLibraryToVercelGit } from '../lib/cloudSync';
-import { createR2PresignedUpload, isR2Configured, validateMediaUpload } from '../lib/r2';
+import { optimizeImageBufferForWeb } from '../lib/imageOptimizer';
+import {
+  createR2PresignedUpload,
+  isR2Configured,
+  uploadBufferToR2,
+  validateMediaUpload
+} from '../lib/r2';
 import {
   CuratedRecommendationPatch,
   approveDraftEpisodes,
@@ -302,14 +308,25 @@ adminRoutes.post('/upload', async (c) => {
       return c.json({ error: check.error }, 400);
     }
 
-    const ext = (file.name.split('.').pop() || (kind === 'audio' ? 'mp3' : 'jpg'))
+    const rawExt = (file.name.split('.').pop() || (kind === 'audio' ? 'mp3' : 'jpg'))
       .toLowerCase()
       .replace(/[^a-z0-9]/g, '');
-    const buffer = Buffer.from(await file.arrayBuffer());
+    const rawBuffer = Buffer.from(await file.arrayBuffer());
 
-    // Repo public/ target for Vercel Git-based static CDN deployment
-    if (target === 'public_repo') {
-      const baseNameNoExt = path.basename(file.name, path.extname(file.name))
+    let buffer: Buffer = rawBuffer;
+    let ext = rawExt;
+    let finalMimeType = file.type;
+
+    if (kind === 'image') {
+      const optimized = optimizeImageBufferForWeb(rawBuffer, rawExt, file.type);
+      buffer = optimized.buffer;
+      ext = optimized.ext;
+      finalMimeType = optimized.mimeType;
+    }
+
+    const baseNameNoExt =
+      path
+        .basename(file.name, path.extname(file.name))
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .replace(/đ/g, 'd')
@@ -317,6 +334,28 @@ adminRoutes.post('/upload', async (c) => {
         .replace(/[^a-zA-Z0-9._-]+/g, '_')
         .replace(/^_+|_+$/g, '') || `${kind}_${Date.now()}`;
 
+    if (isR2Configured() && !process.env.LOCAL_DB_PATH) {
+      const uploaded = await uploadBufferToR2({
+        buffer,
+        mimeType: finalMimeType,
+        kind,
+        bookSlug,
+        episodeCode,
+        role,
+        fileName: `${baseNameNoExt}.${ext}`
+      });
+      return c.json({
+        ok: true,
+        mode: 'r2',
+        publicUrl: uploaded.publicUrl,
+        repoRelativePath: null,
+        fileSizeBytes: buffer.byteLength,
+        mimeType: finalMimeType
+      });
+    }
+
+    // Repo public/ target for Vercel Git-based static CDN deployment
+    if (target === 'public_repo') {
       let relSubPath: string;
       if (kind === 'audio') {
         relSubPath = path.posix.join('audio', bookSlug, `${baseNameNoExt}.${ext}`);
@@ -344,8 +383,8 @@ adminRoutes.post('/upload', async (c) => {
         ok: true,
         publicUrl: `/${relSubPath}`,
         repoRelativePath: path.posix.join('public', relSubPath),
-        fileSizeBytes: file.size,
-        mimeType: file.type
+        fileSizeBytes: buffer.byteLength,
+        mimeType: finalMimeType
       });
     }
 
@@ -364,8 +403,8 @@ adminRoutes.post('/upload', async (c) => {
     return c.json({
       ok: true,
       publicUrl,
-      fileSizeBytes: file.size,
-      mimeType: file.type
+      fileSizeBytes: buffer.byteLength,
+      mimeType: finalMimeType
     });
   } catch (err) {
     const message = err instanceof Error ? err.message : 'Tải tệp thất bại.';

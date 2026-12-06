@@ -303,6 +303,21 @@ class BackendClient:
         episode_code: str,
         role: str = "",
     ) -> Dict[str, Any]:
+        from web_image_optimizer import prepared_web_media
+
+        with prepared_web_media(file_path, kind) as active_path:
+            return self._upload_prepared_media(
+                active_path, kind=kind, book_slug=book_slug, episode_code=episode_code, role=role
+            )
+
+    def _upload_prepared_media(
+        self,
+        file_path: Path,
+        kind: str,
+        book_slug: str,
+        episode_code: str,
+        role: str = "",
+    ) -> Dict[str, Any]:
         ext = file_path.suffix.lower()
         mime_type = MIME_MAP.get(ext) or mimetypes.guess_type(str(file_path))[0] or (
             "audio/mpeg" if kind == "audio" else "image/jpeg"

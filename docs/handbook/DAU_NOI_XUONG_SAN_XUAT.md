@@ -24,8 +24,8 @@ flowchart LR
     STAGE -->|"Bấm 'Duyệt cập nhật' 1 chạm"| LIVE
 ```
 
-- **Thay đổi cách đọc (Audio):** Nếu dự án gửi lại file MP3/M4A mới cho cùng giọng đọc (`female_my_duyen`...), hệ thống tự thay thế bản thu cũ bằng bản mới (kèm hậu tố SHA-8 để trình duyệt và CDN tải ngay bản mới, không bị kẹt cache). Nếu chỉ sửa chữ mà không gửi kèm thư mục `audio/`, bản thu cũ được bảo toàn nguyên vẹn.
-- **Thay đổi hình ảnh / bản chữ:** Tranh mới tự động đan lại vào mạch đọc chuẩn 3:4 và không sinh caption.
+- **Thay đổi cách đọc (Audio):** Nếu dự án gửi lại file MP3/M4A mới cho cùng giọng đọc (`female_my_duyen`...), hệ thống tự thay thế bản thu cũ bằng bản mới (kèm hậu tố `SHA-8` để trình duyệt và CDN tải ngay bản mới, không bị kẹt cache; khi đã cấu hình `R2_*`, tệp đẩy thẳng lên Cloudflare R2 CDN). Nếu chỉ sửa chữ mà không gửi kèm thư mục `audio/`, bản thu cũ được bảo toàn nguyên vẹn.
+- **Bảo toàn Ảnh gốc Chuẩn in tại Xưởng — Tự động Tối ưu Bản Web ở Cổng Vào:** Tại thư mục gốc của từng xưởng sản xuất sách, hình ảnh luôn giữ chất lượng gốc phục vụ in ấn (`300 DPI`, dung lượng nguồn `≤ 25 MB`/ảnh). Khi đẩy vào Thư viện qua `./guibai` hoặc `_inbox/`, Cửa Kiểm Soát tự động sinh một bản thu gọn tạm thời chuẩn Web (`≤ 1200×1600px` tỷ lệ `3:4`, `JPEG quality 84`, không sinh caption) mà **tuyệt đối không chỉnh sửa tệp ảnh gốc tại thư mục xưởng**.
 
 ---
 
@@ -57,6 +57,12 @@ flowchart LR
 # Khóa cứng tệp Hiến pháp GEMINI.md ở mức hệ điều hành macOS
 ./xuatban lock-constitution
 ./xuatban unlock-constitution
+
+# Kiểm toán chống quá tải, điểm việc & di trú kho Audio lên Cloudflare R2 CDN
+./xuatban audit
+./xuatban nhac-viec
+./xuatban r2-status
+./xuatban r2-migrate --dry-run
 ```
 
 ---

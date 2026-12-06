@@ -14,11 +14,13 @@ import {
   SunIcon
 } from '@/components/ui/Icons';
 import {
+  bookHasPublishedAudio,
   formatBookDisplayGenre,
   FOYER_HERO_ART,
   LIBRARY_HALLS,
   LibraryHallSlug,
-  resolveBookHalls
+  resolveBookHalls,
+  sortBooksAudioFirst
 } from '@/lib/halls';
 import {
   BOOK_PRESETS,
@@ -65,17 +67,19 @@ export default function BooksShelfPage() {
   const normalizedQuery = normalizeSearch(query);
 
   const filteredBooks = useMemo(() => {
-    return books.filter((book) => {
-      if (!matchesAudienceFilter(book, audienceFilter)) return false;
-      if (
-        selectedHallSlug !== 'ALL' &&
-        !resolveBookHalls(book).some((h) => h.slug === selectedHallSlug)
-      ) {
-        return false;
-      }
-      if (!normalizedQuery) return true;
-      return matchesBookKnowledgeQuery(book, normalizedQuery);
-    });
+    return sortBooksAudioFirst(
+      books.filter((book) => {
+        if (!matchesAudienceFilter(book, audienceFilter)) return false;
+        if (
+          selectedHallSlug !== 'ALL' &&
+          !resolveBookHalls(book).some((h) => h.slug === selectedHallSlug)
+        ) {
+          return false;
+        }
+        if (!normalizedQuery) return true;
+        return matchesBookKnowledgeQuery(book, normalizedQuery);
+      })
+    );
   }, [books, audienceFilter, normalizedQuery, selectedHallSlug]);
 
   const matchedEpisodes = useMemo(() => {
@@ -312,15 +316,11 @@ export default function BooksShelfPage() {
                     className="text-[11px] mt-0.5 tabular-nums truncate"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    {book.episodes.length === 0
-                      ? 'Sắp lên kệ tập mới'
-                      : isAudioBook
-                        ? completedAudioCount > 0
-                          ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
-                          : `${book.episodes.length} tập`
-                        : completedReadCount > 0
-                          ? `${completedReadCount} / ${book.episodes.length} tập đã đọc`
-                          : `${book.episodes.length} tập · Đọc chữ`}
+                    {!bookHasPublishedAudio(book)
+                      ? 'Đang biên tập'
+                      : completedAudioCount > 0
+                        ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
+                        : `${book.episodes.length} tập`}
                   </p>
                   {latestNewEp && (
                     <p

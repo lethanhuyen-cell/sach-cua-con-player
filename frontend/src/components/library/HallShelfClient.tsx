@@ -3,7 +3,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { HydratedBook } from '@/lib/types';
-import { LIBRARY_HALLS, LibraryHallDefinition } from '@/lib/halls';
+import {
+  bookHasPublishedAudio,
+  LIBRARY_HALLS,
+  LibraryHallDefinition,
+  sortBooksAudioFirst
+} from '@/lib/halls';
 import {
   BOOK_PRESETS,
   formatRelativePublishDate,
@@ -13,7 +18,8 @@ import {
 import {
   AUDIENCE_FILTER_PILLS,
   AudienceFilterKey,
-  matchesAudienceFilter
+  matchesAudienceFilter,
+  parseSavedAudienceFilter
 } from '@/lib/knowledge';
 import {
   buildNewArrivalsShelfData,
@@ -29,6 +35,7 @@ import {
   CompassIcon,
   CuratedSparkIcon,
   FeatherIcon,
+  HearthCupIcon,
   InventionSparkIcon,
   LanternIcon,
   LeafIcon,
@@ -36,21 +43,29 @@ import {
   PauseIcon,
   PlayIcon,
   SearchIcon,
-  SunIcon
+  StarConstellationIcon,
+  SunIcon,
+  ThoughtScaleIcon
 } from '@/components/ui/Icons';
 
 function HallGlyph({ slug }: { slug: LibraryHallDefinition['slug'] }) {
   switch (slug) {
-    case 'thien-nhien-ky-thu':
+    case 'thien-nhien-vu-tru':
       return <LeafIcon size={15} />;
-    case 'chuyen-xua-va-the-gioi':
+    case 'dong-chay-nhan-loai':
       return <CompassIcon size={15} />;
     case 'the-gioi-hom-nay':
       return <InventionSparkIcon size={15} />;
-    case 'lon-len-moi-ngay':
+    case 'hieu-minh-truong-thanh':
       return <LanternIcon size={15} />;
-    case 'vuon-tri-tue':
+    case 'doi-song-thuc-hanh':
+      return <HearthCupIcon size={15} />;
+    case 'tu-duy-triet-hoc':
+      return <ThoughtScaleIcon size={15} />;
+    case 'van-chuong-nghe-thuat':
       return <FeatherIcon size={15} />;
+    case 'giai-tri-ky-thu':
+      return <StarConstellationIcon size={15} />;
     case 'moi-len-ke':
       return <CuratedSparkIcon size={15} />;
   }
@@ -84,8 +99,8 @@ export function HallShelfClient({
   useEffect(() => {
     try {
       const saved = localStorage.getItem('litibook_audience_filter_v1');
-      if (saved === 'ALL' || saved === 'CHILD' || saved === 'TEEN') {
-        setAudienceFilter(saved);
+      if (saved) {
+        setAudienceFilter(parseSavedAudienceFilter(saved));
       }
     } catch {}
   }, []);
@@ -123,7 +138,9 @@ export function HallShelfClient({
     if (isNewArrivalsHall) {
       return newArrivalsData?.books.map((item) => item.book) || [];
     }
-    return booksInHall.filter((b) => matchesAudienceFilter(b, audienceFilter));
+    return sortBooksAudioFirst(
+      booksInHall.filter((b) => matchesAudienceFilter(b, audienceFilter))
+    );
   }, [isNewArrivalsHall, newArrivalsData, booksInHall, audienceFilter]);
 
   const shelfRows = useMemo(() => {
@@ -146,25 +163,15 @@ export function HallShelfClient({
   }, [newArrivalsData]);
 
   const formatBookStats = (book: HydratedBook): string => {
-    if (book.episodes.length === 0) {
-      return 'Sắp lên kệ tập mới';
+    if (!bookHasPublishedAudio(book)) {
+      return 'Đang biên tập';
     }
-    const isAudioBook = book.episodes.some((ep) => !isEpisodeReadingOnly(ep));
     const completedAudioCount = book.episodes.filter(
       (ep) => progressMap[ep.id]?.completed
     ).length;
-    const completedReadCount = book.episodes.filter(
-      (ep) => readingProgressMap[ep.id]?.completed
-    ).length;
-
-    if (isAudioBook) {
-      return completedAudioCount > 0
-        ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
-        : `${book.episodes.length} tập`;
-    }
-    return completedReadCount > 0
-      ? `${completedReadCount} / ${book.episodes.length} tập đã đọc`
-      : `${book.episodes.length} tập · Đọc chữ`;
+    return completedAudioCount > 0
+      ? `${completedAudioCount} / ${book.episodes.length} tập đã nghe`
+      : `${book.episodes.length} tập`;
   };
 
   const oakShelfStyle: React.CSSProperties = isNight

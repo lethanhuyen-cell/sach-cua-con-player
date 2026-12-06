@@ -1,31 +1,35 @@
-# PRD — Thư viện Đồi Mơ (Release 1.0 · Tài liệu v1.3 — Đã phê duyệt)
+# PRD — Thư viện Đồi Mơ (Release 2.0 · Định hướng Audio-First & Giáo dục Khai phóng)
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
-| **Tên thư viện** | **Thư viện Đồi Mơ** |
-| **Định danh** | **Sách đọc và nghe trước giờ ngủ** |
+| **Tên thư viện** | **Thư viện Đồi Mơ** (*Dream Hill Library*) |
+| **Định danh** | **Thư viện nghe và đọc trước giờ đi ngủ** |
 | **Bản quyền** | **Copyright © Nancy & Liti** |
-| **Phiên bản** | Sản phẩm Release 1.0 · Tài liệu v1.3 (Đồng bộ Hiến pháp [GEMINI.md](../../GEMINI.md)) |
+| **Phiên bản** | Sản phẩm Release 2.0 · Tài liệu v2.0 (Đồng bộ Hiến pháp [GEMINI.md](../../GEMINI.md) & Kiến trúc 8 Kệ · 30 Dòng v3.0) |
 | **Vai trò biên soạn** | Principal Product Manager · UX Architect · Technical Product Lead |
-| **Phạm vi tài liệu** | Cấp độ sản phẩm (cơ sở chuẩn cho Kiến trúc Kỹ thuật & Thiết kế UX/UI) |
-| **Phong cách mỹ thuật** | Minimalist Watercolor Storybook (tinh thần màu nước của *Miền Dâu Dại*) |
-| **Trạng thái** | **Đã phê duyệt chính thức (Ràng buộc bất biến với [GEMINI.md](../../GEMINI.md))** |
+| **Phạm vi tài liệu** | Cấp độ sản phẩm (cơ sở chuẩn cho Kiến trúc Kỹ thuật, Nội dung & Thiết kế UX/UI) |
+| **Phong cách mỹ thuật** | Ấn Bản Giấy Cotton (*Botanical Paper Edition* · Dual-Track Art) |
+| **Trạng thái** | **Đã phê duyệt chính thức (`06/12/2026` — Ràng buộc bất biến với [GEMINI.md](../../GEMINI.md))** |
 
 ---
 
-## 1. Tầm nhìn, Mục tiêu & Phạm vi sản phẩm
+## 1. Tầm nhìn, Định vị Ngách & Phạm vi sản phẩm
 
-### 1.1. Tầm nhìn sản phẩm
-**Litibook** là một thư viện sách nói gia đình thiết kế theo tư duy **mobile-first**, dành cho trẻ em và được chia sẻ riêng tư trong vòng tròn người thân, bạn bè thân thiết. Litibook mang đến trải nghiệm nghe – đọc ấm áp, chậm rãi và an toàn như lật giở một cuốn sách tranh màu nước trước giờ đi ngủ, đồng thời trao cho chủ thư viện khả năng tự xuất bản và quản lý nhiều bộ sách độc lập mà không cần đụng đến mã nguồn.
+### 1.1. Định vị & Tầm nhìn sản phẩm ("Định vị hẹp, tri thức rộng, triết lý sâu")
+**Thư viện Đồi Mơ** là **thư viện nghe trước giờ đi ngủ dành cho trẻ em và thanh thiếu niên (`8–18 tuổi`, ưu tiên tập trung nguồn lực vào nhóm `9–15 tuổi`)**, được xây dựng trên nền tảng **giáo dục khai phóng** kết hợp hài hòa với đời sống thực hành và giải trí lành mạnh.
 
-### 1.2. Mục tiêu sản phẩm Release 1.0
-1. **Đa bộ sách, tự chủ xuất bản:** Chủ thư viện tự tạo bộ sách mới, phân chia phần/tập, tải lên audio, ảnh bìa, tranh minh họa, bản chữ và xuất bản trực tiếp qua giao diện quản trị.
-2. **Trải nghiệm nghe ru ngủ trọn vẹn trên di động:** Trình phát audio ổn định khi khóa màn hình, nhớ vị trí nghe, có hẹn giờ tắt an toàn và giao diện ban đêm ấm áp.
-3. **Chia sẻ đơn giản, không rào cản:** Người thân mở đường dẫn là vào thẳng thư viện nghe/đọc ngay lập tức (không cổng mã mời, không bắt đăng nhập); chỉ chặn lập chỉ mục công cụ tìm kiếm (`noindex`) và khóa xác thực tại khu vực Quản trị `/admin`.
-4. **Dữ liệu thuộc về chủ thư viện:** Toàn bộ cấu trúc nội dung, siêu dữ liệu, bản chữ và bảng kê đường dẫn tải tệp đa phương tiện có thể xuất ra định dạng chuẩn bất kỳ lúc nào; tệp gốc được tổ chức rõ ràng để chủ thư viện lưu bản sao tại máy cá nhân hoặc di chuyển nền tảng về sau.
+- **Audio-First & Bedtime-First:** Lấy trải nghiệm nghe trong không gian tĩnh tại cuối ngày làm trung tâm (*Mỗi tối một câu chuyện · Mỗi tối một điều mới mẻ · Mỗi tối thêm một chút hiểu biết về thế giới và chính mình*). Bản đọc chữ, tranh minh họa `3:4`, ebook và sách in đóng vai trò bổ trợ và mở rộng giá trị của tài sản trí tuệ nguyên bản.
+- **Nghe trước giờ đi ngủ ≠ Nội dung ru ngủ:** Không hy sinh sức hấp dẫn văn chương, chiều sâu khoa học, cuộc đối thoại trí tuệ hay tiếng cười hóm hỉnh để chạy theo công thức ru ngủ đều đều máy móc. Sự phù hợp với buổi tối được giải quyết ở cấp độ trải nghiệm sản phẩm (`1 chạm bắt đầu nghe`, giao diện Đêm ấm `#111613`, thời lượng `14–20 phút/tập`, kết thúc trọn vẹn `Zero Cliffhanger` và **mặc định 100% `Hết tập dừng êm`**).
 
-### 1.3. Ngoài phạm vi (Out of Scope — Release 1.0)
-- **Không kiêm công cụ sáng tác / sinh nội dung AI:** Litibook chỉ tập trung làm nền tảng thư viện giới thiệu, lưu trữ, phát audio và hiển thị các bộ sách hoàn chỉnh được đưa lên qua CMS; việc viết truyện hay thiết kế/vẽ tranh minh họa thuộc các dự án tạo sách độc lập bên ngoài.
+### 1.2. Mục tiêu sản phẩm & Chỉ số Thành công Đặc thù Ngách (Anti-Addiction KPIs)
+Thành công của Đồi Mơ **không bao giờ đánh giá bằng việc giữ người dùng thức lâu hơn để nghe nhiều hơn**, mà đo bằng:
+1. **Thói quen nghi thức buổi tối bền vững:** Số buổi tối sử dụng mỗi tuần (`3–5 tối/tuần`), tỷ lệ quay lại sau `7 / 30 / 90 ngày` và tỷ lệ nghe trọn tập (`Completion Rate ≥ 85%`).
+2. **Trải nghiệm nghe 1 chạm không xao nhãng trên di động:** Mở web trong phòng tối bấm Phát ngay chỉ với 1 chạm trên *Thẻ Nghe Tối Nay*, ổn định khi tắt màn hình, tự dừng êm khi hết tập (`defaultAutoNext = false`).
+3. **Kiến trúc 8 Kệ Toàn Diện · 30 Dòng Nội dung:** Phủ trọn nhu cầu trưởng thành của lứa tuổi `8–18` (Thiên nhiên & Vũ trụ · Dòng chảy Nhân loại · Thế giới Hôm nay · Hiểu mình & Trưởng thành · Đời sống & Thực hành · Tư duy & Triết học · Văn chương & Nghệ thuật · Giải trí & Kỳ thú).
+4. **Niềm tin của phụ huynh & Lộ trình Hồ sơ Gia đình:** Lộ trình tích hợp *Hồ sơ riêng cho từng thành viên trong gia đình* (tách lịch sử nghe cho nhà nhiều con lệch tuổi), khả năng phụ huynh chọn sẵn nội dung buổi tối và *Thẻ Bạn đọc Gia đình* theo năm khi hoàn tất cổng pháp lý (`NV-10`).
+
+### 1.3. Ngoài phạm vi (Out of Scope — Nền tảng Thư viện)
+- **Không kiêm công cụ sáng tác / sinh nội dung AI:** Thư viện Đồi Mơ chỉ tập trung làm nền tảng thư viện tuyển chọn, lưu trữ, phát audio và hiển thị các bộ sách hoàn chỉnh đưa lên qua Cửa Kiểm Soát & CMS; việc viết truyện hay thiết kế/vẽ tranh minh họa thuộc các xưởng tạo sách độc lập bên ngoài.
 - **Không thương mại hóa:** Không thanh toán, gói cước, giỏ hàng, mã giảm giá, quảng cáo hay liên kết tiếp thị.
 - **Không tính năng mạng xã hội:** Không bình luận công khai, thả tim, bảng xếp hạng, theo dõi người dùng hay chia sẻ công khai lên mạng xã hội.
 - **Không cơ chế gây nghiện cho trẻ:** Không thông báo đẩy thúc ép (streak, thông báo nhắc quay lại), không tự động gợi ý video/nội dung ngoài thư viện.
@@ -39,21 +43,21 @@
 | Vai trò | Mô tả | Nhu cầu cốt lõi |
 | :--- | :--- | :--- |
 | **Chủ thư viện (Admin)** | Cha/mẹ hoặc người sáng tạo nội dung gia đình (không chuyên lập trình). | Thêm/sửa bộ sách, tải audio & ảnh bìa, nhập bản chữ, xem trước và xuất bản nhanh trên máy tính hoặc điện thoại mà không cần sửa code. |
-| **Người nghe đồng hành (Phụ huynh / Người thân)** | Cha mẹ, ông bà, bạn bè thân thiết được chia sẻ quyền truy cập. | Mở nhanh đúng tập đang nghe dở hoặc tập kế tiếp, đặt hẹn giờ ngủ, đổi giọng đọc (nếu có), đọc bản chữ kèm tranh cùng trẻ. |
-| **Người nghe nhỏ tuổi (Trẻ em 3–10 tuổi)** | Con cái trong gia đình hoặc con của người thân. | Nhận diện bộ sách và tập qua tranh minh họa trực quan, thao tác đơn giản, không có nút bấm gây lạc ra ngoài ứng dụng. |
+| **Người nghe đồng hành (Phụ huynh)** | Cha mẹ lựa chọn, giới thiệu, đồng hành và quyết định gắn bó lâu dài với thư viện. | Chọn sẵn hoặc gợi ý câu chuyện tối nay an toàn, tin cậy về tri thức và ngôn ngữ; hẹn giờ dừng phát tự động; quản lý hồ sơ riêng nếu gia đình có nhiều con khác độ tuổi. |
+| **Thính giả trọng tâm (Trẻ em lớn & Thanh thiếu niên 8–18 tuổi, trọng tâm 9–15 tuổi)** | Thế hệ đang chuyển mình từ khám phá thế giới bằng trí tò mò sang suy xét, cảm thụ và hình thành chính kiến độc lập. | Mở 1 chạm nghe ngay trong phòng tối; nội dung dễ hiểu nhưng không trẻ con, sâu sắc nhưng không giáo điều; cân bằng giữa khám phá tri thức, thấu hiểu bản thân, văn chương và giải trí lành mạnh. |
 
 ### 2.2. Tình huống sử dụng thực tế (Real-world Scenarios)
-1. **Giờ đi ngủ buổi tối (Bedtime):** Phụ huynh mở Litibook trên điện thoại trong phòng tối, bật chế độ ánh sáng đêm ấm, chạm mở tập đang nghe dở (hoặc tập kế tiếp được gợi ý sẵn), đặt hẹn giờ tắt 15 phút (hoặc "Hết tập này"), rồi khóa màn hình đặt điện thoại lên tủ đầu giường.
-2. **Đọc cùng con (Co-reading):** Phụ huynh và trẻ cùng ngồi xem tranh minh họa màu nước, nghe giọng đọc (hoặc đọc tập *"Chỉ đọc chữ"*) và lướt theo bản chữ với cỡ chữ dễ đọc.
+1. **Giờ đi ngủ buổi tối (Bedtime):** Bạn đọc hoặc phụ huynh mở Thư viện Đồi Mơ trên điện thoại trong phòng tối (tự bật Đêm ấm `#111613`), bấm 1 chạm trên *Thẻ Nghe Tối Nay* (mặc định sẵn `Hết tập dừng êm`), rồi khóa màn hình đặt điện thoại lên tủ đầu giường.
+2. **Đọc & xem tranh bổ trợ (Co-reading):** Phụ huynh và trẻ cùng xem tranh minh họa `3:4`, nghe giọng đọc (hoặc đọc tập *"Chỉ đọc chữ"*) và lướt theo bản chữ với cỡ chữ dễ đọc.
 3. **Nghe trên xe / di chuyển:** Thao tác một tay ở vùng ngón cái để phát/tạm dừng hoặc tua lùi 15 giây; khi mạng 4G chập chờn ở đoạn hầm/đường xa, trình phát tự đệm lại êm ái thay vì văng lỗi khó hiểu.
-4. **Chia sẻ nhanh cho ông bà / bạn thân:** Chủ thư viện gửi đường dẫn Litibook qua tin nhắn; người thân bấm vào mở thẳng Trang chủ Thư viện để nghe và đọc ngay mà không cần nhập mã mời hay tạo tài khoản.
-5. **Xuất bản tập mới cuối tuần:** Chủ thư viện đăng nhập khu vực quản trị, tạo Tập mới trong một bộ sách có sẵn, chọn Hồ sơ Giọng đọc và tải 1–2 file audio, dán bản thảo văn bản, thêm 3–4 tranh minh họa, bấm "Xem trước" kiểm tra giao diện di động rồi bấm "Xuất bản".
+4. **Chia sẻ nhanh cho người thân:** Chủ thư viện gửi đường dẫn Thư viện Đồi Mơ qua tin nhắn; người thân bấm vào mở thẳng Sảnh chính để nghe và đọc ngay mà không cần nhập mã mời hay tạo tài khoản.
+5. **Xuất bản tập mới qua Cửa Kiểm Soát hoặc `/admin`:** Xưởng sản xuất đẩy gói thành phẩm qua `./guibai` (hoặc Chủ thư viện tạo trực tiếp trên `/admin`), hệ thống tự thu gọn ảnh Web từ bản in gốc, kiểm tra giao diện di động `390px` rồi xuất bản lên kệ / Cloudflare R2.
 
 ---
 
 ## 3. Cấu trúc nội dung & Mô hình thông tin
 
-Litibook tổ chức nội dung theo cấu trúc phân cấp linh hoạt, hỗ trợ đồng thời bộ sách ngắn (chỉ có danh sách tập) và bộ sách dài nhiều mùa/chủ đề (có phân Phần), cùng Danh mục Hồ sơ Giọng đọc dùng chung toàn thư viện.
+Thư viện Đồi Mơ tổ chức nội dung theo cấu trúc phân cấp linh hoạt (**8 Kệ Toàn Diện · 30 Dòng Nội dung**), hỗ trợ đồng thời bộ sách ngắn (chỉ có danh sách tập) và bộ sách dài nhiều mùa/chủ đề (có phân Phần), cùng Danh mục Hồ sơ Giọng đọc dùng chung toàn thư viện.
 
 ```text
 Thư viện (Library) [kèm Danh mục Hồ sơ Giọng đọc (Voice Profile) dùng chung]
@@ -121,7 +125,7 @@ Quy ước mức độ ưu tiên:
 | `LIS-006` | Chuyển đổi chế độ Sáng / Đêm ấm | Cho phép chuyển nhanh giữa chế độ *Giấy ấm ban ngày* và *Đêm ấm ru ngủ*; ghi nhớ lựa chọn trên thiết bị. | **Must Have** |
 | `LIS-007` | Tìm kiếm & Lọc tập | Tìm nhanh theo tên bộ sách, tên tập hoặc lọc theo Phần/thẻ chủ đề trong thư viện; hiển thị trạng thái rỗng rõ ràng khi không tìm thấy kết quả. | **Should Have** |
 | `LIS-008` | Danh sách Yêu thích / Đánh dấu | Cho phép phụ huynh hoặc trẻ đánh dấu các tập yêu thích để mở lại nhanh vào buổi tối. | **Should Have** |
-| `LIS-009` | Cài đặt như ứng dụng (Add to Home Screen) | Hỗ trợ mở toàn màn hình từ màn hình chính điện thoại với biểu tượng và tên Litibook; hiển thị lời nhắc nhẹ nhàng trên iOS Safari khuyến khích thêm vào Màn hình chính để giữ lịch sử nghe lâu dài. | **Should Have** |
+| `LIS-009` | Cài đặt như ứng dụng (Add to Home Screen) | Hỗ trợ mở toàn màn hình từ màn hình chính điện thoại với biểu tượng và tên Thư viện Đồi Mơ; hiển thị lời nhắc nhẹ nhàng trên iOS Safari khuyến khích thêm vào Màn hình chính để giữ lịch sử nghe lâu dài. | **Should Have** |
 | `LIS-010` | Nghe ngoại tuyến (Offline Download) | Cho phép tải trước một số tập về thiết bị để nghe khi đi máy bay hoặc nơi không có sóng. | **Future** |
 | `LIS-011` | Hồ sơ nhiều bé trong gia đình | Tách riêng lịch sử nghe và danh sách yêu thích nếu gia đình có nhiều trẻ ở độ tuổi khác nhau. | **Future** |
 
@@ -150,7 +154,7 @@ Quy ước mức độ ưu tiên:
 | `ADM-004` | Quản lý Phần trong Bộ sách | Tạo, đổi tên, sắp xếp thứ tự Phần và gán Tập vào Phần (cho phép Bộ sách không cần tạo Phần nếu không có nhu cầu); không làm mất dữ liệu khi thêm/bỏ Phần. | **Must Have** |
 | `ADM-005` | Quản lý Tập (CRUD) | Tạo, chỉnh sửa siêu dữ liệu tập, bật/tắt cờ `Chỉ đọc chữ`, sắp xếp thứ tự tập (kéo-thả hoặc nhập số thứ tự), nhân bản cấu trúc tập nếu cần. | **Must Have** |
 | `ADM-006` | Quản lý Hồ sơ Giọng đọc & Audio đa giọng | Quản lý danh mục **Hồ sơ Giọng đọc (`Voice Profiles`)** dùng chung toàn thư viện; tải một hoặc nhiều tệp audio cho mỗi tập (≤ 5 giọng/tập, ≤ 60MB/tệp), gắn vào Voice Profile, chọn giọng mặc định, nghe thử tại chỗ, thay thế hoặc xóa bản thu (tự thu dọn tệp cũ sau 24–48 giờ). | **Must Have** |
-| `ADM-007` | Tải lên Ảnh bìa & Tranh minh họa xen kẽ | Tải ảnh bìa Bộ sách/Tập (`3:4`, có chọn điểm căn `Trên / Giữa / Dưới`) và tranh minh họa đính kèm cho tập (`≤ 20` tranh/tập, `≤ 5MB`/tệp); hỗ trợ chèn ảnh xen giữa các đoạn Markdown liên quan (hiển thị gọn không sinh hộp chú thích, chỉ lưu `alt text` ẩn cho trợ năng) và tự thu dọn tệp cũ khi xóa. | **Must Have** |
+| `ADM-007` | Tải lên Ảnh bìa & Tranh minh họa xen kẽ (`Dual-Track` & Tự động Nén Cổng Vào) | Tải ảnh bìa Bộ sách/Tập (`3:4`, có chọn điểm căn `Trên / Giữa / Dưới`) và tranh minh họa đính kèm cho tập (`≤ 20` tranh/tập, chấp nhận nguồn ảnh gốc chuẩn in từ xưởng `≤ 25MB`/tệp và tự động sinh bản nén chuẩn Web `≤ 1200×1600px` JPEG 84% mà không sửa tệp gốc của xưởng); chèn ảnh xen giữa các đoạn Markdown (hiển thị gọn không sinh hộp chú thích, chỉ lưu `alt text` ẩn cho trợ năng). | **Must Have** |
 | `ADM-008` | Trình soạn thảo Bản chữ | Nhập hoặc dán văn bản (hỗ trợ định dạng cơ bản: tiêu đề, đoạn văn, in nghiêng/đậm, ngắt cảnh), tự đếm số từ (tối đa `30.000` từ/tập) và tự động lưu nháp cục bộ tránh mất nội dung khi tải lại trang. | **Must Have** |
 | `ADM-009` | Xem trước trước khi xuất bản | Cho phép chủ thư viện mở bản xem trước giao diện tập đúng như người nghe sẽ thấy trên màn hình di động (`390px`) ngay trong phiên đăng nhập quản trị. | **Must Have** |
 | `ADM-010` | Thùng rác & Khôi phục / Xóa vĩnh viễn | Thùng rác thống nhất cho Bộ sách và Tập: chuyển vào thùng rác giúp ẩn ngay khỏi người nghe mà không mất dữ liệu; cho phép khôi phục hoặc xóa vĩnh viễn kèm giải phóng tệp lưu trữ liên quan. | **Must Have** |
@@ -242,7 +246,7 @@ Quy ước mức độ ưu tiên:
 | **Quyền riêng tư** | `NFR-008` | Không thu thập thông tin định danh cá nhân của trẻ em (tên thật, ngày sinh, ảnh cá nhân, vị trí địa lý). |
 | **Khả năng truy cập** | `NFR-009` | Độ tương phản màu chữ/nền đạt tối thiểu chuẩn WCAG 2.1 mức AA ở cả chế độ Ban ngày và Ban đêm ấm (áp dụng cho cả 3–4 preset sắc thái Bộ sách). |
 | **Khả năng truy cập** | `NFR-010` | Tất cả nút điều khiển trình phát đều có nhãn mô tả dễ hiểu (screen-reader friendly) và tranh minh họa hỗ trợ văn bản thay thế (alt text). |
-| **Độ tin cậy** | `NFR-011` | Hỗ trợ audio `MP3, M4A/AAC` (tối đa `60MB`/tệp, `≤ 5` giọng/tập), hình ảnh `JPG, PNG, WebP` (tối đa `5MB`/tệp, `≤ 20` tranh/tập) và bản chữ `≤ 30.000` từ/tập; từ chối sớm tệp sai định dạng hoặc vượt trần dung lượng với thông báo tiếng Việt rõ ràng. |
+| **Độ tin cậy** | `NFR-011` | Hỗ trợ audio `MP3, M4A/AAC` (tối đa `60MB`/tệp, `≤ 5` giọng/tập), hình ảnh nguồn `JPG, PNG, WebP` (tối đa `25MB`/tệp để nhận thẳng ảnh gốc chuẩn in từ xưởng và tự động nén bản Web nhẹ mượt, `≤ 20` tranh/tập) và bản chữ `≤ 30.000` từ/tập; từ chối sớm tệp sai định dạng hoặc vượt trần dung lượng với thông báo tiếng Việt rõ ràng. |
 | **Sao lưu** | `NFR-012` | Chủ thư viện có thể xuất toàn bộ cấu trúc nội dung, bản chữ và danh sách đường dẫn tải tệp gốc bất kỳ lúc nào; tệp trên kho lưu trữ tổ chức gọn theo `Bộ sách / Tập` để dễ di chuyển nền tảng. |
 
 ---
@@ -275,7 +279,7 @@ Quy ước mức độ ưu tiên:
 
 ### AC-05: Tự xuất bản tập mới không cần sửa code (`ADM-003` – `ADM-010`, `PUB-001`, `PUB-002`)
 - **Given** chủ thư viện đã đăng nhập khu vực quản trị.
-- **When** chủ thư viện tạo Tập mới, nhập tiêu đề, dán bản chữ, chọn Hồ sơ Giọng đọc, tải 1 file audio MP3 (`≤ 60MB`) và 2 ảnh minh họa (`≤ 5MB`), sau đó bấm **"Xem trước"**.
+- **When** chủ thư viện tạo Tập mới, nhập tiêu đề, dán bản chữ, chọn Hồ sơ Giọng đọc, tải 1 file audio MP3 (`≤ 60MB`) và 2 ảnh minh họa (`≤ 25MB` nguồn đầu vào), sau đó bấm **"Xem trước"**.
 - **Then** giao diện xem trước (`390px`) hiển thị đầy đủ audio, tranh và chữ đúng như màn hình người nghe, trong khi người nghe bên ngoài vẫn chưa thấy tập này.
 - **When** chủ thư viện bấm **"Xuất bản"**.
 - **Then** ngay sau khi thao tác Xuất bản trả về thành công (`≤ 2 giây`), khi Người nghe mở hoặc tải lại trang Bộ sách thì Tập mới xuất hiện đúng thứ tự và phát được audio ngay.
@@ -284,11 +288,11 @@ Quy ước mức độ ưu tiên:
 
 ### AC-06: Xử lý lỗi tải tệp & Giới hạn tệp an toàn (`ADM-006`, `ADM-007`, `NFR-011`)
 - **Given** chủ thư viện đã nhập xong tiêu đề và `1.500` từ bản chữ trong biểu mẫu tạo tập.
-- **When** chủ thư viện chọn tệp sai định dạng, vượt ngưỡng (`> 60MB` audio hoặc `> 5MB` ảnh), hoặc bị mất mạng giữa chừng khi đang tải.
+- **When** chủ thư viện chọn tệp sai định dạng, vượt ngưỡng (`> 60MB` audio hoặc `> 25MB` ảnh nguồn), hoặc bị mất mạng giữa chừng khi đang tải.
 - **Then** hệ thống báo lỗi tiếng Việt rõ ràng tại ô tải tệp, cho phép chọn lại hoặc **"Thử lại"** mà toàn bộ tiêu đề và `1.500` từ bản chữ vẫn được giữ nguyên (kể cả khi tải lại trang nhờ lưu nháp cục bộ).
 
 ### AC-07: Truy cập trực tiếp cho người nghe & Khóa quản trị (`/admin`) (`PRV-001`, `ADM-001`)
-- **Given** người thân bấm mở đường dẫn thư viện Litibook trên điện thoại.
+- **Given** người thân bấm mở đường dẫn Thư viện Đồi Mơ trên điện thoại.
 - **Then** vào thẳng Trang chủ Thư viện mà không bị chặn bởi cổng mã mời hay màn hình đăng nhập; trong khi truy cập `/admin` chưa xác thực bị chặn hoàn toàn và khóa tạm 15 phút sau 5 lần nhập sai mật khẩu quản trị.
 
 ### AC-08: Xuất bản sao lưu dữ liệu (`BKP-001`)
@@ -354,6 +358,6 @@ Quy ước mức độ ưu tiên:
 | `DEC-03` | **Chống mất dữ liệu 7 ngày iOS** | Lưu cục bộ kèm lời nhắc nhẹ *"Thêm vào Màn hình chính"* (`LIS-009`). |
 | `DEC-04` | **Hành vi "Nghe tiếp" & Phát lại** | Tập gần nhất đã xong tự gợi ý tập kế tiếp; bấm phát lại tập đã xong chạy từ `00:00`. |
 | `DEC-05` | **Vòng đời trạng thái xuất bản** | Rút gọn còn **2 trạng thái (`Nháp/Đang ẩn` ↔ `Đã xuất bản`) + 1 `Thùng rác` (`Must Have`)**. |
-| `DEC-06` | **Định mức giới hạn tệp tải lên** | Audio `≤ 60MB` (`≤ 5` giọng/tập), Ảnh dọc `3:4` `≤ 5MB` (`≤ 20` tranh/tập), Bản chữ `≤ 30.000` từ/tập. |
-| `DEC-07` | **Phạm vi sao lưu dữ liệu** | Web xuất JSON cấu trúc + bản chữ + bảng kê URL tệp gốc; lưu trữ file gốc ở máy chủ thư viện. |
-| `DEC-08` | **Tùy biến CMS đa bộ sách** | Cấu hình Preset sắc thái màu nước chuẩn WCAG AA và mặc định `Auto-next` theo từng Bộ sách (áp dụng chung chuẩn Giao diện Đọc tinh gọn nhiều chữ cho mọi bộ sách). |
+| `DEC-06` | **Định mức giới hạn tệp & Tự nén Web** | Audio `≤ 60MB` (`≤ 5` giọng/tập); Ảnh dọc `3:4` nguồn chuẩn in tại xưởng `≤ 25MB` (`≤ 20` tranh/tập, Thư viện tự thu gọn bản Web `≤ 1200×1600px` JPEG 84% không sửa tệp gốc); Bản chữ `≤ 30.000` từ/tập. |
+| `DEC-07` | **Sao lưu xoay vòng & R2 CDN** | Web xuất JSON cấu trúc + tự động xoay vòng tối đa `5` bản sao lưu cục bộ tại `data/backups/`; tách kho Media sang Cloudflare R2 (`0 USD` phí băng thông egress). |
+| `DEC-08` | **Tùy biến CMS & Chống gây nghiện** | Cấu hình Preset sắc thái màu nước chuẩn WCAG AA và khóa cứng mặc định `defaultAutoNext: false` (`Hết tập dừng êm`) cho toàn bộ Bộ sách theo Điều 1.1 `GEMINI.md`. |

@@ -2,10 +2,11 @@
 
 | Thuộc tính | Thông tin định chuẩn |
 | :--- | :--- |
-| **Định danh chính thức** | **Thư viện Đồi Mơ** — *Sách đọc và nghe trước giờ ngủ · Copyright © Nancy & Liti* |
-| **Hệ mỹ thuật cốt lõi** | **Phương án A — Ấn Bản Giấy Cotton (*Botanical Paper Edition*)** |
-| **Hệ thống điều hướng** | **Định vị Không gian 5 Nấc (*5-Step Spatial Wayfinder*)** |
-| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) · [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) |
+| **Định danh chính thức** | **Thư viện Đồi Mơ** — *Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti* |
+| **Định vị chiến lược** | **Audio-First & Bedtime-First** trên nền tảng **Giáo dục Khai phóng, Đời sống Thực hành & Giải trí Lành mạnh (`8–18 tuổi`, trọng tâm `9–15 tuổi`)** |
+| **Hệ mỹ thuật cốt lõi** | **Phương án A — Ấn Bản Giấy Cotton (*Botanical Paper Edition* · Dual-Track Art)** |
+| **Kiến trúc không gian** | **8 Kệ Toàn Diện (`2×4` / `4×2`) + Kệ Mới lên kệ · Định vị Không gian 5 Nấc (`LibraryWayfinder`)** |
+| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) |
 
 ---
 
@@ -31,10 +32,10 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 ### 1.2. Hệ màu Nhuộm Màu Nước (Wash Presets) & Kệ Gỗ Sồi
 
 - **4 Preset màu nước ([presets.ts](../../frontend/src/lib/presets.ts)):**
-  - `Moss`: Ban ngày `#EAEFE8`, Ban đêm `#17211B` (Dành cho Kệ Khoa học & Tự nhiên, Kỹ năng sống).
-  - `Ochre`: Ban ngày `#F4ECDD`, Ban đêm `#241E15` (Dành cho Kệ Ẩm thực & Nếp nhà, Lịch sử & Văn hóa).
-  - `Rosewood`: Ban ngày `#F2E7E3`, Ban đêm `#261A18` (Dành cho Kệ Văn học & Đồng thoại).
-  - `Lavender`: Ban ngày `#ECEAF1`, Ban đêm `#1E1D27` (Dành cho Kệ Nghệ thuật & Thơ nhạc).
+  - `Moss`: Ban ngày `#EAEFE8`, Ban đêm `#17211B` (Dành cho Kệ Thiên nhiên & Vũ trụ).
+  - `Ochre`: Ban ngày `#F4ECDD`, Ban đêm `#241E15` (Dành cho Kệ Dòng chảy Nhân loại, Thế giới Hôm nay, Đời sống & Thực hành, Mới lên kệ).
+  - `Rosewood`: Ban ngày `#F2E7E3`, Ban đêm `#261A18` (Dành cho Kệ Hiểu mình & Trưởng thành, Giải trí & Kỳ thú).
+  - `Lavender`: Ban ngày `#ECEAF1`, Ban đêm `#1E1D27` (Dành cho Kệ Tư duy & Triết học, Văn chương & Nghệ thuật).
   - *Nguyên tắc:* Chỉ dùng nhuộm nhẹ nền phía trên kệ hoặc đầu trang bộ sách, tuyệt đối không dùng làm tem/badge đè lên mặt bìa.
 - **Kệ Gỗ Sồi Nâng Đỡ Bìa Sách (`HallShelfClient.tsx`):**
   - Thanh gờ gỗ sồi cao `10px` bo nhẹ `4px`, chuyển sắc tinh tế: Ban ngày (`#E2D2BA → #CBB594`, gờ viền `#B79F7D`), Ban đêm (`#3A2F24 → #261E16`, gờ viền `#4E3E30`). Bìa sách `3:4` đứng phẳng trên gờ, không đổ bóng giả tạo.
@@ -83,7 +84,7 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 ### 2.2. Khay Chuyển Đổi Không Gian Thông Minh (`Wayfinder Tray`)
 
 Khi chạm vào biểu tượng chuyển nấc hoặc tên nấc, khay thả nổi mềm mại xuất hiện:
-1. **Chuyển nhanh giữa 6 Kệ sách:** Hiển thị danh sách 6 Kệ sách kèm chấm đèn ấm (kệ đã có sách thắp đèn sáng, kệ chưa có sách hiển thị mộc mạc).
+1. **Chuyển nhanh giữa 9 Kệ sách (`Mới lên kệ` + 8 Kệ chủ đề cân đối):** Hiển thị danh sách các Kệ sách kèm chấm đèn ấm (kệ đã có sách thắp đèn sáng, kệ chưa có sách hiển thị mộc mạc).
 2. **Chuyển nhanh giữa các Tập trong Bộ:** Liệt kê danh sách tập, đánh dấu rõ tập đang đọc/nghe dở và tập hiện tại.
 3. **Các lối rẽ tiện ích:** Nút mở nhanh *Tủ sách đầy đủ*, *Tập đã lưu* hoặc *Quay ra Cổng Đồi Mơ*.
 4. **Cơ chế đóng tự động an toàn:** Tự động khép lại khi bấm phím `Esc`, khi chuyển trang (URL thay đổi), hoặc khi chạm ra vùng ngoài khay.
@@ -106,36 +107,37 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 
 ---
 
-## CHƯƠNG 4. BẢNG QUY HOẠCH 6 KỆ SÁCH & TIÊU CHUẨN MEDIA CHUẨN HÓA
+## CHƯƠNG 4. BẢNG QUY HOẠCH 8 KỆ TOÀN DIỆN (+ MỚI LÊN KỆ) & TIÊU CHUẨN MEDIA `DUAL-TRACK`
 
-### 4.1. Bảng Tra Cứu 6 Kệ Sách ([halls.ts](../../frontend/src/lib/halls.ts))
+### 4.1. Bảng Tra Cứu Kệ Sách Chính thức ([halls.ts](../../frontend/src/lib/halls.ts))
 
-| `slug` (URL `/halls/[slug]`) | Tên đầy đủ trên Kệ | Tên ngắn tại Wayfinder & Sảnh | Preset màu | Trọng tâm nội dung phù hợp |
+| `slug` (URL `/halls/[slug]`) | Tên đầy đủ trên Kệ | Tên ngắn tại Wayfinder & Sảnh | Preset màu | Trọng tâm nội dung & Dòng chủ lực (`8–18 tuổi`) |
 | :--- | :--- | :--- | :--- | :--- |
-| `khoa-hoc-tu-nhien` | Kệ Khoa học & Tự nhiên | Khoa học & Tự nhiên | `moss` | Thế giới động thực vật, sinh học, thiên văn, vật lý tự nhiên (*Lim và Mẹ Vacci*) |
-| `am-thuc-nep-nha` | Kệ Ẩm thực & Nếp nhà | Ẩm thực & Nếp nhà | `ochre` | Góc bếp, phong vị món ngon, nếp sống gia đình, nông trang (*Tiểu Hạt Dẻ Thích Ăn Vụng*) |
-| `van-hoc-dong-thoai` | Kệ Văn học | Văn học | `rosewood` | Truyện đồng thoại, truyện ngắn cổ tích, ngụ ngôn, tiểu thuyết thiếu nhi |
-| `lich-su-van-hoa` | Kệ Lịch sử & Văn hóa | Lịch sử & Văn hóa | `ochre` | Tích xưa danh nhân, cội nguồn văn hóa, địa lý vùng miền |
-| `nghe-thuat-tho-nhac` | Kệ Nghệ thuật | Nghệ thuật | `lavender` | Hội họa màu nước, khúc ru ngủ, thơ ca và cảm thụ âm nhạc |
-| `ky-nang-lon-khon` | Kệ Kỹ năng sống | Kỹ năng sống | `moss` | Nuôi dưỡng cảm xúc, tính tự lập, quan sát thiên nhiên và sẻ chia |
+| `moi-len-ke` | Kệ Mới lên kệ | Mới lên kệ | `ochre` | Bộ sách và tập nghe vừa phát hành / cập nhật gần nhất |
+| `thien-nhien-vu-tru` | Kệ Thiên nhiên & Vũ trụ | Thiên nhiên & Vũ trụ | `moss` | Vũ trụ, Trái Đất, muôn loài, khám phá khoa học (`I.1` – `I.4`) |
+| `dong-chay-nhan-loai` | Kệ Dòng chảy Nhân loại | Dòng chảy Nhân loại | `ochre` | Văn minh khảo cổ, bước ngoặt lịch sử, Đất Việt, người mở đường (`II.1` – `II.5`) |
+| `the-gioi-hom-nay` | Kệ Thế giới Hôm nay | Thế giới Hôm nay | `ochre` | Thế giới số & AI, kinh tế đời thường, luật lệ công dân, nghề nghiệp (`III.1` – `III.4`) |
+| `hieu-minh-truong-thanh` | Kệ Hiểu mình & Trưởng thành | Hiểu mình & Trưởng thành | `rosewood` | Cơ thể & giấc ngủ, nội tâm, tình bạn & gia đình, tự học sâu (`IV.1` – `IV.4`) |
+| `doi-song-thuc-hanh` | Kệ Đời sống & Thực hành | Đời sống & Thực hành | `ochre` | Ẩm thực & góc bếp, thủ công & không gian sống, an toàn sinh tồn, thể thao (`V.1` – `V.4`) |
+| `tu-duy-triet-hoc` | Kệ Tư duy & Triết học | Tư duy & Triết học | `lavender` | Câu hỏi lớn nhân sinh, tư duy phản biện, xác suất & vẻ đẹp toán học (`VI.1` – `VI.3`) |
+| `van-chuong-nghe-thuat` | Kệ Văn chương & Nghệ thuật | Văn chương & Nghệ thuật | `lavender` | Thần thoại, kinh điển, hư cấu Đồi Mơ, vẻ đẹp tiếng Việt, âm nhạc & cái đẹp (`VII.1` – `VII.5`) |
+| `giai-tri-ky-thu` | Kệ Giải trí & Kỳ thú | Giải trí & Kỳ thú | `rosewood` | Chuyện cười thông minh, trinh thám suy luận, chòm sao văn hóa, chuyện lạ có thật (`VIII.1` – `VIII.4`) |
 
-> **Cơ chế Kệ Giao Thoa (`+`):** Khi một cuốn sách mang tính chất liên ngành (như *Lim và Mẹ Vacci* vừa là Khoa học vừa là Văn học thiếu nhi), trường `genreTag` hỗ trợ cú pháp `Khoa học & Tự nhiên + Văn học`. Cả hai Kệ tương ứng trên thư viện đều sẽ sáng đèn và đưa sách lên kệ một cách chính xác.
+> **Cơ chế Ánh xạ Liên Ngành & Tương Thích Ngược:** Hệ thống phân kệ tự động dựa trên `knowledgeMeta.primaryLine` / `secondaryLines` kết hợp cú pháp giao thoa `genreTag` (`A + B`), đồng thời tự động chuyển hướng mọi đường dẫn kệ thế hệ cũ (`khoa-hoc-tu-nhien`, `vuon-tri-tue`, `co-the-ban-se-thich`...) về đúng Kệ v3.0 tương ứng.
 
-### 4.2. Tiêu Chuẩn Kỹ Thuật Media
+### 4.2. Tiêu Chuẩn Kỹ Thuật Media (`Dual-Track` & Tự động Nén Cổng Vào)
 
-- **Tranh Bìa Bộ Sách & Bìa Tập:**
-  - Tỷ lệ: Chuẩn khổ dọc **`3:4`** (Khuyến nghị `896 x 1195 px` hoặc `900 x 1200 px`).
-  - Định dạng & Dung lượng: `JPEG / WebP / PNG`, dung lượng `≤ 2MB`/ảnh (tối đa `≤ 5MB`).
-  - Mỹ thuật: Bìa phẳng sạch, không viền khung nhân tạo, không gắn tem mác hay chữ đè lên góc.
-  - Điểm căn (`focalPoint`): Thiết lập `top / center / bottom` trong `/admin` để ảnh tự căn chỉnh chuẩn xác trên mọi kích thước màn hình.
-- **Tranh Minh Họa Trong Mạch Đọc:**
-  - Tỷ lệ: Khổ dọc `3:4` theo phong cách *Miền Dâu Dại* (Brambly Hedge), điểm nhìn nhân vật `30–50 cm`, đan nét bút sắt, màu nước thực vật không ám vàng.
-  - Vị trí: Chèn xen kẽ giữa các đoạn văn Markdown qua cú pháp `![Mô tả ngắn](url)`.
-  - Hiển thị: Chiều cao tối đa `max-h-[68dvh]`, `object-contain`, tự động loại bỏ caption, có nút chuyển chế độ `[Đọc truyện | Xem tranh]` khi tập có `≥ 2` tranh minh họa.
-- **Tệp Âm Thanh Chuẩn Studio:**
-  - Định dạng: `MP3` hoặc `M4A` chuẩn âm thanh sạch `48kHz`, tốc độ bit `128kbps – 192kbps`.
-  - Dung lượng: `≤ 60MB`/bản thu.
-  - Máy chủ lưu trữ: Hỗ trợ `HTTP 206 Partial Content` (Range Requests) để đảm bảo tính năng tua nhanh/lùi và tiếp tục nghe mượt mà trên iOS Safari.
+- **Nguyên tắc Bảo toàn Bản gốc In ấn tại Xưởng — Tự động Tối ưu Bản Web tại Thư viện:**
+  - Tại thư mục gốc của từng xưởng sản xuất sách bên ngoài, tệp hình ảnh luôn giữ nguyên độ phân giải và chất lượng chuẩn sản xuất sách in (`300 DPI`, dung lượng nguồn chấp nhận `≤ 25 MB`/ảnh).
+  - Chỉ khi đẩy qua Cửa Kiểm Soát vào Thư viện (`./guibai`, `./xuatban push`, `/api/submissions/upload`), hệ thống Thư viện ([web_image_optimizer.py](../../scripts/web_image_optimizer.py) & [imageOptimizer.ts](../../backend/src/lib/imageOptimizer.ts)) mới tự động sinh bản sao chuẩn Web (`≤ 1200 × 1600 px`, `JPEG quality 84`, `~280–450 KB`) mà **không làm thay đổi tệp gốc của xưởng**.
+- **Tranh Bìa & Minh Họa 2 Chế độ (`Dual-Track Studio Art`):**
+  - Tỷ lệ bắt buộc: Khổ dọc **`3:4`**, bìa phẳng sạch, không viền khung nhân tạo, không gắn tem/chữ/nút phát đè góc; hỗ trợ chọn điểm căn `top / center / bottom`.
+  - *Track A (Đồng thoại nhỏ tuổi):* `01` bìa + `6–8` tranh phong cách *Miền Dâu Dại* điểm nhìn nhân vật `30–50 cm`, bút sắt mảnh & màu nước thực vật không ám vàng.
+  - *Track B (Sách nghe Khai phóng, Đời sống, Văn chương & Giải trí `9–18 tuổi`):* Ưu tiên `Audio-First` — bắt buộc `01` tranh bìa `3:4` xuất sắc + tùy chọn `1–3` tranh khắc bút sắt nhân văn & màu nước trầm tĩnh ở tầm mắt con người/hiện vật/kiến trúc/bầu trời đêm (không ép vẽ `6–8` tranh thú rừng cơ học).
+  - Hiển thị trong mạch đọc: `max-h-[68dvh]`, `object-contain`, **0 hộp chú thích `caption`**, tự mở thanh chuyển `[Đọc truyện | Xem tranh]` khi tập có `≥ 2` tranh.
+- **Tệp Âm Thanh Chuẩn Studio (`Audio-First`):**
+  - Định dạng: `MP3` hoặc `M4A` chuẩn `48kHz`, bitrate `128kbps – 192kbps`, âm lượng êm `-16 LUFS` đến `-18 LUFS`, hạ âm mượt cuối bài, dung lượng `≤ 60 MB`/bản thu.
+  - Phân phối: Tương thích kép `public/audio/[slug]/` và **Cloudflare R2 CDN** (`0 USD` phí băng thông egress, hỗ trợ `HTTP 206 Partial Content` trên iOS Safari — xem [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md)).
 
 ---
 
@@ -160,12 +162,14 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
   - Trình duyệt iOS Safari thường gây giật âm thanh hoặc không hỗ trợ chỉnh thuộc tính `audio.volume` trực tiếp. Hệ thống vận hành cầu nối `AudioContext` + `GainNode` để thực hiện quá trình hạ dần âm lượng (Fade-out) trong `8 giây` cuối một cách êm ái trước khi dừng hẳn.
 - **Hỗ trợ Deep-Link Không Bị Văng Cổng:**
   - Khi người dùng bấm vào đường dẫn chia sẻ trực tiếp (ví dụ `/books/lim-va-me-vacci` hoặc `/episodes/ep-01`), hệ thống tự động xác lập `hasPassedGate = true` để đưa bạn đọc vào thẳng nội dung, không bắt quay lại màn hình Cổng.
-- **Kiểm tra và Xuất Bản Hệ Thống:**
-  - Kiểm tra tính toàn vẹn kiểu dữ liệu và đóng gói sản phẩm:
+- **Kiểm tra, Kiểm toán & Xuất Bản Hệ Thống (2 Dịch vụ Độc lập):**
+  - Kiểm tra tính toàn vẹn kiểu dữ liệu, đóng gói riêng từng dịch vụ và chạy kiểm toán chống quá tải:
     ```bash
-    npm run typecheck && npm run build
+    cd backend && pnpm run typecheck && pnpm run build
+    cd frontend && pnpm run typecheck && pnpm run build
+    ./xuatban audit
     ```
-  - Khi triển khai trên Vercel hoặc Cloudflare, hệ thống hoạt động ở chế độ Dual-Engine: ưu tiên đọc PostgreSQL Supabase & R2 khi có biến môi trường; tự động dự phòng đọc `data/library_db.json` mượt mà khi chạy offline cục bộ.
+  - Hệ thống hoạt động ở chế độ Dual-Engine: ưu tiên đọc PostgreSQL Supabase & đẩy thẳng Media lên **Cloudflare R2** khi có biến môi trường `R2_*` trong `backend/.env`; tự động dự phòng đọc `data/library_db.json` (kèm van sao lưu xoay vòng tối đa `5` bản tại `data/backups/`) khi chạy cục bộ.
 
 ---
 

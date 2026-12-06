@@ -1,8 +1,8 @@
-# DESIGN SYSTEM — Litibook (Phase 2: Editorial Watercolor Storybook)
+# DESIGN SYSTEM — Thư viện Đồi Mơ (Ấn Bản Giấy Cotton · Dual-Track Art v3.0)ok)
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
-| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) (Release 1.0 · v1.3) · [UX_FLOWS.md](./UX_FLOWS.md) |
+| **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) (Release 2.0) · [ARCHITECTURE.md](./ARCHITECTURE.md) |
 | **Cảm hứng mỹ thuật** | Minimalist Watercolor Storybook — tinh thần màu nước của *Miền Dâu Dại*, thanh nhã, ấm áp, chín chắn như ấn bản sách nghệ thuật |
 | **Phạm vi tái sử dụng** | Dùng chung cho toàn bộ các dự án sách trong thư viện trên khung mobile-first `390px` |
 | **Phương án đã phê duyệt** | **Phương án A — *Ấn Bản Giấy Cotton* (*Botanical Paper Edition*)** |

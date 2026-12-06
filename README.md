@@ -1,90 +1,99 @@
 # Thư viện Đồi Mơ
 
-Sách đọc và nghe trước giờ ngủ — **Copyright © Nancy & Liti**.
+Thư viện nghe và đọc trước giờ đi ngủ dành cho trẻ em và thanh thiếu niên (`8–18 tuổi`, trọng tâm `9–15 tuổi`) — **Copyright © Nancy & Liti**.
 
 > **ĐỌC NGAY DÀNH CHO AGENT & DỰ ÁN BÊN NGOÀI:**
-> Trước khi kết nối hoặc gửi sách nói/truyện/tranh minh họa vào Thư viện, vui lòng đọc bảng quy định tóm tắt [BANG_QUY_DINH_THU_VIEN.md](./BANG_QUY_DINH_THU_VIEN.md) (hoặc chạy `./guibai rules` / `GET /api/submissions/rules`). Mọi luồng ngoài chỉ có quyền nộp 1 chiều qua Cửa Kiểm Soát (`/api/submissions`), không có quyền điều hành Thư viện.
+> Trước khi kết nối hoặc gửi sách nói/truyện/tranh minh họa vào Thư viện, bắt buộc đọc [BANG_QUY_DINH_THU_VIEN.md](./BANG_QUY_DINH_THU_VIEN.md) (hoặc chạy `./guibai rules` / `GET /api/submissions/rules`). Mọi xưởng bên ngoài chỉ có quyền nộp 1 chiều qua Cửa Kiểm Soát (`/api/submissions`), không có quyền điều hành Thư viện. Tại thư mục gốc của từng xưởng, hình ảnh luôn giữ chất lượng gốc chuẩn in ấn (`300 DPI`); khi đẩy qua Cửa Kiểm Soát, hệ thống Thư viện tự động tạo bản nén tối ưu cho Web/Mobile mà không làm thay đổi tệp gốc của xưởng.
 
-Dự án này là nền tảng thư viện giới thiệu, lưu trữ, trình bày sách đọc / sách nói gia đình và quản trị xuất bản qua `/admin`. Mọi quy tắc giao diện, màu sắc giấy cotton, typography tiếng Việt và trải nghiệm đọc đều tuân thủ tuyệt đối Hiến pháp [GEMINI.md](./GEMINI.md) (*tách biệt hoàn toàn với khâu sáng tác nội dung gốc và vẽ tranh minh họa bên ngoài*).
+Dự án này là nền tảng thư viện tuyển chọn, lưu trữ, trình diễn sách nói / sách đọc trước giờ đi ngủ theo triết lý **"Định vị hẹp, tri thức rộng, triết lý sâu"** (`Audio-First & Bedtime-First`) và quản trị xuất bản qua `/admin`. Mọi quy tắc giao diện, màu giấy cotton, chuẩn tiếng Việt `134/134` dấu, tách biệt kiến trúc, pháp chế và sổ nhắc việc đều tuân thủ tuyệt đối Hiến pháp [GEMINI.md](./GEMINI.md) (**Điều 1 – Điều 7**).
 
 ---
 
-## Cấu trúc Thư mục Chuẩn (Kiến trúc v2.0 — Tách biệt Frontend & Backend)
+## Cấu trúc Thư mục Chuẩn (Kiến trúc v3.0 — Tinh gọn & Chống Quá tải)
 
 ```text
 .
-├── GEMINI.md                     # Hiến pháp bất khả xâm phạm (Điều 1–5)
-├── AGENTS.md                     # Chỉ dẫn khung Next.js App Router
-├── README.md                     # Bản đồ tổng quan dự án
-├── package.json                  # Scripts điều phối tiện lợi ở thư mục gốc
-├── guibai                        # Công cụ 1 chiều cho dự án ngoài nộp/cập nhật (/api/submissions)
-├── xuatban                       # Công cụ điều hành nội bộ của Chủ thư viện (mode, grant-studio, lock-constitution)
+├── GEMINI.md                     # Hiến pháp bất khả xâm phạm (Điều 1–7)
+├── BANG_QUY_DINH_THU_VIEN.md     # Quy tắc bắt buộc cho dự án & AI Agent bên ngoài
+├── AGENTS.md                     # Rào chắn cho Agent ngoài & chỉ dẫn khung Next.js 16
+├── README.md                     # Bản đồ tổng quan dự án (tài liệu này)
+├── package.json                  # Scripts điều phối nhanh ở thư mục gốc
+├── guibai                        # Công cụ 1 chiều cho xưởng ngoài nộp/cập nhật (/api/submissions)
+├── xuatban                       # Công cụ điều hành của Chủ thư viện (audit, r2-migrate, nhac-viec...)
 ├── _inbox/                       # Hộp thư tiếp nhận gói thành phẩm 1 chiều + template manifest
 │
 ├── frontend/                     # ỨNG DỤNG GIAO DIỆN ĐỘC LẬP (Next.js 16 · Cổng 3000)
-│   ├── package.json              # Thuần UI (Next.js, React 19, Tailwind — 0 SDK DB/R2)
-│   ├── next.config.mjs           # Cấu hình Next.js, headers & rewrites tương thích ngược
+│   ├── next.config.mjs           # Cấu hình Next.js, headers noindex & rewrites tương thích ngược
 │   ├── src/
 │   │   ├── app/                  # Các trang giao diện (/, /halls, /books, /episodes, /admin)
 │   │   ├── components/           # 4 miền: admin/, layout/, library/, ui/
-│   │   ├── context/              # LibraryPlayerContext (Web Audio GainNode & tiến độ đọc/nghe)
-│   │   └── lib/                  # apiClient.ts (timeout + chịu lỗi), halls, knowledge, presets
-│   └── public/                   # Tài sản tĩnh: audio/, icons/, images/, sw.js
+│   │   ├── context/              # LibraryPlayerContext (Web Audio GainNode & Hết tập dừng êm)
+│   │   └── lib/                  # apiClient.ts (timeout + chịu lỗi), halls (8 Kệ), knowledge (30 Dòng)
+│   └── public -> ../public       # Symlink tới kho tài sản tĩnh dùng chung
 │
 ├── backend/                      # DỊCH VỤ API ĐỘC LẬP (Node.js + Hono TS · Cổng 4000)
-│   ├── package.json              # Hono, Supabase SDK, AWS S3/R2 Presigner
 │   ├── src/
-│   │   ├── index.ts              # Server độc lập, /health, CORS, Range Request /uploads/*, onError
-│   │   ├── cli/                  # localIngestBridge.ts (cầu nối nội bộ submit-only / admin)
+│   │   ├── index.ts              # Server độc lập, /health, CORS, Range Request, onError
+│   │   ├── cli/                  # localIngestBridge.ts & r2MigrateCli.ts (di trú Cloudflare R2)
 │   │   ├── routes/               # library.ts, submissions.ts (/api/submissions), admin.ts (/api/admin)
-│   │   └── lib/                  # repository.ts, auth.ts, sanitizer.ts, cloudSync.ts, r2.ts, knowledge.ts
-│   └── storage/uploads/          # Thư mục lưu tệp tải lên cục bộ (gitignored)
+│   │   └── lib/                  # repository.ts, r2.ts, imageOptimizer.ts, sanitizer.ts, cloudSync.ts
+│   └── storage/uploads/          # Thư mục lưu tệp tải lên cục bộ tạm thời (gitignored)
+│
+├── public/                       # Tài sản tĩnh đang phát hành (tự chuyển sang R2 khi cấu hình R2_*)
+│   ├── audio/                    # Các bản thu 48kHz phân ngăn theo [bookSlug]
+│   ├── images/                   # Bìa sách (books/), tranh kệ (halls/), tranh tập (episodes/)
+│   └── icons/                    # Biểu tượng ứng dụng & PWA
 │
 ├── data/
-│   ├── library_db.json           # Cơ sở dữ liệu thư viện cục bộ hiện hành
-│   └── seeds/                    # Dữ liệu nguồn đồng bộ ban đầu
+│   ├── library_db.json           # Cơ sở dữ liệu thư viện cục bộ hiện hành (duy nhất 1 tệp chính)
+│   └── backups/                  # Sao lưu xoay vòng tự động tối đa 5 bản (gitignored)
 │
 ├── docs/
-│   ├── handbook/                 # Sổ tay vận hành, nhật ký bàn giao, đấu nối xưởng ngoài & kiến trúc tri thức
-│   ├── specs/                    # Hồ sơ đặc tả PRD, UX Flows, Design System, Architecture v2.0
-│   └── mockups/                  # Bộ mockup đối chiếu 390px (package-a, spatial-v2)
+│   ├── handbook/                 # Sổ tay vận hành lõi, kiến trúc nội dung v3.0, pháp chế, R2 & sổ nhắc việc
+│   └── specs/                    # Đặc tả sản phẩm & kỹ thuật của Nền tảng Thư viện (PRD, ARCHITECTURE, Demand-Driven)
 │
-├── scripts/                      # gui_thanh_pham.py, publish_to_library.py, watch_inbox.py & script tiện ích
+├── scripts/                      # gui_thanh_pham.py, publish_to_library.py, watch_inbox.py,
+│                                 # check_reminders.py, audit_library.py, web_image_optimizer.py
 ├── supabase/                     # Lược đồ PostgreSQL dự phòng cloud (schema.sql)
-└── _archive/                     # Lưu trữ cục bộ không đẩy Git (ảnh tham chiếu, kệ v1, backup cũ)
+└── _archive/                     # Kho lưu trữ lịch sử cục bộ không đẩy Git (media cũ, spec v1, seed cũ)
 ```
 
 ---
 
 ## Bản đồ Tài liệu
 
-### Nền tảng & Sổ tay Vận hành (`docs/handbook/`)
-- [GEMINI.md](./GEMINI.md) — Hiến pháp quy chuẩn Giao diện Đọc, truy cập mở, tách biệt Frontend–Backend và Cửa Kiểm Soát xưởng ngoài (Điều 1–5).
-- [PROJECT_JOURNAL.md](./docs/handbook/PROJECT_JOURNAL.md) — Nhật ký tiến hóa qua các chặng và trạng thái bàn giao dự án.
-- [CAM_NANG_THU_VIEN_DOI_MO.md](./docs/handbook/CAM_NANG_THU_VIEN_DOI_MO.md) — Cẩm nang thiết kế, bảng màu, chuẩn tiếng Việt 134/134 dấu, thông số media và Cửa Kiểm Soát xưởng ngoài.
-- [QUY_TRINH_THU_VIEN_DOI_MO.md](./docs/handbook/QUY_TRINH_THU_VIEN_DOI_MO.md) — Quy trình vận hành Không gian 6 Lớp, xuất bản `/admin` và kiểm duyệt nâng cấp.
-- [DAU_NOI_XUONG_SAN_XUAT.md](./docs/handbook/DAU_NOI_XUONG_SAN_XUAT.md) — Hướng dẫn đấu nối 1 chiều (`./guibai`, `_inbox/`), cấp Thẻ Dự Án (`Studio Token`) và đồng bộ cập nhật thành phẩm.
-- [KIEN_TRUC_TRI_THUC_DOI_MO.md](./docs/handbook/KIEN_TRUC_TRI_THUC_DOI_MO.md) — Kiến trúc Tri thức v2.0 và danh mục xuất bản khai phóng (11–15 tuổi).
+### 1. Hiến pháp & Sổ tay Vận hành (`docs/handbook/`)
+- [GEMINI.md](./GEMINI.md) — Hiến pháp Thư viện Đồi Mơ (Điều 1–7).
+- [BANG_QUY_DINH_THU_VIEN.md](./BANG_QUY_DINH_THU_VIEN.md) — Bảng quy định 1 chiều dành cho các xưởng sản xuất bên ngoài.
+- [SO_NHAC_VIEC_DOI_MO.md](./docs/handbook/SO_NHAC_VIEC_DOI_MO.md) — Sổ nhắc việc & ghi nhớ bền vững (`./xuatban nhac-viec`).
+- [KIEN_TRUC_TRI_THUC_DOI_MO.md](./docs/handbook/KIEN_TRUC_TRI_THUC_DOI_MO.md) — Kiến trúc nội dung v3.0 (**8 Kệ Toàn Diện · 30 Dòng Nội dung · 38 Ý tưởng Bộ sách**).
+- [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./docs/handbook/CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) — Cẩm nang pháp chế, bản quyền, sách nói AI và lộ trình xuất bản.
+- [CAM_NANG_THU_VIEN_DOI_MO.md](./docs/handbook/CAM_NANG_THU_VIEN_DOI_MO.md) — Cẩm nang thiết kế *Ấn Bản Giấy Cotton*, chuẩn tiếng Việt và thông số media.
+- [QUY_TRINH_THU_VIEN_DOI_MO.md](./docs/handbook/QUY_TRINH_THU_VIEN_DOI_MO.md) — Quy trình vận hành Không gian 6 Lớp và xét duyệt xuất bản `/admin`.
+- [DAU_NOI_XUONG_SAN_XUAT.md](./docs/handbook/DAU_NOI_XUONG_SAN_XUAT.md) — Hướng dẫn đấu nối 1 chiều (`./guibai`, `_inbox/`) và cấp `Studio Token`.
+- [DAU_NOI_CLOUDFLARE_R2_CDN.md](./docs/handbook/DAU_NOI_CLOUDFLARE_R2_CDN.md) — Hướng dẫn tách kho Audio/Media sang Cloudflare R2 (`0 USD` phí băng thông egress).
+- [PROJECT_JOURNAL.md](./docs/handbook/PROJECT_JOURNAL.md) — Nhật ký tiến hóa dự án qua các chặng.
 
-### Đặc tả Kỹ thuật & Mockup (`docs/specs/`, `docs/mockups/`)
-- [ARCHITECTURE.md](./docs/specs/ARCHITECTURE.md) — Kiến trúc Dual-Engine (JSON cục bộ & Supabase + Cloudflare R2).
+### 2. Đặc tả Sản phẩm & Kỹ thuật Nền tảng (`docs/specs/`)
+- [PRD.md](./docs/specs/PRD.md) — Đặc tả sản phẩm Release 2.0 (*Audio-First & Bedtime-First*).
+- [ARCHITECTURE.md](./docs/specs/ARCHITECTURE.md) — Kiến trúc v3.0 tách biệt Frontend/Backend, tự nén ảnh cổng vào & Dual-Engine (JSON cục bộ / Supabase + Cloudflare R2).
 - [DESIGN_SYSTEM.md](./docs/specs/DESIGN_SYSTEM.md) — Hệ thống token thị giác *Ấn Bản Giấy Cotton*.
-- [OPTIMAL_UX_DESIGN_BRIEF.md](./docs/specs/OPTIMAL_UX_DESIGN_BRIEF.md) — Đặc tả trải nghiệm Không gian 6 Lớp.
-- [PRD.md](./docs/specs/PRD.md) · [PRD_REVIEW.md](./docs/specs/PRD_REVIEW.md) · [UX_FLOWS.md](./docs/specs/UX_FLOWS.md) · [SCREEN_SPECIFICATIONS.md](./docs/specs/SCREEN_SPECIFICATIONS.md) — Bộ hồ sơ đặc tả ban đầu.
-- [Mockup Spatial v2](./docs/mockups/spatial-v2/README.md) · [Mockup Package A](./docs/mockups/package-a/README.md) — Bộ màn hình đối chiếu `390px`.
+- [KE_HOACH_DEMAND_DRIVEN_PUBLISHING_VA_THE_BAN_DOC.md](./docs/specs/KE_HOACH_DEMAND_DRIVEN_PUBLISHING_VA_THE_BAN_DOC.md) — Đặc tả tính năng cấp Thư viện (`NV-09` nút `Quan tâm` & `NV-10` Thẻ Bạn đọc Gia đình Đồi Mơ).
 
 ---
 
-## Khởi chạy & Kiểm tra Cục bộ (2 Dịch vụ Độc lập)
+## Lệnh Điều hành & Kiểm tra Nhanh
 
 ```bash
-# Terminal 1 — Chạy Backend API độc lập tại http://localhost:4000
-cd backend && pnpm run dev
+# 1. Khởi chạy cục bộ 2 dịch vụ độc lập
+cd backend && pnpm run dev      # Backend API tại http://localhost:4000
+cd frontend && pnpm run dev     # Frontend Web tại http://localhost:3000
 
-# Terminal 2 — Chạy Frontend Web độc lập tại http://localhost:3000
-cd frontend && pnpm run dev
+# 2. Kiểm toán dung lượng, phát hiện tệp mồ côi & rà soát liên kết tài liệu
+./xuatban audit
 
-# Kiểm tra TypeScript & đóng gói riêng từng bên
-cd backend && pnpm run typecheck && pnpm run build
-cd frontend && pnpm run typecheck && pnpm run build
+# 3. Điểm việc cần nhớ & kiểm tra trạng thái Cloudflare R2 CDN
+./xuatban nhac-viec
+./xuatban r2-status
+./xuatban r2-migrate --dry-run
 ```

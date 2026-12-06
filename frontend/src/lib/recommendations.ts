@@ -3,6 +3,7 @@ import {
   AudienceFilterKey,
   getBookLineByCode,
   getConceptBySlug,
+  inferBookAudienceBand,
   matchesAudienceFilter
 } from './knowledge';
 import { isEpisodeReadingOnly } from './presets';
@@ -480,11 +481,19 @@ export function buildLibraryRecommendations(
   const interactedUncompleted: RecommendedEpisodeItem[] = [];
   const completedFallback: RecommendedEpisodeItem[] = [];
 
+  const hasMatureEngagement = engagedSignals.some(
+    (sig) => inferBookAudienceBand(sig.book) === 'mature_12_18'
+  );
+
   for (const book of visibleBooks) {
     const bookHalls = resolveBookHalls(book);
     const bookHallSlugs = new Set(bookHalls.map((h) => h.slug));
+    const bookBand = inferBookAudienceBand(book);
 
     for (const ep of book.episodes) {
+      // Khóa chuẩn Audio-first buổi tối: chỉ đề xuất các tập đã có Audio sẵn sàng phát
+      if (isEpisodeReadingOnly(ep)) continue;
+
       const epMeta = ep.knowledgeMeta;
       const trailMatch = curiosityTargets.get(ep.id);
       const epCurated = epMeta?.isRecommended === true;
@@ -670,6 +679,11 @@ export function buildLibraryRecommendations(
         score += 10;
       }
 
+      // Tránh gợi ý lùi từ sách suy tưởng 12–18 về sách khởi mở nhỏ tuổi 6–10
+      if (hasMatureEngagement && bookBand === 'foundation_8_11') {
+        score -= 32;
+      }
+
       // Editorial curation & circadian rhythm
       if (epCurated) score += hasUserActivity ? 18 : 48;
       const epRhythm = epMeta?.listeningRhythm || book.knowledgeMeta?.listeningRhythm;
@@ -682,7 +696,14 @@ export function buildLibraryRecommendations(
       }
       if (hasAudio) score += 4;
       if (book.knowledgeMeta?.isRecommended) score += 3;
-      if (!hasUserActivity && ep.sortOrder <= 1) score += 8;
+      if (!hasUserActivity) {
+        // Cold-Start ưu tiên tập nội dung trọn vẹn (tránh lời mở đầu quá ngắn) và trọng tâm 9–15 / 12–18
+        if (ep.episodeCode !== '00' && ep.wordCount >= 1000) score += 14;
+        else if (ep.sortOrder <= 1) score += 6;
+        if (ctx.audienceFilter !== 'FOUNDATION' && bookBand !== 'foundation_8_11') {
+          score += 10;
+        }
+      }
 
       let reason = similarityReason;
       if (!reason && epCurated) {
@@ -889,6 +910,12 @@ export function buildNewArrivalsShelfData({
   });
 
   bookItems.sort((a, b) => {
+    const aLive = a.book.episodes.length > 0 ? 1 : 0;
+    const bLive = b.book.episodes.length > 0 ? 1 : 0;
+    if (bLive !== aLive) return bLive - aLive;
+    const aCover = Boolean(a.book.coverUrl) ? 1 : 0;
+    const bCover = Boolean(b.book.coverUrl) ? 1 : 0;
+    if (bCover !== aCover) return bCover - aCover;
     if (b.latestPushMs !== a.latestPushMs) return b.latestPushMs - a.latestPushMs;
     return a.book.sortOrder - b.book.sortOrder;
   });
@@ -907,4 +934,36 @@ export function buildNewArrivalsShelfData({
     totalMatchingBooks: bookItems.length,
     totalMatchingEpisodes: allEpisodeItems.length
   };
+}
+
+/**
+ * Chọn 1 tập mở đầu chuẩn Audio-first cho "Thẻ Nghe Tối Nay" (Cold-Start 1 chạm trên Sảnh)
+ */
+export function pickTonightStarterEpisode(
+  books: HydratedBook[],
+  audienceFilter: AudienceFilterKey
+): { book: HydratedBook; episode: HydratedEpisode } | null {
+  const matching = books.filter((b) => matchesAudienceFilter(b, audienceFilter));
+  const pool = matching.length > 0 ? matching : books;
+
+  // Ưu tiên sách trọng tâm 9–15 / 12–18 khi ở chế độ ALL hoặc MATURE
+  const orderedBooks = [...pool].sort((a, b) => {
+    if (audienceFilter !== 'FOUNDATION') {
+      const aFound = inferBookAudienceBand(a) === 'foundation_8_11' ? 1 : 0;
+      const bFound = inferBookAudienceBand(b) === 'foundation_8_11' ? 1 : 0;
+      if (aFound !== bFound) return aFound - bFound;
+    }
+    return a.sortOrder - b.sortOrder;
+  });
+
+  for (const book of orderedBooks) {
+    const audioEps = book.episodes.filter((ep) => !isEpisodeReadingOnly(ep));
+    if (audioEps.length === 0) continue;
+    const fullStory =
+      audioEps.find((ep) => ep.episodeCode !== '00' && ep.wordCount >= 1000) || audioEps[0];
+    if (fullStory) {
+      return { book, episode: fullStory };
+    }
+  }
+  return null;
 }

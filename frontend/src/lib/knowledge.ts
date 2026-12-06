@@ -11,7 +11,7 @@ import {
 } from './types';
 import type { ThematicHallSlug } from './halls';
 
-export type AudienceFilterKey = 'ALL' | 'CHILD' | 'TEEN';
+export type AudienceFilterKey = 'ALL' | 'FOUNDATION' | 'MATURE';
 
 export interface KnowledgePillarDefinition {
   code: PillarCode;
@@ -39,182 +39,308 @@ export interface ControlledConceptDefinition {
 export const KNOWLEDGE_PILLARS: KnowledgePillarDefinition[] = [
   {
     code: 'I',
-    title: 'I. Tự nhiên, Vũ trụ & Sinh quyển',
-    shortTitle: 'Tự nhiên & Vũ trụ',
-    description: 'Khám phá bầu trời, Trái Đất, muôn loài và các quy luật tự nhiên.',
-    defaultHallSlug: 'thien-nhien-ky-thu'
+    title: 'I. Thiên nhiên, Vũ trụ & Khoa học Khám phá',
+    shortTitle: 'Thiên nhiên & Vũ trụ',
+    description: 'Khám phá bầu trời đêm, Trái Đất, muôn loài và các quy luật kỳ diệu của tự nhiên.',
+    defaultHallSlug: 'thien-nhien-vu-tru'
   },
   {
     code: 'II',
-    title: 'II. Văn minh, Đất Việt & Địa văn hóa',
-    shortTitle: 'Văn minh & Đất Việt',
-    description: 'Theo dấu chân con người qua lịch sử nhân loại, cội nguồn Việt Nam và các vùng đất.',
-    defaultHallSlug: 'chuyen-xua-va-the-gioi'
+    title: 'II. Dòng chảy Nhân loại, Đất Việt & Người Mở Đường',
+    shortTitle: 'Dòng chảy Nhân loại',
+    description: 'Theo dấu chân con người qua các nền văn minh, lịch sử, phong thổ Việt Nam và tiểu sử danh nhân.',
+    defaultHallSlug: 'dong-chay-nhan-loai'
   },
   {
     code: 'III',
-    title: 'III. Xã hội Hiện đại, Kinh tế & Công nghệ',
-    shortTitle: 'Xã hội & Công nghệ',
-    description: 'Giải mã kinh tế, luật lệ, máy móc, thế giới số và những người mở đường.',
+    title: 'III. Thế giới Hôm nay, Kinh tế, Luật lệ & Tương lai',
+    shortTitle: 'Thế giới Hôm nay',
+    description: 'Giải mã thế giới số, AI, đồng tiền, luật pháp, công dân và bản đồ nghề nghiệp tương lai.',
     defaultHallSlug: 'the-gioi-hom-nay'
   },
   {
     code: 'IV',
-    title: 'IV. Cơ thể, Tâm trí & Đời sống Tự chủ',
-    shortTitle: 'Hiểu mình & Tự lập',
-    description: 'Hiểu cơ thể đang lớn, cảm xúc bên trong, tình bạn và nếp sống tự lập.',
-    defaultHallSlug: 'lon-len-moi-ngay'
+    title: 'IV. Hiểu mình, Nội tâm & Hành trình Trưởng thành',
+    shortTitle: 'Hiểu mình & Trưởng thành',
+    description: 'Thấu hiểu cơ thể đang lớn, cảm xúc bên trong, mối quan hệ người với người và nghệ thuật tự chủ.',
+    defaultHallSlug: 'hieu-minh-truong-thanh'
   },
   {
     code: 'V',
-    title: 'V. Tư duy, Ngôn ngữ & Triết học',
-    shortTitle: 'Tư duy & Ngôn từ',
-    description: 'Rèn cách đặt câu hỏi, tôn trọng sự thật, triết học gần gũi và vẻ đẹp tiếng nói.',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'V. Đời sống Thực hành, Ẩm thực, Sáng tạo & Kỹ năng Sống',
+    shortTitle: 'Đời sống & Thực hành',
+    description: 'Nuôi dưỡng đôi tay khéo léo qua văn hóa ẩm thực, nếp nhà, thủ công, an toàn sống và thể thao.',
+    defaultHallSlug: 'doi-song-thuc-hanh'
   },
   {
     code: 'VI',
-    title: 'VI. Văn chương, Âm nhạc & Mỹ học',
-    shortTitle: 'Văn chương & Cái đẹp',
-    description: 'Thần thoại, đồng thoại, văn học chọn lọc, âm nhạc và câu chuyện nghệ thuật.',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'VI. Tư duy Độc lập, Logic & Triết học Nhân sinh',
+    shortTitle: 'Tư duy & Triết học',
+    description: 'Rèn trí tuệ độc lập qua những câu hỏi lớn, tư duy phản biện, nhận diện ngụy biện và xác suất.',
+    defaultHallSlug: 'tu-duy-triet-hoc'
+  },
+  {
+    code: 'VII',
+    title: 'VII. Văn chương, Ngôn từ & Cảm thụ Nghệ thuật',
+    shortTitle: 'Văn chương & Nghệ thuật',
+    description: 'Bồi đắp trí tưởng tượng qua thần thoại, kinh điển, truyện hư cấu, vẻ đẹp tiếng Việt và nghệ thuật.',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+  {
+    code: 'VIII',
+    title: 'VIII. Giải trí Lành mạnh, Trinh thám & Thế giới Kỳ thú',
+    shortTitle: 'Giải trí & Kỳ thú',
+    description: 'Thư giãn mỗi tối cùng tiếng cười thông minh, vụ án suy luận, văn hóa chòm sao và chuyện lạ có thật.',
+    defaultHallSlug: 'giai-tri-ky-thu'
   }
 ];
 
 export const BOOK_LINES: BookLineDefinition[] = [
+  // Kệ I: Thiên nhiên & Vũ trụ (4 dòng)
   {
     code: 'I.1',
     pillar: 'I',
-    title: 'Bên kia bầu trời',
-    scopeSummary: 'Thiên văn học, vũ trụ học và hành trình quan sát không gian',
-    defaultHallSlug: 'thien-nhien-ky-thu'
+    title: 'Vũ trụ & Bầu trời đêm',
+    scopeSummary: 'Thiên văn học, Hệ Mặt Trời, đời sống các vì sao, thiên hà và lịch sử quan sát không gian',
+    defaultHallSlug: 'thien-nhien-vu-tru'
   },
   {
     code: 'I.2',
     pillar: 'I',
-    title: 'Hành tinh sống',
-    scopeSummary: 'Trái Đất, địa chất, đại dương, khí hậu và sinh thái bền vững',
-    defaultHallSlug: 'thien-nhien-ky-thu'
+    title: 'Trái Đất, Đại dương & Khí hậu',
+    scopeSummary: 'Địa chất kiến tạo, đại dương sâu, khí quyển, gió mùa và tương lai sinh thái hành tinh',
+    defaultHallSlug: 'thien-nhien-vu-tru'
   },
   {
     code: 'I.3',
     pillar: 'I',
-    title: 'Kỳ quan sự sống',
-    scopeSummary: 'Tế bào, vi sinh vật, nấm, thực vật, động vật và tiến hóa',
-    defaultHallSlug: 'thien-nhien-ky-thu'
+    title: 'Muôn loài, Sinh thái & Tiến hóa',
+    scopeSummary: 'Tập tính động thực vật, mạng lưới rừng già, nấm, vi sinh vật và 4 tỷ năm tiến hóa sự sống',
+    defaultHallSlug: 'thien-nhien-vu-tru'
   },
   {
     code: 'I.4',
     pillar: 'I',
-    title: 'Những quy luật vô hình',
-    scopeSummary: 'Vật chất, lực, năng lượng, hóa lý tự nhiên và lịch sử phát kiến',
-    defaultHallSlug: 'thien-nhien-ky-thu'
+    title: 'Vật lý, Hóa học & Lịch sử Phát kiến',
+    scopeSummary: 'Những quy luật vô hình quanh ta, thế giới vi mô và câu chuyện đằng sau các phát minh khoa học',
+    defaultHallSlug: 'thien-nhien-vu-tru'
   },
+
+  // Kệ II: Dòng chảy Nhân loại (5 dòng)
   {
     code: 'II.1',
     pillar: 'II',
-    title: 'Hành trình nhân loại',
-    scopeSummary: 'Lịch sử thế giới, khảo cổ và những bước ngoặt văn minh',
-    defaultHallSlug: 'chuyen-xua-va-the-gioi'
+    title: 'Khảo cổ & Các nền văn minh cổ đại',
+    scopeSummary: 'Những đô thị cổ, di chỉ khảo cổ, thành tựu và bí ẩn của các nền văn minh nhân loại',
+    defaultHallSlug: 'dong-chay-nhan-loai'
   },
   {
     code: 'II.2',
     pillar: 'II',
-    title: 'Chuyện kể đất Việt',
-    scopeSummary: 'Lịch sử, di sản, danh nhân, châu thổ và biển đảo Việt Nam',
-    defaultHallSlug: 'chuyen-xua-va-the-gioi'
+    title: 'Bước ngoặt lịch sử Việt Nam & Thế giới',
+    scopeSummary: 'Những khúc rẽ định mệnh trong lịch sử Việt Nam và thế giới qua lăng kính bằng chứng, địa thế',
+    defaultHallSlug: 'dong-chay-nhan-loai'
   },
   {
     code: 'II.3',
     pillar: 'II',
-    title: 'Thế giới muôn màu',
-    scopeSummary: 'Địa lý nhân văn, phong tục, ẩm thực văn hóa và đời sống các dân tộc',
-    defaultHallSlug: 'chuyen-xua-va-the-gioi'
+    title: 'Bản sắc, Phong thổ & Làng nghề Đất Việt',
+    scopeSummary: 'Bốn mùa quê hương, làng nghề thủ công, phong tục, di sản và huyền tích văn hóa Việt Nam',
+    defaultHallSlug: 'dong-chay-nhan-loai'
   },
+  {
+    code: 'II.4',
+    pillar: 'II',
+    title: 'Địa văn hóa & Đời sống các dân tộc',
+    scopeSummary: 'Du ký văn hóa năm châu, cách các dân tộc thích nghi tự nhiên, lễ hội và nếp sống thế giới',
+    defaultHallSlug: 'dong-chay-nhan-loai'
+  },
+  {
+    code: 'II.5',
+    pillar: 'II',
+    title: 'Tiểu sử & Những người mở đường',
+    scopeSummary: 'Chân dung tự sự các nhà khoa học, nhà tư tưởng, thầy thuốc, nghệ nhân từ thuở thiếu thời',
+    defaultHallSlug: 'dong-chay-nhan-loai'
+  },
+
+  // Kệ III: Thế giới Hôm nay (4 dòng)
   {
     code: 'III.1',
     pillar: 'III',
-    title: 'Luật chơi của xã hội',
-    scopeSummary: 'Kinh tế học, tiền tệ, pháp luật, quyền trẻ em và đời sống công dân',
+    title: 'Thế giới số, Truyền thông, Thuật toán & AI',
+    scopeSummary: 'Internet, mạng xã hội, thuật toán gợi ý, trí tuệ nhân tạo, sức đề kháng tin giả và công nghệ mới',
     defaultHallSlug: 'the-gioi-hom-nay'
   },
   {
     code: 'III.2',
     pillar: 'III',
-    title: 'Máy móc, Thế giới số & Tương lai',
-    scopeSummary: 'Kỹ thuật đời sống, Internet, thuật toán, trí tuệ nhân tạo và an toàn số',
+    title: 'Kinh tế học đời thường, Đồng tiền & Thương mại',
+    scopeSummary: 'Lịch sử và bản chất đồng tiền, tiết kiệm, giá trị lao động, thị trường và chuỗi cung ứng toàn cầu',
     defaultHallSlug: 'the-gioi-hom-nay'
   },
   {
     code: 'III.3',
     pillar: 'III',
-    title: 'Những người mở đường',
-    scopeSummary: 'Chân dung nhà khoa học, nhà tư tưởng, nghệ nhân và thế giới nghề nghiệp',
+    title: 'Luật lệ, Công bằng, Quyền & Trách nhiệm công dân',
+    scopeSummary: 'Vì sao xã hội cần luật pháp, quyền trẻ em, công bằng xã hội và trách nhiệm của người công dân trẻ',
     defaultHallSlug: 'the-gioi-hom-nay'
   },
   {
+    code: 'III.4',
+    pillar: 'III',
+    title: 'Thế giới nghề nghiệp & Chân trời tương lai',
+    scopeSummary: 'Bức tranh chân thực các nghề nghiệp đương đại và những năng lực con người trong tương lai',
+    defaultHallSlug: 'the-gioi-hom-nay'
+  },
+
+  // Kệ IV: Hiểu mình & Trưởng thành (4 dòng)
+  {
     code: 'IV.1',
     pillar: 'IV',
-    title: 'Cơ thể đang lớn',
-    scopeSummary: 'Sinh học người, tuổi dậy thì, não bộ, dinh dưỡng và giấc ngủ',
-    defaultHallSlug: 'lon-len-moi-ngay'
+    title: 'Cơ thể, Bộ não & Giấc ngủ tuổi đang lớn',
+    scopeSummary: 'Sinh học tuổi dậy thì, bộ não thiếu niên đang tái cấu trúc, khoa học giấc ngủ và sức khỏe thể chất',
+    defaultHallSlug: 'hieu-minh-truong-thanh'
   },
   {
     code: 'IV.2',
     pillar: 'IV',
-    title: 'Thế giới bên trong mình',
-    scopeSummary: 'Tâm lý thiếu niên, nhận diện cảm xúc, lòng tự trọng và bản sắc',
-    defaultHallSlug: 'lon-len-moi-ngay'
+    title: 'Thế giới nội tâm, Cảm xúc & Bản lĩnh tinh thần',
+    scopeSummary: 'Nhận diện cảm xúc phức hợp, sự cô đơn, lòng tự trọng, vượt qua thất bại và định hình bản sắc',
+    defaultHallSlug: 'hieu-minh-truong-thanh'
   },
   {
     code: 'IV.3',
     pillar: 'IV',
-    title: 'Sống cùng nhau',
-    scopeSummary: 'Gia đình, tình bạn, thấu cảm, ranh giới cá nhân và ứng xử học đường',
-    defaultHallSlug: 'lon-len-moi-ngay'
+    title: 'Tình bạn, Gia đình, Tình cảm & Thấu cảm',
+    scopeSummary: 'Kết bạn chân thành, ranh giới cá nhân, hóa giải xung đột, rung động đầu đời và thấu hiểu gia đình',
+    defaultHallSlug: 'hieu-minh-truong-thanh'
   },
   {
     code: 'IV.4',
     pillar: 'IV',
-    title: 'Nếp sống tự lập',
-    scopeSummary: 'Phương pháp tự học, quản lý thời gian, bếp núc - nếp nhà và an toàn sống',
-    defaultHallSlug: 'lon-len-moi-ngay'
+    title: 'Nghệ thuật Tự học sâu, Tập trung & Quản trị bản thân',
+    scopeSummary: 'Khoa học ghi nhớ, rèn sự tập trung sâu, thói quen bền bỉ và làm chủ hành trình tự học',
+    defaultHallSlug: 'hieu-minh-truong-thanh'
   },
+
+  // Kệ V: Đời sống & Thực hành (4 dòng)
   {
     code: 'V.1',
     pillar: 'V',
-    title: 'Học cách suy nghĩ',
-    scopeSummary: 'Tư duy phản biện, kiểm chứng sự thật, nhận diện ngụy biện và câu hỏi triết học',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'Văn hóa Ẩm thực & Chuyện góc bếp',
+    scopeSummary: 'Khoa học và văn hóa trong từng món ăn, lịch sử nguyên liệu, gia vị và niềm vui căn bếp ấm',
+    defaultHallSlug: 'doi-song-thuc-hanh'
   },
   {
     code: 'V.2',
     pillar: 'V',
-    title: 'Tiếng nói và Ngôn từ',
-    scopeSummary: 'Vẻ đẹp tiếng Việt, từ nguyên học, lắng nghe và nghệ thuật biểu đạt',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'Đôi tay Khéo léo, Không gian sống & Sáng tạo thủ công',
+    scopeSummary: 'Chăm sóc không gian riêng, trồng cây, làm đồ thủ công và niềm vui tự tay tạo tác vật dụng',
+    defaultHallSlug: 'doi-song-thuc-hanh'
   },
   {
     code: 'V.3',
     pillar: 'V',
-    title: 'Tư duy Toán học & Vẻ đẹp Hình mẫu',
-    scopeSummary: 'Khớp nối dự phòng giai đoạn sau (chưa phát triển trong giai đoạn hiện tại)',
-    defaultHallSlug: 'vuon-tri-tue',
-    isReservedFuture: true
+    title: 'Kỹ năng An toàn, Sinh tồn & Tự lập đời thực',
+    scopeSummary: 'Sơ cứu cơ bản, ứng phó tình huống khẩn cấp, an toàn khi di chuyển và kỹ năng xoay xở tự lập',
+    defaultHallSlug: 'doi-song-thuc-hanh'
   },
+  {
+    code: 'V.4',
+    pillar: 'V',
+    title: 'Tinh thần Thể thao & Chuyện đẹp trên đấu trường',
+    scopeSummary: 'Lịch sử các môn thể thao, ý chí vượt giới hạn, tinh thần đồng đội và cao thượng',
+    defaultHallSlug: 'doi-song-thuc-hanh'
+  },
+
+  // Kệ VI: Tư duy & Triết học (3 dòng)
   {
     code: 'VI.1',
     pillar: 'VI',
-    title: 'Chân trời văn chương',
-    scopeSummary: 'Thần thoại, truyền thuyết, đồng thoại, truyện ngắn và tiểu thuyết chọn lọc',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'Triết học nhân sinh & Những câu hỏi lớn',
+    scopeSummary: 'Đối thoại về hạnh phúc, tự do, công bằng, đạo đức, ý nghĩa cuộc sống và lịch sử tư tưởng',
+    defaultHallSlug: 'tu-duy-triet-hoc'
   },
   {
     code: 'VI.2',
     pillar: 'VI',
-    title: 'Thanh âm và Cái đẹp',
-    scopeSummary: 'Thường thức âm nhạc, thi ca và câu chuyện đằng sau hội họa - kiến trúc',
-    defaultHallSlug: 'vuon-tri-tue'
+    title: 'Tư duy phản biện, Logic & Nhận diện ngụy biện',
+    scopeSummary: 'Thiên kiến nhận thức, các lỗi ngụy biện đời thường, suy luận bằng chứng và tư duy độc lập',
+    defaultHallSlug: 'tu-duy-triet-hoc'
+  },
+  {
+    code: 'VI.3',
+    pillar: 'VI',
+    title: 'Tư duy Toán học, Xác suất & Vẻ đẹp hình mẫu',
+    scopeSummary: 'Lịch sử những con số, mật mã học, tư duy xác suất ra quyết định và trật tự hình học tự nhiên',
+    defaultHallSlug: 'tu-duy-triet-hoc'
+  },
+
+  // Kệ VII: Văn chương & Nghệ thuật (5 dòng)
+  {
+    code: 'VII.1',
+    pillar: 'VII',
+    title: 'Thần thoại, Sử thi & Cổ tích nguyên bản',
+    scopeSummary: 'Kho tàng thần thoại Hy Lạp, Bắc Âu, Á Đông và cổ tích thế giới kể lại giàu chiều sâu nhân văn',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+  {
+    code: 'VII.2',
+    pillar: 'VII',
+    title: 'Văn chương Kinh điển Thế giới & Việt Nam kể đêm',
+    scopeSummary: 'Tuyển tập truyện ngắn và tiểu thuyết kinh điển vượt thời gian chuyển thể cho trải nghiệm nghe tối',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+  {
+    code: 'VII.3',
+    pillar: 'VII',
+    title: 'Thế giới Truyện Hư cấu Độc quyền Đồi Mơ',
+    scopeSummary: 'Các tác phẩm đồng thoại, phiêu lưu, kỳ ảo và trưởng thành nguyên bản của Thư viện Đồi Mơ',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+  {
+    code: 'VII.4',
+    pillar: 'VII',
+    title: 'Vẻ đẹp Tiếng Việt, Thi ca & Nghệ thuật biểu đạt',
+    scopeSummary: 'Từ nguyên tiếng Việt, nhạc tính thanh điệu, ca dao, thi ca và nghệ thuật lắng nghe – trò chuyện',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+  {
+    code: 'VII.5',
+    pillar: 'VII',
+    title: 'Âm nhạc, Hội họa, Kiến trúc & Điện ảnh',
+    scopeSummary: 'Thường thức âm nhạc cổ điển – dân gian, câu chuyện đằng sau các bức họa, kiến trúc và điện ảnh',
+    defaultHallSlug: 'van-chuong-nghe-thuat'
+  },
+
+  // Kệ VIII: Giải trí & Kỳ thú (4 dòng)
+  {
+    code: 'VIII.1',
+    pillar: 'VIII',
+    title: 'Tiếng cười Đêm & Chuyện Hóm hỉnh',
+    scopeSummary: 'Truyện cười thông minh dân gian Việt Nam – thế giới và chuyện tuổi học trò dí dỏm thư giãn cuối ngày',
+    defaultHallSlug: 'giai-tri-ky-thu'
+  },
+  {
+    code: 'VIII.2',
+    pillar: 'VIII',
+    title: 'Trinh thám Thông minh & Bí ẩn Chưa Lời Giải',
+    scopeSummary: 'Những vụ án suy luận logic thanh lịch và các bí ẩn lịch sử – tự nhiên kích thích trí tò mò',
+    defaultHallSlug: 'giai-tri-ky-thu'
+  },
+  {
+    code: 'VIII.3',
+    pillar: 'VIII',
+    title: 'Chòm sao, Cung mệnh & Văn hóa Biểu tượng',
+    scopeSummary: 'Truyền thuyết 12 chòm sao hoàng đạo, 12 con giáp, lịch pháp Đông – Tây và sắc màu tính cách văn minh',
+    defaultHallSlug: 'giai-tri-ky-thu'
+  },
+  {
+    code: 'VIII.4',
+    pillar: 'VIII',
+    title: 'Chuyện Lạ Có Thật & Hậu trường Văn hóa Trẻ',
+    scopeSummary: 'Những sự thật kỳ quặc khó tin, kỷ lục thú vị và lịch sử ra đời các trò chơi, truyện tranh nổi tiếng',
+    defaultHallSlug: 'giai-tri-ky-thu'
   }
 ];
 
@@ -236,13 +362,14 @@ export const CROSS_CUTTING_CONCEPTS: ControlledConceptDefinition[] = [
 ];
 
 export const LIBERAL_COMPETENCIES: { slug: string; label: string }[] = [
-  { slug: 'tu-duy-phan-bien', label: 'Tư duy phản biện' },
-  { slug: 'tu-duy-he-thong', label: 'Tư duy hệ thống' },
-  { slug: 'thau-cam-nhan-van', label: 'Thấu cảm nhân văn' },
-  { slug: 'tu-nhan-thuc-cam-xuc', label: 'Tự nhận thức & Cảm xúc' },
-  { slug: 'nang-luc-so-thong-tin', label: 'Năng lực số & Thông tin' },
-  { slug: 'tu-chu-doi-song', label: 'Tự chủ đời sống' },
-  { slug: 'cam-thu-tham-my', label: 'Cảm thụ thẩm mỹ' }
+  { slug: 'hieu-the-gioi-tu-nhien', label: 'Hiểu thế giới tự nhiên' },
+  { slug: 'hieu-lich-su-van-hoa-xa-hoi', label: 'Hiểu lịch sử, văn hóa & xã hội' },
+  { slug: 'hieu-ban-than-va-nguoi-khac', label: 'Hiểu bản thân & người khác' },
+  { slug: 'tu-duy-doc-lap', label: 'Phát triển tư duy độc lập' },
+  { slug: 'tri-tuong-tuong-sang-tao', label: 'Trí tưởng tượng & sáng tạo' },
+  { slug: 'cam-thu-nghe-thuat-cai-dep', label: 'Cảm thụ nghệ thuật & cái đẹp' },
+  { slug: 'chinh-kien-he-gia-tri', label: 'Hình thành chính kiến & hệ giá trị' },
+  { slug: 'nhan-ai-trach-nhiem', label: 'Nuôi dưỡng lòng nhân ái & trách nhiệm' }
 ];
 
 export const AUDIENCE_BAND_OPTIONS: {
@@ -252,28 +379,28 @@ export const AUDIENCE_BAND_OPTIONS: {
   defaultAgeRange: string;
 }[] = [
   {
-    value: 'child_4_10',
-    label: 'Thiếu nhi (4–10 tuổi)',
-    shortLabel: '4–10 tuổi',
-    defaultAgeRange: '4–10 tuổi'
+    value: 'foundation_8_11',
+    label: 'Khởi mở (6–11 tuổi)',
+    shortLabel: '6–11 tuổi',
+    defaultAgeRange: '8–11 tuổi'
   },
   {
-    value: 'bridge_8_12',
-    label: 'Giao thoa Tiểu học & Đầu THCS (7–13 tuổi)',
-    shortLabel: '7–13 tuổi',
-    defaultAgeRange: '7–13 tuổi'
+    value: 'core_9_15',
+    label: 'Trọng tâm liên độ tuổi (9–15 tuổi)',
+    shortLabel: '9–15 tuổi',
+    defaultAgeRange: '9–15 tuổi'
   },
   {
-    value: 'teen_11_15',
-    label: 'Thiếu niên THCS (11–15 tuổi)',
-    shortLabel: '11–15 tuổi',
-    defaultAgeRange: '11–15 tuổi'
+    value: 'mature_12_18',
+    label: 'Suy tưởng chiều sâu (12–18 tuổi)',
+    shortLabel: '12–18 tuổi',
+    defaultAgeRange: '11–18 tuổi'
   },
   {
-    value: 'family_all',
-    label: 'Gia đình nghe chung mọi lứa tuổi',
-    shortLabel: 'Mọi lứa tuổi',
-    defaultAgeRange: 'Mọi lứa tuổi'
+    value: 'cross_age',
+    label: 'Liên độ tuổi rộng (8–18+ tuổi)',
+    shortLabel: 'Liên độ tuổi',
+    defaultAgeRange: '8–18 tuổi'
   }
 ];
 
@@ -281,20 +408,49 @@ export const AUDIENCE_FILTER_PILLS: {
   key: AudienceFilterKey;
   label: string;
 }[] = [
-  { key: 'ALL', label: 'Tất cả độ tuổi' },
-  { key: 'CHILD', label: 'Thiếu nhi (4–10)' },
-  { key: 'TEEN', label: 'Thiếu niên (11–15)' }
+  { key: 'ALL', label: 'Tất cả' },
+  { key: 'FOUNDATION', label: 'Khởi mở (8–11)' },
+  { key: 'MATURE', label: 'Suy tưởng (12–18)' }
 ];
 
+export function parseSavedAudienceFilter(raw?: string | null): AudienceFilterKey {
+  if (!raw) return 'ALL';
+  if (raw === 'ALL' || raw === 'FOUNDATION' || raw === 'MATURE') return raw;
+  if (raw === 'CHILD') return 'FOUNDATION';
+  if (raw === 'TEEN') return 'MATURE';
+  return 'ALL';
+}
+
+export function normalizeAudienceBand(
+  band?: AudienceBand | string | null
+): 'foundation_8_11' | 'core_9_15' | 'mature_12_18' | 'cross_age' | undefined {
+  switch (band) {
+    case 'foundation_8_11':
+    case 'child_4_10':
+      return 'foundation_8_11';
+    case 'core_9_15':
+    case 'bridge_8_12':
+      return 'core_9_15';
+    case 'mature_12_18':
+    case 'teen_11_15':
+      return 'mature_12_18';
+    case 'cross_age':
+    case 'family_all':
+      return 'cross_age';
+    default:
+      return undefined;
+  }
+}
+
 export const LISTENING_RHYTHM_OPTIONS: { value: ListeningRhythm; label: string }[] = [
-  { value: 'wind_down', label: 'Nhịp Tĩnh · Đọc & nghe êm trước giờ ngủ' },
-  { value: 'curious_evening', label: 'Nhịp Mở · Khám phá chiều tối & cuối tuần' }
+  { value: 'wind_down', label: 'Nhịp Lắng Dịu · Thư thái trước giờ đi ngủ' },
+  { value: 'curious_evening', label: 'Nhịp Khơi Mở · Khám phá & suy tưởng buổi tối' }
 ];
 
 export const COGNITIVE_DENSITY_OPTIONS: { value: CognitiveDensity; label: string }[] = [
   { value: 'gentle', label: 'Nhẹ nhàng, thư giãn' },
   { value: 'balanced', label: 'Vừa sức suy ngẫm' },
-  { value: 'deep', label: 'Chuyên sâu khai phóng' }
+  { value: 'deep', label: 'Chiều sâu khai phóng' }
 ];
 
 export const NARRATIVE_FORM_OPTIONS: { value: NarrativeForm; label: string }[] = [
@@ -303,7 +459,10 @@ export const NARRATIVE_FORM_OPTIONS: { value: NarrativeForm; label: string }[] =
   { value: 'du-ky-nhap-vai', label: 'Du ký không gian & thời gian' },
   { value: 'lich-su-phat-kien', label: 'Lịch sử câu hỏi & phát kiến' },
   { value: 'chan-dung-nghe-nghiep', label: 'Chân dung con người & nghề nghiệp' },
-  { value: 'doi-thoai-suy-tuong', label: 'Đối thoại & suy tưởng triết học' }
+  { value: 'doi-thoai-suy-tuong', label: 'Đối thoại & suy tưởng triết học' },
+  { value: 'hai-huoc-di-dom', label: 'Truyện kể hóm hỉnh & tiếng cười thông minh' },
+  { value: 'trinh-tham-bi-an', label: 'Trinh thám suy luận & giải mã bí ẩn' },
+  { value: 'bieu-tuong-van-hoa', label: 'Chòm sao, lịch pháp & biểu tượng văn hóa' }
 ];
 
 export function getBookLineByCode(code?: string | null): BookLineDefinition | undefined {
@@ -322,25 +481,28 @@ export function getConceptBySlug(slug: string): ControlledConceptDefinition | un
 
 export function inferBookAudienceBand(
   book: Pick<Book, 'ageRange' | 'knowledgeMeta'>
-): AudienceBand {
-  if (book.knowledgeMeta?.audienceBand) {
-    return book.knowledgeMeta.audienceBand;
+): 'foundation_8_11' | 'core_9_15' | 'mature_12_18' | 'cross_age' {
+  const normalizedMeta = normalizeAudienceBand(book.knowledgeMeta?.audienceBand);
+  if (normalizedMeta) {
+    return normalizedMeta;
   }
   const raw = (book.ageRange || '').normalize('NFC').toLowerCase();
-  if (raw.includes('mọi') || raw.includes('gia đình')) return 'family_all';
+  if (raw.includes('mọi') || raw.includes('gia đình') || raw.includes('liên độ tuổi')) {
+    return 'cross_age';
+  }
 
   const nums = (raw.match(/\d+/g) || []).map((n) => parseInt(n, 10)).filter((n) => !isNaN(n));
   if (nums.length >= 2) {
     const minAge = Math.min(...nums);
     const maxAge = Math.max(...nums);
-    if (minAge >= 11) return 'teen_11_15';
-    if (minAge <= 9 && maxAge >= 12) return 'bridge_8_12';
-    if (maxAge <= 10) return 'child_4_10';
+    if (maxAge <= 11 && minAge <= 8) return 'foundation_8_11';
+    if (minAge >= 11 && maxAge >= 16) return 'mature_12_18';
+    if (minAge <= 10 && maxAge >= 13) return 'core_9_15';
   }
-  if (raw.includes('thiếu niên') || raw.includes('thcs') || raw.includes('lớp 6')) {
-    return 'teen_11_15';
+  if (raw.includes('thcs') || raw.includes('12–18') || raw.includes('11–18')) {
+    return 'mature_12_18';
   }
-  return 'child_4_10';
+  return 'core_9_15';
 }
 
 export function matchesAudienceFilter(
@@ -349,9 +511,9 @@ export function matchesAudienceFilter(
 ): boolean {
   if (filter === 'ALL') return true;
   const band = inferBookAudienceBand(book);
-  if (band === 'family_all' || band === 'bridge_8_12') return true;
-  if (filter === 'CHILD') return band === 'child_4_10';
-  if (filter === 'TEEN') return band === 'teen_11_15';
+  if (band === 'cross_age' || band === 'core_9_15') return true;
+  if (filter === 'FOUNDATION') return band === 'foundation_8_11';
+  if (filter === 'MATURE') return band === 'mature_12_18';
   return true;
 }
 
@@ -520,6 +682,8 @@ export function sanitizeKnowledgeMetadata(
         .slice(0, 2)
     : undefined;
 
+  const normalizedBand = normalizeAudienceBand(raw.audienceBand);
+
   const isRecommended = raw.isRecommended === true ? true : undefined;
   const recommendedNote =
     typeof raw.recommendedNote === 'string'
@@ -536,7 +700,7 @@ export function sanitizeKnowledgeMetadata(
     ...(primaryPillar ? { primaryPillar } : {}),
     ...(primaryLine ? { primaryLine } : {}),
     ...(secondaryLines && secondaryLines.length > 0 ? { secondaryLines } : {}),
-    ...(raw.audienceBand ? { audienceBand: raw.audienceBand } : {}),
+    ...(normalizedBand ? { audienceBand: normalizedBand } : {}),
     ...(recommendedGrades && recommendedGrades.length > 0 ? { recommendedGrades } : {}),
     ...(raw.listeningRhythm ? { listeningRhythm: raw.listeningRhythm } : {}),
     ...(raw.cognitiveDensity ? { cognitiveDensity: raw.cognitiveDensity } : {}),

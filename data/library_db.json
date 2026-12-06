@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "2.0",
-  "exportedAt": "2026-12-06T05:48:48.489Z",
+  "schemaVersion": "3.0",
+  "exportedAt": "2026-12-06T06:02:06.736Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -38,71 +38,135 @@
   ],
   "books": [
     {
-      "id": "book-lim-vacci",
-      "slug": "lim-va-me-vacci",
-      "title": "Lim và Vacci trong thế giới diệu kỳ",
-      "subtitle": "194 Tập Khám Phá Thiên Nhiên Đời Thực",
-      "description": "Hành trình đồng thoại khoa học thực chứng đưa bé khám phá thế giới tự nhiên quanh Thung Lũng Rừng Phong cùng hai mẹ con Chim Cổ Đỏ Lim và Mẹ Vacci.",
-      "author": "Lê Thanh Uyên",
-      "illustrator": "Sách Của Con Studio",
-      "ageRange": "6–13 tuổi",
-      "genreTag": "Thiên nhiên kỳ thú + Vườn trí tuệ · Đồng thoại thiên nhiên",
+      "id": "1001-chuyen-de-nghi",
+      "slug": "1001-chuyen-de-nghi",
+      "title": "1001 Chuyện Để Nghĩ",
+      "subtitle": "Radio Đồi Mơ · 21:00 cùng Giáo sư Cú — Hiểu mình, hiểu người, hiểu cuộc đời",
+      "description": "50 số phát sóng đầu tiên lúc 9 giờ tối từ Radio Đồi Mơ — nơi thính giả 12–17 tuổi gửi thư về hỏi những câu hỏi không có trong đề thi.",
+      "author": "Giáo sư Cú · Radio Đồi Mơ",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Tư duy & Triết học + Hiểu mình & Trưởng thành · Radio triết học & nhân sinh",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/lim-vacci-cover.jpg",
+      "coverUrl": "/images/books/1001-chuyen-de-nghi-cover.jpg",
       "coverFocalPoint": "center",
-      "themePreset": "moss",
+      "themePreset": "lavender",
       "tocMode": "thematic",
       "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 0,
+      "sortOrder": 1,
       "status": "published",
-      "createdAt": "2026-10-15T14:00:00.000Z",
-      "updatedAt": "2026-12-06T05:48:08.000Z",
+      "createdAt": "2026-12-03T20:22:02+07:00",
+      "updatedAt": "2026-12-03T20:22:02+07:00",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "I",
-        "primaryLine": "I.3",
-        "secondaryLines": [
-          "VI.1"
-        ],
-        "audienceBand": "child_4_10",
+        "primaryPillar": "VI",
+        "primaryLine": "VI.1",
+        "audienceBand": "mature_12_18",
         "recommendedGrades": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
         ],
         "listeningRhythm": "wind_down",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "van-chuong-huyen-thoai",
-        "crossCuttingConcepts": [
-          "bien-doi-tien-hoa",
-          "he-thong",
-          "quy-luat-mau-hinh",
-          "can-bang-ben-vung"
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "doi-thoai-suy-tuong",
+        "isRecommended": true,
+        "recommendedOrder": 1,
+        "secondaryLines": [
+          "VI.2",
+          "IV.2"
         ],
         "liberalCompetencies": [
-          "tu-duy-he-thong",
-          "thau-cam-nhan-van",
-          "cam-thu-tham-my"
+          "tu-duy-doc-lap",
+          "chinh-kien-he-gia-tri",
+          "hieu-ban-than-va-nguoi-khac"
+        ]
+      }
+    },
+    {
+      "id": "2108cb6e-57b1-465e-96f7-bf8822b29240",
+      "slug": "giai-ma-cac-nen-van-minh",
+      "title": "Giải Mã Các Nền Văn Minh",
+      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
+      "description": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
+      "author": "Nancy & Liti",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Dòng chảy Nhân loại · Khảo cổ & Văn minh cổ đại",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 2,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:05.743Z",
+      "updatedAt": "2026-12-06T06:01:51.590Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "secondaryLines": [
+          "II.4",
+          "I.4"
         ],
-        "curriculumAnchors": [
-          "KHTN-6:da-dang-the-gioi-song",
-          "KHTN-6:dong-vat",
-          "NV-6:truyen-dong-thoai"
+        "narrativeForm": "lich-su-phat-kien",
+        "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "deep",
+        "liberalCompetencies": [
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "tu-duy-doc-lap",
+          "tri-tuong-tuong-sang-tao"
+        ]
+      }
+    },
+    {
+      "id": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
+      "slug": "nhung-khuc-quanh-lich-su",
+      "title": "Những Khúc Quanh Lịch Sử",
+      "subtitle": "Địa chính trị, bước ngoặt đế chế và bản lĩnh tự chủ",
+      "description": "Những câu chuyện phi hư cấu giải mã các bước ngoặt định mệnh của lịch sử Việt Nam và thế giới qua bằng chứng khảo cổ, địa thế sông biển và lựa chọn con người — dành cho người trẻ nghe trước giờ đi ngủ.",
+      "author": "Nancy & Liti",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Dòng chảy Nhân loại · Bước ngoặt lịch sử & Bằng chứng",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/nhung-khuc-quanh-lich-su-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 3,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:07.347Z",
+      "updatedAt": "2026-12-06T06:02:04.017Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.2",
+        "secondaryLines": [
+          "II.1",
+          "I.2"
         ],
-        "topicKeywords": [
-          "động vật",
-          "giác quan muôn loài",
-          "thích nghi sinh học",
-          "tiến hóa",
-          "vi sinh vật",
-          "đồng thoại thiên nhiên"
-        ],
-        "isRecommended": true,
-        "recommendedNote": "Khởi đầu dịu dàng cho bé yêu thiên nhiên"
+        "narrativeForm": "du-ky-nhap-vai",
+        "recommendedNote": "Bước ngoặt lịch sử qua lăng kính địa chính trị & chiến lược",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "liberalCompetencies": [
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "tu-duy-doc-lap",
+          "chinh-kien-he-gia-tri"
+        ]
       }
     },
     {
@@ -112,9 +176,9 @@
       "subtitle": "Những căn bếp ấm qua đôi mắt mèo nâu",
       "description": "Theo bước chân êm của Tiểu Hạt Dẻ — con mèo nâu đốm trắng có chóp tai trái hơi cụp sống trên căn gác xép cạnh nhà hàng Chảo Đồng Nhỏ — đi qua những gian bếp ấm để tìm lại mùi hương thân thuộc của bác đầu bếp cũ và khám phá phép màu khoa học ẩn trong từng món ăn.",
       "author": "Nancy & Liti",
-      "illustrator": "",
-      "ageRange": "7–13 tuổi",
-      "genreTag": "Lớn lên mỗi ngày + Vườn trí tuệ · Đồng thoại căn bếp",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "8–15 tuổi",
+      "genreTag": "Đời sống & Thực hành + Văn chương & Nghệ thuật · Truyện kể văn hóa căn bếp",
       "rightsConfirmed": true,
       "coverUrl": "/images/books/tieu-hat-de-cover.jpg",
       "coverFocalPoint": "center",
@@ -122,19 +186,19 @@
       "tocMode": "sequential",
       "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 1,
+      "sortOrder": 4,
       "status": "published",
       "createdAt": "2026-11-01T14:00:00.000Z",
       "updatedAt": "2026-11-28T02:20:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3",
-          "I.4"
+          "VII.3",
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -143,8 +207,8 @@
           7
         ],
         "listeningRhythm": "wind_down",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "giai-ma-doi-thuong",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
         "crossCuttingConcepts": [
           "bien-doi-tien-hoa",
           "tuong-thuoc-ket-noi",
@@ -152,9 +216,9 @@
           "cai-dep-hai-hoa"
         ],
         "liberalCompetencies": [
-          "tu-chu-doi-song",
-          "thau-cam-nhan-van",
-          "tu-duy-phan-bien"
+          "tri-tuong-tuong-sang-tao",
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "cam-thu-nghe-thuat-cai-dep"
         ],
         "curriculumAnchors": [
           "CN-6:che-bien-thuc-pham",
@@ -178,207 +242,137 @@
       }
     },
     {
-      "id": "1001-chuyen-de-nghi",
-      "slug": "1001-chuyen-de-nghi",
-      "title": "1001 Chuyện Để Nghĩ",
-      "subtitle": "Radio Đồi Mơ · 21:00 cùng Giáo sư Cú — Hiểu mình, hiểu người, hiểu cuộc đời",
-      "description": "50 số phát sóng đầu tiên lúc 9 giờ tối từ Radio Đồi Mơ — nơi thính giả 12–17 tuổi gửi thư về hỏi những câu hỏi không có trong đề thi.",
-      "author": "Giáo sư Cú · Radio Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "12-17",
-      "genreTag": "Triết học · Tư duy · Nhân sinh",
+      "id": "book-lim-vacci",
+      "slug": "lim-va-me-vacci",
+      "title": "Lim và Vacci trong thế giới diệu kỳ",
+      "subtitle": "194 Tập Khám Phá Thiên Nhiên Đời Thực",
+      "description": "Hành trình đồng thoại khoa học thực chứng đưa bé khám phá thế giới tự nhiên quanh Thung Lũng Rừng Phong cùng hai mẹ con Chim Cổ Đỏ Lim và Mẹ Vacci.",
+      "author": "Lê Thanh Uyên",
+      "illustrator": "Sách Của Con Studio",
+      "ageRange": "6–10 tuổi",
+      "genreTag": "Thiên nhiên & Vũ trụ + Văn chương & Nghệ thuật · Đồng thoại sinh học",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/1001-chuyen-de-nghi-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "lavender",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 10,
-      "status": "published",
-      "createdAt": "2026-12-03T20:22:02+07:00",
-      "updatedAt": "2026-12-03T20:22:02+07:00",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "V",
-        "primaryLine": "V.1",
-        "audienceBand": "teen_11_15",
-        "recommendedGrades": [
-          6,
-          7,
-          8,
-          9,
-          10,
-          11
-        ],
-        "listeningRhythm": "curious_evening",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "doi-thoai-suy-tuong",
-        "isRecommended": true,
-        "recommendedOrder": 1
-      }
-    },
-    {
-      "id": "2108cb6e-57b1-465e-96f7-bf8822b29240",
-      "slug": "giai-ma-cac-nen-van-minh",
-      "title": "Giải Mã Các Nền Văn Minh",
-      "subtitle": "40 hồ sơ khảo cổ và công nghệ cổ đại lắng nghe trong đêm",
-      "description": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
-      "author": "Thư viện Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–18 tuổi",
-      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Khảo cổ & Công nghệ cổ đại",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover-af60d687.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "ochre",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 3,
-      "status": "published",
-      "createdAt": "2026-12-04T11:05:05.743Z",
-      "updatedAt": "2026-12-04T17:04:09.912Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.1",
-        "secondaryLines": [
-          "I.1",
-          "IV.1"
-        ],
-        "narrativeForm": "khao-co-giai-ma",
-        "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại"
-      }
-    },
-    {
-      "id": "f41b929d-0788-44fb-9fe4-d0eba2e7628f",
-      "slug": "nhung-khuc-quanh-lich-su",
-      "title": "Những Khúc Quanh Lịch Sử",
-      "subtitle": "Địa chính trị, bước ngoặt đế chế và bản lĩnh tự chủ",
-      "description": "40 hồ sơ phi hư cấu giải mã các bước ngoặt lịch sử thế giới và Việt Nam qua lăng kính địa chính trị, thủy văn, ngoại giao và sức bền văn hóa.",
-      "author": "Thư viện Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–18 tuổi",
-      "genreTag": "Chuyện xưa và thế giới + Thế giới hôm nay · Địa chính trị & Di sản",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/nhung-khuc-quanh-lich-su-cover-4343ef79.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "ochre",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 4,
-      "status": "published",
-      "createdAt": "2026-12-04T11:05:07.347Z",
-      "updatedAt": "2026-12-04T17:04:09.936Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.2",
-        "secondaryLines": [
-          "IV.1"
-        ],
-        "narrativeForm": "dia-chinh-tri-lich-su",
-        "recommendedNote": "Bước ngoặt lịch sử qua lăng kính địa chính trị & chiến lược"
-      }
-    },
-    {
-      "id": "2f3d6f73-8371-4194-a4af-bb7f78fb5aeb",
-      "slug": "mat-ma-hanh-tinh-xanh",
-      "title": "Mật Mã Hành Tinh Xanh",
-      "subtitle": "Kiến tạo mảng, đại dương, khí hậu cổ và Trái Đất sống",
-      "description": "25 hồ sơ phi hư cấu khám phá khoa học Trái Đất, thiên văn hành tinh, hải dương học và địa chất Việt Nam.",
-      "author": "Thư viện Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–18 tuổi",
-      "genreTag": "Thiên nhiên kỳ thú + Chuyện xưa và thế giới · Khoa học Trái Đất & Đại dương",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/mat-ma-hanh-tinh-xanh-cover-346c4841.jpg",
+      "coverUrl": "/images/books/lim-vacci-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "moss",
       "tocMode": "thematic",
-      "defaultAutoNext": true,
+      "defaultAutoNext": false,
       "showEpisodeNumbers": true,
       "sortOrder": 5,
       "status": "published",
-      "createdAt": "2026-12-04T11:05:09.021Z",
-      "updatedAt": "2026-12-04T17:04:09.957Z",
+      "createdAt": "2026-10-15T14:00:00.000Z",
+      "updatedAt": "2026-12-06T05:48:08.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
-        "primaryLine": "I.2",
+        "primaryLine": "I.3",
         "secondaryLines": [
-          "II.1"
+          "VII.3"
         ],
-        "narrativeForm": "khoa-hoc-trai-dat",
-        "recommendedNote": "Khám phá cơ chế vận hành của Trái Đất & đại dương"
+        "audienceBand": "foundation_8_11",
+        "recommendedGrades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "crossCuttingConcepts": [
+          "bien-doi-tien-hoa",
+          "he-thong",
+          "quy-luat-mau-hinh",
+          "can-bang-ben-vung"
+        ],
+        "liberalCompetencies": [
+          "hieu-the-gioi-tu-nhien",
+          "tri-tuong-tuong-sang-tao",
+          "nhan-ai-trach-nhiem"
+        ],
+        "curriculumAnchors": [
+          "KHTN-6:da-dang-the-gioi-song",
+          "KHTN-6:dong-vat",
+          "NV-6:truyen-dong-thoai"
+        ],
+        "topicKeywords": [
+          "động vật",
+          "giác quan muôn loài",
+          "thích nghi sinh học",
+          "tiến hóa",
+          "vi sinh vật",
+          "đồng thoại thiên nhiên"
+        ],
+        "isRecommended": true,
+        "recommendedNote": "Khởi đầu dịu dàng cho bé yêu thiên nhiên"
       }
     },
     {
-      "id": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
-      "slug": "the-gioi-vi-mo-va-quy-luat-van-vat",
-      "title": "Thế Giới Vi Mô & Quy Luật Vạn Vật",
-      "subtitle": "Lịch sử phát minh, vật lý, hóa học và sinh học sự sống",
-      "description": "30 hồ sơ phi hư cấu giải mã cơ chế vật lý, hóa học, sinh học vi mô và những phát minh khoa học định hình thế giới.",
-      "author": "Thư viện Đồi Mơ",
+      "id": "30cb3ada-026e-48b3-8aae-2ea95604f0c4",
+      "slug": "mua-cay-thay-la-moi",
+      "title": "Mùa Cây Thay Lá Mới",
+      "subtitle": "Chuyện cơ thể đang lớn, bộ não tuổi mười hai và những cơn sóng cảm xúc",
+      "description": "20 cuộc trò chuyện khoa học ấm áp, kín đáo về cơ thể dậy thì, bộ não tuổi thiếu niên, giấc ngủ và cảm xúc — người bạn đồng hành cho tuổi 10–14 trong mùa chuyển cấp.",
+      "author": "Lê Thanh Uyên",
       "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–18 tuổi",
-      "genreTag": "Thiên nhiên kỳ thú + Thế giới hôm nay · Vật lý vi mô & Phát minh",
+      "ageRange": "9–14 tuổi",
+      "genreTag": "Hiểu mình & Trưởng thành · Cơ thể, Não bộ & Giấc ngủ tuổi lớn",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover-bc0a7332.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "moss",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 6,
-      "status": "published",
-      "createdAt": "2026-12-04T11:05:10.599Z",
-      "updatedAt": "2026-12-04T17:04:09.976Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "I",
-        "primaryLine": "I.4",
-        "secondaryLines": [
-          "II.1",
-          "IV.2"
-        ],
-        "narrativeForm": "khoa-hoc-thuc-chung",
-        "recommendedNote": "Khoa học thực chứng & lịch sử phát minh"
-      }
-    },
-    {
-      "id": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
-      "slug": "thanh-am-sac-mau-va-nghe-thuat-song",
-      "title": "Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
-      "subtitle": "Âm học nhạc cụ, hóa học sắc màu, kiến trúc bản địa & tâm trí",
-      "description": "10 hồ sơ phi hư cấu khám phá vật lý âm thanh, sắc màu thủ công, kiến trúc thích nghi khí hậu và khoa học tự chủ tâm trí.",
-      "author": "Thư viện Đồi Mơ",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–18 tuổi",
-      "genreTag": "Vườn trí tuệ + Lớn lên mỗi ngày · Âm học, Mỹ thuật & Nghệ thuật sống",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/thanh-am-sac-mau-va-nghe-thuat-song-cover-fac3cfcf.jpg",
+      "coverUrl": "/images/books/mua-cay-thay-la-moi-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
-      "defaultAutoNext": true,
+      "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 7,
+      "sortOrder": 6,
       "status": "published",
-      "createdAt": "2026-12-04T11:05:12.112Z",
-      "updatedAt": "2026-12-04T17:04:09.994Z",
+      "createdAt": "2026-12-04T17:04:10.034Z",
+      "updatedAt": "2026-12-04T17:04:10.034Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "VI",
-        "primaryLine": "VI.2",
+        "primaryPillar": "IV",
+        "primaryLine": "IV.1",
         "secondaryLines": [
-          "I.1",
-          "V.1"
+          "IV.2",
+          "IV.3"
         ],
-        "narrativeForm": "nghe-thuat-nhan-van",
-        "recommendedNote": "Giao thoa giữa âm học, vật liệu tự nhiên và nghệ thuật sống"
+        "audienceBand": "core_9_15",
+        "recommendedGrades": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "doi-thoai-suy-tuong",
+        "crossCuttingConcepts": [
+          "bien-doi-tien-hoa",
+          "he-thong",
+          "can-bang-ben-vung",
+          "ban-sac-coi-nguon"
+        ],
+        "liberalCompetencies": [
+          "hieu-ban-than-va-nguoi-khac",
+          "nhan-ai-trach-nhiem"
+        ],
+        "curriculumAnchors": [
+          "KHTN-8:co-the-nguoi",
+          "GDCD-6:tu-nhan-thuc-ban-than",
+          "HDTN-6:thich-ung-moi-truong-moi"
+        ],
+        "topicKeywords": [
+          "tuổi dậy thì",
+          "hormone",
+          "não bộ thiếu niên",
+          "giấc ngủ",
+          "dinh dưỡng",
+          "cảm xúc",
+          "tự trọng",
+          "ranh giới cơ thể"
+        ]
       }
     },
     {
@@ -386,31 +380,31 @@
       "slug": "chiec-la-ban-giua-rung-thong-tin",
       "title": "Chiếc La Bàn Giữa Rừng Thông Tin",
       "subtitle": "Thế giới số, trí tuệ nhân tạo, đồng tiền và luật chơi xã hội quanh ta",
-      "description": "20 câu chuyện tình huống giải mã Internet, thuật toán, trí tuệ nhân tạo, kinh tế học đời thường và luật chơi xã hội — để bạn đọc 11–16 tuổi giữ được chiếc la bàn tỉnh táo giữa rừng thông tin.",
+      "description": "20 câu chuyện tình huống giải mã Internet, thuật toán, trí tuệ nhân tạo, sức đề kháng tin đồn và cách xã hội hiện đại vận hành — chiếc la bàn tỉnh táo cho người trẻ 10–16 tuổi.",
       "author": "Lê Thanh Uyên",
       "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "11–16 tuổi",
-      "genreTag": "Thế giới hôm nay + Vườn trí tuệ · Thế giới số, Kinh tế & Công dân",
+      "ageRange": "10–16 tuổi",
+      "genreTag": "Thế giới Hôm nay + Tư duy & Triết học · Thế giới số, AI & Xã hội",
       "rightsConfirmed": true,
       "coverUrl": "/images/books/chiec-la-ban-giua-rung-thong-tin-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
-      "defaultAutoNext": true,
+      "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 11,
+      "sortOrder": 7,
       "status": "published",
       "createdAt": "2026-12-04T17:04:10.016Z",
       "updatedAt": "2026-12-04T17:04:10.016Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "III",
-        "primaryLine": "III.2",
+        "primaryLine": "III.1",
         "secondaryLines": [
-          "III.1",
-          "V.1"
+          "VI.2",
+          "III.2"
         ],
-        "audienceBand": "teen_11_15",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           6,
           7,
@@ -428,9 +422,9 @@
           "nhan-qua"
         ],
         "liberalCompetencies": [
-          "nang-luc-so-thong-tin",
-          "tu-duy-phan-bien",
-          "tu-chu-doi-song"
+          "tu-duy-doc-lap",
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "chinh-kien-he-gia-tri"
         ],
         "curriculumAnchors": [
           "TIN-6:mang-may-tinh-internet",
@@ -452,140 +446,6 @@
       }
     },
     {
-      "id": "30cb3ada-026e-48b3-8aae-2ea95604f0c4",
-      "slug": "mua-cay-thay-la-moi",
-      "title": "Mùa Cây Thay Lá Mới",
-      "subtitle": "Chuyện cơ thể đang lớn, bộ não tuổi mười hai và những cơn sóng cảm xúc",
-      "description": "20 cuộc trò chuyện khoa học ấm áp, kín đáo về cơ thể dậy thì, bộ não tuổi thiếu niên, giấc ngủ và cảm xúc — người bạn đồng hành cho tuổi 10–14 trong mùa chuyển cấp.",
-      "author": "Lê Thanh Uyên",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "10–14 tuổi",
-      "genreTag": "Lớn lên mỗi ngày · Cơ thể, Não bộ & Cảm xúc tuổi dậy thì",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/mua-cay-thay-la-moi-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "rosewood",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 12,
-      "status": "published",
-      "createdAt": "2026-12-04T17:04:10.034Z",
-      "updatedAt": "2026-12-04T17:04:10.034Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.1",
-        "secondaryLines": [
-          "IV.2",
-          "IV.3"
-        ],
-        "audienceBand": "bridge_8_12",
-        "recommendedGrades": [
-          5,
-          6,
-          7,
-          8
-        ],
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "giai-ma-doi-thuong",
-        "crossCuttingConcepts": [
-          "bien-doi-tien-hoa",
-          "he-thong",
-          "can-bang-ben-vung",
-          "ban-sac-coi-nguon"
-        ],
-        "liberalCompetencies": [
-          "tu-nhan-thuc-cam-xuc",
-          "tu-chu-doi-song",
-          "thau-cam-nhan-van"
-        ],
-        "curriculumAnchors": [
-          "KHTN-8:co-the-nguoi",
-          "GDCD-6:tu-nhan-thuc-ban-than",
-          "HDTN-6:thich-ung-moi-truong-moi"
-        ],
-        "topicKeywords": [
-          "tuổi dậy thì",
-          "hormone",
-          "não bộ thiếu niên",
-          "giấc ngủ",
-          "dinh dưỡng",
-          "cảm xúc",
-          "tự trọng",
-          "ranh giới cơ thể"
-        ]
-      }
-    },
-    {
-      "id": "9cab434a-469d-4696-99e1-54227d975231",
-      "slug": "den-long-ke-chuyen-dat-viet",
-      "title": "Đèn Lồng Kể Chuyện Đất Việt",
-      "subtitle": "Đồng thoại mùa màng, nếp làng và những huyền tích dịu dàng cho bé trước giờ ngủ",
-      "description": "20 câu chuyện êm dịu về bốn mùa quê Việt, đôi bàn tay khéo của làng nghề, những tích xưa nhân hậu và dặm dài đất nước — để bé 4–10 tuổi theo ánh đèn lồng đi vào giấc ngủ.",
-      "author": "Lê Thanh Uyên",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "4–10 tuổi",
-      "genreTag": "Chuyện xưa và thế giới + Vườn trí tuệ · Đồng thoại & Huyền tích Việt",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/den-long-ke-chuyen-dat-viet-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "ochre",
-      "tocMode": "thematic",
-      "defaultAutoNext": true,
-      "showEpisodeNumbers": true,
-      "sortOrder": 13,
-      "status": "published",
-      "createdAt": "2026-12-04T17:04:10.052Z",
-      "updatedAt": "2026-12-04T17:04:10.052Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.2",
-        "secondaryLines": [
-          "VI.1",
-          "I.3"
-        ],
-        "audienceBand": "child_4_10",
-        "recommendedGrades": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "van-chuong-huyen-thoai",
-        "crossCuttingConcepts": [
-          "ban-sac-coi-nguon",
-          "can-bang-ben-vung",
-          "cai-dep-hai-hoa",
-          "tuong-thuoc-ket-noi"
-        ],
-        "liberalCompetencies": [
-          "thau-cam-nhan-van",
-          "cam-thu-tham-my"
-        ],
-        "curriculumAnchors": [
-          "TNXH-1-3:cong-dong-dia-phuong",
-          "TV-1-5:truyen-co-tich-truyen-thuyet",
-          "LSDL-4:dia-phuong-va-vung-mien"
-        ],
-        "topicKeywords": [
-          "bốn mùa",
-          "làng nghề",
-          "huyền tích Việt",
-          "Trung thu",
-          "Tết",
-          "đồng thoại",
-          "quê hương",
-          "biển đảo"
-        ]
-      }
-    },
-    {
       "id": "2867e6d1-aa09-4d25-9443-529cba377f81",
       "slug": "nhung-ngon-den-ben-kia-bau-troi",
       "title": "Những Ngọn Đèn Bên Kia Bầu Trời",
@@ -593,16 +453,16 @@
       "description": "20 đêm thiên văn chậm rãi đi từ Mặt Trăng, Hệ Mặt Trời, đời sống các vì sao tới dải Ngân Hà — để cả nhà cùng ngước nhìn bầu trời và thấy mái nhà Trái Đất dịu dàng biết bao.",
       "author": "Lê Thanh Uyên",
       "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "8–15 tuổi",
-      "genreTag": "Thiên nhiên kỳ thú · Thiên văn & Vũ trụ",
+      "ageRange": "8–16 tuổi",
+      "genreTag": "Thiên nhiên & Vũ trụ · Vũ trụ & Bầu trời đêm",
       "rightsConfirmed": true,
       "coverUrl": "/images/books/nhung-ngon-den-ben-kia-bau-troi-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "moss",
       "tocMode": "thematic",
-      "defaultAutoNext": true,
+      "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 14,
+      "sortOrder": 8,
       "status": "published",
       "createdAt": "2026-12-04T17:04:10.069Z",
       "updatedAt": "2026-12-04T17:04:10.069Z",
@@ -614,7 +474,7 @@
           "I.4",
           "II.1"
         ],
-        "audienceBand": "family_all",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -634,9 +494,9 @@
           "can-bang-ben-vung"
         ],
         "liberalCompetencies": [
-          "tu-duy-he-thong",
-          "cam-thu-tham-my",
-          "tu-duy-phan-bien"
+          "hieu-the-gioi-tu-nhien",
+          "tri-tuong-tuong-sang-tao",
+          "cam-thu-nghe-thuat-cai-dep"
         ],
         "curriculumAnchors": [
           "KHTN-6:trai-dat-va-bau-troi",
@@ -660,31 +520,31 @@
       "slug": "hat-giong-trong-tung-tieng-noi",
       "title": "Hạt Giống Trong Từng Tiếng Nói",
       "subtitle": "Đời sống kỳ thú của tiếng Việt, ca dao và những câu chuyện nuôi lớn tâm hồn",
-      "description": "20 tản văn – câu chuyện khám phá âm nhạc của tiếng Việt, kho tàng ca dao, thần thoại, văn chương và nghệ thuật lắng nghe — gieo vào tuổi 8–14 tình yêu tự nhiên với tiếng mẹ đẻ.",
+      "description": "20 câu chuyện và tản văn khám phá âm nhạc của tiếng Việt, từ nguyên kỳ thú, kho tàng ca dao, huyền thoại và nghệ thuật lắng nghe — nuôi dưỡng tình yêu tiếng mẹ đẻ trước giờ đi ngủ.",
       "author": "Lê Thanh Uyên",
       "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "8–14 tuổi",
-      "genreTag": "Vườn trí tuệ · Tiếng Việt, Ca dao & Văn chương",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Tiếng Việt, Thi ca & Biểu đạt",
       "rightsConfirmed": true,
       "coverUrl": "/images/books/hat-giong-trong-tung-tieng-noi-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
-      "defaultAutoNext": true,
+      "defaultAutoNext": false,
       "showEpisodeNumbers": true,
-      "sortOrder": 15,
+      "sortOrder": 9,
       "status": "published",
       "createdAt": "2026-12-04T17:04:10.087Z",
       "updatedAt": "2026-12-04T17:04:10.087Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "V",
-        "primaryLine": "V.2",
+        "primaryPillar": "VII",
+        "primaryLine": "VII.4",
         "secondaryLines": [
-          "VI.1",
-          "II.2"
+          "VII.1",
+          "II.3"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -694,7 +554,7 @@
           8
         ],
         "listeningRhythm": "wind_down",
-        "cognitiveDensity": "balanced",
+        "cognitiveDensity": "gentle",
         "narrativeForm": "van-chuong-huyen-thoai",
         "crossCuttingConcepts": [
           "ban-sac-coi-nguon",
@@ -703,9 +563,9 @@
           "da-goc-nhin"
         ],
         "liberalCompetencies": [
-          "cam-thu-tham-my",
-          "thau-cam-nhan-van",
-          "tu-nhan-thuc-cam-xuc"
+          "cam-thu-nghe-thuat-cai-dep",
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "nhan-ai-trach-nhiem"
         ],
         "curriculumAnchors": [
           "NV-6:tho-luc-bat",
@@ -725,6 +585,1084 @@
           "ngụ ngôn",
           "lắng nghe"
         ]
+      }
+    },
+    {
+      "id": "9cab434a-469d-4696-99e1-54227d975231",
+      "slug": "den-long-ke-chuyen-dat-viet",
+      "title": "Đèn Lồng Kể Chuyện Đất Việt",
+      "subtitle": "Văn hóa bốn mùa, làng nghề thủ công và huyền tích Đất Việt",
+      "description": "20 câu chuyện giàu chất thơ về bốn mùa quê Việt, đôi bàn tay khéo của những làng nghề xưa, huyền tích dân gian và dặm dài sông núi — nuôi dưỡng cội nguồn văn hóa cho độc giả 8–14 tuổi trước giờ đi ngủ.",
+      "author": "Lê Thanh Uyên",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "8–14 tuổi",
+      "genreTag": "Dòng chảy Nhân loại + Văn chương & Nghệ thuật · Phong thổ & Làng nghề Việt",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/den-long-ke-chuyen-dat-viet-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 10,
+      "status": "published",
+      "createdAt": "2026-12-04T17:04:10.052Z",
+      "updatedAt": "2026-12-04T17:04:10.052Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.3",
+        "secondaryLines": [
+          "VII.1",
+          "V.2"
+        ],
+        "audienceBand": "core_9_15",
+        "recommendedGrades": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "du-ky-nhap-vai",
+        "crossCuttingConcepts": [
+          "ban-sac-coi-nguon",
+          "can-bang-ben-vung",
+          "cai-dep-hai-hoa",
+          "tuong-thuoc-ket-noi"
+        ],
+        "liberalCompetencies": [
+          "hieu-lich-su-van-hoa-xa-hoi",
+          "cam-thu-nghe-thuat-cai-dep",
+          "nhan-ai-trach-nhiem"
+        ],
+        "curriculumAnchors": [
+          "TNXH-1-3:cong-dong-dia-phuong",
+          "TV-1-5:truyen-co-tich-truyen-thuyet",
+          "LSDL-4:dia-phuong-va-vung-mien"
+        ],
+        "topicKeywords": [
+          "bốn mùa",
+          "làng nghề",
+          "huyền tích Việt",
+          "Trung thu",
+          "Tết",
+          "đồng thoại",
+          "quê hương",
+          "biển đảo"
+        ]
+      }
+    },
+    {
+      "id": "2f3d6f73-8371-4194-a4af-bb7f78fb5aeb",
+      "slug": "mat-ma-hanh-tinh-xanh",
+      "title": "Mật Mã Hành Tinh Sống",
+      "subtitle": "Kiến tạo mảng, đại dương, khí hậu cổ và Trái Đất sống",
+      "description": "25 câu chuyện khảo cứu tự sự khám phá lòng Trái Đất, đại dương sâu thẳm, nhịp thở khí hậu và những kỳ quan tiến hóa của sự sống trên hành tinh xanh.",
+      "author": "Nancy & Liti",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Thiên nhiên & Vũ trụ · Trái Đất, Đại dương & Tiến hóa sự sống",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/mat-ma-hanh-tinh-xanh-cover-346c4841.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 11,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:09.021Z",
+      "updatedAt": "2026-12-04T17:04:09.957Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.2",
+        "secondaryLines": [
+          "I.3"
+        ],
+        "narrativeForm": "du-ky-nhap-vai",
+        "recommendedNote": "Khám phá cơ chế vận hành của Trái Đất & đại dương",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "liberalCompetencies": [
+          "hieu-the-gioi-tu-nhien",
+          "nhan-ai-trach-nhiem",
+          "tu-duy-doc-lap"
+        ]
+      }
+    },
+    {
+      "id": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
+      "slug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "title": "Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "subtitle": "Lịch sử phát minh, vật lý, hóa học và sinh học sự sống",
+      "description": "30 câu chuyện giải mã những nghịch lý vật lý, hóa học, thế giới vi sinh vô hình và những phát kiến khoa học làm đổi thay đời sống con người.",
+      "author": "Nancy & Liti",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Thiên nhiên & Vũ trụ + Thế giới Hôm nay · Quy luật vạn vật & Phát kiến",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover-bc0a7332.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 12,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:10.599Z",
+      "updatedAt": "2026-12-04T17:04:09.976Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.4",
+        "secondaryLines": [
+          "I.3",
+          "II.5"
+        ],
+        "narrativeForm": "lich-su-phat-kien",
+        "recommendedNote": "Khoa học thực chứng & lịch sử phát minh",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "liberalCompetencies": [
+          "hieu-the-gioi-tu-nhien",
+          "tu-duy-doc-lap",
+          "tri-tuong-tuong-sang-tao"
+        ]
+      }
+    },
+    {
+      "id": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
+      "slug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "title": "Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
+      "subtitle": "Âm học nhạc cụ, hóa học sắc màu, kiến trúc bản địa & tâm trí",
+      "description": "Những câu chuyện đêm khám phá vẻ đẹp của âm nhạc, sắc màu hội họa thủ công, không gian kiến trúc và sự tinh tế của đời sống thẩm mỹ.",
+      "author": "Nancy & Liti",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Âm nhạc, Hội họa & Kiến trúc",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/thanh-am-sac-mau-va-nghe-thuat-song-cover-fac3cfcf.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 13,
+      "status": "published",
+      "createdAt": "2026-12-04T11:05:12.112Z",
+      "updatedAt": "2026-12-04T17:04:09.994Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.5",
+        "secondaryLines": [
+          "I.4",
+          "II.1"
+        ],
+        "narrativeForm": "giai-ma-doi-thuong",
+        "recommendedNote": "Giao thoa giữa âm học, vật liệu tự nhiên và nghệ thuật sống",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "liberalCompetencies": [
+          "cam-thu-nghe-thuat-cai-dep",
+          "tri-tuong-tuong-sang-tao"
+        ]
+      }
+    },
+    {
+      "id": "bc47d5a0-0f13-56db-b52a-2b08960767c3",
+      "slug": "ban-giao-huong-bon-ty-nam",
+      "title": "Bản Giao Hưởng Bốn Tỷ Năm",
+      "subtitle": "Lịch sử sự sống từ đáy biển nóng đến chuỗi xoắn DNA",
+      "description": "Chuyện kể kịch tính về lịch sử sự sống trên Trái Đất — từ tế bào đầu tiên dưới đáy biển nóng, thời đại khủng long, mạng lưới sợi nấm dưới rừng già đến bí mật chuỗi xoắn DNA.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Thiên nhiên & Vũ trụ · Tiến hóa sự sống & Sinh thái",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 14,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.3",
+        "secondaryLines": [
+          "I.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "lich-su-phat-kien"
+      }
+    },
+    {
+      "id": "b3447552-b900-5740-a3bd-b6a5e1d57919",
+      "slug": "nhung-mai-nha-duoi-cung-bau-troi",
+      "title": "Những Mái Nhà Dưới Cùng Bầu Trời",
+      "subtitle": "Du ký văn hóa nhân học qua năm châu",
+      "description": "Du ký văn hóa nhân học đưa người nghe ghé thăm bữa tối, ngôi nhà, chợ phiên và lễ hội từ vùng băng Bắc Cực, thảo nguyên Mông Cổ đến dãy Andes và Địa Trung Hải.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Dòng chảy Nhân loại · Địa văn hóa & Đời sống các dân tộc",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 15,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.4",
+        "secondaryLines": [
+          "V.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "du-ky-nhap-vai"
+      }
+    },
+    {
+      "id": "0998959b-5463-5d47-9792-99f9d239bedf",
+      "slug": "khi-ho-trac-tuoi-muoi-hai",
+      "title": "Khi Họ Trạc Tuổi Mười Hai",
+      "subtitle": "Tuổi niên thiếu thật sự của những người mở đường",
+      "description": "Tiểu sử văn học kể về thời niên thiếu đầy vụng về, hoài nghi và khoảnh khắc tìm thấy lẽ sống của Faraday, Marie Curie, Leonardo da Vinci, Hải Thượng Lãn Ông, Yersin, Lương Định Của.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Dòng chảy Nhân loại + Hiểu mình & Trưởng thành · Tiểu sử & Người mở đường",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 16,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.5",
+        "secondaryLines": [
+          "IV.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "chan-dung-nghe-nghiep"
+      }
+    },
+    {
+      "id": "8a532e6d-156e-5c36-b52a-e84827469d4a",
+      "slug": "nhung-con-duong-noi-the-gioi",
+      "title": "Những Con Đường Nối Thế Giới",
+      "subtitle": "Con đường Tơ lụa, Hải trình Gia vị và thương cảng cổ",
+      "description": "Lịch sử giao thương qua Con đường Tơ lụa, Hải trình Gia vị Đông Nam Á, thương cảng Hội An – Óc Eo và những chuyến tàu đổi thay bản đồ nhân loại.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Dòng chảy Nhân loại + Thế giới Hôm nay · Giao thương & Bản đồ nhân loại",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 17,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "II",
+        "primaryLine": "II.1",
+        "secondaryLines": [
+          "II.4",
+          "III.2"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "lich-su-phat-kien"
+      }
+    },
+    {
+      "id": "a0aae9d8-606b-57bb-b467-4c93c89a3ef6",
+      "slug": "tu-chiec-vi-nho-ra-the-gioi-lon",
+      "title": "Từ Chiếc Ví Nhỏ Ra Thế Giới Lớn",
+      "subtitle": "Kinh tế học kể chuyện về đồng tiền và sức lao động",
+      "description": "Kinh tế học kể chuyện — từ vỏ ốc biển đến tiền kỹ thuật số, vì sao giá ổ bánh mì tăng, hành trình một chiếc áo thun đi qua 5 quốc gia và ý nghĩa sức lao động của cha mẹ.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Thế giới Hôm nay · Kinh tế học đời thường & Đồng tiền",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 18,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.2",
+        "secondaryLines": [
+          "V.3"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "ed43b2fe-da29-5bc4-932a-6a332f675b70",
+      "slug": "luat-choi-cua-xa-hoi-van-minh",
+      "title": "Luật Chơi Của Xã Hội Văn Minh",
+      "subtitle": "Luật pháp, công bằng, quyền và trách nhiệm công dân",
+      "description": "Qua những phiên tòa giả định và câu chuyện đời thực, giải thích vì sao con người cần luật pháp, công bằng, quyền trẻ em và tự do đi liền trách nhiệm công dân.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Thế giới Hôm nay + Tư duy & Triết học · Luật lệ & Công dân",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 19,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.3",
+        "secondaryLines": [
+          "VI.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "doi-thoai-suy-tuong"
+      }
+    },
+    {
+      "id": "3cf9b185-8f89-5053-b77e-0dfc5a0e650b",
+      "slug": "mot-ngay-trong-the-gioi-nghe-nghiep",
+      "title": "Một Ngày Trong Thế Giới Nghề Nghiệp",
+      "subtitle": "Chân dung sống động các nghề nghiệp đương đại",
+      "description": "Theo chân thật một ca trực bác sĩ cấp cứu, kỹ sư cầu đường, kiến trúc sư, nhà khảo cổ, nhà thiết kế trò chơi hay kỹ sư AI để hiểu người lớn thực sự giải quyết vấn đề gì mỗi ngày.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Thế giới Hôm nay · Nghề nghiệp & Chân trời tương lai",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 20,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.4",
+        "secondaryLines": [
+          "IV.4"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "chan-dung-nghe-nghiep"
+      }
+    },
+    {
+      "id": "a43d0273-18f1-5561-80ec-5fea79c1a772",
+      "slug": "the-gioi-ben-trong-minh",
+      "title": "Thế Giới Bên Trong Mình",
+      "subtitle": "Tâm lý học thiếu niên ấm áp, không phán xét",
+      "description": "Tâm lý học thiếu niên không phán xét — đọc tên sự cô đơn, nỗi sợ bị bỏ lại, áp lực so sánh mạng xã hội, lòng tự trọng đích thực và bản lĩnh đi qua thất bại.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Hiểu mình & Trưởng thành · Nội tâm, Cảm xúc & Bản lĩnh",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 21,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.2",
+        "secondaryLines": [
+          "III.1"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "doi-thoai-suy-tuong"
+      }
+    },
+    {
+      "id": "bfc47b99-2532-5b07-b8c5-cc1083b40d3a",
+      "slug": "nhung-chiec-cau-giua-chung-ta",
+      "title": "Những Chiếc Cầu Giữa Chúng Ta",
+      "subtitle": "Tình bạn, gia đình, ranh giới cá nhân và thấu cảm",
+      "description": "Kể đa điểm nhìn về tình bạn rạn nứt, áp lực đám đông, cách giữ ranh giới cá nhân, rung động đầu đời trong trẻo và thấu hiểu nỗi lo không nói thành lời của bố mẹ.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Hiểu mình & Trưởng thành · Tình bạn, Gia đình & Thấu cảm",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 22,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.3",
+        "secondaryLines": [
+          "IV.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "doi-thoai-suy-tuong"
+      }
+    },
+    {
+      "id": "f551f7c4-ee48-5361-a530-87711d01bea1",
+      "slug": "la-ban-cua-nguoi-tu-chu",
+      "title": "La Bàn Của Người Tự Chủ",
+      "subtitle": "Khoa học tập trung sâu, ghi nhớ và thói quen tự học",
+      "description": "Khoa học thần kinh về sự tập trung sâu, cách bộ não ghi nhớ bền vững không học vẹt, nghệ thuật đặt câu hỏi tự học và xây dựng thói quen nhỏ mỗi ngày.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Hiểu mình & Trưởng thành + Tư duy & Triết học · Tự học sâu & Tự chủ",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 23,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "IV",
+        "primaryLine": "IV.4",
+        "secondaryLines": [
+          "IV.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "e135f74b-1536-5658-86a5-210c1fce5d65",
+      "slug": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi",
+      "title": "Lịch Sử Ngon Lành Của Muối, Trà & Gia Vị",
+      "subtitle": "Hành trình văn hóa và đại dương của nguyên liệu góc bếp",
+      "description": "Những nguyên liệu quen thuộc trong bếp Việt và thế giới đã từng mở ra các cuộc thám hiểm đại dương và định hình văn hóa ăn uống của nhân loại ra sao.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–17 tuổi",
+      "genreTag": "Đời sống & Thực hành + Dòng chảy Nhân loại · Văn hóa ẩm thực & Gia vị",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 24,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
+        "secondaryLines": [
+          "II.4"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "lich-su-phat-kien"
+      }
+    },
+    {
+      "id": "55b0b212-e0de-52a0-bd37-23d7c8a65258",
+      "slug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
+      "title": "Góc Nhỏ Tinh Tươm & Đôi Tay Tạo Tác",
+      "subtitle": "Niềm vui thủ công, trồng cây và chăm sóc không gian sống",
+      "description": "Niềm vui tự tay chăm một chậu cây trên bệ cửa, khâu lại chiếc cúc áo, đóng một kệ gỗ nhỏ, sắp xếp căn phòng thoáng đãng và sống tối giản tinh tế.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "8–15 tuổi",
+      "genreTag": "Đời sống & Thực hành · Đôi tay khéo léo & Không gian sống",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 25,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.2",
+        "secondaryLines": [
+          "VII.5"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "74b4a8ea-89b5-573f-8be0-8ab4e219e7ec",
+      "slug": "binh-tinh-xoay-xo-giua-doi-thuc",
+      "title": "Bình Tĩnh Xoay Xở Giữa Đời Thực",
+      "subtitle": "Kỹ năng an toàn, sơ cứu và tự lập trong đời sống",
+      "description": "Cẩm nang kể chuyện tình huống về an toàn và tự lập thực tế — sơ cứu cơ bản, xử lý khi lạc đường, an toàn điện – nước, ứng phó thiên tai và bảo vệ bản thân nơi công cộng.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Đời sống & Thực hành · Kỹ năng an toàn & Tự lập",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 26,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.3",
+        "secondaryLines": [
+          "IV.4"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "8695cda1-bfc2-5cf0-a189-f8f81369ae8e",
+      "slug": "phia-sau-vach-dich",
+      "title": "Phía Sau Vạch Đích",
+      "subtitle": "Chuyện đẹp về ý chí và tinh thần cao thượng trên đấu trường",
+      "description": "Những câu chuyện xúc động trong lịch sử Olympic, bóng đá, điền kinh, leo núi và cờ vua — nơi thất bại cao thượng đôi khi lớn lao hơn tấm huy chương vàng.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–17 tuổi",
+      "genreTag": "Đời sống & Thực hành + Hiểu mình & Trưởng thành · Tinh thần thể thao",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 27,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.4",
+        "secondaryLines": [
+          "IV.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "chan-dung-nghe-nghiep"
+      }
+    },
+    {
+      "id": "f08793be-a4c8-5a86-805b-2dcbf2fe5ae7",
+      "slug": "nhung-la-thu-tu-khu-vuon-triet-hoc",
+      "title": "Những Lá Thư Từ Khu Vườn Triết Học",
+      "subtitle": "Hành trình lịch sử tư tưởng gần gũi với người trẻ Việt",
+      "description": "Hành trình kể chuyện lịch sử tư tưởng từ Socrates, Khổng Tử, Đức Phật, Khắc kỷ tới triết học hiện đại, khơi mở suy ngẫm nhân sinh gần gũi với người trẻ.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Tư duy & Triết học · Lịch sử tư tưởng & Triết học nhân sinh",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 28,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VI",
+        "primaryLine": "VI.1",
+        "secondaryLines": [
+          "II.5"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "deep",
+        "narrativeForm": "doi-thoai-suy-tuong"
+      }
+    },
+    {
+      "id": "324debbb-866f-52fa-a70a-638703298cf0",
+      "slug": "chiec-kinh-lup-cua-tri-oc",
+      "title": "Chiếc Kính Lúp Của Trí Óc",
+      "subtitle": "Nhận diện thiên kiến nhận thức và lỗi ngụy biện đời thường",
+      "description": "Giải mã 25 thiên kiến nhận thức và lỗi ngụy biện mà bộ não con người hay mắc phải nhất trong trường học, quảng cáo và tranh luận hằng ngày.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Tư duy & Triết học + Thế giới Hôm nay · Tư duy phản biện & Ngụy biện",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 29,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VI",
+        "primaryLine": "VI.2",
+        "secondaryLines": [
+          "III.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "62ea581b-9902-53f1-9410-538bb687b7d7",
+      "slug": "nhung-con-so-ke-chuyen-dem",
+      "title": "Những Con Số Kể Chuyện Đêm",
+      "subtitle": "Vẻ đẹp của tư duy toán học, mật mã và xác suất không công thức",
+      "description": "Từ sự ra đời của con số 0, mật mã cổ điển, nghịch lý ngày sinh nhật đến cách tư duy xác suất giúp ta bớt lo âu và ra quyết định sáng suốt.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–17 tuổi",
+      "genreTag": "Tư duy & Triết học + Thiên nhiên & Vũ trụ · Tư duy toán học & Xác suất",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 30,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VI",
+        "primaryLine": "VI.3",
+        "secondaryLines": [
+          "I.4"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "lich-su-phat-kien"
+      }
+    },
+    {
+      "id": "17fd4fb0-b84c-5f68-9218-500451603e1b",
+      "slug": "gu-thoi-trang-va-phong-cach",
+      "title": "GU. — Thời Trang, Màu Sắc & Nghệ Thuật Phong Cách",
+      "subtitle": "Cảm thụ thẩm mỹ, màu sắc và phong cách sống cho người trẻ",
+      "description": "Sách giáo dục thẩm mỹ giúp người trẻ phát triển đôi mắt quan sát, hiểu quy luật màu sắc – chất liệu, định hình bản sắc cá nhân và tiêu dùng thông minh.",
+      "author": "Lê Thanh Uyên",
+      "illustrator": "Xưởng Mỹ Thuật & Thiết Kế GU.",
+      "ageRange": "11–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Đời sống & Thực hành · Thẩm mỹ, Màu sắc & Phong cách",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 31,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.5",
+        "secondaryLines": [
+          "V.2",
+          "IV.1",
+          "III.2"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "0cd1dccf-028a-5f67-ac32-086b17071d4b",
+      "slug": "nhung-huyen-thoai-thuo-binh-minh",
+      "title": "Những Huyền Thoại Thuở Bình Minh",
+      "subtitle": "Thần thoại thế giới và sử thi Á Đông kể lại giàu nhân văn",
+      "description": "Thần thoại Hy Lạp, Bắc Âu, Ai Cập, Ấn Độ và sử thi Á Đông kể lại bằng ngôn ngữ văn chương điềm đạm, giải mã gốc rễ các điển tích văn hóa thế giới.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Dòng chảy Nhân loại · Thần thoại & Sử thi",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 32,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.1",
+        "secondaryLines": [
+          "II.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai"
+      }
+    },
+    {
+      "id": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
+      "slug": "den-khuya-doc-truyen-kinh-dien",
+      "title": "Đèn Khuya Đọc Truyện Kinh Điển",
+      "subtitle": "Tuyển tập truyện ngắn kinh điển thế giới & Việt Nam trước giờ ngủ",
+      "description": "Tuyển tập truyện ngắn và kiệt tác văn chương thế giới & Việt Nam thuộc phạm vi công cộng, biên dịch mới vừa vặn cho 18 phút lắng nghe mỗi tối.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Văn chương kinh điển kể đêm",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 33,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "IV.3"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai"
+      }
+    },
+    {
+      "id": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
+      "slug": "bien-nien-su-xu-mu-suong",
+      "title": "Biên Niên Sử Xứ Mù Sương",
+      "subtitle": "Tiểu thuyết phiêu lưu kỳ ảo dài kỳ nguyên bản Đồi Mơ",
+      "description": "Series hư cấu phiêu lưu kỳ ảo – nhân văn viết độc quyền cho thính giả Đồi Mơ, nơi thế giới và dàn nhân vật trưởng thành cùng người nghe qua nhiều mùa.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–15 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Giải trí & Kỳ thú · Truyện hư cấu độc quyền",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 34,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.3",
+        "secondaryLines": [
+          "VIII.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "du-ky-nhap-vai"
+      }
+    },
+    {
+      "id": "a1ee560c-01b7-58c5-965b-a29737471242",
+      "slug": "tieng-cuoi-duoi-tan-soi",
+      "title": "Tiếng Cười Dưới Tán Sồi",
+      "subtitle": "Truyện cười thông minh dân gian và chuyện hóm hỉnh học trò",
+      "description": "Tuyển chọn truyện cười thông minh dân gian Việt Nam & thế giới cùng những mẩu chuyện tuổi học trò trong sáng giúp xả sạch mệt mỏi trước giờ ngủ.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "8–16 tuổi",
+      "genreTag": "Giải trí & Kỳ thú · Tiếng cười đêm & Chuyện hóm hỉnh",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 35,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VIII",
+        "primaryLine": "VIII.1",
+        "secondaryLines": [
+          "VII.4"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "hai-huoc-di-dom"
+      }
+    },
+    {
+      "id": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
+      "slug": "cau-lac-bo-tham-tu-dem-khuya",
+      "title": "Câu Lạc Bộ Thám Tử Đêm Khuya",
+      "subtitle": "Những vụ án suy luận logic thanh lịch trước giờ ngủ",
+      "description": "Những vụ án suy luận thanh lịch về mật thư thất lạc, bức tranh biến mất và manh mối bất ngờ — không máu me kinh dị, để người nghe cùng suy đoán nhẹ nhàng.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Giải trí & Kỳ thú + Tư duy & Triết học · Trinh thám suy luận",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 36,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VIII",
+        "primaryLine": "VIII.2",
+        "secondaryLines": [
+          "VI.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "trinh-tham-bi-an"
+      }
+    },
+    {
+      "id": "51a15f72-f294-5686-9630-fa9a9a342c00",
+      "slug": "ho-so-nhung-bi-an-chua-khep-lai",
+      "title": "Hồ Sơ Những Bí Ẩn Chưa Khép Lại",
+      "subtitle": "Những bí ẩn lịch sử và tự nhiên dưới lăng kính khoa học",
+      "description": "Khám phá bản thảo mật mã Voynich, tượng đá đảo Phục Sinh, thành phố cổ dưới đáy biển và các hiện tượng tự nhiên kỳ lạ với tinh thần tôn trọng bằng chứng khoa học.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Giải trí & Kỳ thú + Thiên nhiên & Vũ trụ · Bí ẩn lịch sử & Tự nhiên",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 37,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VIII",
+        "primaryLine": "VIII.2",
+        "secondaryLines": [
+          "I.2",
+          "II.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "trinh-tham-bi-an"
+      }
+    },
+    {
+      "id": "bfc0f544-cb4e-5947-b800-bb967fbea676",
+      "slug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
+      "title": "Mười Hai Chòm Sao & Con Giáp Kể Chuyện",
+      "subtitle": "Truyền thuyết bầu trời, lịch tiết khí và sắc màu tính cách văn minh",
+      "description": "Giải mã văn hóa 12 Chòm sao phương Tây, 12 Con giáp và 24 Tiết khí phương Đông qua truyền thuyết bầu trời và tâm lý tính cách tích cực — không bói toán mê tín.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "9–17 tuổi",
+      "genreTag": "Giải trí & Kỳ thú + Văn chương & Nghệ thuật · Chòm sao, Con giáp & Biểu tượng",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 38,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VIII",
+        "primaryLine": "VIII.3",
+        "secondaryLines": [
+          "I.1",
+          "VII.1"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "bieu-tuong-van-hoa"
+      }
+    },
+    {
+      "id": "0505125c-9ec9-5a0b-b66d-8fa2bfea10e3",
+      "slug": "the-gioi-that-ky-quac",
+      "title": "Thế Giới Thật Kỳ Quặc!",
+      "subtitle": "Chuyện lạ có thật, phát minh tình cờ và hậu trường biểu tượng tuổi trẻ",
+      "description": "Những phát minh tình cờ làm đổi thay thế giới, kỷ lục tự nhiên khó tin và câu chuyện hậu trường ra đời Lego, Doraemon, Studio Ghibli, cờ vua.",
+      "author": "Nancy & Liti",
+      "illustrator": "",
+      "ageRange": "8–16 tuổi",
+      "genreTag": "Giải trí & Kỳ thú + Thế giới Hôm nay · Chuyện lạ có thật & Văn hóa trẻ",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "rosewood",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 39,
+      "status": "published",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VIII",
+        "primaryLine": "VIII.4",
+        "secondaryLines": [
+          "I.4"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "lich-su-phat-kien"
       }
     }
   ],
@@ -1210,7 +2148,7 @@
       "id": "9687a97b-a977-45cd-8348-9519596f7444",
       "bookId": "9cab434a-469d-4696-99e1-54227d975231",
       "title": "Cuốn 2: Đôi Bàn Tay Khéo Của Những Làng Nghề Xưa",
-      "description": "Tinh hoa thủ công Việt kể cho trẻ nhỏ",
+      "description": "Tinh hoa thủ công Việt kể trước giờ đi ngủ",
       "coverUrl": "",
       "sortOrder": 2,
       "createdAt": "2026-12-04T17:04:10.052Z",
@@ -2752,10 +3690,10 @@
         "primaryPillar": "I",
         "primaryLine": "I.3",
         "secondaryLines": [
-          "VI.1",
+          "VII.3",
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -2807,10 +3745,10 @@
         "primaryPillar": "I",
         "primaryLine": "I.3",
         "secondaryLines": [
-          "V.1",
+          "VI.1",
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -2874,7 +3812,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -2934,7 +3872,7 @@
         "secondaryLines": [
           "I.2"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -2996,7 +3934,7 @@
         "secondaryLines": [
           "I.2"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3048,7 +3986,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3104,7 +4042,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3159,7 +4097,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3211,9 +4149,9 @@
         "primaryPillar": "I",
         "primaryLine": "I.3",
         "secondaryLines": [
-          "V.1"
+          "VI.1"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3267,7 +4205,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3320,7 +4258,7 @@
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "child_4_10",
+        "audienceBand": "foundation_8_11",
         "recommendedGrades": [
           1,
           2,
@@ -3629,12 +4567,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3680,12 +4618,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3734,12 +4672,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3786,12 +4724,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3838,12 +4776,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "II.1"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3889,12 +4827,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3940,12 +4878,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -3990,13 +4928,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3",
+          "II.4",
           "II.1"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4045,13 +4983,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.3",
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4097,12 +5035,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4148,13 +5086,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3",
+          "II.4",
           "II.1"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4199,12 +5137,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4250,12 +5188,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4300,12 +5238,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4350,13 +5288,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4",
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4402,12 +5340,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.3"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4460,12 +5398,12 @@
       "updatedAt": "2026-11-28T02:20:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4512,13 +5450,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4",
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4564,13 +5502,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4",
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4621,13 +5559,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3",
+          "II.4",
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4672,12 +5610,12 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4723,13 +5661,13 @@
       "updatedAt": "2026-11-27T14:55:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
-          "II.3",
+          "II.4",
           "I.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4776,13 +5714,13 @@
       "updatedAt": "2026-11-28T02:20:00.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
-        "primaryPillar": "IV",
-        "primaryLine": "IV.4",
+        "primaryPillar": "V",
+        "primaryLine": "V.1",
         "secondaryLines": [
           "I.4",
-          "II.3"
+          "II.4"
         ],
-        "audienceBand": "bridge_8_12",
+        "audienceBand": "core_9_15",
         "recommendedGrades": [
           3,
           4,
@@ -4948,7 +5886,7 @@
         "primaryLine": "IV.1",
         "secondaryLines": [
           "I.1",
-          "V.1"
+          "VI.1"
         ],
         "narrativeForm": "nghe-thuat-nhan-van",
         "recommendedNote": "Giao thoa giữa âm học, vật liệu tự nhiên và nghệ thuật sống"
@@ -4974,7 +5912,7 @@
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
-        "audienceBand": "teen_11_15",
+        "audienceBand": "mature_12_18",
         "listeningRhythm": "curious_evening",
         "cognitiveDensity": "gentle"
       }
@@ -4999,7 +5937,7 @@
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
-        "audienceBand": "teen_11_15",
+        "audienceBand": "mature_12_18",
         "listeningRhythm": "curious_evening",
         "cognitiveDensity": "gentle"
       }
@@ -5013,14 +5951,14 @@
       "summary": "Những cột đá chữ T nặng 16 tấn chạm khắc thú rừng ở Thổ Nhĩ Kỳ",
       "categoryTag": "Khảo cổ học",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/cover.jpg",
-      "contentMarkdown": "# Tập 01: Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp\n\nGió cao nguyên thổi khô qua sườn đồi đá vôi trọc cách thị trấn Şanlıurfa ở đông nam Thổ Nhĩ Kỳ chừng mười lăm ki-lô-mét. Người chăn cừu vùng này từ lâu quen gọi gò đất tròn ấy là Göbekli Tepe, cái tên nôm na có nghĩa là Đồi Bụng Phệ, bởi dáng đồi nhô lên giữa bình nguyên phẳng lì như một chiếc bát úp. Suốt hàng trăm năm, dấu guốc cừu và bánh xe bò lăn qua những chỏm đá trắng lộ thiên trên đỉnh đồi mà chẳng mấy ai bận tâm. Ba thập kỷ trước buổi chiều tháng Mười năm 1994 ấy, một đoàn khảo cổ người Mỹ từng dừng chân khảo sát vội rồi ghi gọn vài dòng vào sổ tay rằng đây chỉ là một nghĩa trang bỏ hoang thời trung cổ, không bõ công mang cuốc xẻng lên đồi.\n\nNhưng khi nhà khảo cổ học người Đức Klaus Schmidt bước chậm dọc theo sườn dốc, mắt ông khựng lại trước thứ nằm lăn lóc ngay dưới đế giày. Hàng nghìn mảnh đá lửa sẫm màu sắc cạnh rải kín lớp đất đỏ, cạnh vỡ còn ánh nét ghè sắc của bàn tay người tiền sử chứ tuyệt nhiên không thể thuộc về thời trung cổ. Ông quỳ xuống bên một phiến đá vôi phẳng lì tưởng như tấm bia nhỏ, dùng đầu bay gạt nhẹ lớp bụi khô quanh mép đá. Tảng đá không hề cụt đuôi dưới vài tấc đất; thân đá tiếp tục ăn sâu thẳng đứng vào lòng đồi với bờ cạnh hẹp hơn, để lộ dần hình dáng một chữ T bằng đá nguyên khối. Khoảnh khắc ngón tay ông chạm tới vệt đục cổ xưa dưới lớp đất bụi ấy, một chương sử tưởng đã đóng gáy bỗng mở bung ra.\n\n![Nhà khảo cổ quỳ bên sườn đồi đá vôi phủ sương sớm nhẹ tay quét lớp bụi phủ quanh mép cột đá chôn ngầm](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg)\n\n***\n\nQua những mùa khai quật nối tiếp nhau khi từng thước đất sét đỏ được bóc xuống cẩn trọng bằng xô nhỏ và chổi lông, một quần thể kiến trúc đồ sộ bằng đá dần lộ diện từ lòng đồi. Những bức tường đá dựng xếp khít tạo thành những vòng tròn có đường kính lên tới hai mươi mét, ôm trọn không gian kín ở giữa. Đứng dọc theo mép tường là những cột đá vôi chữ T cao khoảng bốn mét, tất cả cùng quay mặt về hai cột trung tâm sừng sững ở chính giữa vòng tròn, cao tới năm mét rưỡi và nặng từ mười đến mười sáu tấn mỗi khối.\n\n![Vòng tường đá cổ xếp vòng tròn với những cột chữ T hướng mặt vào cặp cột trung tâm dưới nắng sớm cao nguyên](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_02.jpg)\n\nKhi những mẩu than củi và tàn tích hữu cơ lấy từ lớp vữa đất tầng sâu nhất được đưa vào buồng đo đồng vị phóng xạ các-bon, phòng thí nghiệm trả về dãy niên đại khiến giới sử học lặng người: khoảng năm 9.600 đến năm 8.200 trước Công nguyên. Con số hơn mười một nghìn năm tuổi ấy lùi sâu đến mức làm những tượng đài quen thuộc nhất của nhân loại bỗng hóa trẻ măng. Lúc những người thợ Ai Cập đầu tiên bắt đầu đặt khối đá nền cho Đại Kim tự tháp Giza, những cột đá trên ngọn đồi vùng Anatolia này đã già hơn bảy thiên niên kỷ và bị chôn kín dưới đất từ rất lâu; ngay cả vòng đá Stonehenge ở nước Anh cũng xuất hiện muộn hơn nơi đây hơn sáu nghìn năm.\n\nBối cảnh của thế giới vào thiên niên kỷ thứ mười trước Công nguyên càng làm ngọn đồi đá trở nên khó hiểu theo lẽ thường. Khi ấy, Kỷ Băng hà cuối cùng vừa mới khép lại chưa lâu. Khí hậu trên dải đất Thượng Lưỡng Hà thuộc vòng cung Lưỡi liềm Màu mỡ bắt đầu ấm và ẩm dần lên, biến những thảo nguyên khô lạnh trước đó thành một miền đồng cỏ lộng gió đầy nhựa sống, nơi những rặng dẻ cười, hạnh nhân dại và những vạt lúa mì einkorn hoang dã mọc xanh theo triền thung lũng.\n\n![Đàn linh dương hoang dã đi ngang thảm lúa mì dại trên thảo nguyên Thượng Lưỡng Hà dưới những tán dẻ cười cổ thụ](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg)\n\nCon người đi lại trên những triền thung lũng ấy thuộc về thời kỳ đồ đá mới tiền gốm. Trên tay họ chưa hề có một mẩu đồng đỏ, đồng thau hay sắt thép nào; cũng chưa có lò nung đất sét thành nồi niêu, chưa có bánh xe lăn trên mặt đất và chưa hề có bò kéo hay lừa thồ được thuần hóa. Cuộc sống hằng ngày của họ vẫn trôi theo bước chân săn bắt đàn linh dương gazelle, lợn rừng, bò rừng hoang dã di cư qua bình nguyên Harran và thu hái hạt ngũ cốc mọc tự nhiên sau mùa mưa. Một câu hỏi lặng lẽ đặt ra giữa những vòng tròn đá: không một công cụ kim loại nào trong tay, những cộng đồng săn bắt hái lượm ấy đã cắt rời khỏi sườn núi, kéo qua dốc đá và dựng thẳng đứng những khối đá nặng ngang chiếc xe tải bằng cách nào.\n\n***\n\nCâu trả lời không nằm ở lời đồn huyền bí nào, mà nằm trơ gan ngay trên mỏ đá vôi lộ thiên cách đỉnh đồi chỉ vài trăm bước chân. Giữa bãi đá trắng lóa nắng chiều, các nhà khảo cổ bắt gặp một cột đá hình chữ T khổng lồ vẫn còn dính nguyên phần đáy vào nền núi đá gốc, dài gần bảy mét và ước nặng chừng năm mươi tấn. Bao quanh thân khối đá là một rãnh đục sâu chạy thẳng tắp như nét bút vạch trên giấy, bị bỏ dở nửa chừng ngay khi một vết nứt ngầm chạy ngang thớ đá. Hiện vật dang dở ấy vô tình lưu giữ nguyên vẹn bản thiết kế kỹ thuật khai thác đá của mười một thiên niên kỷ trước.\n\nNgười xưa không chở đá từ miền xa xôi nào tới. Họ chọn ngay những tầng đá vôi nằm ngang bao quanh sườn đồi, rồi mang về từ các mỏ đá núi lửa cách đó hàng chục ki-lô-mét những hòn đá bazan đen đặc, nặng và cứng hơn hẳn đá vôi. Hàng chục người thợ ngồi nối nhau dọc theo đường vạch, giữ nhịp tay gõ đều từng nhát đá bazan xuống mặt đá mềm hơn, khoét thành rãnh bao quanh thân cột cho tới khi chạm tới độ sâu mong muốn. Đến lúc tách khối, họ đóng chặt những nêm gỗ khô vào khe đáy rồi đổ nước cho thớ gỗ trương nở ra, mượn sức căng âm thầm của tự nhiên mà bẩy rời tảng đá nặng hàng chục tấn khỏi nền núi.\n\n![Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg)\n\nTảng đá vừa tách khỏi đá gốc liền được đẩy lên những thân cây thẳng đặt ngang làm con lăn, buộc dây thừng bện từ sợi thực vật hai bên mạn để hàng trăm bàn tay cùng kéo nhích từng gang tay men theo triền dốc về phía công trường. Tại tâm vòng tròn, một hố móng hình chữ nhật đã được khoét sẵn vào đá nền. Từ bờ đất đắp cao dần bên cạnh, những chiếc đòn bẩy bằng thân gỗ chắc lần lượt nâng đầu tảng đá dựng thẳng vào hố, rồi đá vụn trộn đất sét được nêm chặt bốn phía giữ cho cột đứng vững qua hàng trăm thế kỷ động đất.\n\nNhưng phần làm bàn tay nhà khảo cổ phải nín thở lâu nhất lại nằm ngay trên mặt đá mịn vừa dựng xong. Dưới tia nắng xiên cuối chiều cao nguyên Anatolia, thân cột đá vôi bừng lên cả một thế giới động vật sống động đến lạ lùng: những bầy rắn trườn uốn lượn dọc mép đá, con cáo đuôi xù chồm lên, lợn rừng nhe nanh, bầy sếu, vịt trời, bò rừng và bọ cạp đen. Soi kỹ dưới kính lúp khảo cổ, người ta mới thấy sự nhẫn nại khủng khiếp đằng sau những nét chạm ấy. Người thợ thời tiền sử không khắc nét chìm xuống đá. Họ cầm những mảnh đá lửa vát sắc như dao cạo, gọt bỏ từng lớp đá vôi trên cả khoảng mặt phẳng rộng lớn xung quanh hình vẽ, hạ thấp mặt nền đi vài cen-ti-mét để hình con thú tự động nổi vồng lên như một bức phù điêu thực thụ. Chỉ một nhát đục trượt tay làm gãy chiếc chân cáo hay cánh chim đang nổi là cả công sức hàng tuần bên khối đá coi như hỏng hẳn.\n\n![Ánh nắng xiên rọi lên bề mặt đá vôi lộ rõ bức phù điêu con cáo và rắn cuộn mình nổi trên nền đá được gọt hạ xung quanh](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_05.jpg)\n\nVà chính bản thân hình dáng chữ T của những cột đá ấy cũng không phải cột trống vô hồn. Khi các nhà nghiên cứu chắp nối từng chi tiết chạm nổi trên cặp cột trung tâm cao năm mét rưỡi ở Công trình D, vòng tròn được bảo tồn nguyên vẹn nhất tại di chỉ, một quy luật thầm lặng dần hiện rõ: đầu ngang vươn ra phía trước là gương mặt nhìn nghiêng không miệng mắt, thân thẳng đứng bên dưới là vóc người cao lớn. Dọc theo hai mạn sườn của Cột 18 và Cột 31, hai cánh tay mảnh gập nhẹ ở khuỷu rồi vươn ra phía trước bụng, chụm gọn hai bàn tay đủ năm ngón chạm vào nhau ngay trên chiếc thắt lưng chạm khóa vuông tinh xảo. Từ thắt lưng ấy buông rủ xuống một tấm khố mang hình dáng bộ da cáo. Cả vòng tròn những cột đá nặng hàng chục tấn bỗng biến thành một vòng quây trầm mặc của những dáng người khổng lồ vô diện, đứng quay mặt nhìn nhau qua bóng tối nghìn năm.\n\nNgay trong vòng tường bao của Công trình D ấy còn đứng lặng một tấm bia khiến nhiều thế hệ học giả phải cúi xuống tranh luận: Cột 43, thường gọi là Phiến đá Kền kền. Bề mặt đá dày đặc những ký hiệu chia tầng rành mạch như một trang biên niên bằng hình ảnh. Trên tầng cao nhất là ba khối vòm có quai giống hình những chiếc túi xách xếp ngang hàng cùng bóng chim nước và bọ cạp; giữa thân bia là một con kền kền sải rộng đôi cánh nâng một đĩa tròn nhẵn bên trên; xuống tới chân cột lại hiện ra một con bọ cạp lớn đặt cạnh dáng người nhỏ bé không đầu. Nhiều người từng liên hệ hình bóng con kền kền ấy với tập tục mai táng trên cao và nghi thức lưu giữ hộp sọ tổ tiên phổ biến tại vùng Cận Đông cổ đại, nơi cánh chim trời được tin là cầu nối đưa linh hồn rời mặt đất; một số nhóm khác lại thử đối chiếu vị trí những loài vật trên đá với bản đồ sao đêm thời Băng hà, dù khảo cổ học chính thống vẫn giữ sự dè dặt khoa học vì chưa đủ chứng cứ xác thực. Nhưng dù giải mã theo lối nào, trật tự dày đặc trên Cột 43 vẫn chứng minh con người mười một nghìn năm trước đã biết kể chuyện bằng hệ thống biểu tượng phức tạp, lâu rất lâu trước khi nét khắc hình nêm đầu tiên ra đời trên bảng đất sét Lưỡng Hà.\n\n![Cột đá 43 mang phù điêu cánh chim kền kền, đĩa tròn và bọ cạp đứng đối diện cột trung tâm trong bóng chiều Công trình D](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_06.jpg)\n\n***\n\nChỉ riêng sự hiện diện của những cột đá nặng hơn chục tấn ấy đã làm sụp đổ một niềm tin tưởng chừng không thể lay chuyển suốt thế kỷ hai mươi. Trước năm 1994, gần như mọi cuốn sách sử đều dạy một con đường một chiều: con người trước hết phải biết gieo hạt lúa mì, thuần hóa bò dê để tạo ra lương thực dư thừa, định cư thành làng xóm đông đúc, rồi sau đó mới đủ thời gian và nhân lực để tụ họp xây nên những công trình tôn giáo lớn lao.\n\nThế nhưng đất đá ở Göbekli Tepe lại kể câu chuyện ngược chiều hoàn toàn. Trong hàng trăm nghìn mảnh xương thú đào lên từ mọi tầng đất quanh vòng đá, từ xương linh dương gazelle tới bò rừng aurochs và lợn rừng, các nhà động vật học không tìm thấy lấy một dấu vết biến đổi khung xương của loài vật nuôi thuần hóa; những hạt ngũ cốc cháy sém sót lại trong lớp tro cũng thuần nhất là giống mọc hoang tự nhiên. Con người đã biết điều phối hàng trăm lao động, cắt cử thợ đá, thợ chạm, người đan dây và thợ săn nuôi cả công trường suốt nhiều mùa ròng trước khi cuộc Cách mạng Nông nghiệp bén rễ trên mặt đất. Chính khát vọng tụ họp cộng đồng, nghi lễ và ký ức chung đã kéo con người lại gần nhau quanh một ngọn đồi đá, tạo tiền đề cho lối sống định cư dài lâu sau này.\n\nThế mà câu chuyện khảo cổ chưa dừng lại ở cú lật thứ nhất. Trong hơn một thập kỷ gần đây, nhóm nghiên cứu của Viện Khảo cổ học Đức do nhà khảo cổ Lee Clare dẫn đầu, phối hợp cùng các chuyên gia Thổ Nhĩ Kỳ, đã mở rộng những hố khai quật mới và lật lại ngay chính hình dung của thế hệ khám phá đầu tiên. Suốt gần hai mươi năm, người ta thường mường tượng Göbekli Tepe như một thánh địa lộ thiên hoàn toàn vắng bóng người ở, quanh năm phơi mình dưới nắng gió khô khát, nơi các bộ lạc chỉ tìm tới cúng tế vài ngày theo mùa rồi tan rã.\n\nNhững lớp đất mới bóc lên lại phơi bày một bức tranh đời sống gần gũi và ẩm ấm hơn hẳn. Dựa vào cấu trúc tường bao xếp đá chắc chắn, hàng ghế đá chạy ôm sát vòng tường và vị trí đối xứng của hai cột chữ T khổng lồ chính giữa, các kiến trúc sư khảo cổ nhận ra những vòng tròn ấy từng mang trên đầu hệ mái che kiên cố bằng gỗ rừng và đất nện; hai cột đá năm mét rưỡi đứng ở trung tâm thực chất là hai trụ cái nâng đỡ toàn bộ mái nhà lớn. Bước qua lối vào thuở ấy không phải bước ra sân trời chói nắng, mà là đi vào một gian phòng kín sâu, mát rượi mùi đất vôi, nơi ánh lửa hắt lên làm những bầy rắn, bầy cáo trên vách đá như khẽ cựa mình theo ngọn lửa bập bùng.\n\n![Không gian mái che gỗ đất nện bên trong vòng tường đá nơi hai cột trụ đỡ mái dưới ánh lửa bập bùng và bóng người ngồi lặng](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_07.jpg)\n\nChưa hết, ngọn đồi trọc ngày nay hóa ra từng giữ nước rất khéo. Ngay trên mặt nền đá vôi cạnh các vòng kiến trúc, những mũi bay khảo cổ đã chạm vào miệng hàng loạt bể chứa và rãnh dẫn nước mưa đục thẳng vào đá gốc, đủ khả năng tích trữ hàng trăm mét khối nước qua mùa khô cao nguyên. Bao quanh khu tường đá lớn còn lộ dần nền móng những căn nhà sinh hoạt thường nhật, lò sưởi còn tro than, hố rác xương thú và hàng nghìn chiếc cối đá, chày đá bazan mòn trũng lòng dùng để giã bột từ hạt ngũ cốc hoang dã. Bữa cơm thường ngày, tiếng chày giã hạt đều đặn, những mảnh đá lửa văng ra khi ghè mũi tên và nghi lễ dưới mái đá từng đan xen trong cùng một nhịp sống chung của cả một khu tụ cư lớn.\n\n![Bể chứa nước mưa đục vào nền đá vôi còn giữ mặt nước lặng sóng cạnh chiếc cối đá bazan trũng lòng](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_08.jpg)\n\nVà Göbekli Tepe cũng không đứng cô độc trên bình nguyên Harran. Dự án khảo cổ quy mô rộng mang tên Taş Tepeler, nghĩa là Những Ngọn Đồi Đá, trải khắp tỉnh Şanlıurfa đã ghi nhận hơn mười di chỉ anh em cùng thời kỳ nằm rải rác trên vòng cung đồi đá vôi. Cách đó chừng ba mươi lăm ki-lô-mét về hướng đông, di chỉ Karahan Tepe còn gây kinh ngạc với những gian phòng đục chìm trực tiếp xuống lòng đá tự nhiên cùng những pho tượng người điêu khắc ba chiều hoàn chỉnh. Mười một nghìn năm trước, cả vùng Thượng Lưỡng Hà đã gắn kết trong một mạng lưới văn hóa chung rực rỡ hơn bất kỳ trang sử cũ nào từng hình dung.\n\n***\n\nNhìn lại những chiếc cối đá bazan nằm lẫn trong tầng đất đỏ quanh bếp lửa cổ ấy, ta chợt nhìn ra một sợi dây mảnh nối thẳng từ sườn đồi Thổ Nhĩ Kỳ tới chính bữa cơm hôm nay. Khi hàng trăm con người thường xuyên quần tụ dài ngày tại những trung tâm như Göbekli Tepe hay Karahan Tepe, việc đi xa thu hái hạt cỏ dại rải rác trên đồi dần không đủ đáp ứng những chiếc cối đá xoay suốt bốn mùa. Các phân tích di truyền học hiện đại trên giống lúa mì einkorn trồng khắp thế giới đã truy ngược nguồn gốc của hạt giống đầu tiên ấy về ngay triền núi lửa Karaca Dağ nằm cách ngọn đồi đá này chỉ một quãng đường đi bộ. Những ổ bánh mì ấm nóng, những cánh đồng lúa mạch, những ngôi làng đầu tiên bên bờ sông rồi những thành phố hàng triệu người của thế kỷ hai mươi mốt đều mang trong mình mạch nước ngầm bắt nguồn từ những ngày tụ họp nơi đồi đá cổ ấy.\n\n![Lát cắt địa tầng dưới ánh trăng non nơi bông lúa mì dại mọc trên mặt đất đỏ che phủ chiếc cối đá cổ sâu bên dưới](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_09.jpg)\n\nDẫu ba mươi năm khai quật đã thay đổi nhận thức của nhân loại về buổi bình minh văn minh, ngọn đồi bụng phệ vẫn giữ lại phần lớn bí mật cho riêng mình. Những đợt quét bằng ra-đa xuyên đất quanh khu di chỉ cho thấy toàn bộ những vòng tròn đá, những bức phù điêu rắn cáo và phiến đá Kền kền mà thế giới từng trầm trồ suốt ba thập kỷ qua mới chỉ chạm tới chưa đầy mười lăm phần trăm diện tích thật của di chỉ. Dưới lớp đất đỏ yên tĩnh xung quanh mái vòm bảo vệ, hàng chục vòng tròn đá khác cùng hàng trăm cột chữ T vẫn đang ngủ nguyên ở độ sâu vài mét. Các nhà khảo cổ học ngày nay cố tình giữ nguyên phần đất ấy chưa động tới, nhường lại cho những thế hệ tương lai khi nhân loại có trong tay công cụ đọc quá khứ tinh tế mà không cần làm tổn thương mặt đất.\n\nCâu hỏi lớn về buổi chia tay của công trình cũng còn bỏ ngỏ giữa gió đêm cao nguyên. Vì sao sau gần một nghìn năm trăm năm hiện diện, những vòng tròn cột đá khổng lồ dần nhường chỗ cho những căn phòng chữ nhật nhỏ hẹp hơn, rồi toàn bộ khu di chỉ bị phủ lấp dưới hàng trăm nghìn mét khối đất vụn và xương thú? Giả thuyết phổ biến nhiều năm trước từng tin rằng chính cư dân cổ đã lặng lẽ tự tay lấp kín ngôi đền như nghi lễ khép lại một thời đại, nhưng các lát cắt địa tầng mới nhất lại gợi mở khả năng những trận trượt đất tự nhiên từ khu nhà ở bên sườn đồi cao hơn đã nhiều lần trôi xuống lấp đầy hố móng bỏ hoang.\n\nĐêm xuống chậm rãi trên cao nguyên đá vôi đông nam Thổ Nhĩ Kỳ, gió khô thổi qua mái vòm thép khẽ khàng như tiếng chổi quét bụi ngày đầu tiên năm 1994. Phía dưới mái che tối mờ, hai cột đá cao năm mét rưỡi ở Công trình D vẫn đứng im lặng giữa vòng tường đá cổ, hai bàn tay năm ngón chạm nổi khép nhẹ trước thắt lưng da cáo suốt mười một nghìn mùa trăng qua. Phần lớn câu chuyện của những người thợ đá đầu tiên trên hành tinh vẫn đang kiên nhẫn ngủ yên trong lớp đất đỏ, chờ ánh sáng hiền hòa của một ngày mai đủ hiểu để lắng nghe trọn vẹn.\n\n![Cặp cột đá chữ T đứng im lặng giữa vòng tường cổ dưới bầu trời đêm đầy sao trên cao nguyên Anatolia](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_10.jpg)",
-      "wordCount": 3295,
+      "contentMarkdown": "# Tập 01: Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp\n\nGió cao nguyên thổi khô qua sườn đồi đá vôi trọc cách thị trấn Şanlıurfa ở đông nam Thổ Nhĩ Kỳ chừng mười lăm ki-lô-mét. Người chăn cừu vùng này từ lâu quen gọi gò đất tròn ấy là Göbekli Tepe, cái tên nôm na có nghĩa là Đồi Bụng Phệ, bởi dáng đồi nhô lên giữa bình nguyên phẳng lì như một chiếc bát úp. Suốt hàng trăm năm, dấu guốc cừu và bánh xe bò lăn qua những chỏm đá trắng lộ thiên trên đỉnh đồi mà chẳng mấy ai bận tâm. Ba thập kỷ trước buổi chiều tháng Mười năm 1994 ấy, một đoàn khảo cổ người Mỹ từng dừng chân khảo sát vội rồi ghi gọn vài dòng vào sổ tay rằng đây chỉ là một nghĩa trang bỏ hoang thời trung cổ, không bõ công mang cuốc xẻng lên đồi.\n\nNhưng khi nhà khảo cổ học người Đức Klaus Schmidt bước chậm dọc theo sườn dốc, mắt ông khựng lại trước thứ nằm lăn lóc ngay dưới đế giày. Hàng nghìn mảnh đá lửa sẫm màu sắc cạnh rải kín lớp đất đỏ, cạnh vỡ còn ánh nét ghè sắc của bàn tay người tiền sử chứ tuyệt nhiên không thể thuộc về thời trung cổ. Ông quỳ xuống bên một phiến đá vôi phẳng lì tưởng như tấm bia nhỏ, dùng đầu bay gạt nhẹ lớp bụi khô quanh mép đá. Tảng đá không hề cụt đuôi dưới vài tấc đất; thân đá tiếp tục ăn sâu thẳng đứng vào lòng đồi với bờ cạnh hẹp hơn, để lộ dần hình dáng một chữ T bằng đá nguyên khối. Khoảnh khắc ngón tay ông chạm tới vệt đục cổ xưa dưới lớp đất bụi ấy, một chương sử tưởng đã đóng gáy bỗng mở bung ra.\n\n![Nhà khảo cổ quỳ bên sườn đồi đá vôi phủ sương sớm nhẹ tay quét lớp bụi phủ quanh mép cột đá chôn ngầm](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg)\n\n***\n\nQua những mùa khai quật nối tiếp nhau khi từng thước đất sét đỏ được bóc xuống cẩn trọng bằng xô nhỏ và chổi lông, một quần thể kiến trúc đồ sộ bằng đá dần lộ diện từ lòng đồi. Những bức tường đá dựng xếp khít tạo thành những vòng tròn có đường kính lên tới hai mươi mét, ôm trọn không gian kín ở giữa. Đứng dọc theo mép tường là những cột đá vôi chữ T cao khoảng bốn mét, tất cả cùng quay mặt về hai cột trung tâm sừng sững ở chính giữa vòng tròn, cao tới năm mét rưỡi và nặng từ mười đến mười sáu tấn mỗi khối.\n\n![Vòng tường đá cổ xếp vòng tròn với những cột chữ T hướng mặt vào cặp cột trung tâm dưới nắng sớm cao nguyên](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_02.jpg)\n\nKhi những mẩu than củi và tàn tích hữu cơ lấy từ lớp vữa đất tầng sâu nhất được đưa vào buồng đo đồng vị phóng xạ các-bon, phòng thí nghiệm trả về dãy niên đại khiến giới sử học lặng người: khoảng năm 9.600 đến năm 8.200 trước Công nguyên. Con số hơn mười một nghìn năm tuổi ấy lùi sâu đến mức làm những tượng đài quen thuộc nhất của nhân loại bỗng hóa trẻ măng. Lúc những người thợ Ai Cập đầu tiên bắt đầu đặt khối đá nền cho Đại Kim tự tháp Giza, những cột đá trên ngọn đồi vùng Anatolia này đã già hơn bảy thiên niên kỷ và bị chôn kín dưới đất từ rất lâu; ngay cả vòng đá Stonehenge ở nước Anh cũng xuất hiện muộn hơn nơi đây hơn sáu nghìn năm.\n\nBối cảnh của thế giới vào thiên niên kỷ thứ mười trước Công nguyên càng làm ngọn đồi đá trở nên khó hiểu theo lẽ thường. Khi ấy, Kỷ Băng hà cuối cùng vừa mới khép lại chưa lâu. Khí hậu trên dải đất Thượng Lưỡng Hà thuộc vòng cung Lưỡi liềm Màu mỡ bắt đầu ấm và ẩm dần lên, biến những thảo nguyên khô lạnh trước đó thành một miền đồng cỏ lộng gió đầy nhựa sống, nơi những rặng dẻ cười, hạnh nhân dại và những vạt lúa mì einkorn hoang dã mọc xanh theo triền thung lũng.\n\n![Đàn linh dương hoang dã đi ngang thảm lúa mì dại trên thảo nguyên Thượng Lưỡng Hà dưới những tán dẻ cười cổ thụ](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg)\n\nCon người đi lại trên những triền thung lũng ấy thuộc về thời kỳ đồ đá mới tiền gốm. Trên tay họ chưa hề có một mẩu đồng đỏ, đồng thau hay sắt thép nào; cũng chưa có lò nung đất sét thành nồi niêu, chưa có bánh xe lăn trên mặt đất và chưa hề có bò kéo hay lừa thồ được thuần hóa. Cuộc sống hằng ngày của họ vẫn trôi theo bước chân săn bắt đàn linh dương gazelle, lợn rừng, bò rừng hoang dã di cư qua bình nguyên Harran và thu hái hạt ngũ cốc mọc tự nhiên sau mùa mưa. Một câu hỏi lặng lẽ đặt ra giữa những vòng tròn đá: không một công cụ kim loại nào trong tay, những cộng đồng săn bắt hái lượm ấy đã cắt rời khỏi sườn núi, kéo qua dốc đá và dựng thẳng đứng những khối đá nặng ngang chiếc xe tải bằng cách nào.\n\n***\n\nCâu trả lời không nằm ở lời đồn huyền bí nào, mà nằm trơ gan ngay trên mỏ đá vôi lộ thiên cách đỉnh đồi chỉ vài trăm bước chân. Giữa bãi đá trắng lóa nắng chiều, các nhà khảo cổ bắt gặp một cột đá hình chữ T khổng lồ vẫn còn dính nguyên phần đáy vào nền núi đá gốc, dài gần bảy mét và ước nặng chừng năm mươi tấn. Bao quanh thân khối đá là một rãnh đục sâu chạy thẳng tắp như nét bút vạch trên giấy, bị bỏ dở nửa chừng ngay khi một vết nứt ngầm chạy ngang thớ đá. Hiện vật dang dở ấy vô tình lưu giữ nguyên vẹn bản thiết kế kỹ thuật khai thác đá của mười một thiên niên kỷ trước.\n\nNgười xưa không chở đá từ miền xa xôi nào tới. Họ chọn ngay những tầng đá vôi nằm ngang bao quanh sườn đồi, rồi mang về từ các mỏ đá núi lửa cách đó hàng chục ki-lô-mét những hòn đá bazan đen đặc, nặng và cứng hơn hẳn đá vôi. Hàng chục người thợ ngồi nối nhau dọc theo đường vạch, giữ nhịp tay gõ đều từng nhát đá bazan xuống mặt đá mềm hơn, khoét thành rãnh bao quanh thân cột cho tới khi chạm tới độ sâu mong muốn. Đến lúc tách khối, họ đóng chặt những nêm gỗ khô vào khe đáy rồi đổ nước cho thớ gỗ trương nở ra, mượn sức căng âm thầm của tự nhiên mà bẩy rời tảng đá nặng hàng chục tấn khỏi nền núi.\n\n![Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg)\n\nTảng đá vừa tách khỏi đá gốc liền được đẩy lên những thân cây thẳng đặt ngang làm con lăn, buộc dây thừng bện từ sợi thực vật hai bên mạn để hàng trăm bàn tay cùng kéo nhích từng gang tay men theo triền dốc về phía công trường. Tại tâm vòng tròn, một hố móng hình chữ nhật đã được khoét sẵn vào đá nền. Từ bờ đất đắp cao dần bên cạnh, những chiếc đòn bẩy bằng thân gỗ chắc lần lượt nâng đầu tảng đá dựng thẳng vào hố, rồi đá vụn trộn đất sét được nêm chặt bốn phía giữ cho cột đứng vững qua hàng trăm thế kỷ động đất.\n\nNhưng phần làm bàn tay nhà khảo cổ phải nín thở lâu nhất lại nằm ngay trên mặt đá mịn vừa dựng xong. Dưới tia nắng xiên cuối chiều cao nguyên Anatolia, thân cột đá vôi bừng lên cả một thế giới động vật sống động đến lạ lùng: những bầy rắn trườn uốn lượn dọc mép đá, con cáo đuôi xù chồm lên, lợn rừng nhe nanh, bầy sếu, vịt trời, bò rừng và bọ cạp đen. Soi kỹ dưới kính lúp khảo cổ, người ta mới thấy sự nhẫn nại khủng khiếp đằng sau những nét chạm ấy. Người thợ thời tiền sử không khắc nét chìm xuống đá. Họ cầm những mảnh đá lửa vát sắc như dao cạo, gọt bỏ từng lớp đá vôi trên cả khoảng mặt phẳng rộng lớn xung quanh hình vẽ, hạ thấp mặt nền đi vài cen-ti-mét để hình con thú tự động nổi vồng lên như một bức phù điêu thực thụ. Chỉ một nhát đục trượt tay làm gãy chiếc chân cáo hay cánh chim đang nổi là cả công sức hàng tuần bên khối đá coi như hỏng hẳn.\n\n![Ánh nắng xiên rọi lên bề mặt đá vôi lộ rõ bức phù điêu con cáo và rắn cuộn mình nổi trên nền đá được gọt hạ xung quanh](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_05.jpg)\n\nVà chính bản thân hình dáng chữ T của những cột đá ấy cũng không phải cột trống vô hồn. Khi các nhà nghiên cứu chắp nối từng chi tiết chạm nổi trên cặp cột trung tâm cao năm mét rưỡi ở Công trình D, vòng tròn được bảo tồn nguyên vẹn nhất tại di chỉ, một quy luật thầm lặng dần hiện rõ: đầu ngang vươn ra phía trước là gương mặt nhìn nghiêng không miệng mắt, thân thẳng đứng bên dưới là vóc người cao lớn. Dọc theo hai mạn sườn của Cột 18 và Cột 31, hai cánh tay mảnh gập nhẹ ở khuỷu rồi vươn ra phía trước bụng, chụm gọn hai bàn tay đủ năm ngón chạm vào nhau ngay trên chiếc thắt lưng chạm khóa vuông tinh xảo. Từ thắt lưng ấy buông rủ xuống một tấm khố mang hình dáng bộ da cáo. Cả vòng tròn những cột đá nặng hàng chục tấn bỗng biến thành một vòng quây trầm mặc của những dáng người khổng lồ vô diện, đứng quay mặt nhìn nhau qua bóng tối nghìn năm.\n\nNgay trong vòng tường bao của Công trình D ấy còn đứng lặng một tấm bia khiến nhiều thế hệ học giả phải cúi xuống tranh luận: Cột 43, thường gọi là Phiến đá Kền kền. Bề mặt đá dày đặc những ký hiệu chia tầng rành mạch như một trang biên niên bằng hình ảnh. Trên tầng cao nhất là ba khối vòm có quai giống hình những chiếc túi xách xếp ngang hàng cùng bóng chim nước và bọ cạp; giữa thân bia là một con kền kền sải rộng đôi cánh nâng một đĩa tròn nhẵn bên trên; xuống tới chân cột lại hiện ra một con bọ cạp lớn đặt cạnh dáng người nhỏ bé không đầu. Nhiều người từng liên hệ hình bóng con kền kền ấy với tập tục mai táng trên cao và nghi thức lưu giữ hộp sọ tổ tiên phổ biến tại vùng Cận Đông cổ đại, nơi cánh chim trời được tin là cầu nối đưa linh hồn rời mặt đất; một số nhóm khác lại thử đối chiếu vị trí những loài vật trên đá với bản đồ sao đêm thời Băng hà, dù khảo cổ học chính thống vẫn giữ sự dè dặt khoa học vì chưa đủ chứng cứ xác thực. Nhưng dù giải mã theo lối nào, trật tự dày đặc trên Cột 43 vẫn chứng minh con người mười một nghìn năm trước đã biết kể chuyện bằng hệ thống biểu tượng phức tạp, lâu rất lâu trước khi nét khắc hình nêm đầu tiên ra đời trên bảng đất sét Lưỡng Hà.\n\n![Cột đá 43 mang phù điêu cánh chim kền kền, đĩa tròn và bọ cạp đứng đối diện cột trung tâm trong bóng chiều Công trình D](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_06.jpg)\n\n***\n\nChỉ riêng sự hiện diện của những cột đá nặng hơn chục tấn ấy đã làm sụp đổ một niềm tin tưởng chừng không thể lay chuyển suốt thế kỷ hai mươi. Trước năm 1994, gần như mọi cuốn sách sử đều dạy một con đường một chiều: con người trước hết phải biết gieo hạt lúa mì, thuần hóa bò dê để tạo ra lương thực dư thừa, định cư thành làng xóm đông đúc, rồi sau đó mới đủ thời gian và nhân lực để tụ họp xây nên những công trình tôn giáo lớn lao.\n\nThế nhưng đất đá ở Göbekli Tepe lại kể câu chuyện ngược chiều hoàn toàn. Trong hàng trăm nghìn mảnh xương thú đào lên từ mọi tầng đất quanh vòng đá, từ xương linh dương gazelle tới bò rừng aurochs và lợn rừng, các nhà động vật học không tìm thấy lấy một dấu vết biến đổi khung xương của loài vật nuôi thuần hóa; những hạt ngũ cốc cháy sém sót lại trong lớp tro cũng thuần nhất là giống mọc hoang tự nhiên. Con người đã biết điều phối hàng trăm lao động, cắt cử thợ đá, thợ chạm, người đan dây và thợ săn nuôi cả công trường suốt nhiều mùa ròng trước khi cuộc Cách mạng Nông nghiệp bén rễ trên mặt đất. Chính khát vọng tụ họp cộng đồng, nghi lễ và ký ức chung đã kéo con người lại gần nhau quanh một ngọn đồi đá, tạo tiền đề cho lối sống định cư dài lâu sau này.\n\nThế mà câu chuyện khảo cổ chưa dừng lại ở cú lật thứ nhất. Trong hơn một thập kỷ gần đây, nhóm nghiên cứu của Viện Khảo cổ học Đức do nhà khảo cổ Lee Clare dẫn đầu, phối hợp cùng các chuyên gia Thổ Nhĩ Kỳ, đã mở rộng những hố khai quật mới và lật lại ngay chính hình dung của thế hệ khám phá đầu tiên. Suốt gần hai mươi năm, người ta thường mường tượng Göbekli Tepe như một thánh địa lộ thiên hoàn toàn vắng bóng người ở, quanh năm phơi mình dưới nắng gió khô khát, nơi các bộ lạc chỉ tìm tới cúng tế vài ngày theo mùa rồi tan rã.\n\nNhững lớp đất mới bóc lên lại phơi bày một bức tranh đời sống gần gũi và ẩm ấm hơn hẳn. Dựa vào cấu trúc tường bao xếp đá chắc chắn, hàng ghế đá chạy ôm sát vòng tường và vị trí đối xứng của hai cột chữ T khổng lồ chính giữa, các kiến trúc sư khảo cổ nhận ra những vòng tròn ấy từng mang trên đầu hệ mái che kiên cố bằng gỗ rừng và đất nện; hai cột đá năm mét rưỡi đứng ở trung tâm thực chất là hai trụ cái nâng đỡ toàn bộ mái nhà lớn. Bước qua lối vào thuở ấy không phải bước ra sân trời chói nắng, mà là đi vào một gian phòng kín sâu, mát rượi mùi đất vôi, nơi ánh lửa hắt lên làm những bầy rắn, bầy cáo trên vách đá như khẽ cựa mình theo ngọn lửa bập bùng.\n\n![Không gian mái che gỗ đất nện bên trong vòng tường đá nơi hai cột trụ đỡ mái dưới ánh lửa bập bùng và bóng người ngồi lặng](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_07.jpg)\n\nChưa hết, ngọn đồi trọc ngày nay hóa ra từng giữ nước rất khéo. Ngay trên mặt nền đá vôi cạnh các vòng kiến trúc, những mũi bay khảo cổ đã chạm vào miệng hàng loạt bể chứa và rãnh dẫn nước mưa đục thẳng vào đá gốc, đủ khả năng tích trữ hàng trăm mét khối nước qua mùa khô cao nguyên. Bao quanh khu tường đá lớn còn lộ dần nền móng những căn nhà sinh hoạt thường nhật, lò sưởi còn tro than, hố rác xương thú và hàng nghìn chiếc cối đá, chày đá bazan mòn trũng lòng dùng để giã bột từ hạt ngũ cốc hoang dã. Bữa cơm thường ngày, tiếng chày giã hạt đều đặn, những mảnh đá lửa văng ra khi ghè mũi tên và nghi lễ dưới mái đá từng đan xen trong cùng một nhịp sống chung của cả một khu tụ cư lớn.\n\n![Bể chứa nước mưa đục vào nền đá vôi còn giữ mặt nước lặng sóng cạnh chiếc cối đá bazan trũng lòng](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_08.jpg)\n\nVà Göbekli Tepe cũng không đứng cô độc trên bình nguyên Harran. Dự án khảo cổ quy mô rộng mang tên Taş Tepeler, nghĩa là Những Ngọn Đồi Đá, trải khắp tỉnh Şanlıurfa đã ghi nhận hơn mười di chỉ anh em cùng thời kỳ nằm rải rác trên vòng cung đồi đá vôi. Cách đó chừng ba mươi lăm ki-lô-mét về hướng đông, di chỉ Karahan Tepe còn gây kinh ngạc với những gian phòng đục chìm trực tiếp xuống lòng đá tự nhiên cùng những pho tượng người điêu khắc ba chiều hoàn chỉnh. Mười một nghìn năm trước, cả vùng Thượng Lưỡng Hà đã gắn kết trong một mạng lưới văn hóa chung rực rỡ hơn bất kỳ trang sử cũ nào từng hình dung.\n\n***\n\nNhìn lại những chiếc cối đá bazan nằm lẫn trong tầng đất đỏ quanh bếp lửa cổ ấy, ta chợt nhìn ra một sợi dây mảnh nối thẳng từ sườn đồi Thổ Nhĩ Kỳ tới chính bữa cơm hôm nay. Khi hàng trăm con người thường xuyên quần tụ dài ngày tại những trung tâm như Göbekli Tepe hay Karahan Tepe, việc đi xa thu hái hạt cỏ dại rải rác trên đồi dần không đủ đáp ứng những chiếc cối đá xoay suốt bốn mùa. Các phân tích di truyền học hiện đại trên giống lúa mì einkorn trồng khắp thế giới đã truy ngược nguồn gốc của hạt giống đầu tiên ấy về ngay triền núi lửa Karaca Dağ nằm cách ngọn đồi đá này chỉ một quãng đường đi bộ. Những ổ bánh mì ấm nóng, những cánh đồng lúa mạch, những ngôi làng đầu tiên bên bờ sông rồi những thành phố hàng triệu người của thế kỷ hai mươi mốt đều mang trong mình mạch nước ngầm bắt nguồn từ những ngày tụ họp nơi đồi đá cổ ấy.\n\n![Lát cắt địa tầng dưới ánh trăng non nơi bông lúa mì dại mọc trên mặt đất đỏ che phủ chiếc cối đá cổ sâu bên dưới](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_09.jpg)\n\nDẫu ba mươi năm khai quật đã thay đổi nhận thức của nhân loại về buổi bình minh văn minh, ngọn đồi bụng phệ vẫn giữ lại phần lớn bí mật cho riêng mình. Những đợt quét bằng ra-đa xuyên đất quanh khu di chỉ cho thấy toàn bộ những vòng tròn đá, những bức phù điêu rắn cáo và phiến đá Kền kền mà thế giới từng trầm trồ suốt ba thập kỷ qua mới chỉ chạm tới chưa đầy mười lăm phần trăm diện tích thật của di chỉ. Dưới lớp đất đỏ yên tĩnh xung quanh mái vòm bảo vệ, hàng chục vòng tròn đá khác cùng hàng trăm cột chữ T vẫn đang ngủ nguyên ở độ sâu vài mét. Các nhà khảo cổ học ngày nay cố tình giữ nguyên phần đất ấy chưa động tới, nhường lại cho những thế hệ tương lai khi nhân loại có trong tay công cụ đọc quá khứ tinh tế mà không cần làm tổn thương mặt đất.\n\nCâu hỏi lớn về buổi chia tay của công trình cũng còn bỏ ngỏ giữa gió đêm cao nguyên. Vì sao sau gần một nghìn năm trăm năm hiện diện, những vòng tròn cột đá khổng lồ dần nhường chỗ cho những căn phòng chữ nhật nhỏ hẹp hơn, rồi toàn bộ khu di chỉ bị phủ lấp dưới hàng trăm nghìn mét khối đất vụn và xương thú? Giả thuyết phổ biến nhiều năm trước từng tin rằng chính cư dân cổ đã lặng lẽ tự tay lấp kín ngôi đền như nghi lễ khép lại một thời đại, nhưng các lát cắt địa tầng mới nhất lại gợi mở khả năng những trận trượt đất tự nhiên từ khu nhà ở bên sườn đồi cao hơn đã nhiều lần trôi xuống lấp đầy hố móng bỏ hoang.\n\nĐêm xuống chậm rãi trên cao nguyên đá vôi đông nam Thổ Nhĩ Kỳ, gió khô thổi qua mái vòm thép khẽ khàng như tiếng chổi quét bụi ngày đầu tiên năm 1994. Phía dưới mái che tối mờ, hai cột đá cao năm mét rưỡi ở Công trình D vẫn đứng im lặng giữa vòng tường đá cổ, hai bàn tay năm ngón chạm nổi khép nhẹ trước thắt lưng da cáo suốt mười một nghìn mùa trăng qua. Phần lớn câu chuyện của những người thợ đá đầu tiên trên hành tinh vẫn đang kiên nhẫn ngủ yên trong lớp đất đỏ, chờ ánh sáng hiền hòa của một ngày mai đủ hiểu để lắng nghe trọn vẹn.\n\n![Cặp cột đá chữ T đứng im lặng giữa vòng tường cổ dưới bầu trời đêm đầy sao trên cao nguyên Anatolia](/images/episodes/giai-ma-cac-nen-van-minh/01/scene_10.jpg)\n\n❦\n\n## Nguồn tư liệu tham khảo\n\n- Klaus Schmidt (2012). Göbekli Tepe: A Neolithic Site in Southeastern Anatolia — Báo cáo khảo cổ gốc của trưởng đoàn khai quật. Oxford University Press (DOI: 10.1093/oxfordhb/9780195376142.013.0042).\n- Joris Peters, Klaus Schmidt và Oliver Dietrich (2020). Göbekli Tepe: Agriculture and Domestication — Khảo cổ học động thực vật và kiến trúc cư trú Viện Khảo cổ học Đức. Springer (DOI: 10.1007/978-3-030-30018-0-2226).\n- Manfred Heun và cộng sự (1997). Site of Einkorn Wheat Domestication Identified by DNA Fingerprinting — Truy nguyên ADN lúa mì einkorn tại núi Karaca Dağ. Science (DOI: 10.1126/science.278.5341.1312).",
+      "wordCount": 3394,
       "isTextOnly": false,
       "sortOrder": 1,
       "status": "published",
       "publishedAt": "2026-12-04T13:13:15.766Z",
       "createdAt": "2026-12-04T13:13:15.766Z",
-      "updatedAt": "2026-12-04T14:36:17.433Z",
+      "updatedAt": "2026-12-06T06:01:51.590Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -5042,14 +5980,14 @@
       "summary": "Rìu đá An Khê (~80 vạn năm) và mảnh gỗ cháy dưới tầng đất sét",
       "categoryTag": "Bước ngoặt nhân loại",
       "coverUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/cover.jpg",
-      "contentMarkdown": "# Tập 01: Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết\n\nGiữa thung lũng thượng du sông Ba đầy nắng gió ở thị xã An Khê, tỉnh Gia Lai, mũi bay bằng thép nhỏ gạt nhẹ lớp đất sét đỏ cứng như sành tại khu di chỉ Gò Đá. Dưới ánh sáng xiên buổi sớm, cạnh vát sắc lẹm của một chiếc rìu tay bằng đá quắc-zít xám nâu từ từ lộ ra khỏi tầng đất nguyên sinh, đầu nhọn còn nguyên vết ghè hai mặt, phần chuôi vẫn giữ lớp vỏ cuội tròn vừa vặn một lòng bàn tay người. Nằm sát ngay bên cạnh hòn đá ghè thô sơ ấy là một mảnh thủy tinh thiên thạch tektite đen bóng nhỏ bằng đầu ngón tay cái — thứ tro bụi vũ trụ rơi xuống mặt đất trong cùng một khoảnh khắc địa chất xa xưa.\n\n![Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg)\n\nKhông một dòng chữ nào từng được khắc quanh thềm sông Ba ấy. Không có bia đá, không có sách sử, không có cả những truyền thuyết truyền miệng về người thợ đá đã ngồi bên bờ suối năm nào. Vậy mà chỉ từ hai mẩu vật chất câm lặng đặt cạnh nhau trong lớp đất đỏ ấy, khoa học hiện đại vẫn đọc ra được tuổi đời chính xác đến hàng nghìn năm. Cuộc truy tìm quá khứ khi không còn nhân chứng biết viết chữ chính là công việc thầm lặng của những thám tử thời gian.\n\n***\n\nPhần lớn quãng đường tồn tại của loài người trên Trái Đất trôi qua trước khi chữ viết đầu tiên được nặn lên thẻ đất sét hay mai rùa. Ngay cả khi chữ viết đã ra đời, các bộ biên niên sử xưa vẫn chỉ chiếm một góc rất hẹp của bức tranh thật. Đọc một trang Đại Việt sử ký toàn thư khắc ván in năm 1697, hậu thế nghe thấy tiếng nói của triều đình, biết vua quan nghĩ gì, ban lệnh ra sao, nhưng hiếm khi biết người thợ gốm ăn bữa cơm thế nào, hay ngôi nhà dân gian có dáng mái ra sao. Đôi khi, chính người cầm bút trong sử quán thời xưa cũng chép theo nhãn quan của phe thắng trận, khiến nhiều lớp bụi thời gian vô tình phủ lên sự thật.\n\n![Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg)\n\nBởi vậy, lịch sử cần đến những nhân chứng không biết nói dối — những hiện vật còn sót lại dưới lòng đất, trên mặt tường hay trong từng thớ gỗ già. Tại khu khai quật số 18 Hoàng Diệu giữa lòng Hoàng thành Thăng Long, khi các nhà khảo cổ cắt sâu thành hào đất xuống hơn bốn thước, quá khứ bỗng xếp hàng ngay ngắn theo chiều thẳng đứng. Lớp đất mặt trên cùng giữ lại gạch lát thời Nguyễn; dưới một tầng nữa là nền cung điện thời Lê với thềm rồng đá uy nghi ở Điện Kính Thiên; sâu hơn là gốm men ngọc thời Trần, rồi những viên ngói úp bằng đất nung trang trí đôi chim phượng uốn lượn mềm mại của kinh thành thời Lý; và tận tầng đáy sũng nước ngầm vẫn còn nền móng gạch của thành Đại La xưa hơn một thiên niên kỷ. Một vách đất dựng đứng trở thành cuốn sách nhiều tầng, trang nào nằm sâu hơn thì câu chuyện nằm xa hơn.\n\n![Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg)\n\nCó những chứng tích chẳng cần đào sâu mới gặp, mà đứng sừng sững ngay giữa phố phường đông đúc hôm nay. Trên bức tường gạch cổ của Cửa Bắc thành Hà Nội bên phố Phan Đình Phùng, hai vết lõm tròn sâu hoắm do đạn pháo tàu chiến Pháp bắn vào năm 1882 vẫn được giữ nguyên vẹn suốt hơn một trăm bốn mươi năm, không hề trát vữa che lấp hay đắp gạch cho bằng phẳng. Dưới con mắt khoa học bảo tồn di sản, hai vết sẹo trên tường gạch ấy quý giá ngang bất kỳ trang hồ sơ nào: góc xuyên của vết lõm cho biết hướng đặt pháo ngoài sông Hồng, độ sâu đo được tầm công phá của hỏa lực cuối thế kỷ mười chín, và nhắc hậu thế nhớ nguyên vẹn khoảnh khắc giữ thành năm xưa mà không một lời tô vẽ nào thay thế nổi.\n\n![Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg)\n\n***\n\nNhưng đọc tầng đất chỉ cho biết vật gì nằm trước, vật gì nằm sau; làm thế nào để gắn một con số năm cụ thể cho mảnh đá nằm im lìm giữa vùng đất chưa từng thấy bóng chữ viết?\n\nTại vùng thượng du sông Ba ở An Khê, mảnh thủy tinh đen tektite nằm kẹp đúng trong tầng văn hóa cùng hàng loạt rìu tay và mũi nhọn tam diện tại Gò Đá và Rộc Tưng đã mở ra chiếc chìa khóa bất ngờ. Tektite vốn là những giọt đá nóng chảy bắn tung lên bầu trời khi một thiên thạch lớn va xuống mặt đất khoảng tám trăm nghìn năm trước, nguội đi giữa không trung thành hạt thủy tinh đen rồi rơi rải xuống một phần châu Á và châu Đại Dương. Bên trong hạt thủy tinh đen ấy chứa sẵn một lượng nhỏ nguyên tố kali tự nhiên, từ từ phân rã thành khí ác-gông với nhịp độ ổn định không gì lay chuyển nổi. Khi các nhà khoa học Việt Nam và Nga đưa những hạt tektite từ An Khê vào máy đo đồng vị Kali–Argon, đồng hồ nguyên tử âm thầm chạy suốt hàng trăm thiên niên kỷ đã trả về kết quả rõ ràng: mẫu Gò Đá nằm quanh mốc 806.000 năm, còn lớp đất tại Rộc Tưng 1 quanh mốc 782.000 năm. Bằng một hạt bụi thiên thạch rơi đúng tầng rìu đá, bước chân đầu tiên của Người đứng thẳng trên dải đất Việt Nam được định vị lùi sâu về tám mươi vạn năm trước.\n\n![Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg)\n\nVới những dấu tích trẻ hơn trong vòng năm vạn năm gần đây — một khúc củi cháy dở trong bếp lửa tiền sử, mảnh xương thú săn, hay hạt lúa sém tro — giới khảo cổ lại mở một chiếc đồng hồ nguyên tử khác do nhà hóa học người Mỹ Willard Libby tìm ra vào năm 1949. Mọi sinh vật sống trên Trái Đất khi còn hít thở và ăn uống đều hấp thụ một lượng nhỏ đồng vị phóng xạ các-bon mười bốn từ khí quyển. Giây phút sinh vật ngừng thở hay cây cối bị đốn hạ, nguồn nạp mới lập tức khép lại, còn lượng các-bon mười bốn sẵn có bắt đầu giảm đi một nửa sau mỗi chu kỳ 5.730 năm. Chỉ cần đếm lượng các-bon mười bốn còn sót lại trong một mẩu than củi nhỏ bằng hạt đỗ, phòng thí nghiệm có thể đọc ngược thời gian đã trôi qua kể từ buổi tối ngọn lửa ấy tắt tàn.\n\n![Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg)\n\nVà để chiếc đồng hồ các-bon không bị sai lệch theo biến động khí quyển từng thời kỳ, thiên nhiên đã tự chuẩn bị sẵn một bộ lịch đối chiếu sống trên sườn núi. Mỗi năm đi qua, thân cây gỗ đều sinh thêm một vòng tăng trưởng mới: năm nào mưa thuận gió hòa, vòng gỗ nở rộng; năm nào hạn hán khắc nghiệt hay sương giá kéo dài, vòng gỗ thắt hẹp lại thành vạch mảnh khảnh. Bằng cách ghép nối các dải vân gỗ gối đầu lên nhau từ những cây thông cổ thụ nghìn năm tuổi tới những thân gỗ chìm trong đầm lầy hay xà nhà cổ đại, các nhà khoa học đã dựng lên được những cuốn lịch vòng năm cây liên tục dài hơn mười nghìn năm — cho phép đọc từng mùa khô hạn cổ xưa và hiệu chỉnh chính xác từng năm cho mọi mẫu đo phóng xạ trên toàn cầu.\n\n![Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg)\n\n***\n\nĐến đầu thế kỷ hai mươi mốt, những thám tử thời gian lại tìm thấy chữ viết còn nhỏ hơn cả hạt bụi, nằm cuộn tròn bên trong những mẩu xương hóa thạch tưởng chỉ đáng bỏ đi.\n\nNăm 2008, trong hang động lạnh buốt mang tên Denisova ở vùng núi Altai sâu thẳm thuộc Siberia nước Nga, các nhà khảo cổ nhặt được một mẩu xương đốt ngón tay hóa thạch bé hơn nửa đốt ngón tay út của một đứa trẻ. Dưới kính hiển vi thông thường, mảnh xương nhỏ xíu ấy chẳng mang đủ hình dáng giải phẫu để phân biệt chủ nhân nó thuộc giống người nào. Nhưng hai năm sau, vào năm 2010, nhóm nghiên cứu của nhà di truyền học người Thụy Điển Svante Pääbo đã làm điều tưởng chừng bất khả thi: tách chiết thành công chuỗi phân tử di truyền cổ đại còn bám lại giữa tinh thể xương suốt hàng chục nghìn năm băng giá. Kết quả giải mã làm giới nhân chủng học chấn động: mẩu xương bé xíu kia thuộc về một nhánh người cổ hoàn toàn chưa từng được biết tới — người Denisova — từng chung sống và hòa huyết với tổ tiên của chính người hiện đại trên lục địa Á Âu.\n\n![Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg)\n\nTừ hang lạnh Siberia quay về lại lưu vực sông Hồng nghìn năm văn hiến, chính sự phối hợp giữa nhiều nguồn chứng tích cũng giúp ta nhìn người xưa thật gần. Trên thân chiếc thạp đồng Đào Thịnh của cư dân Đông Sơn, những đường nét khắc mảnh mai diễn tả mái nhà sàn cong như mũi thuyền, cảnh đôi nam nữ giã gạo chày tay nhịp nhàng và con thuyền chở đầy chiến binh đội mũ lông chim. Nếu chỉ đọc những dòng chép ngắn ngủi của sử sách phương Bắc về miền đất phương Nam cổ xưa, hẳn ta khó hình dung nổi một xã hội rực rỡ, giàu mỹ cảm và tràn đầy sinh lực như thế đã tồn tại từ trước Công nguyên. Chiếc thạp đồng trở thành một trang sử đúc bằng hợp kim, đối thoại bình đẳng với mọi trang giấy chữ viết sau này.\n\n![Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg)\n\nNgay cả những câu chuyện truyền miệng tưởng như khoác áo kỳ ảo nhất — truyền thuyết Thánh Gióng nhổ bụi tre ngà đánh tan giặc Ân rồi bay về trời từ đỉnh núi Sóc, hay chuyện bọc trăm trứng sinh nở giữa núi rừng và miền biển — khi đặt cạnh bản đồ phân bố di chỉ khảo cổ dọc sông Hồng và vùng trung du Bắc Bộ vẫn ánh lên lớp cốt lõi lịch sử chân thực: ký ức tập thể về những trận lũ lớn, về nghề rèn sắt nung đồng, và về ý thức nương tựa bảo vệ lẫn nhau trước ngoại xâm từ thuở dựng nước.\n\n***\n\nĐiều làm khoa học lịch sử hôm nay trở nên tỉnh táo nằm ở chỗ nó không vội tin một mảnh ghép đơn lẻ. Nhà sử học hiện đại giống như người đứng giữa phòng tối với nhiều ngọn đèn pin rọi từ các phía khác nhau: vách đất Hoàng thành xác nhận thứ tự triều đại, bản in mộc năm 1697 giữ lại tên người và chính sự, hạt tektite An Khê khóa chặt mốc tám trăm nghìn năm, còn chuỗi di truyền cổ đại mở ra những cuộc thiên di chưa từng có trong sách vở. Cũng chính vì thế, những vết đạn pháo trên Cửa Bắc thành Hà Nội hay vết xước trên lưỡi rìu đá không bao giờ bị cọ rửa cho mới bóng: giá trị của chứng tích nằm ở chính sự trung thực nguyên vẹn của nó.\n\nKhi hiểu cách thời gian tự ghi chép lại chính mình, ta bỗng thấy quá khứ không hề khô cứng hay nằm xa tít ngoài tầm với. Cũng ngay tối nay, trong căn phòng yên tĩnh trước giờ nghỉ, những vật dụng bình dị nằm trên bàn — một cuốn nhật ký viết dở nét mực còn tươi, tấm ảnh cũ bạc góc của ông bà, hay vết sờn quen thuộc trên chiếc bàn gỗ — đều đang lặng lẽ lưu giữ dấu vân tay của thời đại này. Mọi khoảnh khắc ta đang sống hôm nay rồi sẽ trở thành một tầng đất hiền hòa cho những người thám tử mai sau nhẹ tay lật mở và lắng nghe.\n\n![Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg)",
-      "wordCount": 2062,
+      "contentMarkdown": "# Tập 01: Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết\n\nGiữa thung lũng thượng du sông Ba đầy nắng gió ở thị xã An Khê, tỉnh Gia Lai, mũi bay bằng thép nhỏ gạt nhẹ lớp đất sét đỏ cứng như sành tại khu di chỉ Gò Đá. Dưới ánh sáng xiên buổi sớm, cạnh vát sắc lẹm của một chiếc rìu tay bằng đá quắc-zít xám nâu từ từ lộ ra khỏi tầng đất nguyên sinh, đầu nhọn còn nguyên vết ghè hai mặt, phần chuôi vẫn giữ lớp vỏ cuội tròn vừa vặn một lòng bàn tay người. Nằm sát ngay bên cạnh hòn đá ghè thô sơ ấy là một mảnh thủy tinh thiên thạch tektite đen bóng nhỏ bằng đầu ngón tay cái — thứ tro bụi vũ trụ rơi xuống mặt đất trong cùng một khoảnh khắc địa chất xa xưa.\n\n![Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg)\n\nKhông một dòng chữ nào từng được khắc quanh thềm sông Ba ấy. Không có bia đá, không có sách sử, không có cả những truyền thuyết truyền miệng về người thợ đá đã ngồi bên bờ suối năm nào. Vậy mà chỉ từ hai mẩu vật chất câm lặng đặt cạnh nhau trong lớp đất đỏ ấy, khoa học hiện đại vẫn đọc ra được tuổi đời chính xác đến hàng nghìn năm. Cuộc truy tìm quá khứ khi không còn nhân chứng biết viết chữ chính là công việc thầm lặng của những thám tử thời gian.\n\n***\n\nPhần lớn quãng đường tồn tại của loài người trên Trái Đất trôi qua trước khi chữ viết đầu tiên được nặn lên thẻ đất sét hay mai rùa. Ngay cả khi chữ viết đã ra đời, các bộ biên niên sử xưa vẫn chỉ chiếm một góc rất hẹp của bức tranh thật. Đọc một trang Đại Việt sử ký toàn thư khắc ván in năm 1697, hậu thế nghe thấy tiếng nói của triều đình, biết vua quan nghĩ gì, ban lệnh ra sao, nhưng hiếm khi biết người thợ gốm ăn bữa cơm thế nào, hay ngôi nhà dân gian có dáng mái ra sao. Đôi khi, chính người cầm bút trong sử quán thời xưa cũng chép theo nhãn quan của phe thắng trận, khiến nhiều lớp bụi thời gian vô tình phủ lên sự thật.\n\n![Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg)\n\nBởi vậy, lịch sử cần đến những nhân chứng không biết nói dối — những hiện vật còn sót lại dưới lòng đất, trên mặt tường hay trong từng thớ gỗ già. Tại khu khai quật số 18 Hoàng Diệu giữa lòng Hoàng thành Thăng Long, khi các nhà khảo cổ cắt sâu thành hào đất xuống hơn bốn thước, quá khứ bỗng xếp hàng ngay ngắn theo chiều thẳng đứng. Lớp đất mặt trên cùng giữ lại gạch lát thời Nguyễn; dưới một tầng nữa là nền cung điện thời Lê với thềm rồng đá uy nghi ở Điện Kính Thiên; sâu hơn là gốm men ngọc thời Trần, rồi những viên ngói úp bằng đất nung trang trí đôi chim phượng uốn lượn mềm mại của kinh thành thời Lý; và tận tầng đáy sũng nước ngầm vẫn còn nền móng gạch của thành Đại La xưa hơn một thiên niên kỷ. Một vách đất dựng đứng trở thành cuốn sách nhiều tầng, trang nào nằm sâu hơn thì câu chuyện nằm xa hơn.\n\n![Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg)\n\nCó những chứng tích chẳng cần đào sâu mới gặp, mà đứng sừng sững ngay giữa phố phường đông đúc hôm nay. Trên bức tường gạch cổ của Cửa Bắc thành Hà Nội bên phố Phan Đình Phùng, hai vết lõm tròn sâu hoắm do đạn pháo tàu chiến Pháp bắn vào năm 1882 vẫn được giữ nguyên vẹn suốt hơn một trăm bốn mươi năm, không hề trát vữa che lấp hay đắp gạch cho bằng phẳng. Dưới con mắt khoa học bảo tồn di sản, hai vết sẹo trên tường gạch ấy quý giá ngang bất kỳ trang hồ sơ nào: góc xuyên của vết lõm cho biết hướng đặt pháo ngoài sông Hồng, độ sâu đo được tầm công phá của hỏa lực cuối thế kỷ mười chín, và nhắc hậu thế nhớ nguyên vẹn khoảnh khắc giữ thành năm xưa mà không một lời tô vẽ nào thay thế nổi.\n\n![Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg)\n\n***\n\nNhưng đọc tầng đất chỉ cho biết vật gì nằm trước, vật gì nằm sau; làm thế nào để gắn một con số năm cụ thể cho mảnh đá nằm im lìm giữa vùng đất chưa từng thấy bóng chữ viết?\n\nTại vùng thượng du sông Ba ở An Khê, mảnh thủy tinh đen tektite nằm kẹp đúng trong tầng văn hóa cùng hàng loạt rìu tay và mũi nhọn tam diện tại Gò Đá và Rộc Tưng đã mở ra chiếc chìa khóa bất ngờ. Tektite vốn là những giọt đá nóng chảy bắn tung lên bầu trời khi một thiên thạch lớn va xuống mặt đất khoảng tám trăm nghìn năm trước, nguội đi giữa không trung thành hạt thủy tinh đen rồi rơi rải xuống một phần châu Á và châu Đại Dương. Bên trong hạt thủy tinh đen ấy chứa sẵn một lượng nhỏ nguyên tố kali tự nhiên, từ từ phân rã thành khí ác-gông với nhịp độ ổn định không gì lay chuyển nổi. Khi các nhà khoa học Việt Nam và Nga đưa những hạt tektite từ An Khê vào máy đo đồng vị Kali–Argon, đồng hồ nguyên tử âm thầm chạy suốt hàng trăm thiên niên kỷ đã trả về kết quả rõ ràng: mẫu Gò Đá nằm quanh mốc 806.000 năm, còn lớp đất tại Rộc Tưng 1 quanh mốc 782.000 năm. Bằng một hạt bụi thiên thạch rơi đúng tầng rìu đá, bước chân đầu tiên của Người đứng thẳng trên dải đất Việt Nam được định vị lùi sâu về tám mươi vạn năm trước.\n\n![Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg)\n\nVới những dấu tích trẻ hơn trong vòng năm vạn năm gần đây — một khúc củi cháy dở trong bếp lửa tiền sử, mảnh xương thú săn, hay hạt lúa sém tro — giới khảo cổ lại mở một chiếc đồng hồ nguyên tử khác do nhà hóa học người Mỹ Willard Libby tìm ra vào năm 1949. Mọi sinh vật sống trên Trái Đất khi còn hít thở và ăn uống đều hấp thụ một lượng nhỏ đồng vị phóng xạ các-bon mười bốn từ khí quyển. Giây phút sinh vật ngừng thở hay cây cối bị đốn hạ, nguồn nạp mới lập tức khép lại, còn lượng các-bon mười bốn sẵn có bắt đầu giảm đi một nửa sau mỗi chu kỳ 5.730 năm. Chỉ cần đếm lượng các-bon mười bốn còn sót lại trong một mẩu than củi nhỏ bằng hạt đỗ, phòng thí nghiệm có thể đọc ngược thời gian đã trôi qua kể từ buổi tối ngọn lửa ấy tắt tàn.\n\n![Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg)\n\nVà để chiếc đồng hồ các-bon không bị sai lệch theo biến động khí quyển từng thời kỳ, thiên nhiên đã tự chuẩn bị sẵn một bộ lịch đối chiếu sống trên sườn núi. Mỗi năm đi qua, thân cây gỗ đều sinh thêm một vòng tăng trưởng mới: năm nào mưa thuận gió hòa, vòng gỗ nở rộng; năm nào hạn hán khắc nghiệt hay sương giá kéo dài, vòng gỗ thắt hẹp lại thành vạch mảnh khảnh. Bằng cách ghép nối các dải vân gỗ gối đầu lên nhau từ những cây thông cổ thụ nghìn năm tuổi tới những thân gỗ chìm trong đầm lầy hay xà nhà cổ đại, các nhà khoa học đã dựng lên được những cuốn lịch vòng năm cây liên tục dài hơn mười nghìn năm — cho phép đọc từng mùa khô hạn cổ xưa và hiệu chỉnh chính xác từng năm cho mọi mẫu đo phóng xạ trên toàn cầu.\n\n![Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg)\n\n***\n\nĐến đầu thế kỷ hai mươi mốt, những thám tử thời gian lại tìm thấy chữ viết còn nhỏ hơn cả hạt bụi, nằm cuộn tròn bên trong những mẩu xương hóa thạch tưởng chỉ đáng bỏ đi.\n\nNăm 2008, trong hang động lạnh buốt mang tên Denisova ở vùng núi Altai sâu thẳm thuộc Siberia nước Nga, các nhà khảo cổ nhặt được một mẩu xương đốt ngón tay hóa thạch bé hơn nửa đốt ngón tay út của một đứa trẻ. Dưới kính hiển vi thông thường, mảnh xương nhỏ xíu ấy chẳng mang đủ hình dáng giải phẫu để phân biệt chủ nhân nó thuộc giống người nào. Nhưng hai năm sau, vào năm 2010, nhóm nghiên cứu của nhà di truyền học người Thụy Điển Svante Pääbo đã làm điều tưởng chừng bất khả thi: tách chiết thành công chuỗi phân tử di truyền cổ đại còn bám lại giữa tinh thể xương suốt hàng chục nghìn năm băng giá. Kết quả giải mã làm giới nhân chủng học chấn động: mẩu xương bé xíu kia thuộc về một nhánh người cổ hoàn toàn chưa từng được biết tới — người Denisova — từng chung sống và hòa huyết với tổ tiên của chính người hiện đại trên lục địa Á Âu.\n\n![Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg)\n\nTừ hang lạnh Siberia quay về lại lưu vực sông Hồng nghìn năm văn hiến, chính sự phối hợp giữa nhiều nguồn chứng tích cũng giúp ta nhìn người xưa thật gần. Trên thân chiếc thạp đồng Đào Thịnh của cư dân Đông Sơn, những đường nét khắc mảnh mai diễn tả mái nhà sàn cong như mũi thuyền, cảnh đôi nam nữ giã gạo chày tay nhịp nhàng và con thuyền chở đầy chiến binh đội mũ lông chim. Nếu chỉ đọc những dòng chép ngắn ngủi của sử sách phương Bắc về miền đất phương Nam cổ xưa, hẳn ta khó hình dung nổi một xã hội rực rỡ, giàu mỹ cảm và tràn đầy sinh lực như thế đã tồn tại từ trước Công nguyên. Chiếc thạp đồng trở thành một trang sử đúc bằng hợp kim, đối thoại bình đẳng với mọi trang giấy chữ viết sau này.\n\n![Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg)\n\nNgay cả những câu chuyện truyền miệng tưởng như khoác áo kỳ ảo nhất — truyền thuyết Thánh Gióng nhổ bụi tre ngà đánh tan giặc Ân rồi bay về trời từ đỉnh núi Sóc, hay chuyện bọc trăm trứng sinh nở giữa núi rừng và miền biển — khi đặt cạnh bản đồ phân bố di chỉ khảo cổ dọc sông Hồng và vùng trung du Bắc Bộ vẫn ánh lên lớp cốt lõi lịch sử chân thực: ký ức tập thể về những trận lũ lớn, về nghề rèn sắt nung đồng, và về ý thức nương tựa bảo vệ lẫn nhau trước ngoại xâm từ thuở dựng nước.\n\n***\n\nĐiều làm khoa học lịch sử hôm nay trở nên tỉnh táo nằm ở chỗ nó không vội tin một mảnh ghép đơn lẻ. Nhà sử học hiện đại giống như người đứng giữa phòng tối với nhiều ngọn đèn pin rọi từ các phía khác nhau: vách đất Hoàng thành xác nhận thứ tự triều đại, bản in mộc năm 1697 giữ lại tên người và chính sự, hạt tektite An Khê khóa chặt mốc tám trăm nghìn năm, còn chuỗi di truyền cổ đại mở ra những cuộc thiên di chưa từng có trong sách vở. Cũng chính vì thế, những vết đạn pháo trên Cửa Bắc thành Hà Nội hay vết xước trên lưỡi rìu đá không bao giờ bị cọ rửa cho mới bóng: giá trị của chứng tích nằm ở chính sự trung thực nguyên vẹn của nó.\n\nKhi hiểu cách thời gian tự ghi chép lại chính mình, ta bỗng thấy quá khứ không hề khô cứng hay nằm xa tít ngoài tầm với. Cũng ngay tối nay, trong căn phòng yên tĩnh trước giờ nghỉ, những vật dụng bình dị nằm trên bàn — một cuốn nhật ký viết dở nét mực còn tươi, tấm ảnh cũ bạc góc của ông bà, hay vết sờn quen thuộc trên chiếc bàn gỗ — đều đang lặng lẽ lưu giữ dấu vân tay của thời đại này. Mọi khoảnh khắc ta đang sống hôm nay rồi sẽ trở thành một tầng đất hiền hòa cho những người thám tử mai sau nhẹ tay lật mở và lắng nghe.\n\n![Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao](/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg)\n\n❦\n\n## Nguồn tư liệu tham khảo\n\n- Tống Trung Tín (2024). Archaeological Research and Discoveries at the Thăng Long Imperial Citadel Site, 18 Hoàng Diệu Street — Địa tầng khảo cổ Hoàng thành Thăng Long (DOI: 10.2307/jj.14881621.9).\n- A. P. Derevianko, A. V. Kandyba, Nguyễn Khắc Sử và cộng sự (2018). The Discovery of a Bifacial Industry in Vietnam — Định tuổi Kali–Argon hạt tektite tại Gò Đá và Rộc Tưng (An Khê). Archaeology, Ethnology and Anthropology of Eurasia (DOI: 10.17746/1563-0110.2018.46.3.003-021).\n- W. F. Libby, E. C. Anderson và J. R. Arnold (1949). Age Determination by Radiocarbon Content — Phương pháp định niên đại bằng đồng vị phóng xạ các-bon 14. Science (DOI: 10.1126/science.109.2827.227).\n- Johannes Krause, Qiaomei Fu, Svante Pääbo và cộng sự (2010). The complete mitochondrial DNA genome of an unknown hominin from southern Siberia — Giải mã ADN cổ đại tại hang Denisova. Nature (DOI: 10.1038/nature08976).",
+      "wordCount": 2212,
       "isTextOnly": false,
       "sortOrder": 1,
       "status": "published",
       "publishedAt": "2026-12-04T14:18:11.711Z",
       "createdAt": "2026-12-04T14:18:11.711Z",
-      "updatedAt": "2026-12-04T14:36:33.958Z",
+      "updatedAt": "2026-12-06T06:02:04.017Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -5081,7 +6019,7 @@
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
-        "audienceBand": "teen_11_15",
+        "audienceBand": "mature_12_18",
         "listeningRhythm": "curious_evening",
         "cognitiveDensity": "gentle"
       }
@@ -5782,7 +6720,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T14:36:14.979Z"
+      "updatedAt": "2026-12-06T06:01:51.590Z"
     },
     {
       "id": "c910d40e-1d6f-43dc-9670-60fa1ebe916a",
@@ -5794,7 +6732,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-04T14:36:31.093Z"
+      "updatedAt": "2026-12-06T06:02:04.017Z"
     }
   ],
   "illustrations": [
@@ -7119,164 +8057,164 @@
       "createdAt": "2026-12-04T14:28:21.728Z"
     },
     {
-      "id": "b496852a-0968-49f5-96b4-b4277f762e1c",
+      "id": "bc25815a-75b9-4fb3-b8ce-d9ea759fe23d",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
       "altText": "Nhà khảo cổ quỳ bên sườn đồi đá vôi phủ sương sớm nhẹ tay quét lớp bụi phủ quanh mép cột đá chôn ngầm",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "76633cb2-db1c-4ec8-b12d-98e6ebc3481f",
+      "id": "b4106e50-769e-456b-a791-463012d64c84",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_02.jpg",
       "altText": "Vòng tường đá cổ xếp vòng tròn với những cột chữ T hướng mặt vào cặp cột trung tâm dưới nắng sớm cao nguyên",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "b53759da-e8f0-49f1-88e0-dce19b8fd01b",
+      "id": "421e688e-5565-411a-bec6-83123c9858ba",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg",
       "altText": "Đàn linh dương hoang dã đi ngang thảm lúa mì dại trên thảo nguyên Thượng Lưỡng Hà dưới những tán dẻ cười cổ thụ",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "d5ecc9cc-98ea-4c5f-ac44-00eef59ec74f",
+      "id": "3d692ce9-04b7-4d9d-9e20-69fe9e37faa8",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg",
       "altText": "Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "0e91ea58-bfd1-42d4-8de2-768be5007015",
+      "id": "7359b391-6396-46c6-ad1c-6f84bdd50677",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_05.jpg",
       "altText": "Ánh nắng xiên rọi lên bề mặt đá vôi lộ rõ bức phù điêu con cáo và rắn cuộn mình nổi trên nền đá được gọt hạ xung quanh",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "c6e5b0c7-0c65-4f98-b825-d4943bade795",
+      "id": "55ddf1e0-8815-4d4e-9e93-af5e529e89e4",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_06.jpg",
       "altText": "Cột đá 43 mang phù điêu cánh chim kền kền, đĩa tròn và bọ cạp đứng đối diện cột trung tâm trong bóng chiều Công trình D",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "28292907-e01f-428f-8eb4-5a7f1828608e",
+      "id": "dd21664d-4720-46df-8d45-c068bbd08d69",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_07.jpg",
       "altText": "Không gian mái che gỗ đất nện bên trong vòng tường đá nơi hai cột trụ đỡ mái dưới ánh lửa bập bùng và bóng người ngồi lặng",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "cbc49953-d9b6-4b7b-8019-c4702cf9358a",
+      "id": "09a65f36-7f38-4905-8e64-75c40ae36866",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_08.jpg",
       "altText": "Bể chứa nước mưa đục vào nền đá vôi còn giữ mặt nước lặng sóng cạnh chiếc cối đá bazan trũng lòng",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "1994ebb8-cf0a-4105-a521-c6fd84c080e5",
+      "id": "bb64ecd8-ba8d-4bbd-beec-2ddceca01e6b",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_09.jpg",
       "altText": "Lát cắt địa tầng dưới ánh trăng non nơi bông lúa mì dại mọc trên mặt đất đỏ che phủ chiếc cối đá cổ sâu bên dưới",
       "sortOrder": 8,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "2be3226b-cfb8-4893-a775-b698787562f9",
+      "id": "42850c61-7f4d-44f3-b88b-773eda0b6806",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_10.jpg",
       "altText": "Cặp cột đá chữ T đứng im lặng giữa vòng tường cổ dưới bầu trời đêm đầy sao trên cao nguyên Anatolia",
       "sortOrder": 9,
-      "createdAt": "2026-12-04T14:36:14.979Z"
+      "createdAt": "2026-12-06T06:01:51.590Z"
     },
     {
-      "id": "fded3514-da50-4d87-aec5-b84eb84abdbc",
+      "id": "51eef5d6-064e-4763-9a9a-0cffc17b2bc9",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_01.jpg",
       "altText": "Đôi tay nhà khảo cổ quét lớp đất sét đỏ để lộ mũi rìu đá quắc-zít An Khê và hạt thiên thạch tektite đen bóng",
       "sortOrder": 0,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "71d6a416-f84f-4e84-b751-1eee4fb78677",
+      "id": "9aa998c1-3634-401c-b568-7708f4d7d05b",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_02.jpg",
       "altText": "Bản khắc ván gỗ cổ và tờ giấy bản mộc im lìm trên mặt bàn gỗ giữa ánh sáng dịu buổi sớm",
       "sortOrder": 1,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "9bf9f947-3c50-498b-bd45-b6c3ec65e06e",
+      "id": "c6ade254-aa6d-4bfd-a419-d8d274398f36",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_03.jpg",
       "altText": "Vách hố khai quật số 18 Hoàng Diệu xếp chồng các tầng gạch Nguyễn, thềm đá Lê, ngói chim phượng Lý và móng Đại La",
       "sortOrder": 2,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "9af24223-7f14-4fe5-88c8-9e3dbe82d45a",
+      "id": "02c61e00-e4ad-4076-ba7f-6442b156d30e",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_04.jpg",
       "altText": "Cổng gạch đỏ Cửa Bắc Hà Nội còn giữ hai vết lõm đạn pháo năm 1882 với chú chim sẻ nhỏ đậu trên gờ tường lúc hừng đông",
       "sortOrder": 3,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "3c63004d-3449-4e6d-bbf1-5fe4fa4618bd",
+      "id": "83f6bff8-6e05-41ab-962b-49a3e8f379c3",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_05.jpg",
       "altText": "Giọt thủy tinh thiên thạch tektite đen bóng nằm trên phiến đá quắc-zít thô ráp đón tia sáng mảnh",
       "sortOrder": 4,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "afb6f558-8629-47c8-af29-9135233d5c9b",
+      "id": "cbd327b0-d9f6-4fa7-ac5e-5b32a5a80b03",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_06.jpg",
       "altText": "Mẫu gỗ cháy thành than đen nằm trong lớp tro bếp cổ dưới ánh sáng dịu của phòng thí nghiệm",
       "sortOrder": 5,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "65d16b80-b5cc-4052-9fd3-f582e90a3e25",
+      "id": "dc26dd46-d0e1-40f0-9114-f4f61d31a745",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_07.jpg",
       "altText": "Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa",
       "sortOrder": 6,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "c1ca93d9-12ff-4988-8efe-d8469b58376c",
+      "id": "efc952bf-19f3-476c-add4-217751395f58",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_08.jpg",
       "altText": "Cửa hang đá Denisova trên vách núi tuyết sương dãy Altai và cánh chim đen bay lặng lẽ ngang thung lũng thông",
       "sortOrder": 7,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "6e9c2035-634d-444b-be6b-c38aee23256c",
+      "id": "5463615f-35c6-42fc-a464-3666328b28f1",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_09.jpg",
       "altText": "Thạp đồng Đào Thịnh màu xanh đồng cổ hiện lên những hoa văn thuyền chèo và mái nhà sàn trong bóng tối tĩnh lặng",
       "sortOrder": 8,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     },
     {
-      "id": "759ac564-72bb-43d6-9554-6669bb4aa4bc",
+      "id": "e85c3f51-ac03-48ec-a59c-6385ffee7929",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "imageUrl": "/images/episodes/nhung-khuc-quanh-lich-su/01/scene_10.jpg",
       "altText": "Bàn tay đặt nhẹ cạnh trang sổ mở bên khung cửa sổ đêm khuya dưới ánh trăng non và bầu trời đầy sao",
       "sortOrder": 9,
-      "createdAt": "2026-12-04T14:36:31.093Z"
+      "createdAt": "2026-12-06T06:02:04.017Z"
     }
   ],
   "orphanedMediaQueue": [],
@@ -7288,7 +8226,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-04T14:36:17.407Z"
+      "lastUsedAt": "2026-12-06T06:01:51.561Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -7297,7 +8235,7 @@
       "tokenHash": "43b25ae3a3c5e2fa289aeb283b5a3ad292e623350ef4b335506659c8c03eb33d",
       "tokenPreview": "dms_nhung-kh...c64d",
       "createdAt": "2026-12-04T11:05:07.321Z",
-      "lastUsedAt": "2026-12-04T14:36:33.939Z"
+      "lastUsedAt": "2026-12-06T06:02:03.984Z"
     },
     {
       "id": "8532c39d-3145-498e-894f-56e8ea5d6ea2",
@@ -7385,6 +8323,38 @@
     }
   ],
   "ingestLogs": [
+    {
+      "id": "f4a9876d-a720-42da-ab4d-217b392f5597",
+      "timestamp": "2026-12-06T06:02:04.017Z",
+      "source": "cli",
+      "bookSlug": "nhung-khuc-quanh-lich-su",
+      "episodeCode": "01",
+      "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
+      "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
+        "Đã tự động đan 10 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ],
+      "cloudSynced": true
+    },
+    {
+      "id": "7c2d29fb-78c3-4958-a4a2-6676c204ea23",
+      "timestamp": "2026-12-06T06:01:51.590Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "01",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "title": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
+        "Đã tự động đan 10 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ],
+      "cloudSynced": true
+    },
     {
       "id": "c4928a80-30bd-415e-a6d7-cfbaa94b229e",
       "timestamp": "2026-12-04T14:53:55.643Z",

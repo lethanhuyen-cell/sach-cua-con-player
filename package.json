@@ -1,8 +1,8 @@
 {
   "name": "thu-vien-doi-mo-workspace",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "Thư viện Đồi Mơ — Kiến trúc tách biệt độc lập Frontend (frontend/) và Backend (backend/)",
+  "description": "Thư viện Đồi Mơ — Kiến trúc v3.0 tách biệt độc lập Frontend (frontend/) và Backend (backend/)",
   "scripts": {
     "install:backend": "pnpm --dir backend install",
     "install:frontend": "pnpm --dir frontend install",
@@ -14,6 +14,11 @@
     "start:frontend": "pnpm --dir frontend run start",
     "typecheck:backend": "pnpm --dir backend run typecheck",
     "typecheck:frontend": "pnpm --dir frontend run typecheck",
+    "audit": "/usr/bin/python3 scripts/audit_library.py",
+    "r2:status": "./xuatban r2-status",
+    "r2:dry-run": "./xuatban r2-migrate --dry-run",
+    "supabase:status": "./xuatban supabase-status",
+    "supabase:dry-run": "./xuatban supabase-migrate --dry-run",
     "submit:bundle": "/usr/bin/python3 scripts/gui_thanh_pham.py",
     "ingest:push": "/usr/bin/python3 scripts/publish_to_library.py",
     "ingest:watch": "/usr/bin/python3 scripts/watch_inbox.py",

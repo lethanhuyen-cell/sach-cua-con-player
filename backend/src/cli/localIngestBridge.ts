@@ -1,7 +1,8 @@
-import 'dotenv/config';
+import dotenv from 'dotenv';
 import fs from 'fs';
 import path from 'path';
 
+dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 process.env.DOI_MO_NO_LISTEN = '1';
 
 function parseArgs(argv: string[]): Record<string, string> {
