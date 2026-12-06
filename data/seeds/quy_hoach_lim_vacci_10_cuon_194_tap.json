@@ -1,0 +1,1115 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-06T05:48:08.000Z",
+  "bookSlug": "lim-va-me-vacci",
+  "book": {
+    "title": "Lim và Vacci trong thế giới diệu kỳ",
+    "subtitle": "194 Tập Khám Phá Thiên Nhiên Đời Thực",
+    "description": "Hành trình đồng thoại khoa học thực chứng đưa bé khám phá thế giới tự nhiên quanh Thung Lũng Rừng Phong và muôn phương cùng hai mẹ con Chim Cổ Đỏ Lim và Mẹ Vacci.",
+    "author": "Lê Thanh Uyên",
+    "illustrator": "Sách Của Con Studio",
+    "ageRange": "6–13 tuổi",
+    "coverUrl": "/images/books/lim-vacci-cover.jpg"
+  },
+  "totalEpisodes": 195,
+  "publishedCount": 21,
+  "plannedCount": 174,
+  "parts": [
+    {
+      "id": "part-lim-00",
+      "title": "Lời mở đầu",
+      "short": "Lời mở đầu",
+      "description": "Khởi nguyên tổ ấm hốc rễ Sồi Di Sản, chiếc mũ beret xanh đá và cuốn sổ vỏ bạch dương",
+      "coverUrl": "/images/episodes/lim-va-me-vacci/00/cover.jpg",
+      "coverAmbassador": "Lim & Chim Mẹ Vacci tại Hốc Rễ Sồi Di Sản",
+      "sortOrder": 0,
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Chương mở đầu: Chiếc túi rỗng và mùa thu đầu tiên",
+          "summary": "Tổ ấm dưới hốc rễ Cây Sồi Di Sản, chiếc mũ beret xanh đá và cuốn sổ vỏ bạch dương mở ra hành trình muôn loài."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-01",
+      "title": "Cuốn 1: Những Loài Thú Kỳ Diệu",
+      "short": "Cuốn 1 · Thú",
+      "description": "Những người bạn bốn chân và động vật có vú quanh nông trang, đồng cỏ, rừng sâu và sa mạc",
+      "coverUrl": "/images/books/lim-vacci-cuon-01-cover.jpg",
+      "coverAmbassador": "Anh Sóc Đỏ Pippin",
+      "sortOrder": 1,
+      "plannedEpisodes": [
+        {
+          "code": "01",
+          "title": "Bác Chó Barley và con đường vô hình",
+          "summary": "Khám phá bản đồ mùi hương kỳ lạ và hàng trăm triệu tế bào khứu giác của loài chó."
+        },
+        {
+          "code": "02",
+          "title": "Cô Mèo Amber và bước chân thầm lặng",
+          "summary": "Bí mật bộ ria cảm biến, đôi mắt nhìn xuyên chạng vạng và bước đi thu móng êm ru của loài mèo."
+        },
+        {
+          "code": "03",
+          "title": "Bác Bò Bruno và bữa cỏ hai lần",
+          "summary": "Tìm hiểu chiếc dạ dày bốn ngăn và nhịp nhai lại chậm rãi trên đồng cỏ của loài bò."
+        },
+        {
+          "code": "04",
+          "title": "Bác Trâu Brook và chiếc áo bùn",
+          "summary": "Vì sao loài trâu tìm đến lớp bùn mát để giữ nhiệt và bảo vệ làn da trước nắng gió."
+        },
+        {
+          "code": "05",
+          "title": "Anh Ngựa Tawny và bước chạy một ngón",
+          "summary": "Khám phá cấu tạo móng guốc một ngón và cách loài ngựa đứng ngủ nhờ khóa khớp tự nhiên."
+        },
+        {
+          "code": "06",
+          "title": "Bác Dê Bramble và vách đá không bậc",
+          "summary": "Đôi móng chẻ bám đá và đồng tử hình chữ nhật giúp loài dê giữ thăng bằng trên triền dốc."
+        },
+        {
+          "code": "07",
+          "title": "Cô Cừu Daisy và áo bông trút mưa",
+          "summary": "Cấu trúc sợi len xoăn giữ nhiệt và lớp sáp tự nhiên giúp đàn cừu khô ráo giữa cơn mưa."
+        },
+        {
+          "code": "08",
+          "title": "Bác Lợn Pip và chiếc mũi ủi đất",
+          "summary": "Trí thông minh, khứu giác nhạy bén và tập tính tắm bùn làm mát của loài lợn."
+        },
+        {
+          "code": "09",
+          "title": "Bạn Thỏ Hazel và đôi tai hứng gió",
+          "summary": "Đôi tai dài tản nhiệt và cặp chân sau bật xa giúp loài thỏ lắng nghe cả khu rừng."
+        },
+        {
+          "code": "10",
+          "title": "Chú Chuột Dusty và chiếc răng không ngủ",
+          "summary": "Bí mật cặp răng cửa mọc suốt đời và bộ ria dò đường trong bóng tối của loài chuột."
+        },
+        {
+          "code": "11",
+          "title": "Anh Sóc Pippin và kho báu dưới rễ",
+          "summary": "Cách loài sóc đỏ nhớ hàng nghìn hố giấu hạt và góp phần gieo trồng những cánh rừng sồi mới."
+        },
+        {
+          "code": "13",
+          "title": "Cô Nhím Holly và chiếc áo nghìn gai",
+          "summary": "Cấu tạo hàng nghìn chiếc gai rỗng nhẹ tênh và thói quen cuộn tròn phòng vệ của loài nhím."
+        },
+        {
+          "code": "14",
+          "title": "Anh Dơi Vesper và đôi cánh ngón tay",
+          "summary": "Đôi cánh màng từ bàn tay kéo dài và khả năng định vị bằng tiếng vang giữa đêm tối."
+        },
+        {
+          "code": "21",
+          "title": "Đàn Voi và ký ức trên những lối mòn cổ",
+          "summary": "Đôi tai lớn tản nhiệt, chiếc vòi muôn công dụng và trí nhớ bền bỉ dẫn lối cả đàn qua mùa khô."
+        },
+        {
+          "code": "22",
+          "title": "Hươu Cao Cổ và nhịp tim vươn tới tầng mây",
+          "summary": "Chiếc cổ dài chỉ có bảy đốt xương giống người cùng van mạch máu giữ thăng bằng khi cúi uống nước."
+        },
+        {
+          "code": "23",
+          "title": "Ngựa Vằn và tấm áo sọc đánh lừa nắng gió",
+          "summary": "Những đường vằn đen trắng độc bản giúp phân tán luồng khí nóng và làm rối mắt ruồi đồng cỏ."
+        },
+        {
+          "code": "24",
+          "title": "Hà Mã và làn da tự tiết kem chống nắng hồng",
+          "summary": "Người khổng lồ ngủ ngày dưới làn nước mát với lớp dịch đỏ giữ ẩm và bảo vệ da khỏi tia nắng gắt."
+        },
+        {
+          "code": "25",
+          "title": "Tê Giác và chiếc sừng kết từ hàng nghìn sợi tơ",
+          "summary": "Lớp giáp dày nhạy cảm và chiếc sừng cấu tạo từ chất sừng keratin tương tự tóc và móng tay."
+        },
+        {
+          "code": "26",
+          "title": "Lạc Đà và kho năng lượng vượt qua bão cát",
+          "summary": "Chiếc bướu tích mỡ cùng hàng mi kép và lỗ mũi biết khép kín giúp lạc đà băng qua sa mạc khô hạn."
+        },
+        {
+          "code": "27",
+          "title": "Chuột Túi và ngôi nhà ấm trong vạt áo mẹ",
+          "summary": "Chú kangaroo sơ sinh bé bằng hạt đậu tự leo vào túi mẹ và những bước nhảy tiết kiệm năng lượng."
+        },
+        {
+          "code": "28",
+          "title": "Koala và giấc ngủ dài trên chạc cây bạch đàn",
+          "summary": "Hai ngón tay cái đối diện bám chặt thân cây và lá gan lọc độc tố từ lá bạch đàn tươi."
+        },
+        {
+          "code": "29",
+          "title": "Gấu Trúc Lớn và ngón tay giả cầm măng",
+          "summary": "Xương cổ tay nhô ra như ngón cái thứ sáu giúp gấu trúc tước gọn từng đốt trúc non suốt cả ngày."
+        },
+        {
+          "code": "30",
+          "title": "Gấu Nâu và giấc ngủ dài qua mùa tuyết trắng",
+          "summary": "Nhịp tim chậm lại chỉ còn vài nhịp mỗi phút giúp gấu nâu sống trọn mùa đông nhờ lớp mỡ thu tích lũy."
+        },
+        {
+          "code": "31",
+          "title": "Loài Hổ và bản đồ vằn ẩn mình dưới tán lá",
+          "summary": "Bộ lông vằn in hằn xuống tận lớp da và tiếng gầm trầm vang xa giữ lãnh thổ giữa rừng rậm."
+        },
+        {
+          "code": "32",
+          "title": "Sư Tử và vòng tròn gia đình trên đồng cỏ",
+          "summary": "Tập tính sống bầy đàn hiếm hoi trong họ mèo và tiếng gầm hợp xướng vang dội lúc hoàng hôn."
+        },
+        {
+          "code": "33",
+          "title": "Báo Săn và bước chạy lướt gió trên thảo nguyên",
+          "summary": "Cột sống dẻo như lò xo cùng móng vuốt không thu vào hết giúp báo săn tăng tốc chỉ trong vài giây."
+        },
+        {
+          "code": "34",
+          "title": "Sói Xám và tiếng hú nối nhịp cả gia đình",
+          "summary": "Ngôn ngữ đuôi tai tinh tế và tinh thần phối hợp nhịp nhàng khi dẫn đàn băng qua rừng tuyết."
+        },
+        {
+          "code": "35",
+          "title": "Loài Cáo và đôi tai dò tiếng chuột dưới tuyết",
+          "summary": "Cách loài cáo cảm nhận từ trường Trái Đất để tung cú nhảy chính xác xuống lớp tuyết dày."
+        },
+        {
+          "code": "36",
+          "title": "Rái Cá và viên đá kỷ vật dưới nếp da nách",
+          "summary": "Bộ lông dày nhất giới động vật giữ không khí ấm áp và thói quen dùng đá làm công cụ mở vỏ trai."
+        },
+        {
+          "code": "37",
+          "title": "Hải Ly và con đập gỗ giữa dòng suối mát",
+          "summary": "Cặp răng cửa phủ sắt màu cam sắc bén và chiếc đuôi dẹt vừa làm mái chèo vừa báo động mặt nước."
+        },
+        {
+          "code": "38",
+          "title": "Bầy Khỉ và ngôn ngữ chuyền cành trong tán lá",
+          "summary": "Đôi tay khéo léo, thói quen chải lông gắn kết bầy đàn và tiếng kêu báo hiệu từng loại nguy hiểm."
+        },
+        {
+          "code": "39",
+          "title": "Loài Vượn và khúc hát ban mai trên ngọn cây cao",
+          "summary": "Cánh tay dài gấp rưỡi thân người giúp vượn đu lượn nhẹ bỗng giữa tầng tán rừng nhiệt đới."
+        },
+        {
+          "code": "40",
+          "title": "Tinh Tinh và chiếc que câu mối nơi gốc cây",
+          "summary": "Khả năng chọn cành, tước lá làm công cụ tìm thức ăn và truyền dạy kỹ năng qua nhiều thế hệ."
+        },
+        {
+          "code": "41",
+          "title": "Tê Tê và chiếc áo giáp vảy chồng xếp kín kẽ",
+          "summary": "Chiếc lưỡi dài hơn cả thân mình cùng lớp vảy sừng cuộn tròn thành quả cầu phòng vệ kiên cố."
+        },
+        {
+          "code": "42",
+          "title": "Thú Mỏ Vịt và chiếc mỏ dò tín hiệu dưới lòng suối",
+          "summary": "Loài thú đẻ trứng kỳ lạ nhắm mắt khi lặn và dùng hàng nghìn cảm biến điện tìm con mồi dưới bùn."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-02",
+      "title": "Cuốn 2: Vương Quốc Các Loài Chim",
+      "short": "Cuốn 2 · Chim",
+      "description": "Những đôi cánh vượt gió, nghệ thuật xây tổ, săn mồi và bản năng định hướng bầu trời",
+      "coverUrl": "/images/books/lim-vacci-cuon-02-cover.jpg",
+      "coverAmbassador": "Bác Cú Barnaby",
+      "sortOrder": 2,
+      "plannedEpisodes": [
+        {
+          "code": "43",
+          "title": "Loài Gà và bản đồ hơn hai mươi tiếng gọi đàn",
+          "summary": "Từ chim rừng đỏ Đông Nam Á đến tiếng gáy báo sáng và cách gà mẹ gọi con tìm hạt thóc."
+        },
+        {
+          "code": "44",
+          "title": "Loài Vịt và giọt dầu chải cánh không thấm nước",
+          "summary": "Tuyến dầu ở gốc đuôi và đôi chân màng đóng mở nhịp nhàng dưới mặt hồ mùa thu."
+        },
+        {
+          "code": "45",
+          "title": "Đàn Ngỗng và đội hình chữ V rẽ gió phương Nam",
+          "summary": "Cách đàn ngỗng thay phiên dẫn đầu để giảm lực cản gió suốt hành trình di cư hàng nghìn cây số."
+        },
+        {
+          "code": "46",
+          "title": "Chim Công và chiếc quạt lông vũ phản chiếu ánh sáng",
+          "summary": "Cấu trúc vi mô trên từng sợi lông đuôi tạo sắc xanh ngọc lấp lánh mà không cần chất tạo màu."
+        },
+        {
+          "code": "47",
+          "title": "Chim Sẻ và ngôi nhà nhỏ dưới mái ngói rêu",
+          "summary": "Loài chim tí hon sống gần gũi bên hiên nhà người và thói quen tắm bụi làm sạch lông vũ."
+        },
+        {
+          "code": "48",
+          "title": "Chim Bồ Câu và chiếc la bàn tìm đường về tổ",
+          "summary": "Khả năng cảm nhận từ trường Trái Đất, góc mặt trời và mùi hương dọc những dặm đường bay xa."
+        },
+        {
+          "code": "49",
+          "title": "Chim Én và những vòng lượn báo hiệu mùa xuân",
+          "summary": "Đôi cánh hình lưỡi liềm giúp chim én vừa bay vừa bắt côn trùng và uống nước lướt mặt hồ."
+        },
+        {
+          "code": "50",
+          "title": "Chim Yến và chiếc tổ dệt từ những sợi sương trắng",
+          "summary": "Đôi chân bám vách đá thẳng đứng và cách chim yến dùng nước bọt kết thành tổ vững chãi."
+        },
+        {
+          "code": "51",
+          "title": "Chim Bồ Nông và chiếc vợt da dưới mỏ rộng",
+          "summary": "Túi họng co giãn chứa được cả chục lít nước giúp bồ nông hớt cá và chắt nước nhanh gọn."
+        },
+        {
+          "code": "52",
+          "title": "Chim Hồng Hạc và sắc hồng từ bữa ăn đầm lầy",
+          "summary": "Sắc tố tự nhiên trong tảo và giáp xác nhuộm hồng bộ lông trắng cùng tư thế đứng ngủ một chân giữ nhiệt."
+        },
+        {
+          "code": "53",
+          "title": "Thiên Nga và chuyến du hành trên tấm lưng trắng muốt",
+          "summary": "Đôi cánh sải rộng, nhịp bơi uyển chuyển và cách thiên nga bố mẹ chở con nhỏ trên lưng qua mặt hồ."
+        },
+        {
+          "code": "54",
+          "title": "Chim Gõ Kiến và chiếc mũ giảm xóc quanh hộp sọ",
+          "summary": "Xương lưỡi dài uốn quanh hộp sọ giúp chim gõ kiến mổ thân gỗ hai mươi nhịp mỗi giây không đau đầu."
+        },
+        {
+          "code": "55",
+          "title": "Chim Bói Cá và mũi tên xanh lao xuống mặt suối",
+          "summary": "Chiếc mỏ thuôn khí động học giúp chim bói cá xuyên qua mặt nước êm ru gần như không bắn bọt."
+        },
+        {
+          "code": "56",
+          "title": "Chim Ruồi và đôi cánh vẽ hình số tám giữa không trung",
+          "summary": "Nhịp vỗ cánh hàng chục lần mỗi giây cho phép chim ruồi bay lùi và đứng yên trước miệng hoa."
+        },
+        {
+          "code": "57",
+          "title": "Chim Hút Mật và chiếc lưỡi ống hút giọt mật đầu cành",
+          "summary": "Chiếc mỏ cong vừa khít ống hoa nhiệt đới cùng bộ lông óng ánh góp phần thụ phấn khắp khu vườn."
+        },
+        {
+          "code": "58",
+          "title": "Loài Vẹt và cơ quan thanh quản bắt chước muôn âm",
+          "summary": "Cấu tạo minh quản linh hoạt và ngón chân đối xứng giúp vẹt vừa trèo cành vừa học tiếng gọi bầy."
+        },
+        {
+          "code": "59",
+          "title": "Loài Quạ và bài toán thả sỏi vào bình nước",
+          "summary": "Trí nhớ nhận diện khuôn mặt người và khả năng uốn que lấy mồi ngang tầm tinh tinh."
+        },
+        {
+          "code": "60",
+          "title": "Chim Khách và bài hợp xướng báo tin bên hàng tre",
+          "summary": "Chiếc đuôi dài giữ thăng bằng và vốn tiếng hót phong phú báo hiệu từng biến động quanh bìa rừng."
+        },
+        {
+          "code": "61",
+          "title": "Chim Cú và đôi cánh nhung bay không tiếng động",
+          "summary": "Răng cưa nhỏ li ti ở mép lông cánh giúp chim cú lướt êm trong đêm và đôi tai đặt lệch nghe sâu ba chiều."
+        },
+        {
+          "code": "62",
+          "title": "Đại Bàng và đôi mắt thu phóng từ tầng mây cao",
+          "summary": "Vùng nhìn kép sắc nét gấp nhiều lần mắt người giúp đại bàng nhận ra chuyển động nhỏ dưới thung lũng."
+        },
+        {
+          "code": "63",
+          "title": "Chim Ưng và cú lao gió nhanh nhất bầu trời",
+          "summary": "Màng mắt trong suốt chống gió và vách xương nhỏ trong lỗ mũi giúp chim cắt vẫn thở đều khi lao bổ nhào."
+        },
+        {
+          "code": "64",
+          "title": "Chim Kền Kền và sứ mệnh giữ sạch thảo nguyên",
+          "summary": "Axit dạ dày cực mạnh và chiếc đầu trụi lông giúp kền kền dọn sạch xác động vật ngăn dịch bệnh."
+        },
+        {
+          "code": "65",
+          "title": "Chim Cò và dáng đứng lặng giữa cánh đồng lúa xanh",
+          "summary": "Đôi chân mảnh không tốn sức đứng lâu và chiếc cổ chữ S bật nhanh khi đón cá nhỏ dưới mương."
+        },
+        {
+          "code": "66",
+          "title": "Loài Sếu và vũ điệu nghiêng cánh trên vùng đất ngập",
+          "summary": "Những cú nhảy vòng tròn, tiếng kêu vang từ khí quản cuộn tròn và lòng chung thủy của đôi sếu."
+        },
+        {
+          "code": "67",
+          "title": "Đà Điểu và đôi chân hai ngón chạy ngang gió đồng",
+          "summary": "Loài chim lớn nhất hành tinh đánh đổi khả năng bay lấy sải chân dài và đôi mắt to hơn cả bộ não."
+        },
+        {
+          "code": "68",
+          "title": "Chim Kiwi và khứu giác dẫn đường giữa thảm lá dương xỉ",
+          "summary": "Loài chim không cánh xứ đảo có lỗ mũi đặt ngay đầu mỏ dài để đánh hơi giun đất trong đêm."
+        },
+        {
+          "code": "69",
+          "title": "Chim Thiên Đường và vũ hội sắc màu dưới tán rừng già",
+          "summary": "Những dải lông vũ biến hóa như chiếc ô nhung giúp chim trống trình diễn vũ điệu giữa ánh nắng xuyên tán."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-03",
+      "title": "Cuốn 3: Bò Sát & Lưỡng Cư Ven Đầm",
+      "short": "Cuốn 3 · Bò sát & Lưỡng cư",
+      "description": "Những cư dân giáp mai, đổi màu, bám vách và hành trình biến hình giữa bờ nước với tán lá",
+      "coverUrl": "/images/books/lim-vacci-cuon-03-cover.jpg",
+      "coverAmbassador": "Ếch Cây xanh ngọc & Bác Rùa Cạn",
+      "sortOrder": 3,
+      "plannedEpisodes": [
+        {
+          "code": "70",
+          "title": "Cá Sấu và giọt nước mắt rửa muối bên bờ sông",
+          "summary": "Bộ hàm mạnh bậc nhất tự nhiên cùng van cổ họng cho phép cá sấu mở miệng dưới nước mà không sặc."
+        },
+        {
+          "code": "71",
+          "title": "Rùa Cạn và ngôi nhà xương gắn liền với cột sống",
+          "summary": "Chiếc mai không phải lớp vỏ rời mà là khung sườn tiến hóa che chở cho nhịp sống chậm bền bỉ."
+        },
+        {
+          "code": "72",
+          "title": "Thằn Lằn Nhà và chiếc đuôi tự tách đánh lạc hướng",
+          "summary": "Khớp xương định sẵn trên đốt đuôi cho phép thằn lằn bỏ lại chiếc đuôi ngọ nguậy rồi mọc lại mới."
+        },
+        {
+          "code": "73",
+          "title": "Loài Tắc Kè và hàng triệu sợi lông bám tường kính",
+          "summary": "Lực hút phân tử cực nhỏ ở lòng bàn chân giúp tắc kè chạy ngược trên trần nhẵn không cần chất dính."
+        },
+        {
+          "code": "74",
+          "title": "Tắc Kè Hoa và lớp tinh thể đổi màu theo nắng dịu",
+          "summary": "Các lớp tế bào tinh thể nano giãn nở dưới da giúp tắc kè hoa đổi sắc giao tiếp và giữ nhiệt."
+        },
+        {
+          "code": "75",
+          "title": "Loài Kỳ Đà và chiếc lưỡi chẻ nếm mùi trong gió",
+          "summary": "Thợ săn lớn nhẹ bước lấy mẫu mùi hương từ không khí qua chiếc lưỡi chẻ đưa vào cơ quan cảm nhận."
+        },
+        {
+          "code": "76",
+          "title": "Rồng Komodo và bước đi nặng nề trên đảo nắng",
+          "summary": "Loài thằn lằn lớn nhất còn sống với lớp giáp xương nhỏ dưới da và khả năng đánh hơi từ hàng cây số."
+        },
+        {
+          "code": "77",
+          "title": "Loài Trăn và bản đồ cảm biến nhiệt dọc bờ môi",
+          "summary": "Những hốc nhỏ quanh miệng giúp trăn nhận ra hơi ấm sinh vật trong đêm tối mà không cần ánh sáng."
+        },
+        {
+          "code": "78",
+          "title": "Rắn Hổ Mang và chiếc mũ bạnh cảnh báo từ xa",
+          "summary": "Những xương sườn cổ xòe rộng tạo hình dáng to lớn nhằm răn đe và tránh cuộc đụng độ không cần thiết."
+        },
+        {
+          "code": "79",
+          "title": "Rắn Lục và chiếc áo xanh hòa lẫn vào tán lá",
+          "summary": "Lớp vảy ngụy trang tiệp màu chồi non và chiếc đuôi bám cành giữ thăng bằng giữa rừng ẩm."
+        },
+        {
+          "code": "80",
+          "title": "Rắn Chuông và tiếng lách cách từ những đốt sừng rỗng",
+          "summary": "Chuỗi vòng sừng khô ở chóp đuôi rung lên hàng chục lần mỗi giây để báo trước cho kẻ lỡ bước."
+        },
+        {
+          "code": "81",
+          "title": "Ếch Đồng và phép biến hình từ nòng nọc dưới ao",
+          "summary": "Hành trình thay mang thành phổi, mọc bốn chân và rút dần chiếc đuôi để bước từ nước lên bờ cỏ."
+        },
+        {
+          "code": "82",
+          "title": "Ếch Cây và miếng đệm ngón chân ướt sương trên lá",
+          "summary": "Giác hút mao dẫn mềm mại ở đầu ngón và màng da thở qua hơi ẩm giữa tầng lá xanh mướt."
+        },
+        {
+          "code": "83",
+          "title": "Ếch Phi Tiêu và bộ áo sặc sỡ báo hiệu đừng chạm vào",
+          "summary": "Màu sắc rực rỡ giữa thảm lá rừng nhiệt đới như biển báo tự nhiên ngăn kẻ săn mồi đến gần."
+        },
+        {
+          "code": "84",
+          "title": "Loài Cóc và bản nhạc gọi mưa nơi góc vườn ẩm",
+          "summary": "Làn da sần sùi giữ ẩm và tập tính lặng lẽ bắt hàng trăm sâu bọ giúp khu vườn khỏe mạnh mỗi đêm."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-04",
+      "title": "Cuốn 4: Thế Giới Côn Trùng",
+      "short": "Cuốn 4 · Côn trùng",
+      "description": "Những kiến trúc sư, nhạc công, người thụ phấn và vũ công tí hon dưới thảm cỏ",
+      "coverUrl": "/images/books/lim-vacci-cuon-04-cover.jpg",
+      "coverAmbassador": "Bướm Vua, Ong Mật & Đom Đóm",
+      "sortOrder": 4,
+      "plannedEpisodes": [
+        {
+          "code": "85",
+          "title": "Loài Kiến và thành phố đường hầm dưới gốc sồi",
+          "summary": "Đường mòn mùi hương pheromone nối liền hàng nghìn cá thể cùng gánh mẩu lá nặng gấp chục lần thân."
+        },
+        {
+          "code": "86",
+          "title": "Ong Mật và điệu nhảy số tám chỉ hướng vườn hoa",
+          "summary": "Góc nghiêng của điệu nhảy trên tầng sáp nói chính xác hướng mặt trời và khoảng cách tới khóm hoa."
+        },
+        {
+          "code": "87",
+          "title": "Ong Vò Vẽ và chiếc tổ giấy bện từ sợi gỗ mục",
+          "summary": "Cách ong thợ nhai vỏ cây khô trộn nước bọt xây nên những tầng tổ giấy lục giác nhẹ và bền."
+        },
+        {
+          "code": "88",
+          "title": "Ong Nghệ và bản rung làm bung phấn hoa cà chua",
+          "summary": "Cơ bay rung ở tần số cao giúp ong nghệ đánh thức hạt phấn giấu sâu bên trong những bông hoa khép."
+        },
+        {
+          "code": "89",
+          "title": "Loài Bướm và chiếc kén lặng lẽ đổi thay hình hài",
+          "summary": "Quá trình biến thái hoàn toàn bên trong lớp nhộng để chú sâu lá cất cánh thành đôi cánh phủ vảy màu."
+        },
+        {
+          "code": "90",
+          "title": "Bướm Đêm và đôi ăng-ten hình lông vũ bắt mùi xa",
+          "summary": "Đôi râu nhạy cảm nhận biết vài phân tử hương hoa quỳnh và bạn đời cách xa hàng cây số trong đêm."
+        },
+        {
+          "code": "91",
+          "title": "Bướm Vua và cuộc bay tiếp sức qua bốn thế hệ",
+          "summary": "Đôi cánh mỏng chỉ nặng nửa gam nhưng vượt hàng nghìn dặm về rừng thông ấm áp tránh mùa đông."
+        },
+        {
+          "code": "92",
+          "title": "Chuồn Chuồn và bốn cánh điều khiển độc lập bên hồ",
+          "summary": "Từng cánh trước sau đập lệch pha giúp chuồn chuồn lơ lửng, rẽ ngoặt gắt và bắt muỗi chính xác."
+        },
+        {
+          "code": "93",
+          "title": "Bọ Rùa và chiếc áo chấm bi giữ yên bình cho vườn hồng",
+          "summary": "Đôi cánh cứng bảo vệ cặp cánh màng xếp gọn và khẩu vị thích ăn rệp giúp cây non xanh tốt."
+        },
+        {
+          "code": "94",
+          "title": "Bọ Hung và viên cầu tròn lăn thẳng theo dải Ngân Hà",
+          "summary": "Khả năng định hướng bằng ánh sáng phân cực của mặt trăng và dải sao đêm khi lăn viên cầu phân bón đất."
+        },
+        {
+          "code": "95",
+          "title": "Bọ Cánh Cứng Tê Giác và sức nâng dưới lớp vỏ cây mục",
+          "summary": "Bộ khung ngoài nhẹ chắc giúp bọ tê giác đẩy những mảnh gỗ mục nặng gấp nhiều lần trọng lượng cơ thể."
+        },
+        {
+          "code": "96",
+          "title": "Bọ Cánh Cứng Hươu và cặp gạc nâu bên gốc sồi già",
+          "summary": "Thời gian ấu trùng âm thầm tái tạo gỗ mục suốt nhiều năm trước khi lộ diện vào những chiều hè."
+        },
+        {
+          "code": "97",
+          "title": "Bọ Ngựa và đôi mắt tam giác xoay trăm tám mươi độ",
+          "summary": "Thợ săn kiên nhẫn ngụy trang giống hệt cành lá và vung đôi càng gai trong một phần mười giây."
+        },
+        {
+          "code": "98",
+          "title": "Châu Chấu và chiếc lò xo tích lực ở cặp đùi sau",
+          "summary": "Cơ đùi nén chặt kết hợp sụn đàn hồi resilin phóng châu chấu bật xa gấp hai mươi lần chiều dài thân."
+        },
+        {
+          "code": "99",
+          "title": "Dế Mèn và cây đàn vĩ cầm giấu ngay trên đôi cánh",
+          "summary": "Cách dế đực cọ hai mép cánh vào nhau tạo tiếng gáy trầm ấm tỷ lệ thuận với độ ấm của đêm hè."
+        },
+        {
+          "code": "100",
+          "title": "Ve Sầu và mười bảy mùa xuân ngủ dưới rễ cây",
+          "summary": "Những năm tháng âm thầm hút nhựa rễ trước khi trồi lên lột xác và cất tiếng hát vang trưa nắng."
+        },
+        {
+          "code": "101",
+          "title": "Đom Đóm và ánh đèn lạnh không tỏa hơi nóng",
+          "summary": "Phản ứng hóa học luciferin dưới bụng giúp đom đóm phát sáng hiệu quả gần như tuyệt đối để gọi bạn."
+        },
+        {
+          "code": "102",
+          "title": "Ruồi Nhà và đôi mắt ghép nhìn chậm thời gian",
+          "summary": "Hàng nghìn thấu kính nhỏ và cặp cánh phụ giữ thăng bằng giúp ruồi né tránh phản xạ nhanh hơn chớp mắt."
+        },
+        {
+          "code": "103",
+          "title": "Ruồi Giấm và người mở cửa kho bí mật di truyền",
+          "summary": "Sinh vật tí hon bên đĩa trái chín đã giúp các nhà khoa học đọc ra bản đồ gen của sự sống."
+        },
+        {
+          "code": "104",
+          "title": "Loài Mối và hệ thống điều hòa không khí trong ụ đất",
+          "summary": "Những ống thông gió tự nhiên giữ nhiệt độ bên trong ụ mối ổn định ngày đêm để nuôi vườn nấm ngầm."
+        },
+        {
+          "code": "105",
+          "title": "Loài Gián và dấu chân cổ xưa từ thuở rừng dương xỉ",
+          "summary": "Sức chịu đựng bền bỉ, khả năng thở qua lỗ thở hai bên sườn và vai trò phân hủy lá mục rừng sâu."
+        },
+        {
+          "code": "106",
+          "title": "Bọ Xít và chiếc khiên hình ngũ giác trên cuống hoa",
+          "summary": "Tín hiệu mùi hương tự vệ giúp bọ xít tránh bị chim nuốt và lớp cánh xếp chéo hình chữ X."
+        },
+        {
+          "code": "107",
+          "title": "Bọ Que và nghệ thuật đứng bất động thành cành khô",
+          "summary": "Cơ thể thuôn dài giống hệt nhánh cây non cùng nhịp đung đưa nhẹ giả tiếng gió thổi qua tán lá."
+        },
+        {
+          "code": "108",
+          "title": "Bọ Lá và chiếc áo gân lá lốm đốm vết sâu ăn",
+          "summary": "Phần bụng dẹt mỏng mang đầy đủ cuống, gân chính và viền úa như chiếc lá rụng biết di chuyển."
+        },
+        {
+          "code": "109",
+          "title": "Bọ Gọng Vó và bước chân lướt trên mặt căng của nước",
+          "summary": "Hàng nghìn sợi lông siêu nhỏ không thấm nước ở đầu chân giữ bọ gọng vó đứng vững trên mặt ao."
+        },
+        {
+          "code": "110",
+          "title": "Kiến Cắt Lá và những luống nấm trắng dưới lòng đất",
+          "summary": "Đàn kiến thợ cắt mảnh lá tươi không phải để ăn trực tiếp mà để ủ làm vườn trồng nấm nuôi cả tổ."
+        },
+        {
+          "code": "111",
+          "title": "Sâu Tằm và sợi tơ mềm dệt nên chiếc kén trắng",
+          "summary": "Cách sâu tằm nhả liên tục một sợi tơ dài gần một cây số quấn tròn che chở cho bước hóa bướm."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-05",
+      "title": "Cuốn 5: Những Sinh Vật Nhỏ Bé Quanh Vườn",
+      "short": "Cuốn 5 · Sinh vật nhỏ",
+      "description": "Thế giới thầm lặng của nhện, giun đất, ốc sên, cuốn chiếu và giáp xác dưới lớp lá mục",
+      "coverUrl": "/images/books/lim-vacci-cuon-05-cover.jpg",
+      "coverAmbassador": "Bác Ốc Sên & Nhện Giăng Lưới",
+      "sortOrder": 5,
+      "plannedEpisodes": [
+        {
+          "code": "112",
+          "title": "Nhện Giăng Lưới và những sợi tơ bền hơn dây thép",
+          "summary": "Hai loại tơ khô làm khung và tơ dính bắt mồi được nhện kéo ra từ những tuyến tơ riêng biệt."
+        },
+        {
+          "code": "113",
+          "title": "Nhện Nhảy và tám con mắt đo khoảng cách trước cú bật",
+          "summary": "Đôi mắt chính phóng đại như kính viễn vọng nhỏ giúp nhện nhảy tính toán chính xác độ cao mỗi bước nhảy."
+        },
+        {
+          "code": "114",
+          "title": "Nhện Tarantula và chiếc hang lót tơ giữa bụi cỏ",
+          "summary": "Người khổng lồ hiền hòa lột xác để lớn lên và cảm nhận bước chân côn trùng qua lớp lông nhạy ở chân."
+        },
+        {
+          "code": "115",
+          "title": "Bọ Cạp và ánh xanh ngọc bí ẩn dưới ánh trăng cực tím",
+          "summary": "Lớp vỏ phát huỳnh quang kỳ lạ trong đêm và thói quen cõng đàn con trắng muốt trên lưng mẹ."
+        },
+        {
+          "code": "116",
+          "title": "Loài Rết và nhịp sóng uyển chuyển của hàng chục đôi chân",
+          "summary": "Từng đôi chân chuyển động nối tiếp nhau như làn sóng và cặp chân đầu biến đổi thành ngàm săn đêm."
+        },
+        {
+          "code": "117",
+          "title": "Cuốn Chiếu và vòng xoắn tròn dưới lớp lá mục ẩm",
+          "summary": "Mỗi đốt thân mang hai đôi chân bước nhịp nhàng giúp cuốn chiếu cần mẫn dọn sạch lá rụng thành mùn."
+        },
+        {
+          "code": "118",
+          "title": "Giun Đất và những đường cày thầm lặng làm đất thở",
+          "summary": "Không có mắt hay phổi, giun đất thở qua lớp da ẩm và biến lá khô thành lớp đất mùn màu mỡ."
+        },
+        {
+          "code": "119",
+          "title": "Ốc Sên và ngôi nhà xoắn ốc lớn dần theo năm tháng",
+          "summary": "Lưỡi bào li ti hàng nghìn răng nhỏ và dải chất nhầy êm giúp ốc sên bò qua cạnh lá sắc không trầy."
+        },
+        {
+          "code": "120",
+          "title": "Sên Trần và hai đôi xúc tu dò đường trong sương sớm",
+          "summary": "Cặp xúc tu trên mang mắt cảm sáng tối và cặp xúc tu dưới nếm mùi hương ẩm ướt trên nền rêu."
+        },
+        {
+          "code": "121",
+          "title": "Cua Đồng và những chiếc hang tròn bên bờ ruộng lúa",
+          "summary": "Cách loài giáp xác nước ngọt thở bằng mang ẩm, đi ngang linh hoạt và lột bỏ chiếc mai chật mỗi mùa."
+        },
+        {
+          "code": "122",
+          "title": "Bọ Gỗ và cuộc sống dưới vỏ cây mục của họ hàng tôm cua",
+          "summary": "Sinh vật giáp xác sống hẳn trên cạn, cuộn tròn như viên bi nhỏ để giữ hơi ẩm bên trong lớp vỏ."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-06",
+      "title": "Cuốn 6: Những Loài Cây Cho Quả & Lương Thực",
+      "short": "Cuốn 6 · Cây quả & Lương thực",
+      "description": "Cây trái không nói chuyện — khám phá cách kết hoa, giữ nước và nuôi hạt qua từng mùa nắng mưa",
+      "coverUrl": "/images/books/lim-vacci-cuon-06-cover.jpg",
+      "coverAmbassador": "Cô Cầy Hương Ginger",
+      "sortOrder": 6,
+      "plannedEpisodes": [
+        {
+          "code": "19",
+          "title": "Cô Ong Clover và quả ớt không cay",
+          "summary": "Vì sao vị cay của quả ớt khiến loài thú tránh xa nhưng lại không làm chim chóc thấy rát."
+        },
+        {
+          "code": "123",
+          "title": "Cây Xoài và mùi nhựa thơm nơi cuống quả chín vàng",
+          "summary": "Từ chùm hoa li ti hàng nghìn bông đến lớp xơ ôm lấy hạt dẹt chờ gió và thú rừng gieo mầm."
+        },
+        {
+          "code": "124",
+          "title": "Cây Chuối và thân giả cuộn tròn từ những bẹ lá xanh",
+          "summary": "Loài thảo mộc khổng lồ không có lõi gỗ cứng, chỉ ra buồng một lần rồi nhường chỗ cho chồi non bên gốc."
+        },
+        {
+          "code": "125",
+          "title": "Cây Dừa và chiếc thuyền xơ dừa vượt sóng ra đảo xa",
+          "summary": "Lớp vỏ xơ nhẹ chứa túi khí giúp trái dừa nổi hàng tháng trên biển rồi nảy mầm khi dạt lên bờ cát."
+        },
+        {
+          "code": "126",
+          "title": "Cây Cam và những túi tép mọng nước giấu hương tinh dầu",
+          "summary": "Những chấm nhỏ trên vỏ cam chứa tinh dầu xua sâu bọ trong khi từng múi ngọt tích đầy vitamin C."
+        },
+        {
+          "code": "127",
+          "title": "Cây Táo và ngôi sao năm cánh ẩn trong lõi quả giòn",
+          "summary": "Quả táo không lớn lên nếu thiếu ong thụ phấn và có khoang khí li ti giúp quả nổi bồng bềnh trên nước."
+        },
+        {
+          "code": "128",
+          "title": "Cây Bưởi và chiếc áo xốp trắng bảo vệ tép ngọc",
+          "summary": "Lớp cùi dày giảm chấn động khi quả rơi từ cành cao và giữ cho từng tép bưởi mọng nước suốt mùa thu."
+        },
+        {
+          "code": "129",
+          "title": "Cây Ổi và hàng trăm hạt nhỏ theo cánh chim đi xa",
+          "summary": "Mùi thơm ngọt dẫn dụ chim ăn quả và lớp vỏ hạt cứng đi qua bụng chim vẫn giữ nguyên sức nảy mầm."
+        },
+        {
+          "code": "130",
+          "title": "Cây Mít và chùm quả nặng mọc thẳng từ thân cây già",
+          "summary": "Cách quả mít kết tụ từ hàng trăm hoa nhỏ và nhờ thân gỗ cứng đỡ trọng lượng lên đến hàng chục ký."
+        },
+        {
+          "code": "131",
+          "title": "Cây Sầu Riêng và hương thơm gọi dơi trong đêm vắng",
+          "summary": "Những bông hoa trắng nở về khuya chỉ chờ dơi ăn quả đến thụ phấn rồi kết thành lớp vỏ gai cứng cáp."
+        },
+        {
+          "code": "132",
+          "title": "Cây Chôm Chôm và chiếc áo gai mềm giữ ẩm dưới nắng",
+          "summary": "Những sợi râu mềm màu đỏ rực quanh vỏ vừa giảm bốc hơi nước vừa làm dấu hiệu báo mùa quả chín."
+        },
+        {
+          "code": "133",
+          "title": "Cây Nhãn và chiếc vỏ mỏng như giấy bọc cùi trắng trong",
+          "summary": "Đôi chùm hoa nhỏ gọi đàn ong mật rộn ràng mỗi cuối xuân để đổi lấy mật nhãn thơm và hạt đen bóng."
+        },
+        {
+          "code": "134",
+          "title": "Cây Dâu Tây và hàng trăm hạt thật nằm ngoài lớp áo đỏ",
+          "summary": "Mỗi chấm vàng li ti trên mặt quả dâu chính là một quả thật mang hạt trong khi phần đỏ mọng là đế hoa phồng."
+        },
+        {
+          "code": "135",
+          "title": "Cây Măng Cụt và bông hoa nhỏ ở đáy vỏ tím sẫm",
+          "summary": "Số cánh nhỏ xếp vòng dưới đáy quả trùng khớp chính xác với số múi trắng ngần ẩn bên trong lớp vỏ dày."
+        },
+        {
+          "code": "136",
+          "title": "Cây Dứa và cả trăm bông hoa kết chung thành một quả",
+          "summary": "Từng mắt dứa sần sùi là dấu vết của một bông hoa riêng lẻ hợp lại quanh lõi thân mọng vị ngọt chua."
+        },
+        {
+          "code": "137",
+          "title": "Cây Thanh Long và đóa hoa quỳnh xương rồng nở đêm",
+          "summary": "Thân xanh mọng nước leo bám thân gỗ và nở những bông hoa trắng muốt vào nửa đêm cho bướm đêm ghé thăm."
+        },
+        {
+          "code": "138",
+          "title": "Cây Đu Đủ và dòng nhựa trắng tự vệ quanh thân rỗng",
+          "summary": "Thân cây thẳng tắp không cành nhánh với những vết sẹo lá xếp xoắn ốc và dòng nhựa enzyme xua côn trùng."
+        },
+        {
+          "code": "139",
+          "title": "Cây Dưa Hấu và bình nước ngọt hơn chín mươi phần trăm",
+          "summary": "Bộ rễ lan rộng dưới đất cát gom từng giọt ẩm ướt nạp đầy vào ruột đỏ mát lành dưới lớp vỏ sọc xanh."
+        },
+        {
+          "code": "140",
+          "title": "Cây Cà Chua và những sợi lông nhỏ tỏa hương khi chạm nhẹ",
+          "summary": "Vốn là loài quả mọng họ cà cần gió hoặc ong nghệ rung cánh để hạt phấn rơi vào đầu nhụy."
+        },
+        {
+          "code": "141",
+          "title": "Cây Lúa và ống thân rỗng thở đều giữa ruộng nước",
+          "summary": "Khoang dẫn khí từ lá xuống rễ giúp cây lúa đứng khỏe trong bùn ngập và uốn cong bông hạt vàng ươm."
+        },
+        {
+          "code": "142",
+          "title": "Cây Ngô và mỗi sợi râu mượt nối liền một hạt vàng",
+          "summary": "Từng sợi râu ngô vươn ra đón hạt phấn theo gió bay tới để biến thành những hàng hạt đều tăm tắp."
+        },
+        {
+          "code": "143",
+          "title": "Cây Khoai Lang và kho tinh bột phồng lên từ rễ phụ",
+          "summary": "Dây bò xanh mướt mặt đất gom nắng mặt trời chuyển thành đường và tinh bột cất kỹ dưới lòng đất mát."
+        },
+        {
+          "code": "144",
+          "title": "Cây Sắn và bài học từ bộ rễ tích trữ mùa khô",
+          "summary": "Thân cây có đốt dễ giâm cành, lá xẻ thùy đón nắng và chùm củ dài tích đầy năng lượng dưới đất sỏi."
+        },
+        {
+          "code": "145",
+          "title": "Cây Cà Phê và cặp hạt song sinh trong lớp vỏ đỏ mọng",
+          "summary": "Bông hoa trắng thơm mùi nhài nở rộ sau cơn mưa đầu mùa rồi kết thành hai nửa hạt úp mặt vào nhau."
+        },
+        {
+          "code": "146",
+          "title": "Cây Cacao và những quả sọc mọc quanh gốc thân râm",
+          "summary": "Loài cây ưa bóng tán rừng với hoa li ti nhờ muỗi vằn tí hon thụ phấn tạo hạt làm nên sô-cô-la."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-07",
+      "title": "Cuốn 7: Những Loài Cây Quanh Nhà & Trong Rừng",
+      "short": "Cuốn 7 · Cây rừng & Quanh nhà",
+      "description": "Từ rễ đước ngập mặn, đốt tre vươn thẳng đến tán sồi che chở muôn loài",
+      "coverUrl": "/images/books/lim-vacci-cuon-07-cover.jpg",
+      "coverAmbassador": "Bác Rái Cá Reed bên rừng Đước & Tràm",
+      "sortOrder": 7,
+      "plannedEpisodes": [
+        {
+          "code": "12",
+          "title": "Bác Lửng Alder và mùa quả sồi rụng",
+          "summary": "Hành trình từ chiếc mũ đấu sần sùi đến những gốc sồi cổ thụ nuôi sống cả khu rừng."
+        },
+        {
+          "code": "16",
+          "title": "Bác Lửng Alder và tấm thảm rêu",
+          "summary": "Loài thực vật không rễ thật hút sương trực tiếp qua từng lớp lá mỏng như bọt biển."
+        },
+        {
+          "code": "18",
+          "title": "Bác Lửng Alder và lá cuộn đàn cầm",
+          "summary": "Nhánh dương xỉ cổ xưa mở dần từ hình xoắn ốc và những ổ túi bào tử dưới mặt lá."
+        },
+        {
+          "code": "147",
+          "title": "Cây Tre và những đốt rỗng vươn cao chỉ sau một đêm mưa",
+          "summary": "Cấu trúc đốt rỗng nhẹ mà chịu lực tốt cùng mạng thân ngầm dưới đất nối cả lũy tre thành một thể thống nhất."
+        },
+        {
+          "code": "148",
+          "title": "Cây Đa và những chiếc rễ buông hóa thành cột chống trời",
+          "summary": "Rễ khí sinh buông từ cành cao chạm đất hóa gỗ vững chãi tạo nên mái nhà cho hàng trăm loài chim sóc."
+        },
+        {
+          "code": "149",
+          "title": "Cây Bàng và sắc lá đỏ au trước lúc lìa cành mùa đông",
+          "summary": "Cây rút sạch chất dinh dưỡng quý về thân rồi khép cuống lá để lộ sắc đỏ cam ấm áp dưới nắng cuối thu."
+        },
+        {
+          "code": "150",
+          "title": "Cây Phượng Vĩ và cánh hoa đỏ bung nở theo nhịp nắng hè",
+          "summary": "Lá kép nhỏ li ti biết khép lại khi trời tối và hàng nghìn bông hoa rực rỡ vươn cao đón gió hạ."
+        },
+        {
+          "code": "151",
+          "title": "Cây Bằng Lăng và lớp vỏ loang màu thay áo mỗi mùa",
+          "summary": "Những chùm hoa tím biếc xếp tầng trên ngọn cùng quả nang khô tách sáu mảnh thả hạt bay theo gió."
+        },
+        {
+          "code": "152",
+          "title": "Cây Me và nhịp ngủ khép lá khi bóng chiều buông xuống",
+          "summary": "Khớp gối nước ở gốc mỗi lá chét tự động giảm áp lực lúc hoàng hôn giúp tán lá me khép gọn giữ ẩm."
+        },
+        {
+          "code": "153",
+          "title": "Cây Sấu và bộ rễ bạnh vững chãi dọc con đường cũ",
+          "summary": "Tán lá xanh quanh năm giữ mát lối đi và chùm quả chua giòn nuôi chim rừng suốt mùa hạ nắng."
+        },
+        {
+          "code": "154",
+          "title": "Cây Xà Cừ và những mảng vỏ bong như bức tranh ghép gỗ",
+          "summary": "Thân cây cao lớn với lớp vỏ nứt tróc tự nhiên thay mới để đẩy lùi rêu bám và sâu đục thân."
+        },
+        {
+          "code": "155",
+          "title": "Cây Thông và chiếc áo kim giữ nước qua mùa tuyết rơi",
+          "summary": "Lá kim phủ sáp hạn chế thoát hơi nước và quả nón gỗ mở vảy thả hạt có cánh bay trong gió lạnh."
+        },
+        {
+          "code": "156",
+          "title": "Cây Bạch Đàn và chiếc lá xoay nghiêng né nắng trưa",
+          "summary": "Lá trưởng thành rủ dọc theo chiều tia nắng gắt đồng thời tỏa hương tinh dầu làm dịu côn trùng gây hại."
+        },
+        {
+          "code": "157",
+          "title": "Cây Đước và những bàn chân chống giữa sóng thủy triều",
+          "summary": "Hệ rễ cà kheo lọc muối biển và hạt nảy mầm sẵn trên cành trước khi cắm thẳng xuống bãi bùn non."
+        },
+        {
+          "code": "158",
+          "title": "Cây Mắm và rừng rễ thở nhô lên khỏi lớp bùn ngập",
+          "summary": "Hàng trăm rễ thở dựng đứng như ống thông hơi lấy dưỡng khí cho gốc cây ngập mặn và muối tiết qua mặt lá."
+        },
+        {
+          "code": "159",
+          "title": "Cây Tràm và lớp vỏ giấy nhiều tầng bên đầm nước phèn",
+          "summary": "Lớp vỏ xốp trắng chồng hàng chục lớp bảo vệ thân gỗ trước mùa khô cháy rừng và cơn lũ ngập sâu."
+        },
+        {
+          "code": "160",
+          "title": "Cây Cọ và chiếc quạt lá xếp nếp đón gió đồi cao",
+          "summary": "Mặt lá xếp nếp chữ V dẫn nước mưa chảy thẳng về gốc và chịu được những cơn gió mạnh trên triền đồi."
+        },
+        {
+          "code": "161",
+          "title": "Cây Cau và thân cột dẻo dai uốn cong theo cơn bão",
+          "summary": "Thân thẳng không cành nhánh với mạng bó mạch đàn hồi giúp cây cau gập mình trong gió lớn mà không gãy."
+        },
+        {
+          "code": "162",
+          "title": "Cây Dâu Tằm và đôi lá nuôi lớn cả một mùa tơ vàng",
+          "summary": "Lá dâu mềm giàu đạm tự nhiên cùng những chùm quả chín tím sẫm đánh thức đàn chim vườn mỗi sáng sớm."
+        },
+        {
+          "code": "163",
+          "title": "Cây Cao Su và giọt nhựa trắng chảy thành vòng xoắn",
+          "summary": "Mạch nhựa nằm ngay dưới lớp vỏ mỏng làm lành vết thương thân cây và cho ra dòng mủ đàn hồi kỳ lạ."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-08",
+      "title": "Cuốn 8: Các Loài Hoa & Thực Vật Kỳ Lạ",
+      "short": "Cuốn 8 · Hoa & Cây lạ",
+      "description": "Hương thơm gọi bướm đêm, lá sen không thấm nước và những loài cây tự thích nghi ngoạn mục",
+      "coverUrl": "/images/books/lim-vacci-cuon-08-cover.jpg",
+      "coverAmbassador": "Cô Ong Nghệ Clover & Bác Bồ Câu Atlas",
+      "sortOrder": 8,
+      "plannedEpisodes": [
+        {
+          "code": "17",
+          "title": "Cô Ong Clover và bông cúc trăm hoa",
+          "summary": "Bí mật một cụm hoa cúc gồm hàng trăm bông hoa nhỏ xếp xoắn ốc hút ong bướm."
+        },
+        {
+          "code": "164",
+          "title": "Hoa Hồng và những chiếc gai cong giữ mình giữa bụi rậm",
+          "summary": "Gai hoa hồng mọc từ lớp biểu bì vỏ chứ không từ lõi gỗ, vừa che chở nụ hoa vừa giúp cành leo bám."
+        },
+        {
+          "code": "165",
+          "title": "Hoa Sen và mặt lá siêu mịn đẩy trôi từng giọt bùn",
+          "summary": "Hàng triệu gai sáp li ti trên mặt lá khiến giọt nước vo tròn lăn đi kéo theo bụi bẩn mà không thấm ướt."
+        },
+        {
+          "code": "166",
+          "title": "Hoa Súng và những bông hoa gối đầu lên mặt nước tĩnh",
+          "summary": "Cuống hoa rỗng chứa khoang khí dẫn nắng xuống đáy bùn và cánh hoa khép mở nhịp nhàng theo bình minh."
+        },
+        {
+          "code": "167",
+          "title": "Hoa Hướng Dương và nhịp quay đầu đón nắng suốt ban ngày",
+          "summary": "Đồng hồ sinh học ở thân non giúp nụ hoa hướng từ đông sang tây rồi quay lại phía đông trước bình minh."
+        },
+        {
+          "code": "168",
+          "title": "Hoa Lan và chiếc rễ trắng hút hơi sương giữa không trung",
+          "summary": "Lớp mô xốp quanh rễ bám chặt thân gỗ cổ thụ giữ giọt mưa đầu nguồn mà chẳng hề hút nhựa của cây chủ."
+        },
+        {
+          "code": "169",
+          "title": "Hoa Nhài và hương thơm thức dậy khi màn đêm buông xuống",
+          "summary": "Cánh hoa trắng phản chiếu ánh trăng dịu để gọi bướm đêm đến thụ phấn bằng làn hương ngọt ngào."
+        },
+        {
+          "code": "170",
+          "title": "Hoa Giấy và những chiếc lá đổi màu bọc quanh bông hoa nhỏ",
+          "summary": "Phần rực rỡ hồng tím thực chất là ba lá bắc mỏng như giấy để che chở và mời gọi côn trùng cho bông hoa trắng tí hon."
+        },
+        {
+          "code": "171",
+          "title": "Hoa Dâm Bụt và trụ nhị vàng vươn dài giữa ánh nắng",
+          "summary": "Cấu tạo cột nhị nổi bật rắc phấn nhẹ nhàng lên lưng ong và chim hút mật khi ghé sát bầu mật ngọt."
+        },
+        {
+          "code": "172",
+          "title": "Hoa Mai Vàng và những nụ xanh bung cánh sau lần rụng lá",
+          "summary": "Chu kỳ ngủ đông ngắn ngày khi lá già rụng hết giúp cây dồn nhựa đánh thức hàng nghìn nụ hoa đầu xuân."
+        },
+        {
+          "code": "173",
+          "title": "Hoa Đào và nụ hồng đếm từng ngày lạnh để nở đúng tiết",
+          "summary": "Loài hoa ôn đới ghi nhớ đủ số giờ se lạnh mùa đông trước khi nở bừng dưới nắng ấm đầu năm."
+        },
+        {
+          "code": "174",
+          "title": "Hoa Sữa và làn hương theo gió lạnh bay xa khắp lối",
+          "summary": "Những chùm hoa nhỏ màu xanh kem phát tán phân tử hương đậm đặc trong không khí tĩnh lặng ban đêm."
+        },
+        {
+          "code": "175",
+          "title": "Hoa Thiên Lý và chùm chuông xanh dịu trên giàn mây",
+          "summary": "Những chuỗi hoa nhỏ buông rủ tỏa hương nhẹ thanh khiết khi chiều xuống mời bướm đêm và ong ghé thăm."
+        },
+        {
+          "code": "176",
+          "title": "Hoa Quỳnh và cuộc hẹn ngắn ngủi chỉ nở một đêm trăng",
+          "summary": "Đóa hoa trắng lớn bung nở trong vài giờ đêm khuya để tiết kiệm nước giữa vùng khô rồi khép lại lúc rạng đông."
+        },
+        {
+          "code": "177",
+          "title": "Hoa Mười Giờ và đồng hồ ánh nắng trên thảm cỏ ven đường",
+          "summary": "Ánh sáng và độ ấm giữa buổi sáng kích thích cánh hoa xòe rộng đúng giờ rồi tự khép lại khi chiều nghiêng."
+        },
+        {
+          "code": "178",
+          "title": "Cây Xấu Hổ và phép rút nước làm lá cụp trong chớp mắt",
+          "summary": "Xung điện nhẹ truyền dọc cuống lá rút nước khỏi khớp gốc khiến hàng loạt lá chét cụp gọn để tránh bị gặm."
+        },
+        {
+          "code": "179",
+          "title": "Cây Bắt Ruồi Venus và hai nhịp chạm đếm trước khi khép",
+          "summary": "Chiếc lá biến đổi có ba sợi lông cảm ứng biết đếm hai lần chạm liên tiếp trong hai mươi giây để tránh kẹp nhầm giọt mưa."
+        },
+        {
+          "code": "180",
+          "title": "Cây Nắp Ấm và chiếc bình trơn trượt bổ sung đạm đất nghèo",
+          "summary": "Đầu lá kéo dài thành chiếc bình đựng dịch tiêu hóa giúp cây sống khỏe trên vùng đất cát bạc màu."
+        },
+        {
+          "code": "181",
+          "title": "Cây Xương Rồng và lớp áo gai biến hình từ những chiếc lá",
+          "summary": "Lá thu nhỏ thành gai để ngăn thoát nước và tạo bóng râm li ti cho thân xanh mọng thực hiện quang hợp."
+        },
+        {
+          "code": "182",
+          "title": "Cây Không Khí và lớp vảy bạc uống sương sớm trên cành",
+          "summary": "Không cần trồng trong đất, hàng nghìn vảy nhỏ phủ trắng thân lá hút trực tiếp hơi ẩm và bụi khoáng trong gió."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-09",
+      "title": "Cuốn 9: Vương Quốc Nấm Rừng & Địa Y",
+      "short": "Cuốn 9 · Nấm & Địa y",
+      "description": "Mạng sợi ngầm dưới đất ẩm, những chiếc đèn nấm lân tinh và mối cộng sinh cổ xưa trên vách đá",
+      "coverUrl": "/images/books/lim-vacci-cuon-09-cover.jpg",
+      "coverAmbassador": "Bác Lửng Rừng Alder",
+      "sortOrder": 9,
+      "plannedEpisodes": [
+        {
+          "code": "15",
+          "title": "Bác Lửng Alder và chiếc ô nấm hương",
+          "summary": "Mạng sợi nấm ẩn trong thớ gỗ mục và làn mưa bào tử bung tỏa từ mặt dưới mũ nấm."
+        },
+        {
+          "code": "20",
+          "title": "Bác Lửng Alder và đốm đèn nấm rừng",
+          "summary": "Hiện tượng phát quang sinh học xanh dịu giúp nấm thu hút côn trùng phát tán bào tử trong đêm."
+        },
+        {
+          "code": "183",
+          "title": "Nấm Rơm và vòng đời thần tốc từ ổ rơm rạ ấm ẩm",
+          "summary": "Sợi nấm phân giải rơm mục thành dưỡng chất rồi kết thành chiếc nụ tròn căng bung nở chỉ sau vài ngày mưa."
+        },
+        {
+          "code": "184",
+          "title": "Nấm Mối và mối giao ước ngàn năm dưới gò đất rừng",
+          "summary": "Loài nấm chỉ mọc lên từ những vườn sợi nấm do đàn mối chăm sóc kỹ lưỡng sâu trong lòng đất ẩm."
+        },
+        {
+          "code": "185",
+          "title": "Địa Y và ngôi nhà chung của nấm với tảo trên vách đá",
+          "summary": "Không phải một loài cây đơn lẻ mà là liên minh cộng sinh bền bỉ giúp đá trần hóa thành đất mùn đầu tiên."
+        }
+      ]
+    },
+    {
+      "id": "part-lim-10",
+      "title": "Cuốn 10: Những Người Bạn Quý Hiếm Của Rừng Xanh Việt Nam",
+      "short": "Cuốn 10 · Rừng Việt Nam",
+      "description": "Chuyến bay di cư phương Nam thăm các loài thú, chim và lưỡng cư đặc hữu rừng xanh Việt Nam",
+      "coverUrl": "/images/books/lim-vacci-cuon-10-cover.jpg",
+      "coverAmbassador": "Sao La đại ngàn Trường Sơn",
+      "sortOrder": 10,
+      "plannedEpisodes": [
+        {
+          "code": "186",
+          "title": "Sao La — Bóng hình trầm mặc giữa đại ngàn Trường Sơn",
+          "summary": "Loài thú sừng thẳng dài ẩn mình trong thung lũng suối rừng ẩm và là biểu tượng quý hiếm của rừng Việt Nam."
+        },
+        {
+          "code": "187",
+          "title": "Voọc Cát Bà và bước chuyền trên vách đá vôi hướng biển",
+          "summary": "Đôi tay dài và bàn chân bám đá vôi sắc nhọn giúp đàn voọc đầu vàng sống bình yên giữa vịnh đảo xanh."
+        },
+        {
+          "code": "188",
+          "title": "Voọc Mông Trắng và những chiều nắng trên đỉnh núi đá",
+          "summary": "Chiếc đuôi dài giữ thăng bằng cùng mảng lông trắng nổi bật trên nền đá vôi giữa vùng đất ngập nước."
+        },
+        {
+          "code": "189",
+          "title": "Cu Li Nhỏ và đôi mắt tròn sáng giữa tán rừng đêm",
+          "summary": "Bước di chuyển chậm rãi không gây tiếng động và đôi mắt lớn thu trọn ánh sao giữa tầng cây nhiệt đới."
+        },
+        {
+          "code": "190",
+          "title": "Bò Tót và dấu chân vĩ đại nơi trảng cỏ rừng thưa",
+          "summary": "Thân hình vạm vỡ với bốn chân mang bít tất trắng và vai trò mở lối sinh thái dưới tán rừng lớn."
+        },
+        {
+          "code": "191",
+          "title": "Sếu Đầu Đỏ và vũ khúc vươn cổ trên cánh đồng cỏ năng",
+          "summary": "Chuyến bay di cư theo mùa nước nổi và tiếng gọi bầy vang xa của loài chim cao quý vùng đất ngập."
+        },
+        {
+          "code": "192",
+          "title": "Trĩ Sao và chiếc đuôi điểm trăm con mắt ngọc giữa rừng",
+          "summary": "Bộ lông đuôi dài nhất trong họ trĩ xòe rộng trên khoảng sân trống sạch lá giữa đại ngàn Trường Sơn."
+        },
+        {
+          "code": "193",
+          "title": "Gà Lôi Lam Mào Trắng và vệt mào thanh thoát dưới tán cây",
+          "summary": "Loài chim rừng đặc hữu miền Trung kiếm ăn lặng lẽ dưới tầng cây bụi rậm rạp ven khe suối mát."
+        },
+        {
+          "code": "194",
+          "title": "Cá Cóc Tam Đảo và dòng suối mây mù trên đỉnh núi cao",
+          "summary": "Loài lưỡng cư cổ xưa có hàng nốt sần dọc sống lưng sống trọn đời bên những khe suối đá lạnh trong veo."
+        }
+      ]
+    }
+  ]
+}

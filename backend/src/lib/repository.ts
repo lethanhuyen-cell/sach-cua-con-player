@@ -631,6 +631,7 @@ export async function upsertBook(input: {
     title: string;
     sortOrder?: number;
     description?: string;
+    coverUrl?: string;
     plannedEpisodes?: PlannedEpisode[];
   }[];
 }): Promise<Book> {
@@ -712,6 +713,7 @@ export async function upsertBook(input: {
             title: pt.title.trim(),
             sort_order: pt.sortOrder ?? i,
             ...(pt.description !== undefined ? { description: pt.description.trim() } : {}),
+            ...(pt.coverUrl !== undefined ? { cover_url: pt.coverUrl.trim() } : {}),
             ...(pt.plannedEpisodes !== undefined
               ? { planned_episodes: sanitizePlannedEpisodes(pt.plannedEpisodes) }
               : {})
@@ -839,7 +841,7 @@ export async function upsertBook(input: {
         title: pt.title.trim(),
         description:
           pt.description !== undefined ? pt.description.trim() : existing?.description || '',
-        coverUrl: existing?.coverUrl || '',
+        coverUrl: pt.coverUrl !== undefined ? pt.coverUrl.trim() : existing?.coverUrl || '',
         sortOrder: pt.sortOrder ?? idx,
         createdAt: existing?.createdAt || now,
         ...(planned.length > 0 ? { plannedEpisodes: planned } : {})

@@ -77,7 +77,23 @@ export function BookPlannedOutline({
       >
         {groups.map(({ part, items, liveCount }) => (
           <details key={part.id} className="group">
-            <summary className="list-none cursor-pointer px-3 py-2.5 flex items-start gap-2 [&::-webkit-details-marker]:hidden">
+            <summary className="list-none cursor-pointer px-3 py-2.5 flex items-start gap-2.5 [&::-webkit-details-marker]:hidden">
+              {part.coverUrl && (
+                <span
+                  style={{
+                    border: '1px solid var(--border-hairline)',
+                    backgroundColor: 'var(--bg-surface)'
+                  }}
+                  className="w-[44px] h-[58px] rounded-[6px] overflow-hidden shrink-0 block"
+                >
+                  <img
+                    src={part.coverUrl}
+                    alt=""
+                    loading="lazy"
+                    className="w-full h-full object-cover block"
+                  />
+                </span>
+              )}
               <span className="flex-1 min-w-0 space-y-0.5">
                 <span
                   className="block text-[13px] font-semibold font-editorial"
@@ -114,7 +130,7 @@ export function BookPlannedOutline({
                 const content = (
                   <>
                     <span
-                      className="w-6 text-[11.5px] font-medium tabular-nums shrink-0"
+                      className="w-7 text-[11.5px] font-medium tabular-nums shrink-0"
                       style={{ color: item.live ? accentColor : 'var(--text-secondary)' }}
                     >
                       {item.code}
@@ -129,6 +145,14 @@ export function BookPlannedOutline({
                       >
                         {item.title}
                       </span>
+                      {item.summary && (
+                        <span
+                          className="block text-[11px] leading-snug line-clamp-2 mt-0.5"
+                          style={{ color: 'var(--text-secondary)', opacity: 0.82 }}
+                        >
+                          {item.summary}
+                        </span>
+                      )}
                     </span>
                     <span
                       className="text-[10.5px] shrink-0 pt-0.5"
