@@ -2,6 +2,7 @@ import {
   AudienceBand,
   Book,
   BookLineCode,
+  ClassicShelfKind,
   CognitiveDensity,
   Episode,
   KnowledgeMetadata,
@@ -450,6 +451,32 @@ export const NARRATIVE_FORM_OPTIONS: { value: NarrativeForm; label: string }[] =
   { value: 'bieu-tuong-van-hoa', label: 'Chòm sao, lịch pháp & biểu tượng văn hóa' }
 ];
 
+export const CLASSIC_SHELF_OPTIONS: {
+  value: ClassicShelfKind;
+  label: string;
+  shortLabel: string;
+  hint: string;
+}[] = [
+  {
+    value: 'original',
+    label: 'Tác phẩm Nguyên bản Đồi Mơ',
+    shortLabel: 'Nguyên bản Đồi Mơ',
+    hint: 'Sáng tác hư cấu, tiếng Việt, cảm thụ nghệ thuật và các tuyển tập do Đồi Mơ biên soạn'
+  },
+  {
+    value: 'vietnam_classic',
+    label: 'Kinh điển Văn chương Việt Nam',
+    shortLabel: 'Kinh điển Việt Nam',
+    hint: 'Trang văn, huyền tích và cổ tích Việt — Đồi Mơ tuyển chọn, đọc đêm toàn văn'
+  },
+  {
+    value: 'world_classic',
+    label: 'Kinh điển Văn chương Thế giới',
+    shortLabel: 'Kinh điển Thế giới',
+    hint: 'Kiệt tác phương Đông và phương Tây — Đồi Mơ chuyển ngữ, đọc đêm toàn văn'
+  }
+];
+
 export function getBookLineByCode(code?: string | null): BookLineDefinition | undefined {
   if (!code) return undefined;
   return BOOK_LINES.find((line) => line.code === code);
@@ -538,6 +565,18 @@ export function buildKnowledgeSearchBlob(meta?: KnowledgeMetadata): string {
     for (const g of meta.recommendedGrades) {
       parts.push(`lớp ${g}`, `lop ${g}`);
     }
+  }
+  if (meta.classicShelf && meta.classicShelf !== 'original') {
+    const shelfOpt = CLASSIC_SHELF_OPTIONS.find((o) => o.value === meta.classicShelf);
+    if (shelfOpt) {
+      parts.push(shelfOpt.label, shelfOpt.shortLabel, 'kinh điển', 'những đêm đọc sách cùng đồi mơ');
+    }
+  }
+  if (meta.readingSeason) {
+    parts.push(meta.readingSeason, 'những đêm đọc sách cùng đồi mơ', 'đọc sách cùng đồi mơ');
+  }
+  if (meta.librarianNote) {
+    parts.push(meta.librarianNote);
   }
   return normalizeText(parts.join(' '));
 }
@@ -681,6 +720,24 @@ export function sanitizeKnowledgeMetadata(
       ? raw.recommendedOrder
       : undefined;
 
+  const classicShelf: ClassicShelfKind | undefined =
+    raw.classicShelf === 'vietnam_classic' || raw.classicShelf === 'world_classic'
+      ? raw.classicShelf
+      : undefined;
+
+  const cleanInlineField = (val: unknown, maxLen: number): string =>
+    typeof val === 'string'
+      ? val
+          .normalize('NFC')
+          .replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .slice(0, maxLen)
+      : '';
+
+  const readingSeason = cleanInlineField(raw.readingSeason, 48);
+  const librarianNote = cleanInlineField(raw.librarianNote, 220);
+
   const cleaned: KnowledgeMetadata = {
     ...(primaryPillar ? { primaryPillar } : {}),
     ...(primaryLine ? { primaryLine } : {}),
@@ -699,7 +756,10 @@ export function sanitizeKnowledgeMetadata(
     ...(curiosityTrails && curiosityTrails.length > 0 ? { curiosityTrails } : {}),
     ...(isRecommended ? { isRecommended: true } : {}),
     ...(recommendedNote ? { recommendedNote } : {}),
-    ...(recommendedOrder !== undefined ? { recommendedOrder } : {})
+    ...(recommendedOrder !== undefined ? { recommendedOrder } : {}),
+    ...(classicShelf ? { classicShelf } : {}),
+    ...(readingSeason ? { readingSeason } : {}),
+    ...(librarianNote ? { librarianNote } : {})
   };
 
   return Object.keys(cleaned).length > 0 ? cleaned : undefined;

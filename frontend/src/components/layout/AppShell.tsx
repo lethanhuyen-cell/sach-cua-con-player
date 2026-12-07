@@ -7,7 +7,9 @@ import { resolveBookHall } from '@/lib/halls';
 import { formatClock } from '@/lib/presets';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
+import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
 import {
+  BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
   ChevronDownIcon,
@@ -42,7 +44,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     isKidLocked,
     showInAppBrowserAudioHint,
     favorites,
+    tonightItems,
+    basketNotice,
     hasPassedGate,
+    openBasket,
     toggleFavorite,
     togglePlayPause,
     seekTo,

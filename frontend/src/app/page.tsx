@@ -29,12 +29,15 @@ import {
 } from '@/components/ui/Icons';
 import {
   bookHasPublishedAudio,
+  buildSeasonalReadingShowcase,
   formatBookAvailabilityLabel,
   FOYER_HERO_ART,
+  getClassicEditionBadge,
   isBookPurelyPlanned,
   LIBRARY_HALLS,
   LibraryHallSlug,
   NEW_ARRIVALS_HALL_SLUG,
+  resolveBookHall,
   resolveBookHalls,
   sortBooksAudioFirst,
   THEMATIC_HALLS
@@ -258,6 +261,11 @@ export default function HomeLibraryPage() {
         readingProgressMap
       }),
     [books, audienceFilter, openedEpisodeIds, progressMap, readingProgressMap]
+  );
+
+  const seasonalReadingShowcase = useMemo(
+    () => buildSeasonalReadingShowcase(books, audienceFilter),
+    [books, audienceFilter]
   );
 
   const syncRecScroll = useCallback(() => {
@@ -970,6 +978,146 @@ export default function HomeLibraryPage() {
                 })}
               </div>
             )}
+          </section>
+        )}
+
+        {/* CHUYÊN MỤC XUYÊN KỆ THEO MÙA: NHỮNG ĐÊM ĐỌC SÁCH CÙNG ĐỒI MƠ (Tự động bật sáng khi có sách Mùa đọc) */}
+        {seasonalReadingShowcase.books.length > 0 && (
+          <section aria-label="Những Đêm Đọc Sách Cùng Đồi Mơ" className="min-w-0">
+            <div className="flex items-end justify-between gap-2 mb-2.5">
+              <div className="min-w-0">
+                <p
+                  className="text-[10.5px] font-bold uppercase tracking-wider"
+                  style={{ color: 'var(--accent-warm-text)' }}
+                >
+                  Ấn hiệu Đọc đêm Toàn văn · {seasonalReadingShowcase.seasonLabel}
+                </p>
+                <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
+                  Những Đêm Đọc Sách Cùng Đồi Mơ
+                </h2>
+                <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                  Mỗi tối một chương nguyên tác trọn vẹn cùng lời dẫn ngắn của Người Thủ Thư
+                </p>
+              </div>
+
+              <Link
+                href="/halls/van-chuong-nghe-thuat#ngan-kinh-dien-viet-nam"
+                style={{ color: 'var(--accent-warm-text)' }}
+                className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
+              >
+                <FeatherIcon size={13} />
+                <span>Tủ sách Kinh điển</span>
+                <ChevronRightIcon size={12} />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {seasonalReadingShowcase.books.slice(0, 4).map((book) => {
+                const audioEps = book.episodes.filter((ep) => !isEpisodeReadingOnly(ep));
+                const nextAudioEp =
+                  audioEps.find((ep) => !progressMap[ep.id]?.completed) || audioEps[0] || null;
+                const isBookActivePlaying = Boolean(
+                  nextAudioEp && activeEpisode?.id === nextAudioEp.id && isPlaying
+                );
+                const badgeText =
+                  getClassicEditionBadge(book) || `${resolveBookHall(book).shortTitle} · Toàn văn`;
+                const completedCount = book.episodes.filter(
+                  (ep) => progressMap[ep.id]?.completed
+                ).length;
+                const statsLabel = formatBookAvailabilityLabel(book, completedCount);
+                const noteText =
+                  (book.knowledgeMeta?.librarianNote || '').trim() ||
+                  book.subtitle ||
+                  book.description;
+
+                return (
+                  <div
+                    key={`seasonal-reading-${book.id}`}
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="rounded-[11px] p-3 flex items-center gap-3 shadow-sm transition hover:shadow-md"
+                  >
+                    <Link
+                      href={`/books/${book.slug}`}
+                      className="w-[68px] sm:w-[74px] shrink-0 block transition active:scale-[0.98]"
+                    >
+                      <BookCover
+                        src={book.coverUrl}
+                        alt={book.title}
+                        focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
+                      />
+                    </Link>
+
+                    <Link href={`/books/${book.slug}`} className="flex-1 min-w-0 space-y-0.5">
+                      <p
+                        className="text-[10.5px] font-semibold truncate"
+                        style={{ color: 'var(--accent-warm-text)' }}
+                      >
+                        {badgeText}
+                      </p>
+                      <h3 className="text-[14px] md:text-[15px] font-bold font-editorial leading-[1.45] line-clamp-2">
+                        {book.title}
+                      </h3>
+                      <p
+                        className="text-[11px] truncate tabular-nums"
+                        style={{ color: 'var(--text-secondary)' }}
+                      >
+                        {book.author ? `${book.author} · ${statsLabel}` : statsLabel}
+                      </p>
+                      {noteText && (
+                        <p
+                          className="text-[11.5px] font-editorial italic line-clamp-1 pt-0.5"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {noteText}
+                        </p>
+                      )}
+                    </Link>
+
+                    {nextAudioEp ? (
+                      <button
+                        type="button"
+                        aria-label={
+                          isBookActivePlaying
+                            ? `Tạm dừng ${nextAudioEp.title}`
+                            : `Nghe ${book.title}`
+                        }
+                        onClick={() => playEpisode(book, nextAudioEp)}
+                        style={{
+                          backgroundColor: isBookActivePlaying
+                            ? 'var(--accent-primary)'
+                            : 'var(--bg-surface)',
+                          color: isBookActivePlaying
+                            ? 'var(--accent-primary-fg)'
+                            : 'var(--accent-primary)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 transition"
+                      >
+                        {isBookActivePlaying ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
+                      </button>
+                    ) : (
+                      <Link
+                        href={`/books/${book.slug}`}
+                        aria-label={`Mở ${book.title}`}
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          color: 'var(--accent-primary)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 transition"
+                      >
+                        <BookOpenIcon size={15} />
+                      </Link>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </section>
         )}
 

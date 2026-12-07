@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { HydratedBook, HydratedEpisode, VoiceProfile } from '@/lib/types';
-import { formatBookDisplayGenre, resolveBookHall } from '@/lib/halls';
+import { formatBookDisplayGenre, getClassicEditionBadge, resolveBookHall } from '@/lib/halls';
 import {
   BOOK_PRESETS,
   focalPointClass,
@@ -21,6 +21,7 @@ import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { BookPlannedOutline, hasPlannedOutline } from '@/components/library/BookPlannedOutline';
 import {
+  BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
   ChevronDownIcon,
@@ -49,6 +50,15 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
     toggleNight,
     favorites,
     toggleFavorite,
+    savedBookIds,
+    toggleSavedBook,
+    tonightEpisodeIds,
+    tonightItems,
+    openBasket,
+    openUtilitySheet,
+    toggleEpisodeInTonight,
+    toggleBookInTonight,
+    isBookInTonight,
     progressMap,
     readingProgressMap,
     isEpisodeNew,
@@ -65,10 +75,14 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [quickFilter, setQuickFilter] = useState<'none' | 'new' | 'saved'>('none');
   const [activeCollectionKey, setActiveCollectionKey] = useState<string>('ALL');
+  const [isCollectionPickerOpen, setIsCollectionPickerOpen] = useState<boolean>(false);
+  const [expandedPartDescIds, setExpandedPartDescIds] = useState<Record<string, boolean>>({});
   const [chunkIndex, setChunkIndex] = useState<number>(0);
 
   const preset = BOOK_PRESETS[book.themePreset] || BOOK_PRESETS.moss;
   const hall = useMemo(() => resolveBookHall(book), [book]);
+  const classicEditionBadge = useMemo(() => getClassicEditionBadge(book), [book]);
+  const librarianNote = (book.knowledgeMeta?.librarianNote || '').trim();
   const washBg = isNight ? preset.nightWash : preset.dayWash;
   const accentColor = isNight ? preset.nightAccent : preset.dayAccent;
   const accentTextOnSolid = isNight ? '#111613' : '#F8F5EE';
@@ -363,6 +377,58 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
           )}
           <button
             type="button"
+            onClick={openBasket}
+            aria-label="Giỏ sách tối nay"
+            style={{
+              color:
+                tonightItems.length > 0 ? 'var(--accent-warm-text)' : 'var(--text-primary)'
+            }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
+          >
+            <BasketIcon
+              size={19}
+              strokeWidth={1.85}
+              filled={tonightItems.length > 0}
+              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+            />
+            {tonightItems.length > 0 && (
+              <span
+                aria-hidden="true"
+                style={{ backgroundColor: 'var(--accent-warm)', color: '#1B140A' }}
+                className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1 right-0.5 tabular-nums"
+              >
+                {tonightItems.length}
+              </span>
+            )}
+          </button>
+          <button
+            type="button"
+            onClick={() => openUtilitySheet('saved')}
+            aria-label="Đã lưu"
+            style={{
+              color:
+                favorites.length + savedBookIds.length > 0
+                  ? 'var(--accent-berry)'
+                  : 'var(--text-primary)'
+            }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
+          >
+            <BookmarkIcon
+              size={19}
+              strokeWidth={1.85}
+              filled={favorites.length + savedBookIds.length > 0}
+              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+            />
+            {favorites.length + savedBookIds.length > 0 && (
+              <span
+                aria-hidden="true"
+                style={{ backgroundColor: 'var(--accent-warm)' }}
+                className="w-1.5 h-1.5 rounded-full absolute top-1.5 right-1.5"
+              />
+            )}
+          </button>
+          <button
+            type="button"
             onClick={toggleNight}
             aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
             style={{ color: 'var(--text-primary)' }}
@@ -399,17 +465,28 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             roundedClass="rounded-[8px]"
           >
         <div>
-          <h1 className="text-[17px] md:text-[18px] font-bold font-editorial leading-snug line-clamp-2">
+          {classicEditionBadge && (
+            <p
+              className="text-[10.5px] font-bold uppercase tracking-wider mb-0.5 truncate"
+              style={{ color: 'var(--accent-warm-text)' }}
+            >
+              {classicEditionBadge}
+            </p>
+          )}
+          <h1
+            className="text-[17px] md:text-[18px] font-bold font-editorial leading-[1.45]"
+            style={{ color: 'var(--text-primary)' }}
+          >
             {book.title}
           </h1>
           <p
-            className="text-[11.5px] truncate mt-0.5 tabular-nums"
+            className="text-[12px] leading-relaxed mt-0.5 tabular-nums"
             style={{ color: 'var(--text-secondary)' }}
           >
             {book.subtitle || book.author || formatBookDisplayGenre(book)} · {summaryStats}
           </p>
 
-          {/* Primary Play/Read CTA + Voice Selector + Intro Toggle */}
+          {/* Primary Play/Read CTA + Basket / Bookmark + Voice Selector + Intro Toggle */}
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
             {primaryAudioTarget ? (
               <button
@@ -460,21 +537,65 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
               )
             )}
 
+            {primaryAudioTarget && (
+              <button
+                type="button"
+                aria-label={
+                  isBookInTonight(book.id)
+                    ? 'Bỏ bộ sách khỏi giỏ tối nay'
+                    : 'Thêm vào giỏ sách tối nay'
+                }
+                aria-pressed={isBookInTonight(book.id)}
+                onClick={() => toggleBookInTonight(book)}
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  border: isBookInTonight(book.id)
+                    ? '1px solid var(--accent-warm)'
+                    : '1px solid var(--border-hairline)',
+                  color: isBookInTonight(book.id)
+                    ? 'var(--accent-warm-text)'
+                    : 'var(--text-primary)'
+                }}
+                className="w-8 h-8 rounded-[7px] inline-flex items-center justify-center shrink-0 transition hover:opacity-85"
+              >
+                <BasketIcon size={15} filled={isBookInTonight(book.id)} />
+              </button>
+            )}
+
+            <button
+              type="button"
+              aria-label={
+                savedBookIds.includes(book.id) ? 'Bỏ lưu bộ sách' : 'Lưu bộ sách để dành'
+              }
+              aria-pressed={savedBookIds.includes(book.id)}
+              onClick={() => toggleSavedBook(book.id)}
+              style={{
+                backgroundColor: 'var(--bg-surface)',
+                border: '1px solid var(--border-hairline)',
+                color: savedBookIds.includes(book.id)
+                  ? 'var(--accent-berry)'
+                  : 'var(--text-primary)'
+              }}
+              className="w-8 h-8 rounded-[7px] inline-flex items-center justify-center shrink-0 transition hover:opacity-85"
+            >
+              <BookmarkIcon size={15} filled={savedBookIds.includes(book.id)} />
+            </button>
+
             {availableVoices.length > 1 && (
               <div
                 style={{
                   backgroundColor: 'var(--bg-surface)',
                   border: '1px solid var(--border-hairline)',
-                  color: accentColor
+                  color: 'var(--text-primary)'
                 }}
-                className="input-shell h-8 px-2 rounded-[7px] inline-flex items-center gap-1 text-[11.5px] font-medium shrink-0"
+                className="input-shell h-8 px-2.5 rounded-[7px] inline-flex items-center gap-1 text-[11.5px] font-medium shrink-0"
               >
                 <MicIcon size={11} className="shrink-0" />
                 <select
                   aria-label="Chọn giọng kể"
                   value={effectiveSelectedVoice}
                   onChange={(e) => selectVoicePreference(e.target.value)}
-                  className="bg-transparent outline-none cursor-pointer text-[11.5px] font-medium max-w-[116px] truncate"
+                  className="bg-transparent outline-none cursor-pointer text-[11.5px] font-medium max-w-[168px] truncate"
                 >
                   {availableVoices.map((vp) => (
                     <option key={vp.id} value={vp.voiceKey}>
@@ -485,12 +606,12 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
               </div>
             )}
 
-            {book.description && (
+            {(book.description || librarianNote) && (
               <button
                 type="button"
                 onClick={() => setShowIntro((v) => !v)}
-                style={{ color: 'var(--text-secondary)' }}
-                className="h-8 px-1.5 inline-flex items-center gap-0.5 text-[11.5px] whitespace-nowrap shrink-0"
+                style={{ color: 'var(--text-primary)' }}
+                className="h-8 px-1.5 inline-flex items-center gap-0.5 text-[11.5px] font-medium whitespace-nowrap shrink-0"
               >
                 <span>Giới thiệu</span>
                 <ChevronDownIcon
@@ -501,12 +622,20 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             )}
           </div>
 
-          {showIntro && book.description && (
+          {showIntro && (book.description || librarianNote) && (
             <div
               style={{ borderTop: '1px solid var(--border-hairline)' }}
               className="mt-3 pt-2.5 text-xs leading-relaxed space-y-1.5"
             >
-              <p>{book.description}</p>
+              {librarianNote && (
+                <p
+                  className="font-editorial italic"
+                  style={{ color: 'var(--accent-warm-text)' }}
+                >
+                  Lời Người Thủ Thư: “{librarianNote}”
+                </p>
+              )}
+              {book.description && <p>{book.description}</p>}
               {book.author && (
                 <p style={{ color: 'var(--text-secondary)' }}>
                   Tác giả: {book.author} · Độ tuổi: {book.ageRange}
@@ -558,12 +687,12 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                 }}
                 className="input-shell flex-1 h-10 px-3 rounded-[8px] flex items-center gap-2 min-w-0"
               >
-                <SearchIcon size={14} className="shrink-0 opacity-60" />
+                <SearchIcon size={14} className="shrink-0" />
                 <input
                   type="search"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Tìm số tập, tên tập hoặc chủ đề..."
+                  placeholder="Tìm số tập hoặc tên tập..."
                   className="flex-1 bg-transparent outline-none text-base sm:text-xs min-w-0"
                 />
                 {searchQuery && (
@@ -571,14 +700,14 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     type="button"
                     aria-label="Xóa tìm kiếm"
                     onClick={() => setSearchQuery('')}
-                    className="w-8 h-8 -mr-1 flex items-center justify-center opacity-70"
+                    className="w-8 h-8 -mr-1 flex items-center justify-center"
                   >
                     <CloseIcon size={14} />
                   </button>
                 )}
               </div>
             ) : (
-              <div className="flex-1 text-xs font-semibold font-editorial" style={{ color: 'var(--text-secondary)' }}>
+              <div className="flex-1 text-xs font-semibold font-editorial" style={{ color: 'var(--text-primary)' }}>
                 Mục lục ({book.episodes.length} tập)
               </div>
             )}
@@ -627,52 +756,140 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
           </div>
         )}
 
-        {/* 2. Horizontal Collection Tabs (Shown for Thematic Books) */}
+        {/* 2. Full-Title Expandable Part / Volume Selector (Zero Truncated Tabs) */}
         {collections.length > 0 && !searchQuery.trim() && quickFilter === 'none' && (
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-            <button
-              type="button"
-              aria-pressed={activeCollectionKey === 'ALL'}
-              onClick={() => {
-                setActiveCollectionKey('ALL');
-                setChunkIndex(0);
-              }}
-              style={{
-                backgroundColor:
-                  activeCollectionKey === 'ALL' ? accentColor : 'var(--bg-surface)',
-                color:
-                  activeCollectionKey === 'ALL'
-                    ? accentTextOnSolid
-                    : 'var(--text-secondary)',
-                border: '1px solid var(--border-hairline)'
-              }}
-              className="h-8 px-3 rounded-[7px] text-xs font-medium shrink-0 tabular-nums"
-            >
-              Tất cả ({book.episodes.length})
-            </button>
+          <div
+            style={{
+              backgroundColor: 'var(--bg-elevated)',
+              border: '1px solid var(--border-hairline)'
+            }}
+            className="rounded-[10px] overflow-hidden"
+          >
+            {(() => {
+              const selectedCol =
+                activeCollectionKey === 'ALL'
+                  ? null
+                  : collections.find((c) => c.key === activeCollectionKey) || null;
+              const currentLabel = selectedCol ? selectedCol.label : 'Tất cả các phần';
+              const currentCount = selectedCol ? selectedCol.episodes.length : book.episodes.length;
 
-            {collections.map((col) => {
-              const active = activeCollectionKey === col.key;
               return (
-                <button
-                  key={col.key}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => {
-                    setActiveCollectionKey(col.key);
-                    setChunkIndex(0);
-                  }}
-                  style={{
-                    backgroundColor: active ? accentColor : 'var(--bg-surface)',
-                    color: active ? accentTextOnSolid : 'var(--text-secondary)',
-                    border: '1px solid var(--border-hairline)'
-                  }}
-                  className="h-8 px-3 rounded-[7px] text-xs font-medium shrink-0 tabular-nums"
-                >
-                  {col.label} ({col.episodes.length})
-                </button>
+                <>
+                  <button
+                    type="button"
+                    aria-expanded={isCollectionPickerOpen}
+                    onClick={() => setIsCollectionPickerOpen((v) => !v)}
+                    className="w-full px-3 py-2.5 flex items-start justify-between gap-2.5 text-left transition hover:bg-[var(--bg-surface)]"
+                  >
+                    <span className="flex-1 min-w-0">
+                      <span
+                        className="block text-[10.5px] font-semibold uppercase tracking-wider"
+                        style={{ color: 'var(--text-secondary)' }}
+                      >
+                        Chọn phần / chương
+                      </span>
+                      <span
+                        className="block text-[13.5px] font-semibold font-editorial mt-0.5"
+                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                      >
+                        {currentLabel}
+                      </span>
+                    </span>
+                    <span className="flex items-center gap-2 shrink-0 pt-2">
+                      <span
+                        className="text-[11.5px] font-semibold tabular-nums"
+                        style={{ color: accentColor }}
+                      >
+                        {currentCount} tập
+                      </span>
+                      <ChevronDownIcon
+                        size={14}
+                        className={`transition-transform ${
+                          isCollectionPickerOpen ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </span>
+                  </button>
+
+                  {isCollectionPickerOpen && (
+                    <div
+                      style={{ borderTop: '1px solid var(--border-hairline)' }}
+                      className="divide-y divide-[var(--border-hairline)] bg-[var(--bg-canvas)]/50"
+                    >
+                      <button
+                        type="button"
+                        aria-pressed={activeCollectionKey === 'ALL'}
+                        onClick={() => {
+                          setActiveCollectionKey('ALL');
+                          setChunkIndex(0);
+                          setIsCollectionPickerOpen(false);
+                        }}
+                        style={{
+                          backgroundColor:
+                            activeCollectionKey === 'ALL' ? 'var(--bg-surface)' : 'transparent'
+                        }}
+                        className="w-full px-3 py-2.5 flex items-start justify-between gap-2 text-left transition hover:bg-[var(--bg-surface)]"
+                      >
+                        <span
+                          className="text-[13px] font-semibold font-editorial"
+                          style={{
+                            color:
+                              activeCollectionKey === 'ALL' ? accentColor : 'var(--text-primary)',
+                            lineHeight: 1.45
+                          }}
+                        >
+                          Tất cả các phần
+                        </span>
+                        <span
+                          className="text-[11.5px] font-medium tabular-nums shrink-0 pt-0.5"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {book.episodes.length} tập
+                        </span>
+                      </button>
+
+                      {collections.map((col) => {
+                        const active = activeCollectionKey === col.key;
+                        return (
+                          <button
+                            key={col.key}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() => {
+                              setActiveCollectionKey(col.key);
+                              setChunkIndex(0);
+                              setIsCollectionPickerOpen(false);
+                            }}
+                            style={{
+                              backgroundColor: active ? 'var(--bg-surface)' : 'transparent'
+                            }}
+                            className="w-full px-3 py-2.5 flex items-start justify-between gap-2 text-left transition hover:bg-[var(--bg-surface)]"
+                          >
+                            <span
+                              className="flex-1 min-w-0 text-[13px] font-semibold font-editorial"
+                              style={{
+                                color: active ? accentColor : 'var(--text-primary)',
+                                lineHeight: 1.45
+                              }}
+                            >
+                              {col.label}
+                            </span>
+                            <span
+                              className="text-[11.5px] font-medium tabular-nums shrink-0 pt-0.5"
+                              style={{
+                                color: active ? accentColor : 'var(--text-secondary)'
+                              }}
+                            >
+                              {col.episodes.length} tập
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </>
               );
-            })}
+            })()}
           </div>
         )}
 
@@ -724,7 +941,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
               <BookPlannedOutline book={book} accentColor={accentColor} />
             ) : book.parts.length > 0 && (
               <div className="space-y-2">
-                <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                <h2 className="vn-eyebrow" style={{ color: 'var(--text-primary)' }}>
                   Các phần trong bộ sách ({book.parts.length} phần)
                 </h2>
                 <div
@@ -734,18 +951,52 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                   }}
                   className="rounded-[10px] divide-y divide-[var(--border-hairline)] overflow-hidden"
                 >
-                  {book.parts.map((part, idx) => (
-                    <div key={part.id} className="px-3 py-2.5 space-y-0.5">
-                      <p className="text-[13px] font-semibold font-editorial">
-                        {idx + 1}. {part.title}
-                      </p>
-                      {part.description && (
-                        <p className="text-[11.5px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                          {part.description}
-                        </p>
-                      )}
-                    </div>
-                  ))}
+                  {book.parts.map((part, idx) => {
+                    const isDescOpen = Boolean(expandedPartDescIds[part.id]);
+                    return (
+                      <div key={part.id} className="px-3 py-2.5">
+                        <div className="flex items-start justify-between gap-2">
+                          <p
+                            className="text-[13.5px] font-semibold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {idx + 1}. {part.title}
+                          </p>
+                          {part.description && (
+                            <button
+                              type="button"
+                              aria-label={
+                                isDescOpen
+                                  ? `Ẩn giới thiệu ${part.title}`
+                                  : `Xem giới thiệu ${part.title}`
+                              }
+                              aria-expanded={isDescOpen}
+                              onClick={() =>
+                                setExpandedPartDescIds((prev) => ({
+                                  ...prev,
+                                  [part.id]: !prev[part.id]
+                                }))
+                              }
+                              className="w-7 h-7 -my-1 -mr-1 rounded-[6px] flex items-center justify-center shrink-0 hover:bg-[var(--bg-surface)]"
+                            >
+                              <ChevronDownIcon
+                                size={13}
+                                className={`transition-transform ${isDescOpen ? 'rotate-180' : ''}`}
+                              />
+                            </button>
+                          )}
+                        </div>
+                        {part.description && isDescOpen && (
+                          <p
+                            className="text-[12px] leading-relaxed mt-1.5"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {part.description}
+                          </p>
+                        )}
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             )}
@@ -812,22 +1063,22 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                   style={{
                     backgroundColor: isEpActive ? washBg : 'transparent'
                   }}
-                  className="px-2.5 py-1.5 flex items-center gap-2 transition"
+                  className="px-2.5 py-2 flex items-start gap-2.5 transition"
                 >
                   {/* Episode Number */}
                   {book.showEpisodeNumbers && (
                     <Link
                       href={`/episodes/${ep.id}`}
                       style={{
-                        color: isEpActive ? accentColor : 'var(--text-secondary)'
+                        color: isEpActive ? accentColor : 'var(--text-primary)'
                       }}
-                      className="w-5 text-[11.5px] font-medium tabular-nums shrink-0 text-left"
+                      className="w-5 pt-1 text-[12px] font-semibold tabular-nums shrink-0 text-left"
                     >
                       {ep.episodeCode}
                     </Link>
                   )}
 
-                  {/* Miniature 32×42px (3:4) Clean Watercolor Thumbnail */}
+                  {/* Miniature 34×45px (3:4) Clean Watercolor Thumbnail */}
                   <Link
                     href={`/episodes/${ep.id}`}
                     aria-label={`Đọc ${ep.title}`}
@@ -835,7 +1086,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       border: '1px solid var(--border-hairline)',
                       backgroundColor: 'var(--bg-surface)'
                     }}
-                    className="w-[32px] h-[42px] rounded-[4px] overflow-hidden shrink-0 block"
+                    className="w-[34px] h-[45px] mt-0.5 rounded-[4px] overflow-hidden shrink-0 block"
                   >
                     <img
                       src={ep.effectiveCoverUrl}
@@ -847,18 +1098,19 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     />
                   </Link>
 
-                  {/* Title + Minimalist Sub-line */}
+                  {/* Full Episode / Chapter Title (Never Truncated) + Crisp Sub-line */}
                   <Link href={`/episodes/${ep.id}`} className="flex-1 min-w-0 py-0.5">
                     <h3
                       style={{
-                        color: isEpActive ? accentColor : 'var(--text-primary)'
+                        color: isEpActive ? accentColor : 'var(--text-primary)',
+                        lineHeight: 1.46
                       }}
-                      className="text-[13.5px] font-semibold font-editorial line-clamp-1"
+                      className="text-[13.5px] md:text-[14px] font-semibold font-editorial"
                     >
                       {ep.title}
                     </h3>
                     <div
-                      className="text-[11px] tabular-nums flex items-center gap-1.5 truncate"
+                      className="text-[11.5px] tabular-nums flex flex-wrap items-center gap-x-1.5 gap-y-0.5 mt-0.5"
                       style={{ color: 'var(--text-secondary)' }}
                     >
                       <span>{durationText}</span>
@@ -871,33 +1123,60 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                         </span>
                       )}
                       {prog?.completed ? (
-                        <span style={{ color: accentColor }}>&middot; Đã nghe</span>
+                        <span style={{ color: accentColor }} className="font-medium">
+                          &middot; Đã nghe
+                        </span>
                       ) : audioPct > 0 ? (
-                        <span style={{ color: 'var(--accent-warm-text)' }}>
+                        <span style={{ color: 'var(--accent-warm-text)' }} className="font-medium">
                           &middot; Nghe {audioPct}%
                         </span>
                       ) : readProg?.completed ? (
-                        <span style={{ color: accentColor }}>&middot; Đã đọc</span>
+                        <span style={{ color: accentColor }} className="font-medium">
+                          &middot; Đã đọc
+                        </span>
                       ) : readProg && readProg.scrollPercent > 3 ? (
-                        <span style={{ color: 'var(--accent-warm-text)' }}>
+                        <span style={{ color: 'var(--accent-warm-text)' }} className="font-medium">
                           &middot; Đọc {readProg.scrollPercent}%
                         </span>
                       ) : null}
                     </div>
                   </Link>
 
-                  {/* Compact Bookmark + Circular Play Button */}
-                  <div className="flex items-center gap-1.5 shrink-0">
+                  {/* Compact Tonight Basket + Bookmark + Circular Play Button */}
+                  <div className="flex items-center gap-1 shrink-0 pt-0.5">
+                    {!isEpisodeReadingOnly(ep) && (
+                      <button
+                        type="button"
+                        aria-label={
+                          tonightEpisodeIds.includes(ep.id)
+                            ? `Bỏ ${ep.title} khỏi giỏ tối nay`
+                            : `Thêm ${ep.title} vào giỏ tối nay`
+                        }
+                        aria-pressed={tonightEpisodeIds.includes(ep.id)}
+                        onClick={() => toggleEpisodeInTonight(ep.id)}
+                        style={{
+                          color: tonightEpisodeIds.includes(ep.id)
+                            ? 'var(--accent-warm-text)'
+                            : 'var(--text-secondary)'
+                        }}
+                        className="w-8 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                      >
+                        <BasketIcon
+                          size={15}
+                          filled={tonightEpisodeIds.includes(ep.id)}
+                        />
+                      </button>
+                    )}
+
                     <button
                       type="button"
                       aria-label={isSaved ? 'Bỏ lưu' : 'Lưu tập'}
                       aria-pressed={isSaved}
                       onClick={() => toggleFavorite(ep.id)}
                       style={{
-                        color: isSaved ? 'var(--accent-berry)' : 'var(--text-secondary)',
-                        opacity: isSaved ? 1 : 0.65
+                        color: isSaved ? 'var(--accent-berry)' : 'var(--text-secondary)'
                       }}
-                      className="w-9 h-9 rounded-[8px] flex items-center justify-center"
+                      className="w-8 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
                     >
                       <BookmarkIcon size={15} filled={isSaved} />
                     </button>
@@ -967,7 +1246,11 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
           !searchQuery.trim() &&
           quickFilter === 'none' && (
             <div className="pt-3">
-              <BookPlannedOutline book={book} accentColor={accentColor} />
+              <BookPlannedOutline
+                book={book}
+                accentColor={accentColor}
+                collapsibleWrapper={true}
+              />
             </div>
           )}
 

@@ -118,6 +118,8 @@ export type NarrativeForm =
   | 'trinh-tham-bi-an'
   | 'bieu-tuong-van-hoa';
 
+export type ClassicShelfKind = 'original' | 'vietnam_classic' | 'world_classic';
+
 export interface CuriosityTrailLink {
   targetEpisodeId: string;
   bridgeQuestion: string;
@@ -140,6 +142,9 @@ export interface KnowledgeMetadata {
   isRecommended?: boolean;
   recommendedNote?: string;
   recommendedOrder?: number;
+  classicShelf?: ClassicShelfKind;
+  readingSeason?: string;
+  librarianNote?: string;
 }
 
 export interface VoiceProfile {

@@ -36,6 +36,13 @@ export interface ContinueSuggestion {
   updatedAt: number;
 }
 
+export interface TonightBasketItem {
+  book: HydratedBook;
+  episode: HydratedEpisode;
+}
+
+export const MAX_TONIGHT_BASKET = 5;
+
 interface NewEpisodeItem {
   book: HydratedBook;
   episode: HydratedEpisode;
@@ -49,6 +56,23 @@ interface LibraryPlayerContextValue {
   toggleNight: () => void;
   favorites: string[];
   toggleFavorite: (episodeId: string) => void;
+  savedBookIds: string[];
+  savedBooks: HydratedBook[];
+  toggleSavedBook: (bookId: string) => void;
+  tonightEpisodeIds: string[];
+  tonightItems: TonightBasketItem[];
+  isBasketOpen: boolean;
+  openBasket: () => void;
+  closeBasket: () => void;
+  isTonightMode: boolean;
+  basketNotice: string | null;
+  toggleEpisodeInTonight: (episodeId: string) => void;
+  toggleBookInTonight: (book: HydratedBook) => void;
+  isBookInTonight: (bookId: string) => boolean;
+  moveTonightItem: (episodeId: string, dir: -1 | 1) => void;
+  removeFromTonight: (episodeId: string) => void;
+  clearTonightBasket: () => void;
+  playTonightBasket: (startIndex?: number) => void;
   progressMap: Record<string, LocalEpisodeProgress>;
   readingProgressMap: Record<string, LocalReadingProgress>;
   saveReadingProgress: (bookId: string, episodeId: string, scrollPercent: number) => void;
@@ -115,6 +139,8 @@ const LibraryPlayerContext = createContext<LibraryPlayerContextValue | null>(nul
 const STORAGE_KEYS = {
   themeWindow: 'litibook_theme_window_v3',
   favorites: 'litibook_favorites_v1',
+  savedBooks: 'litibook_saved_books_v1',
+  tonightBasket: 'litibook_tonight_basket_v1',
   progress: 'litibook_progress_v1',
   readingProgress: 'litibook_reading_progress_v1',
   voice: 'litibook_preferred_voice_v1',
@@ -134,6 +160,16 @@ const NEW_EPISODE_WINDOW_MS = 14 * 24 * 3600 * 1000; // 14 days
 export function isBedtimeHours(d: Date = new Date()): boolean {
   const mins = d.getHours() * 60 + d.getMinutes();
   return mins >= 1170 || mins < 330;
+}
+
+/**
+ * Nightly cycle key pivoting at 05:30 AM (330 mins).
+ * Items added during the day/evening remain until 05:30 AM the following morning.
+ */
+function computeTonightCycleKey(d: Date = new Date()): string {
+  const mins = d.getHours() * 60 + d.getMinutes();
+  const pivot = mins < 330 ? new Date(d.getTime() - 43200000) : d;
+  return `${pivot.getFullYear()}-${pivot.getMonth() + 1}-${pivot.getDate()}`;
 }
 
 function computeThemeWindow(d: Date = new Date()): {
@@ -235,6 +271,11 @@ export function LibraryPlayerProvider({
   const [isHydrated, setIsHydrated] = useState(false);
   const [isNight, setIsNight] = useState(false);
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [savedBookIds, setSavedBookIds] = useState<string[]>([]);
+  const [tonightEpisodeIds, setTonightEpisodeIds] = useState<string[]>([]);
+  const [isBasketOpen, setIsBasketOpen] = useState(false);
+  const [isTonightMode, setIsTonightMode] = useState(false);
+  const [basketNotice, setBasketNotice] = useState<string | null>(null);
   const [progressMap, setProgressMap] = useState<Record<string, LocalEpisodeProgress>>({});
   const [readingProgressMap, setReadingProgressMap] = useState<
     Record<string, LocalReadingProgress>
@@ -276,6 +317,10 @@ export function LibraryPlayerProvider({
   const sleepDeadlineMs = useRef<number | null>(null);
   const hasManualSleepChoiceRef = useRef<boolean>(false);
   const isReturningToGateRef = useRef<boolean>(false);
+  const tonightCycleKeyRef = useRef<string>(computeTonightCycleKey());
+  const isTonightModeRef = useRef<boolean>(false);
+  const tonightItemsRef = useRef<TonightBasketItem[]>([]);
+  const basketNoticeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Live mirrors for background-throttled event callbacks
   const activeBookRef = useRef<HydratedBook | null>(null);
@@ -284,6 +329,32 @@ export function LibraryPlayerProvider({
   const autoNextRef = useRef<boolean>(false);
   const sleepTimerModeRef = useRef<SleepTimerMode>('off');
   const playbackRateRef = useRef<PlaybackRateOption>(1.0);
+
+  const showBasketNotice = useCallback((msg: string) => {
+    setBasketNotice(msg);
+    if (basketNoticeTimerRef.current) {
+      clearTimeout(basketNoticeTimerRef.current);
+    }
+    basketNoticeTimerRef.current = setTimeout(() => {
+      setBasketNotice(null);
+      basketNoticeTimerRef.current = null;
+    }, 2400);
+  }, []);
+
+  const persistTonightBasket = useCallback((nextIds: string[]) => {
+    const cycleKey = computeTonightCycleKey();
+    tonightCycleKeyRef.current = cycleKey;
+    try {
+      localStorage.setItem(
+        STORAGE_KEYS.tonightBasket,
+        JSON.stringify({
+          nightKey: cycleKey,
+          episodeIds: nextIds,
+          updatedAt: Date.now()
+        })
+      );
+    } catch {}
+  }, []);
 
   const clearRetryTimer = useCallback(() => {
     if (retryTimerRef.current) {
@@ -349,6 +420,31 @@ export function LibraryPlayerProvider({
 
       const savedFavs = localStorage.getItem(STORAGE_KEYS.favorites);
       if (savedFavs) setFavorites(JSON.parse(savedFavs));
+
+      const rawSavedBooks = localStorage.getItem(STORAGE_KEYS.savedBooks);
+      if (rawSavedBooks) {
+        const parsedBooks = JSON.parse(rawSavedBooks);
+        if (Array.isArray(parsedBooks)) setSavedBookIds(parsedBooks);
+      }
+
+      const currentCycleKey = computeTonightCycleKey();
+      tonightCycleKeyRef.current = currentCycleKey;
+      const rawBasket = localStorage.getItem(STORAGE_KEYS.tonightBasket);
+      if (rawBasket) {
+        const parsedBasket = JSON.parse(rawBasket);
+        if (
+          parsedBasket &&
+          parsedBasket.nightKey === currentCycleKey &&
+          Array.isArray(parsedBasket.episodeIds)
+        ) {
+          setTonightEpisodeIds(parsedBasket.episodeIds.slice(0, MAX_TONIGHT_BASKET));
+        } else {
+          localStorage.setItem(
+            STORAGE_KEYS.tonightBasket,
+            JSON.stringify({ nightKey: currentCycleKey, episodeIds: [], updatedAt: Date.now() })
+          );
+        }
+      }
 
       const savedProg = localStorage.getItem(STORAGE_KEYS.progress);
       if (savedProg) setProgressMap(JSON.parse(savedProg));
@@ -448,6 +544,7 @@ export function LibraryPlayerProvider({
   }, []);
 
   const openUtilitySheet = useCallback((tab: Exclude<UtilitySheetTab, null>) => {
+    setIsBasketOpen(false);
     setUtilitySheetTab(tab);
   }, []);
 
@@ -455,10 +552,26 @@ export function LibraryPlayerProvider({
     setUtilitySheetTab(null);
   }, []);
 
+  const openBasket = useCallback(() => {
+    const freshKey = computeTonightCycleKey();
+    if (tonightCycleKeyRef.current !== freshKey) {
+      tonightCycleKeyRef.current = freshKey;
+      setTonightEpisodeIds([]);
+      persistTonightBasket([]);
+    }
+    setUtilitySheetTab(null);
+    setIsBasketOpen(true);
+  }, [persistTonightBasket]);
+
+  const closeBasket = useCallback(() => {
+    setIsBasketOpen(false);
+  }, []);
+
   const navigateToGate = useCallback(() => {
     isReturningToGateRef.current = true;
     returnToGate();
     closeUtilitySheet();
+    setIsBasketOpen(false);
     setFullPlayerOpen(false);
     if (pathname !== '/') {
       router.push('/');
@@ -469,6 +582,7 @@ export function LibraryPlayerProvider({
     isReturningToGateRef.current = false;
     enterLibraryFromGate();
     closeUtilitySheet();
+    setIsBasketOpen(false);
     setFullPlayerOpen(false);
     if (pathname !== '/') {
       router.push('/');
@@ -500,6 +614,150 @@ export function LibraryPlayerProvider({
       return next;
     });
   }, []);
+
+  const toggleSavedBook = useCallback((bookId: string) => {
+    setSavedBookIds((prev) => {
+      const next = prev.includes(bookId)
+        ? prev.filter((x) => x !== bookId)
+        : [bookId, ...prev];
+      try {
+        localStorage.setItem(STORAGE_KEYS.savedBooks, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  }, []);
+
+  const savedBooks = useMemo<HydratedBook[]>(() => {
+    const map = new Map(books.map((b) => [b.id, b]));
+    return savedBookIds
+      .map((id) => map.get(id))
+      .filter((b): b is HydratedBook => Boolean(b));
+  }, [books, savedBookIds]);
+
+  const tonightItems = useMemo<TonightBasketItem[]>(() => {
+    if (tonightEpisodeIds.length === 0) return [];
+    const lookup = new Map<string, TonightBasketItem>();
+    for (const book of books) {
+      for (const episode of book.episodes) {
+        if (!isEpisodeReadingOnly(episode)) {
+          lookup.set(episode.id, { book, episode });
+        }
+      }
+    }
+    return tonightEpisodeIds
+      .map((id) => lookup.get(id))
+      .filter((item): item is TonightBasketItem => Boolean(item));
+  }, [books, tonightEpisodeIds]);
+
+  useEffect(() => {
+    tonightItemsRef.current = tonightItems;
+  }, [tonightItems]);
+
+  useEffect(() => {
+    isTonightModeRef.current = isTonightMode;
+  }, [isTonightMode]);
+
+  const toggleEpisodeInTonight = useCallback(
+    (episodeId: string) => {
+      if (!episodeId) return;
+      setTonightEpisodeIds((prev) => {
+        if (prev.includes(episodeId)) {
+          const next = prev.filter((x) => x !== episodeId);
+          persistTonightBasket(next);
+          return next;
+        }
+        if (prev.length >= MAX_TONIGHT_BASKET) {
+          showBasketNotice(`Giỏ tối nay tối đa ${MAX_TONIGHT_BASKET} tập`);
+          return prev;
+        }
+        const next = [...prev, episodeId];
+        persistTonightBasket(next);
+        return next;
+      });
+    },
+    [persistTonightBasket, showBasketNotice]
+  );
+
+  const isBookInTonight = useCallback(
+    (bookId: string): boolean => {
+      const book = books.find((b) => b.id === bookId);
+      if (!book) return false;
+      return book.episodes.some((ep) => tonightEpisodeIds.includes(ep.id));
+    },
+    [books, tonightEpisodeIds]
+  );
+
+  const toggleBookInTonight = useCallback(
+    (book: HydratedBook) => {
+      const audioEps = book.episodes.filter((e) => !isEpisodeReadingOnly(e));
+      if (audioEps.length === 0) return;
+
+      const existingEp = audioEps.find((e) => tonightEpisodeIds.includes(e.id));
+      if (existingEp) {
+        const next = tonightEpisodeIds.filter((id) => id !== existingEp.id);
+        setTonightEpisodeIds(next);
+        persistTonightBasket(next);
+        return;
+      }
+
+      if (tonightEpisodeIds.length >= MAX_TONIGHT_BASKET) {
+        showBasketNotice(`Giỏ tối nay tối đa ${MAX_TONIGHT_BASKET} tập`);
+        return;
+      }
+
+      const inProg = audioEps.find((e) => {
+        const p = progressMap[e.id];
+        return p && p.positionSeconds > 0 && !p.completed;
+      });
+      const firstUnheard = audioEps.find((e) => !progressMap[e.id]?.completed);
+      const chosen = inProg || firstUnheard || audioEps[0];
+      const next = [...tonightEpisodeIds, chosen.id];
+      setTonightEpisodeIds(next);
+      persistTonightBasket(next);
+      showBasketNotice(`Đã thêm Tập ${chosen.episodeCode} vào Giỏ tối nay`);
+    },
+    [persistTonightBasket, progressMap, showBasketNotice, tonightEpisodeIds]
+  );
+
+  const moveTonightItem = useCallback(
+    (episodeId: string, dir: -1 | 1) => {
+      setTonightEpisodeIds((prev) => {
+        const idx = prev.indexOf(episodeId);
+        if (idx === -1) return prev;
+        const targetIdx = idx + dir;
+        if (targetIdx < 0 || targetIdx >= prev.length) return prev;
+        const next = [...prev];
+        const [moved] = next.splice(idx, 1);
+        next.splice(targetIdx, 0, moved);
+        persistTonightBasket(next);
+        return next;
+      });
+    },
+    [persistTonightBasket]
+  );
+
+  const removeFromTonight = useCallback(
+    (episodeId: string) => {
+      setTonightEpisodeIds((prev) => {
+        if (!prev.includes(episodeId)) return prev;
+        const next = prev.filter((x) => x !== episodeId);
+        persistTonightBasket(next);
+        if (next.length === 0) {
+          setIsTonightMode(false);
+          isTonightModeRef.current = false;
+        }
+        return next;
+      });
+    },
+    [persistTonightBasket]
+  );
+
+  const clearTonightBasket = useCallback(() => {
+    setTonightEpisodeIds([]);
+    persistTonightBasket([]);
+    setIsTonightMode(false);
+    isTonightModeRef.current = false;
+  }, [persistTonightBasket]);
 
   const adjustReaderFontSize = useCallback((delta: number) => {
     setReaderFontSize((prev) => {
@@ -786,6 +1044,15 @@ export function LibraryPlayerProvider({
       }
 
       if (document.visibilityState === 'visible') {
+        const freshKey = computeTonightCycleKey();
+        if (tonightCycleKeyRef.current !== freshKey) {
+          tonightCycleKeyRef.current = freshKey;
+          setTonightEpisodeIds([]);
+          persistTonightBasket([]);
+          setIsTonightMode(false);
+          isTonightModeRef.current = false;
+        }
+
         const audio = audioRef.current;
         if (audio && activeTrackRef.current) {
           if (Number.isFinite(audio.currentTime)) {
@@ -808,7 +1075,7 @@ export function LibraryPlayerProvider({
     };
     document.addEventListener('visibilitychange', handleVisibility);
     return () => document.removeEventListener('visibilitychange', handleVisibility);
-  }, [evaluateSleepDeadline, flushActiveAudioProgress]);
+  }, [evaluateSleepDeadline, flushActiveAudioProgress, persistTonightBasket]);
 
   // Reconnect immediately if mobile Wi-Fi / 4G returns after a drop while playing in background
   useEffect(() => {
@@ -838,7 +1105,12 @@ export function LibraryPlayerProvider({
   }, [clearRetryTimer, startAudioSource]);
 
   useEffect(() => {
-    return () => clearRetryTimer();
+    return () => {
+      clearRetryTimer();
+      if (basketNoticeTimerRef.current) {
+        clearTimeout(basketNoticeTimerRef.current);
+      }
+    };
   }, [clearRetryTimer]);
 
   const selectBestTrack = useCallback(
@@ -854,13 +1126,34 @@ export function LibraryPlayerProvider({
     [preferredVoiceKey]
   );
 
-  const playEpisode = useCallback(
-    (book: HydratedBook, episode: HydratedEpisode, voiceKey?: string) => {
+  const startEpisodePlayback = useCallback(
+    (
+      book: HydratedBook,
+      episode: HydratedEpisode,
+      voiceKey?: string,
+      options?: { tonightQueueMode?: boolean; allowToggleIfSame?: boolean }
+    ) => {
       const track = selectBestTrack(episode, voiceKey);
       if (!track) return;
 
-      // Toggle if already loaded on this exact track
-      if (activeEpisodeId === episode.id && activeTrackId === track.id && audioRef.current) {
+      const tonightQueueMode = Boolean(options?.tonightQueueMode);
+      const allowToggle = options?.allowToggleIfSame !== false;
+
+      // Toggle if already loaded on this exact track (unless explicitly starting queue from item)
+      if (
+        allowToggle &&
+        activeEpisodeRef.current?.id === episode.id &&
+        activeTrackRef.current?.id === track.id &&
+        audioRef.current
+      ) {
+        setIsTonightMode(tonightQueueMode);
+        isTonightModeRef.current = tonightQueueMode;
+        if (tonightQueueMode && sleepTimerModeRef.current === 'end_of_episode') {
+          sleepTimerModeRef.current = 'off';
+          autoNextRef.current = true;
+          setSleepTimerMode('off');
+          setAutoNext(true);
+        }
         if (audioRef.current.paused) {
           configureNativeAudioSession();
           wantedPlayRef.current = true;
@@ -873,6 +1166,9 @@ export function LibraryPlayerProvider({
         return;
       }
 
+      setIsTonightMode(tonightQueueMode);
+      isTonightModeRef.current = tonightQueueMode;
+
       activeBookRef.current = book;
       activeEpisodeRef.current = episode;
       activeTrackRef.current = track;
@@ -880,8 +1176,16 @@ export function LibraryPlayerProvider({
       setActiveEpisodeId(episode.id);
       setActiveTrackId(track.id);
 
-      // Circadian Defaults: Bedtime (19:30–05:30) stops after 1 episode; Daytime auto-advances
-      if (!hasManualSleepChoiceRef.current) {
+      if (tonightQueueMode) {
+        // Sequential basket mode: advance through basket items, preserve explicit minute timers (15/30) if set
+        if (sleepTimerModeRef.current === 'end_of_episode') {
+          sleepTimerModeRef.current = 'off';
+          setSleepTimerMode('off');
+        }
+        autoNextRef.current = true;
+        setAutoNext(true);
+      } else if (!hasManualSleepChoiceRef.current) {
+        // Circadian Defaults: Bedtime (19:30–05:30) stops after 1 episode; Daytime auto-advances
         if (isBedtimeHours()) {
           sleepTimerModeRef.current = 'end_of_episode';
           autoNextRef.current = false;
@@ -928,15 +1232,49 @@ export function LibraryPlayerProvider({
         true
       );
     },
-    [
-      activeEpisodeId,
-      activeTrackId,
-      markEpisodeOpened,
-      progressMap,
-      selectBestTrack,
-      setPlaybackGain,
-      startAudioSource
-    ]
+    [markEpisodeOpened, progressMap, selectBestTrack, setPlaybackGain, startAudioSource]
+  );
+
+  const playEpisode = useCallback(
+    (book: HydratedBook, episode: HydratedEpisode, voiceKey?: string) => {
+      startEpisodePlayback(book, episode, voiceKey, {
+        tonightQueueMode: false,
+        allowToggleIfSame: true
+      });
+    },
+    [startEpisodePlayback]
+  );
+
+  const playTonightBasket = useCallback(
+    (startIndex = 0) => {
+      const list = tonightItemsRef.current;
+      if (list.length === 0) return;
+      const safeIdx = Math.max(0, Math.min(startIndex, list.length - 1));
+      const target = list[safeIdx];
+      if (!target) return;
+      setIsBasketOpen(false);
+      // Force play (do not pause if episode 0 happens to be loaded & playing)
+      if (
+        activeEpisodeRef.current?.id === target.episode.id &&
+        audioRef.current &&
+        !audioRef.current.paused
+      ) {
+        setIsTonightMode(true);
+        isTonightModeRef.current = true;
+        if (sleepTimerModeRef.current === 'end_of_episode') {
+          sleepTimerModeRef.current = 'off';
+          setSleepTimerMode('off');
+        }
+        autoNextRef.current = true;
+        setAutoNext(true);
+        return;
+      }
+      startEpisodePlayback(target.book, target.episode, undefined, {
+        tonightQueueMode: true,
+        allowToggleIfSame: true
+      });
+    },
+    [startEpisodePlayback]
   );
 
   const togglePlayPause = useCallback(() => {
@@ -1035,44 +1373,72 @@ export function LibraryPlayerProvider({
     [activeBook, activeEpisode, switchVoice]
   );
 
-  const findAdjacentAudioEpisode = useCallback(
-    (dir: -1 | 1): HydratedEpisode | null => {
-      const book = activeBookRef.current || activeBook;
+  const findAdjacentAudioItem = useCallback(
+    (dir: -1 | 1): TonightBasketItem | null => {
       const episode = activeEpisodeRef.current || activeEpisode;
+      if (isTonightModeRef.current && episode) {
+        const list = tonightItemsRef.current;
+        const qIdx = list.findIndex((item) => item.episode.id === episode.id);
+        if (qIdx !== -1) {
+          return list[qIdx + dir] || null;
+        }
+        return null;
+      }
+
+      const book = activeBookRef.current || activeBook;
       if (!book || !episode) return null;
       const audioEps = book.episodes.filter((e) => !isEpisodeReadingOnly(e));
       const idx = audioEps.findIndex((e) => e.id === episode.id);
       if (idx === -1) return null;
-      return audioEps[idx + dir] || null;
+      const adj = audioEps[idx + dir];
+      return adj ? { book, episode: adj } : null;
     },
     [activeBook, activeEpisode]
   );
 
   const prevAudioEpisode = useMemo(() => {
-    if (!activeBook || !activeEpisode) return null;
+    if (!activeEpisode) return null;
+    if (isTonightMode) {
+      const qIdx = tonightItems.findIndex((item) => item.episode.id === activeEpisode.id);
+      return qIdx > 0 ? tonightItems[qIdx - 1].episode : null;
+    }
+    if (!activeBook) return null;
     const audioEps = activeBook.episodes.filter((e) => !isEpisodeReadingOnly(e));
     const idx = audioEps.findIndex((e) => e.id === activeEpisode.id);
     return idx > 0 ? audioEps[idx - 1] : null;
-  }, [activeBook, activeEpisode]);
+  }, [activeBook, activeEpisode, isTonightMode, tonightItems]);
 
   const nextAudioEpisode = useMemo(() => {
-    if (!activeBook || !activeEpisode) return null;
+    if (!activeEpisode) return null;
+    if (isTonightMode) {
+      const qIdx = tonightItems.findIndex((item) => item.episode.id === activeEpisode.id);
+      return qIdx >= 0 && qIdx + 1 < tonightItems.length ? tonightItems[qIdx + 1].episode : null;
+    }
+    if (!activeBook) return null;
     const audioEps = activeBook.episodes.filter((e) => !isEpisodeReadingOnly(e));
     const idx = audioEps.findIndex((e) => e.id === activeEpisode.id);
     return idx >= 0 && idx + 1 < audioEps.length ? audioEps[idx + 1] : null;
-  }, [activeBook, activeEpisode]);
+  }, [activeBook, activeEpisode, isTonightMode, tonightItems]);
 
   const skipPrev = useCallback(() => {
-    const book = activeBookRef.current || activeBook;
-    const prev = findAdjacentAudioEpisode(-1);
-    if (prev && book) playEpisode(book, prev);
-  }, [activeBook, findAdjacentAudioEpisode, playEpisode]);
+    const prev = findAdjacentAudioItem(-1);
+    if (prev) {
+      startEpisodePlayback(prev.book, prev.episode, undefined, {
+        tonightQueueMode: isTonightModeRef.current,
+        allowToggleIfSame: false
+      });
+    }
+  }, [findAdjacentAudioItem, startEpisodePlayback]);
 
   const skipNext = useCallback(() => {
-    const book = activeBookRef.current || activeBook;
-    const next = findAdjacentAudioEpisode(1);
-    if (next && book) playEpisode(book, next);
-  }, [activeBook, findAdjacentAudioEpisode, playEpisode]);
+    const next = findAdjacentAudioItem(1);
+    if (next) {
+      startEpisodePlayback(next.book, next.episode, undefined, {
+        tonightQueueMode: isTonightModeRef.current,
+        allowToggleIfSame: false
+      });
+    }
+  }, [findAdjacentAudioItem, startEpisodePlayback]);
 
   const cyclePlaybackRate = useCallback(() => {
     const rates: PlaybackRateOption[] = [0.85, 1.0, 1.15, 1.25];
@@ -1404,6 +1770,23 @@ export function LibraryPlayerProvider({
         toggleNight,
         favorites,
         toggleFavorite,
+        savedBookIds,
+        savedBooks,
+        toggleSavedBook,
+        tonightEpisodeIds,
+        tonightItems,
+        isBasketOpen,
+        openBasket,
+        closeBasket,
+        isTonightMode,
+        basketNotice,
+        toggleEpisodeInTonight,
+        toggleBookInTonight,
+        isBookInTonight,
+        moveTonightItem,
+        removeFromTonight,
+        clearTonightBasket,
+        playTonightBasket,
         progressMap,
         readingProgressMap,
         saveReadingProgress,
@@ -1543,10 +1926,12 @@ export function LibraryPlayerProvider({
           }
 
           const rem = dur > 0 ? dur - pos : 0;
+          const isFinalBasketEpisode =
+            isTonightModeRef.current && !findAdjacentAudioItem(1);
 
-          // Gentle 8-second fade-out on platforms supporting HTMLAudioElement.volume
+          // Gentle 8-second fade-out at end of single episode or final Tonight Basket episode
           if (
-            sleepTimerModeRef.current === 'end_of_episode' &&
+            (sleepTimerModeRef.current === 'end_of_episode' || isFinalBasketEpisode) &&
             dur > 20 &&
             !el.paused
           ) {
@@ -1557,19 +1942,19 @@ export function LibraryPlayerProvider({
             }
           }
 
-          // Pre-warm next episode's initial 512 KB in final 20s when Auto-Next is active & Data Saver is off
+          // Pre-warm next episode's initial 512 KB in final 20s when Auto-Next / Tonight Basket is active
           if (
             rem > 0 &&
             rem <= 20 &&
             !el.paused &&
             sleepTimerModeRef.current !== 'end_of_episode' &&
-            autoNextRef.current &&
+            (autoNextRef.current || isTonightModeRef.current) &&
             (!sleepDeadlineMs.current ||
               sleepDeadlineMs.current - Date.now() > (rem + 2) * 1000) &&
             !isDataSaverEnabled()
           ) {
-            const nextEp = findAdjacentAudioEpisode(1);
-            const nextTrk = nextEp ? selectBestTrack(nextEp) : null;
+            const nextItem = findAdjacentAudioItem(1);
+            const nextTrk = nextItem ? selectBestTrack(nextItem.episode) : null;
             if (nextTrk?.audioUrl && prewarmedUrlRef.current !== nextTrk.audioUrl) {
               prewarmedUrlRef.current = nextTrk.audioUrl;
               fetch(nextTrk.audioUrl, {
@@ -1657,12 +2042,16 @@ export function LibraryPlayerProvider({
           }
 
           if (evaluateSleepDeadline()) {
+            setIsTonightMode(false);
+            isTonightModeRef.current = false;
             setIsPlaying(false);
             setMediaSessionPlaybackState('paused');
             return;
           }
 
-          if (sleepTimerModeRef.current === 'end_of_episode' || !autoNextRef.current) {
+          if (sleepTimerModeRef.current === 'end_of_episode') {
+            setIsTonightMode(false);
+            isTonightModeRef.current = false;
             wantedPlayRef.current = false;
             setIsPlaying(false);
             setMediaSessionPlaybackState('paused');
@@ -1670,9 +2059,44 @@ export function LibraryPlayerProvider({
             return;
           }
 
-          const next = findAdjacentAudioEpisode(1);
-          if (next && book) {
-            playEpisode(book, next);
+          if (isTonightModeRef.current) {
+            const nextQueueItem = findAdjacentAudioItem(1);
+            if (nextQueueItem) {
+              startEpisodePlayback(nextQueueItem.book, nextQueueItem.episode, undefined, {
+                tonightQueueMode: true,
+                allowToggleIfSame: false
+              });
+            } else {
+              // Finished the final item of Tonight Basket -> stop gently
+              setIsTonightMode(false);
+              isTonightModeRef.current = false;
+              wantedPlayRef.current = false;
+              setIsPlaying(false);
+              setMediaSessionPlaybackState('paused');
+              if (isBedtimeHours()) {
+                sleepTimerModeRef.current = 'end_of_episode';
+                autoNextRef.current = false;
+                setSleepTimerMode('end_of_episode');
+                setAutoNext(false);
+              }
+            }
+            return;
+          }
+
+          if (!autoNextRef.current) {
+            wantedPlayRef.current = false;
+            setIsPlaying(false);
+            setMediaSessionPlaybackState('paused');
+            setSleepRemainingSeconds(null);
+            return;
+          }
+
+          const nextItem = findAdjacentAudioItem(1);
+          if (nextItem) {
+            startEpisodePlayback(nextItem.book, nextItem.episode, undefined, {
+              tonightQueueMode: false,
+              allowToggleIfSame: false
+            });
           } else {
             wantedPlayRef.current = false;
             setIsPlaying(false);

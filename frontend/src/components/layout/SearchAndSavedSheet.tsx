@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import {
+  BasketIcon,
   BookmarkIcon,
   CloseIcon,
   PauseIcon,
@@ -17,6 +18,8 @@ import {
   isEpisodeReadingOnly
 } from '@/lib/presets';
 import {
+  bookHasPublishedAudio,
+  formatBookAvailabilityLabel,
   formatBookDisplayGenre,
   LIBRARY_HALLS,
   LibraryHallSlug,
@@ -40,6 +43,13 @@ export function SearchAndSavedSheet() {
     books,
     favorites,
     toggleFavorite,
+    savedBooks,
+    toggleSavedBook,
+    tonightEpisodeIds,
+    toggleEpisodeInTonight,
+    toggleBookInTonight,
+    isBookInTonight,
+    progressMap,
     continueItems,
     activeEpisode,
     isPlaying,
@@ -273,7 +283,7 @@ export function SearchAndSavedSheet() {
               className="h-9 rounded-[7px] text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition tabular-nums"
             >
               <BookmarkIcon size={14} filled={utilitySheetTab === 'saved'} />
-              <span>Đã lưu ({savedList.length})</span>
+              <span>Đã lưu ({savedBooks.length + savedList.length})</span>
             </button>
           </div>
 
@@ -651,12 +661,105 @@ export function SearchAndSavedSheet() {
                 </section>
               )}
 
+              {/* Saved Books (Book-level Bookmarks) */}
+              {savedBooks.length > 0 && (
+                <section className="space-y-2">
+                  <h3 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                    Bộ sách đã đánh dấu ({savedBooks.length})
+                  </h3>
+                  <div className="space-y-2.5">
+                    {savedBooks.map((book) => {
+                      const hasAudio = bookHasPublishedAudio(book);
+                      const completedCount = book.episodes.filter(
+                        (ep) => progressMap[ep.id]?.completed
+                      ).length;
+                      const inTonight = isBookInTonight(book.id);
+                      return (
+                        <div
+                          key={book.id}
+                          style={{
+                            backgroundColor: 'var(--bg-elevated)',
+                            border: '1px solid var(--border-hairline)'
+                          }}
+                          className="rounded-[10px] p-2.5 flex items-center gap-3"
+                        >
+                          <Link
+                            href={`/books/${book.slug}`}
+                            onClick={closeUtilitySheet}
+                            className="w-11 shrink-0"
+                          >
+                            <BookCover
+                              src={book.coverUrl}
+                              alt={book.title}
+                              focalPoint={book.coverFocalPoint}
+                            />
+                          </Link>
+                          <Link
+                            href={`/books/${book.slug}`}
+                            onClick={closeUtilitySheet}
+                            className="flex-1 min-w-0"
+                          >
+                            <p
+                              className="text-[11px] truncate"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              {formatBookDisplayGenre(book)}
+                            </p>
+                            <p className="text-sm font-semibold font-editorial leading-[1.45] break-words">
+                              {book.title}
+                            </p>
+                            <p
+                              className="text-[11.5px] tabular-nums"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              {formatBookAvailabilityLabel(book, completedCount)}
+                            </p>
+                          </Link>
+
+                          <div className="flex items-center gap-0.5 shrink-0">
+                            {hasAudio && (
+                              <button
+                                type="button"
+                                aria-label={
+                                  inTonight
+                                    ? `Bỏ ${book.title} khỏi giỏ tối nay`
+                                    : `Thêm ${book.title} vào giỏ tối nay`
+                                }
+                                aria-pressed={inTonight}
+                                onClick={() => toggleBookInTonight(book)}
+                                style={{
+                                  color: inTonight
+                                    ? 'var(--accent-warm-text)'
+                                    : 'var(--text-secondary)'
+                                }}
+                                className="w-9 h-10 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                              >
+                                <BasketIcon size={16} filled={inTonight} />
+                              </button>
+                            )}
+                            <button
+                              type="button"
+                              aria-label={`Bỏ đánh dấu ${book.title}`}
+                              onClick={() => toggleSavedBook(book.id)}
+                              style={{ color: 'var(--accent-berry)' }}
+                              className="w-9 h-10 flex items-center justify-center"
+                            >
+                              <BookmarkIcon size={17} filled />
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </section>
+              )}
+
               {/* Bookmarked Episodes */}
               <section className="space-y-2">
                 <h3 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
                   Tập truyện đã đánh dấu ({savedList.length})
                 </h3>
-                {savedList.length === 0 ? (
+                {savedList.length === 0 && savedBooks.length === 0 ? (
                   <div
                     style={{
                       backgroundColor: 'var(--bg-surface)',
@@ -665,12 +768,17 @@ export function SearchAndSavedSheet() {
                     }}
                     className="rounded-[10px] p-5 text-center text-xs font-editorial leading-relaxed"
                   >
-                    Chạm biểu tượng đánh dấu ở mục lục bộ sách hoặc trình phát để lưu tập yêu thích của bé.
+                    Chạm biểu tượng đánh dấu ở trang bộ sách hoặc mục lục tập để lưu sách yêu thích nghe dần về sau.
                   </div>
+                ) : savedList.length === 0 ? (
+                  <p className="text-xs font-editorial" style={{ color: 'var(--text-secondary)' }}>
+                    Chưa có tập lẻ nào được đánh dấu riêng.
+                  </p>
                 ) : (
                   <div className="space-y-2.5">
                     {savedList.map(({ book, episode }) => {
                       const playing = activeEpisode?.id === episode.id && isPlaying;
+                      const inTonight = tonightEpisodeIds.includes(episode.id);
                       return (
                         <div
                           key={episode.id}
@@ -702,7 +810,7 @@ export function SearchAndSavedSheet() {
                             >
                               {book.title} · Tập {episode.episodeCode}
                             </p>
-                            <p className="text-sm font-semibold font-editorial truncate">
+                            <p className="text-sm font-semibold font-editorial leading-[1.45] break-words">
                               {episode.title}
                             </p>
                             <p
@@ -713,28 +821,48 @@ export function SearchAndSavedSheet() {
                             </p>
                           </Link>
 
-                          <div className="flex items-center gap-1 shrink-0">
+                          <div className="flex items-center gap-0.5 shrink-0">
                             {!isEpisodeReadingOnly(episode) && (
-                              <button
-                                type="button"
-                                aria-label="Phát tập đã lưu"
-                                onClick={() => playEpisode(book, episode)}
-                                style={{
-                                  backgroundColor: 'var(--bg-surface)',
-                                  border: '1px solid var(--border-hairline)',
-                                  color: 'var(--accent-primary)'
-                                }}
-                                className="w-10 h-10 rounded-full flex items-center justify-center"
-                              >
-                                {playing ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
-                              </button>
+                              <>
+                                <button
+                                  type="button"
+                                  aria-label={
+                                    inTonight
+                                      ? `Bỏ ${episode.title} khỏi giỏ tối nay`
+                                      : `Thêm ${episode.title} vào giỏ tối nay`
+                                  }
+                                  aria-pressed={inTonight}
+                                  onClick={() => toggleEpisodeInTonight(episode.id)}
+                                  style={{
+                                    color: inTonight
+                                      ? 'var(--accent-warm-text)'
+                                      : 'var(--text-secondary)'
+                                  }}
+                                  className="w-9 h-10 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                                >
+                                  <BasketIcon size={16} filled={inTonight} />
+                                </button>
+                                <button
+                                  type="button"
+                                  aria-label="Phát tập đã lưu"
+                                  onClick={() => playEpisode(book, episode)}
+                                  style={{
+                                    backgroundColor: 'var(--bg-surface)',
+                                    border: '1px solid var(--border-hairline)',
+                                    color: 'var(--accent-primary)'
+                                  }}
+                                  className="w-9 h-9 rounded-full flex items-center justify-center"
+                                >
+                                  {playing ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
+                                </button>
+                              </>
                             )}
                             <button
                               type="button"
                               aria-label="Bỏ đánh dấu"
                               onClick={() => toggleFavorite(episode.id)}
                               style={{ color: 'var(--accent-berry)' }}
-                              className="w-10 h-10 flex items-center justify-center"
+                              className="w-9 h-10 flex items-center justify-center"
                             >
                               <BookmarkIcon size={17} filled />
                             </button>

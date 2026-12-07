@@ -21,10 +21,12 @@ export function hasPlannedOutline(book: Pick<HydratedBook, 'parts'>): boolean {
 
 export function BookPlannedOutline({
   book,
-  accentColor
+  accentColor,
+  collapsibleWrapper = false
 }: {
   book: HydratedBook;
   accentColor: string;
+  collapsibleWrapper?: boolean;
 }) {
   const liveByCode = useMemo(() => {
     const map = new Map<string, HydratedEpisode>();

@@ -7,6 +7,7 @@ import { BookCover } from '@/components/ui/BookCover';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import {
+  BasketIcon,
   ChevronDownIcon,
   CloseIcon,
   MoonIcon,
@@ -50,6 +51,8 @@ export default function BooksShelfPage() {
     books,
     isNight,
     toggleNight,
+    tonightItems,
+    openBasket,
     progressMap,
     readingProgressMap,
     isEpisodeNew,
@@ -134,27 +137,55 @@ export default function BooksShelfPage() {
         className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
       >
         <LibraryWayfinder currentStep="shelf" shelfBranch="all_books" />
-        <button
-          type="button"
-          onClick={toggleNight}
-          aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
-          style={{ color: 'var(--text-primary)' }}
-          className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
-        >
-          {isNight ? (
-            <SunIcon
+        <div className="flex items-center gap-1 shrink-0">
+          <button
+            type="button"
+            onClick={openBasket}
+            aria-label="Giỏ sách tối nay"
+            style={{
+              color:
+                tonightItems.length > 0 ? 'var(--accent-warm-text)' : 'var(--text-primary)'
+            }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
+          >
+            <BasketIcon
               size={19}
               strokeWidth={1.85}
+              filled={tonightItems.length > 0}
               className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
             />
-          ) : (
-            <MoonIcon
-              size={19}
-              strokeWidth={1.85}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-          )}
-        </button>
+            {tonightItems.length > 0 && (
+              <span
+                aria-hidden="true"
+                style={{ backgroundColor: 'var(--accent-warm)', color: '#1B140A' }}
+                className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1 right-0.5 tabular-nums"
+              >
+                {tonightItems.length}
+              </span>
+            )}
+          </button>
+          <button
+            type="button"
+            onClick={toggleNight}
+            aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
+            style={{ color: 'var(--text-primary)' }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
+          >
+            {isNight ? (
+              <SunIcon
+                size={19}
+                strokeWidth={1.85}
+                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+              />
+            ) : (
+              <MoonIcon
+                size={19}
+                strokeWidth={1.85}
+                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+              />
+            )}
+          </button>
+        </div>
       </header>
 
       <div className="md:grid md:grid-cols-[212px_1fr] lg:grid-cols-[232px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start">

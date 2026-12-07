@@ -43,6 +43,38 @@ export function BookmarkIcon({ size = 18, filled = false, strokeWidth, className
   );
 }
 
+export function BasketIcon({ size = 18, filled = false, strokeWidth, className }: IconProps) {
+  return (
+    <svg {...baseProps(size, false, strokeWidth)} className={className}>
+      <path
+        d="M5 8h14l-1.1 11.1a2 2 0 0 1-2 1.9H8.1a2 2 0 0 1-2-1.9L5 8Z"
+        fill={filled ? 'currentColor' : 'none'}
+        fillOpacity={filled ? 0.16 : 0}
+      />
+      <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+      <path d="M9.5 12.2a2.5 2.5 0 0 0 5 0" />
+    </svg>
+  );
+}
+
+export function ArrowUpIcon({ size = 16, strokeWidth, className }: IconProps) {
+  return (
+    <svg {...baseProps(size, false, strokeWidth)} className={className}>
+      <path d="M12 19V5" />
+      <path d="m6 11 6-6 6 6" />
+    </svg>
+  );
+}
+
+export function ArrowDownIcon({ size = 16, strokeWidth, className }: IconProps) {
+  return (
+    <svg {...baseProps(size, false, strokeWidth)} className={className}>
+      <path d="M12 5v14" />
+      <path d="m18 13-6 6-6-6" />
+    </svg>
+  );
+}
+
 export function SunIcon({ size = 18, strokeWidth, className }: IconProps) {
   return (
     <svg {...baseProps(size, false, strokeWidth)} className={className}>

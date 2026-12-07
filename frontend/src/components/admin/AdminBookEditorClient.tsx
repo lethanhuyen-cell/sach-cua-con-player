@@ -8,6 +8,7 @@ import {
   AudienceBand,
   BookLineCode,
   BookPreset,
+  ClassicShelfKind,
   CognitiveDensity,
   CoverFocalPoint,
   HydratedBook,
@@ -29,6 +30,7 @@ import {
 import {
   ACTIVE_BOOK_LINES,
   AUDIENCE_BAND_OPTIONS,
+  CLASSIC_SHELF_OPTIONS,
   COGNITIVE_DENSITY_OPTIONS,
   CROSS_CUTTING_CONCEPTS,
   KNOWLEDGE_PILLARS,
@@ -149,6 +151,15 @@ export function AdminBookEditorClient({
   const [curriculumAnchorsInput, setCurriculumAnchorsInput] = useState<string>(
     (initialBook?.knowledgeMeta?.curriculumAnchors || []).join(', ')
   );
+  const [classicShelf, setClassicShelf] = useState<ClassicShelfKind>(
+    initialBook?.knowledgeMeta?.classicShelf || 'original'
+  );
+  const [readingSeason, setReadingSeason] = useState<string>(
+    initialBook?.knowledgeMeta?.readingSeason || ''
+  );
+  const [librarianNote, setLibrarianNote] = useState<string>(
+    initialBook?.knowledgeMeta?.librarianNote || ''
+  );
 
   const toggleSecondaryLine = (code: BookLineCode) => {
     setSecondaryLines((prev) => {
@@ -225,7 +236,10 @@ export function AdminBookEditorClient({
       crossCuttingConcepts,
       liberalCompetencies,
       topicKeywords: parsedKeywords,
-      curriculumAnchors: parsedAnchors
+      curriculumAnchors: parsedAnchors,
+      classicShelf: classicShelf !== 'original' ? classicShelf : undefined,
+      readingSeason: readingSeason.trim() || undefined,
+      librarianNote: librarianNote.trim() || undefined
     };
     try {
       const res = await fetch(apiUrl('/api/admin/books'), {
@@ -1000,6 +1014,88 @@ export function AdminBookEditorClient({
                   }}
                   className="w-full h-10 px-3 rounded-[7px] outline-none"
                 />
+              </div>
+            </div>
+
+            <div
+              style={{
+                backgroundColor: 'var(--bg-canvas)',
+                border: '1px solid var(--border-hairline)'
+              }}
+              className="rounded-[8px] p-3 space-y-3"
+            >
+              <div>
+                <p className="text-xs font-semibold font-editorial">
+                  Phân ngăn Kinh điển &amp; Ấn hiệu “Những Đêm Đọc Sách Cùng Đồi Mơ”
+                </p>
+                <p className="text-[11px] mt-0.5" style={{ color: 'var(--text-secondary)' }}>
+                  Tách bạch Tác phẩm Nguyên bản Đồi Mơ với Kinh điển Việt Nam &amp; Thế giới trên Kệ Văn chương; điền Mùa đọc để tự động bật sáng chuyên mục ngoài Sảnh chính (áp dụng xuyên kệ cho cả Sử học Kệ II, Minh triết Kệ VI).
+                </p>
+              </div>
+
+              <div>
+                <label className="block font-medium mb-1.5">
+                  Ngăn tư cách tác phẩm (Kệ Văn chương &amp; Nghệ thuật)
+                </label>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  {CLASSIC_SHELF_OPTIONS.map((opt) => {
+                    const active = classicShelf === opt.value;
+                    return (
+                      <button
+                        key={opt.value}
+                        type="button"
+                        onClick={() => setClassicShelf(opt.value)}
+                        style={{
+                          backgroundColor: active ? 'var(--accent-primary)' : 'var(--bg-elevated)',
+                          color: active ? 'var(--accent-primary-fg)' : 'var(--text-primary)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="px-3 py-2 rounded-[7px] text-left transition"
+                      >
+                        <span className="block text-xs font-semibold">{opt.shortLabel}</span>
+                        <span className="block text-[10.5px] mt-0.5 line-clamp-1 opacity-80">
+                          {opt.label}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div>
+                  <label className="block font-medium mb-1">
+                    Nhãn Mùa đọc Sảnh chính (tùy chọn)
+                  </label>
+                  <input
+                    type="text"
+                    value={readingSeason}
+                    onChange={(e) => setReadingSeason(e.target.value)}
+                    placeholder="vd: Mùa I (để trống nếu ẩn)"
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="w-full h-10 px-3 rounded-[7px] outline-none"
+                  />
+                </div>
+
+                <div className="sm:col-span-2">
+                  <label className="block font-medium mb-1">
+                    Lời đề từ ngắn của Người Thủ Thư (tùy chọn, 0 emoji)
+                  </label>
+                  <input
+                    type="text"
+                    value={librarianNote}
+                    onChange={(e) => setLibrarianNote(e.target.value)}
+                    placeholder="vd: Một cuốn sách đẹp như ánh trăng đầu mùa viết về tuổi thơ và tình mẫu tử."
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="w-full h-10 px-3 rounded-[7px] outline-none"
+                  />
+                </div>
               </div>
             </div>
           </div>

@@ -6,6 +6,7 @@ import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import {
+  BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
   MoonIcon,
@@ -13,6 +14,11 @@ import {
   PlayIcon,
   SunIcon
 } from '@/components/ui/Icons';
+import {
+  bookHasPublishedAudio,
+  formatBookAvailabilityLabel,
+  formatBookDisplayGenre
+} from '@/lib/halls';
 import {
   estimateReadingMinutes,
   formatClock,
@@ -27,6 +33,15 @@ export default function SavedArchivePage() {
     toggleNight,
     favorites,
     toggleFavorite,
+    savedBooks,
+    toggleSavedBook,
+    tonightEpisodeIds,
+    tonightItems,
+    openBasket,
+    toggleEpisodeInTonight,
+    toggleBookInTonight,
+    isBookInTonight,
+    progressMap,
     continueItems,
     activeEpisode,
     isPlaying,
@@ -60,34 +75,62 @@ export default function SavedArchivePage() {
         className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
       >
         <LibraryWayfinder currentStep="shelf" shelfBranch="saved" />
-        <button
-          type="button"
-          onClick={toggleNight}
-          aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-          style={{ color: 'var(--text-primary)' }}
-          className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
-        >
-          {isNight ? (
-            <SunIcon
+        <div className="flex items-center gap-1 shrink-0">
+          <button
+            type="button"
+            onClick={openBasket}
+            aria-label="Giỏ sách tối nay"
+            style={{
+              color:
+                tonightItems.length > 0 ? 'var(--accent-warm-text)' : 'var(--text-primary)'
+            }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
+          >
+            <BasketIcon
               size={19}
               strokeWidth={1.85}
+              filled={tonightItems.length > 0}
               className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
             />
-          ) : (
-            <MoonIcon
-              size={19}
-              strokeWidth={1.85}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-          )}
-        </button>
+            {tonightItems.length > 0 && (
+              <span
+                aria-hidden="true"
+                style={{ backgroundColor: 'var(--accent-warm)', color: '#1B140A' }}
+                className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1 right-0.5 tabular-nums"
+              >
+                {tonightItems.length}
+              </span>
+            )}
+          </button>
+          <button
+            type="button"
+            onClick={toggleNight}
+            aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
+            style={{ color: 'var(--text-primary)' }}
+            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
+          >
+            {isNight ? (
+              <SunIcon
+                size={19}
+                strokeWidth={1.85}
+                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+              />
+            ) : (
+              <MoonIcon
+                size={19}
+                strokeWidth={1.85}
+                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+              />
+            )}
+          </button>
+        </div>
       </header>
 
       <div className="px-4 md:px-6 pt-3.5 md:pt-4 space-y-4 max-w-[700px] mx-auto w-full">
         <div>
           <h1 className="text-[18px] font-bold font-editorial">Lưu trữ</h1>
           <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
-            Tiến độ đọc, nghe và các tập đánh dấu trên thiết bị này
+            Tiến độ đọc, nghe và các bộ sách, tập đánh dấu trên thiết bị này
           </p>
         </div>
 
@@ -124,7 +167,7 @@ export default function SavedArchivePage() {
           }}
           className="h-9 rounded-[6px] text-xs font-semibold transition"
         >
-          Đã đánh dấu ({savedList.length})
+          Đã đánh dấu ({savedBooks.length + savedList.length})
         </button>
       </div>
 
@@ -260,7 +303,7 @@ export default function SavedArchivePage() {
             })}
           </div>
         )
-      ) : savedList.length === 0 ? (
+      ) : savedList.length === 0 && savedBooks.length === 0 ? (
         <div
           style={{
             backgroundColor: 'var(--bg-surface)',
@@ -270,76 +313,191 @@ export default function SavedArchivePage() {
           className="rounded-[10px] p-6 text-center space-y-2"
         >
           <p className="text-sm font-editorial">
-            Bạn có thể chạm biểu tượng đánh dấu ở mục lục sách hoặc trình phát để lưu tập yêu thích của bé.
+            Bạn có thể chạm biểu tượng đánh dấu ở trang bộ sách, mục lục sách hoặc trình phát để lưu sách yêu thích nghe dần về sau.
           </p>
         </div>
       ) : (
-        <div className="space-y-2.5">
-          {savedList.map(({ book, episode }) => {
-            const playing = activeEpisode?.id === episode.id && isPlaying;
-            return (
-              <div
-                key={episode.id}
-                style={{
-                  backgroundColor: 'var(--bg-elevated)',
-                  border: '1px solid var(--border-hairline)'
-                }}
-                className="rounded-[10px] p-2.5 flex items-center gap-2.5"
-              >
-                <Link href={`/episodes/${episode.id}`} className="w-11 shrink-0">
-                  <BookCover
-                    src={episode.effectiveCoverUrl}
-                    alt={episode.title}
-                    focalPoint={book.coverFocalPoint}
-                  />
-                </Link>
-                <Link href={`/episodes/${episode.id}`} className="flex-1 min-w-0">
-                  <p
-                    className="text-[11px] truncate"
-                    style={{ color: 'var(--text-secondary)' }}
-                  >
-                    {book.title} · Tập {episode.episodeCode}
-                  </p>
-                  <h2 className="text-sm font-semibold font-editorial line-clamp-2">
-                    {episode.title}
-                  </h2>
-                  <p
-                    className="text-xs mt-0.5 tabular-nums"
-                    style={{ color: 'var(--text-secondary)' }}
-                  >
-                    {getEpisodeDurationLabel(episode, { prefixTextOnly: true })}
-                  </p>
-                </Link>
-
-                <div className="flex items-center gap-1.5 shrink-0">
-                  {!isEpisodeReadingOnly(episode) && (
-                    <button
-                      type="button"
-                      aria-label="Phát tập đã lưu"
-                      onClick={() => playEpisode(book, episode)}
+        <div className="space-y-4">
+          {savedBooks.length > 0 && (
+            <section className="space-y-2">
+              <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                Bộ sách đã đánh dấu ({savedBooks.length})
+              </h2>
+              <div className="space-y-2.5">
+                {savedBooks.map((book) => {
+                  const hasAudio = bookHasPublishedAudio(book);
+                  const completedCount = book.episodes.filter(
+                    (ep) => progressMap[ep.id]?.completed
+                  ).length;
+                  const inTonight = isBookInTonight(book.id);
+                  return (
+                    <div
+                      key={book.id}
                       style={{
-                        backgroundColor: 'var(--bg-surface)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--accent-primary)'
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)'
                       }}
-                      className="w-9 h-9 rounded-full flex items-center justify-center"
+                      className="rounded-[10px] p-2.5 flex items-center gap-2.5"
                     >
-                      {playing ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
-                    </button>
-                  )}
-                  <button
-                    type="button"
-                    aria-label="Bỏ đánh dấu"
-                    onClick={() => toggleFavorite(episode.id)}
-                    style={{ color: 'var(--accent-berry)' }}
-                    className="w-9 h-9 flex items-center justify-center"
-                  >
-                    <BookmarkIcon size={16} filled />
-                  </button>
-                </div>
+                      <Link href={`/books/${book.slug}`} className="w-11 shrink-0">
+                        <BookCover
+                          src={book.coverUrl}
+                          alt={book.title}
+                          focalPoint={book.coverFocalPoint}
+                        />
+                      </Link>
+                      <Link href={`/books/${book.slug}`} className="flex-1 min-w-0">
+                        <p
+                          className="text-[11px] truncate"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {formatBookDisplayGenre(book)}
+                        </p>
+                        <h3 className="text-sm font-semibold font-editorial leading-[1.45] break-words">
+                          {book.title}
+                        </h3>
+                        <p
+                          className="text-xs mt-0.5 tabular-nums"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {formatBookAvailabilityLabel(book, completedCount)}
+                        </p>
+                      </Link>
+                      <div className="flex items-center gap-0.5 shrink-0">
+                        {hasAudio && (
+                          <button
+                            type="button"
+                            aria-label={
+                              inTonight
+                                ? `Bỏ ${book.title} khỏi giỏ tối nay`
+                                : `Thêm ${book.title} vào giỏ tối nay`
+                            }
+                            aria-pressed={inTonight}
+                            onClick={() => toggleBookInTonight(book)}
+                            style={{
+                              color: inTonight
+                                ? 'var(--accent-warm-text)'
+                                : 'var(--text-secondary)'
+                            }}
+                            className="w-9 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                          >
+                            <BasketIcon size={15} filled={inTonight} />
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          aria-label={`Bỏ đánh dấu ${book.title}`}
+                          onClick={() => toggleSavedBook(book.id)}
+                          style={{ color: 'var(--accent-berry)' }}
+                          className="w-9 h-9 flex items-center justify-center"
+                        >
+                          <BookmarkIcon size={16} filled />
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
-            );
-          })}
+            </section>
+          )}
+
+          {savedList.length > 0 && (
+            <section className="space-y-2">
+              {savedBooks.length > 0 && (
+                <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                  Tập truyện đã đánh dấu ({savedList.length})
+                </h2>
+              )}
+              <div className="space-y-2.5">
+                {savedList.map(({ book, episode }) => {
+                  const playing = activeEpisode?.id === episode.id && isPlaying;
+                  const inTonight = tonightEpisodeIds.includes(episode.id);
+                  return (
+                    <div
+                      key={episode.id}
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="rounded-[10px] p-2.5 flex items-center gap-2.5"
+                    >
+                      <Link href={`/episodes/${episode.id}`} className="w-11 shrink-0">
+                        <BookCover
+                          src={episode.effectiveCoverUrl}
+                          alt={episode.title}
+                          focalPoint={book.coverFocalPoint}
+                        />
+                      </Link>
+                      <Link href={`/episodes/${episode.id}`} className="flex-1 min-w-0">
+                        <p
+                          className="text-[11px] truncate"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {book.title} · Tập {episode.episodeCode}
+                        </p>
+                        <h3 className="text-sm font-semibold font-editorial leading-[1.45] break-words">
+                          {episode.title}
+                        </h3>
+                        <p
+                          className="text-xs mt-0.5 tabular-nums"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {getEpisodeDurationLabel(episode, { prefixTextOnly: true })}
+                        </p>
+                      </Link>
+
+                      <div className="flex items-center gap-1 shrink-0">
+                        {!isEpisodeReadingOnly(episode) && (
+                          <>
+                            <button
+                              type="button"
+                              aria-label={
+                                inTonight
+                                  ? `Bỏ ${episode.title} khỏi giỏ tối nay`
+                                  : `Thêm ${episode.title} vào giỏ tối nay`
+                              }
+                              aria-pressed={inTonight}
+                              onClick={() => toggleEpisodeInTonight(episode.id)}
+                              style={{
+                                color: inTonight
+                                  ? 'var(--accent-warm-text)'
+                                  : 'var(--text-secondary)'
+                              }}
+                              className="w-8 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                            >
+                              <BasketIcon size={15} filled={inTonight} />
+                            </button>
+                            <button
+                              type="button"
+                              aria-label="Phát tập đã lưu"
+                              onClick={() => playEpisode(book, episode)}
+                              style={{
+                                backgroundColor: 'var(--bg-surface)',
+                                border: '1px solid var(--border-hairline)',
+                                color: 'var(--accent-primary)'
+                              }}
+                              className="w-9 h-9 rounded-full flex items-center justify-center"
+                            >
+                              {playing ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
+                            </button>
+                          </>
+                        )}
+                        <button
+                          type="button"
+                          aria-label="Bỏ đánh dấu"
+                          onClick={() => toggleFavorite(episode.id)}
+                          style={{ color: 'var(--accent-berry)' }}
+                          className="w-9 h-9 flex items-center justify-center"
+                        >
+                          <BookmarkIcon size={16} filled />
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          )}
         </div>
       )}
 

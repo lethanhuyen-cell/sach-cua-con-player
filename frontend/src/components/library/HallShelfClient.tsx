@@ -8,6 +8,9 @@ import {
   isBookPurelyPlanned,
   LIBRARY_HALLS,
   LibraryHallDefinition,
+  LITERATURE_SUB_SHELVES,
+  LiteratureSubShelfDefinition,
+  resolveBookClassicShelf,
   sortBooksAudioFirst
 } from '@/lib/halls';
 import {
@@ -114,6 +117,7 @@ export function HallShelfClient({
   };
 
   const isNewArrivalsHall = hall.kind === 'new_arrivals';
+  const isLiteratureHall = hall.slug === 'van-chuong-nghe-thuat';
   const preset = BOOK_PRESETS[hall.preset] || BOOK_PRESETS.moss;
   const washBg = isNight ? preset.nightWash : preset.dayWash;
 
@@ -161,6 +165,35 @@ export function HallShelfClient({
       plannedShelfRows: toRows(planned)
     };
   }, [filteredBooksInHall]);
+
+  const literatureSubShelfGroups = useMemo(() => {
+    if (!isLiteratureHall) return [];
+    const toRows = (list: HydratedBook[]) => {
+      const rows: HydratedBook[][] = [];
+      for (let i = 0; i < list.length; i += 3) {
+        rows.push(list.slice(i, i + 3));
+      }
+      return rows;
+    };
+
+    return LITERATURE_SUB_SHELVES.map((sub: LiteratureSubShelfDefinition) => {
+      const totalUnfilteredCount = booksInHall.filter(
+        (b) => resolveBookClassicShelf(b) === sub.key
+      ).length;
+      const booksInSub = filteredBooksInHall.filter(
+        (b) => resolveBookClassicShelf(b) === sub.key
+      );
+      const opened = booksInSub.filter((b) => !isBookPurelyPlanned(b));
+      const planned = booksInSub.filter((b) => isBookPurelyPlanned(b));
+      return {
+        sub,
+        totalUnfilteredCount,
+        booksInSub,
+        openedRows: toRows(opened),
+        plannedRows: toRows(planned)
+      };
+    });
+  }, [isLiteratureHall, booksInHall, filteredBooksInHall]);
 
   const newArrivalBookRows = useMemo(() => {
     if (!newArrivalsData) return [] as NewArrivalsBookItem[][];
@@ -302,33 +335,337 @@ export function HallShelfClient({
         </div>
 
         <section aria-label="Kệ sách" className="px-3.5 md:px-0 pt-3.5 md:pt-0 space-y-5 min-w-0">
-        {booksInHall.length > 0 && (
-          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
-            {AUDIENCE_FILTER_PILLS.map((pill) => {
-              const active = audienceFilter === pill.key;
-              return (
-                <button
-                  key={pill.key}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => handleAudienceChange(pill.key)}
-                  style={{
-                    backgroundColor: active ? 'var(--bg-elevated)' : 'var(--bg-surface)',
-                    color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
-                    border: active
-                      ? '1.5px solid var(--accent-primary)'
-                      : '1px solid var(--border-hairline)'
-                  }}
-                  className="h-9 px-3.5 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0 transition"
-                >
-                  {pill.label}
-                </button>
-              );
-            })}
+        {(booksInHall.length > 0 || isLiteratureHall) && (
+          <div className="space-y-2.5">
+            {booksInHall.length > 0 && (
+              <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
+                {AUDIENCE_FILTER_PILLS.map((pill) => {
+                  const active = audienceFilter === pill.key;
+                  return (
+                    <button
+                      key={pill.key}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => handleAudienceChange(pill.key)}
+                      style={{
+                        backgroundColor: active ? 'var(--bg-elevated)' : 'var(--bg-surface)',
+                        color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
+                        border: active
+                          ? '1.5px solid var(--accent-primary)'
+                          : '1px solid var(--border-hairline)'
+                      }}
+                      className="h-9 px-3.5 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0 transition"
+                    >
+                      {pill.label}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            {isLiteratureHall && (
+              <nav
+                aria-label="Ba ngăn Kệ Văn chương & Nghệ thuật"
+                className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible"
+              >
+                {literatureSubShelfGroups.map(({ sub, booksInSub }) => (
+                  <a
+                    key={`jump-${sub.key}`}
+                    href={`#${sub.sectionId}`}
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-hairline)',
+                      color: 'var(--text-primary)'
+                    }}
+                    className="h-8 px-3 rounded-[8px] text-[11.5px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition hover:opacity-85"
+                  >
+                    <span
+                      className="text-[10.5px] font-semibold uppercase tracking-wider"
+                      style={{ color: 'var(--accent-warm-text)' }}
+                    >
+                      {sub.orderLabel}
+                    </span>
+                    <span>·</span>
+                    <span>{sub.shortTitle}</span>
+                    <span
+                      className="text-[10.5px] tabular-nums"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      ({booksInSub.length > 0 ? booksInSub.length : 'Mùa I'})
+                    </span>
+                  </a>
+                ))}
+              </nav>
+            )}
           </div>
         )}
 
-        {filteredBooksInHall.length === 0 ? (
+        {isLiteratureHall ? (
+          <div className="space-y-8">
+            {literatureSubShelfGroups.map(
+              ({ sub, totalUnfilteredCount, booksInSub, openedRows, plannedRows }, subIdx) => (
+                <div
+                  key={sub.key}
+                  id={sub.sectionId}
+                  style={
+                    subIdx > 0
+                      ? { borderTop: '1px solid var(--border-hairline)' }
+                      : undefined
+                  }
+                  className={subIdx > 0 ? 'pt-6 space-y-4 scroll-mt-16' : 'space-y-4 scroll-mt-16'}
+                >
+                  <div className="px-1 space-y-1">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <p
+                        className="text-[10.5px] font-bold uppercase tracking-wider"
+                        style={{ color: 'var(--accent-warm-text)' }}
+                      >
+                        {sub.attributionBadge
+                          ? `${sub.orderLabel} · ${sub.attributionBadge}`
+                          : `${sub.orderLabel} · Sáng tác & Biên soạn Đồi Mơ`}
+                      </p>
+                      <span
+                        className="text-[11px] font-semibold tabular-nums shrink-0"
+                        style={{
+                          color:
+                            booksInSub.length > 0
+                              ? 'var(--accent-warm-text)'
+                              : 'var(--text-secondary)'
+                        }}
+                      >
+                        {booksInSub.length > 0 ? `${booksInSub.length} bộ sách` : 'Mùa I'}
+                      </span>
+                    </div>
+                    <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
+                      {sub.title}
+                    </h2>
+                    <p
+                      className="text-[12px] leading-relaxed"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      {sub.subtitle}
+                    </p>
+                  </div>
+
+                  {booksInSub.length === 0 ? (
+                    <div className="px-1">
+                      <div
+                        style={{
+                          backgroundColor: 'var(--bg-elevated)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="rounded-t-[10px] rounded-b-[4px] px-4 py-5 md:px-5 md:py-6 space-y-2"
+                      >
+                        {totalUnfilteredCount > 0 && audienceFilter !== 'ALL' ? (
+                          <div className="space-y-2">
+                            <p
+                              className="text-[13px] font-editorial leading-relaxed"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              Các bộ sách trong ngăn này thuộc dải độ tuổi khác với bộ lọc đang chọn.
+                            </p>
+                            <button
+                              type="button"
+                              onClick={() => handleAudienceChange('ALL')}
+                              style={{ color: 'var(--accent-primary)' }}
+                              className="text-xs font-semibold underline"
+                            >
+                              Xem tất cả độ tuổi trên kệ
+                            </button>
+                          </div>
+                        ) : (
+                          <>
+                            <div className="flex items-center gap-2">
+                              <span style={{ color: 'var(--accent-warm-text)' }} className="shrink-0">
+                                {sub.key === 'original' ? (
+                                  <FeatherIcon size={15} />
+                                ) : (
+                                  <BookOpenIcon size={15} />
+                                )}
+                              </span>
+                              <h3 className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial italic leading-[1.45]">
+                                {sub.emptyHeadline}
+                              </h3>
+                            </div>
+                            <p
+                              className="text-[12px] leading-relaxed max-w-[620px]"
+                              style={{ color: 'var(--text-secondary)' }}
+                            >
+                              {sub.emptyDescription}
+                            </p>
+                          </>
+                        )}
+                      </div>
+                      <div
+                        aria-hidden="true"
+                        style={oakShelfStyle}
+                        className="h-[8px] rounded-[4px] mt-0.5"
+                      />
+                    </div>
+                  ) : (
+                    <div className="space-y-5">
+                      {openedRows.map((row, rowIdx) => (
+                        <div key={`${sub.key}-opened-${rowIdx}`}>
+                          <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
+                            {row.map((book) => (
+                              <Link
+                                key={book.id}
+                                href={`/books/${book.slug}`}
+                                className="block transition active:scale-[0.98]"
+                              >
+                                <BookCover
+                                  src={book.coverUrl}
+                                  alt={book.title}
+                                  focalPoint={book.coverFocalPoint}
+                                  preset={book.themePreset}
+                                  codeLabel={book.knowledgeMeta?.primaryLine}
+                                />
+                              </Link>
+                            ))}
+                            {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                              <div
+                                key={`empty-cover-${sub.key}-o-${rowIdx}-${emptyIdx}`}
+                                aria-hidden="true"
+                              />
+                            ))}
+                          </div>
+
+                          <div
+                            aria-hidden="true"
+                            style={oakShelfStyle}
+                            className="h-[8px] rounded-[4px] mt-0.5"
+                          />
+
+                          <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
+                            {row.map((book) => {
+                              const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
+                              const latestNewEp =
+                                unreadNewEps.length > 0
+                                  ? unreadNewEps[unreadNewEps.length - 1]
+                                  : null;
+                              const progressText = formatBookStats(book);
+                              const seasonTag = (book.knowledgeMeta?.readingSeason || '').trim();
+
+                              return (
+                                <Link
+                                  key={book.id}
+                                  href={`/books/${book.slug}`}
+                                  className="block min-w-0"
+                                >
+                                  <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial leading-[1.45] line-clamp-2">
+                                    {book.title}
+                                  </h3>
+                                  {book.author && (
+                                    <p
+                                      className="text-[11px] truncate mt-0.5"
+                                      style={{ color: 'var(--text-secondary)' }}
+                                    >
+                                      {book.author}
+                                    </p>
+                                  )}
+                                  <p
+                                    className="text-[11px] mt-0.5 tabular-nums truncate"
+                                    style={{ color: 'var(--text-secondary)' }}
+                                  >
+                                    {seasonTag ? `${seasonTag} · ${progressText}` : progressText}
+                                  </p>
+                                  {latestNewEp && (
+                                    <p
+                                      className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
+                                      style={{ color: 'var(--accent-warm-text)' }}
+                                    >
+                                      {unreadNewEps.length > 1
+                                        ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
+                                        : `Mới: Tập ${latestNewEp.episodeCode}`}
+                                    </p>
+                                  )}
+                                </Link>
+                              );
+                            })}
+                            {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                              <div
+                                key={`empty-meta-${sub.key}-o-${rowIdx}-${emptyIdx}`}
+                                aria-hidden="true"
+                              />
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+
+                      {plannedRows.map((row, rowIdx) => (
+                        <div key={`${sub.key}-planned-${rowIdx}`}>
+                          <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
+                            {row.map((book) => (
+                              <Link
+                                key={book.id}
+                                href={`/books/${book.slug}`}
+                                className="block transition active:scale-[0.98]"
+                              >
+                                <BookCover
+                                  src={book.coverUrl}
+                                  alt={book.title}
+                                  focalPoint={book.coverFocalPoint}
+                                  preset={book.themePreset}
+                                  codeLabel={book.knowledgeMeta?.primaryLine}
+                                />
+                              </Link>
+                            ))}
+                            {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                              <div
+                                key={`empty-cover-${sub.key}-p-${rowIdx}-${emptyIdx}`}
+                                aria-hidden="true"
+                              />
+                            ))}
+                          </div>
+
+                          <div
+                            aria-hidden="true"
+                            style={oakShelfStyle}
+                            className="h-[8px] rounded-[4px] mt-0.5"
+                          />
+
+                          <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
+                            {row.map((book) => (
+                              <Link
+                                key={book.id}
+                                href={`/books/${book.slug}`}
+                                className="block min-w-0"
+                              >
+                                <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial leading-[1.45] line-clamp-2">
+                                  {book.title}
+                                </h3>
+                                {book.author && (
+                                  <p
+                                    className="text-[11px] truncate mt-0.5"
+                                    style={{ color: 'var(--text-secondary)' }}
+                                  >
+                                    {book.author}
+                                  </p>
+                                )}
+                                <p
+                                  className="text-[11px] mt-0.5 tabular-nums truncate"
+                                  style={{ color: 'var(--text-secondary)' }}
+                                >
+                                  {formatBookStats(book)}
+                                </p>
+                              </Link>
+                            ))}
+                            {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
+                              <div
+                                key={`empty-meta-${sub.key}-p-${rowIdx}-${emptyIdx}`}
+                                aria-hidden="true"
+                              />
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )
+            )}
+          </div>
+        ) : filteredBooksInHall.length === 0 ? (
           <div className="space-y-6">
             <div>
               <div className="py-10 text-center space-y-2">

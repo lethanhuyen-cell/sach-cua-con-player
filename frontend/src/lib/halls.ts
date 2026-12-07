@@ -1,5 +1,5 @@
-import { Book, BookPreset, HydratedBook } from './types';
-import { getBookLineByCode } from './knowledge';
+import { Book, BookPreset, ClassicShelfKind, HydratedBook } from './types';
+import { AudienceFilterKey, getBookLineByCode, matchesAudienceFilter } from './knowledge';
 
 export type ThematicHallSlug =
   | 'thien-nhien-vu-tru'
@@ -542,4 +542,130 @@ export function formatBookAvailabilityLabel(
     return `Đề cương ${plannedTotal} tập`;
   }
   return 'Dự kiến biên tập';
+}
+
+export interface LiteratureSubShelfDefinition {
+  key: ClassicShelfKind;
+  sectionId: string;
+  orderLabel: string;
+  title: string;
+  shortTitle: string;
+  subtitle: string;
+  attributionBadge: string | null;
+  emptyHeadline: string;
+  emptyDescription: string;
+}
+
+/**
+ * Ba Ngăn kệ con bên trong Kệ VII — Văn chương & Nghệ thuật:
+ * Tách bạch rõ tư cách tác giả nguyên bản Đồi Mơ với di sản Kinh điển Việt Nam & Thế giới.
+ */
+export const LITERATURE_SUB_SHELVES: LiteratureSubShelfDefinition[] = [
+  {
+    key: 'original',
+    sectionId: 'ngan-nguyen-ban-doi-mo',
+    orderLabel: 'Ngăn I',
+    title: 'Tác phẩm Nguyên bản Đồi Mơ',
+    shortTitle: 'Nguyên bản Đồi Mơ',
+    subtitle:
+      'Sáng tác hư cấu, vẻ đẹp tiếng Việt, cảm thụ nghệ thuật và các tuyển tập do Đồi Mơ biên soạn',
+    attributionBadge: null,
+    emptyHeadline: 'Đang biên tập tác phẩm mới',
+    emptyDescription:
+      'Các bộ sách nguyên bản đang được biên tập và hoàn thiện cho mùa đọc sắp tới.'
+  },
+  {
+    key: 'vietnam_classic',
+    sectionId: 'ngan-kinh-dien-viet-nam',
+    orderLabel: 'Ngăn II',
+    title: 'Kinh điển Văn chương Việt Nam',
+    shortTitle: 'Kinh điển Việt Nam',
+    subtitle:
+      'Trang văn, huyền tích và cổ tích Việt thuộc phạm vi công cộng — Đồi Mơ tuyển chọn, đọc đêm toàn văn',
+    attributionBadge: 'Đồi Mơ tuyển chọn · Ấn bản Toàn văn',
+    emptyHeadline: 'Đang tuyển chọn Mùa I · Những Đêm Đọc Sách Cùng Đồi Mơ',
+    emptyDescription:
+      'Tuyển chọn những trang văn, truyện lịch sử và cổ tích kinh điển Việt Nam giàu chiều sâu nhân văn — đọc trọn vẹn từng chương mỗi tối cùng lời dẫn ngắn của Người Thủ Thư.'
+  },
+  {
+    key: 'world_classic',
+    sectionId: 'ngan-kinh-dien-the-gioi',
+    orderLabel: 'Ngăn III',
+    title: 'Kinh điển Văn chương Thế giới',
+    shortTitle: 'Kinh điển Thế giới',
+    subtitle:
+      'Kiệt tác phương Đông và phương Tây thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ mới, đọc đêm toàn văn',
+    attributionBadge: 'Đồi Mơ chuyển ngữ · Ấn bản Toàn văn',
+    emptyHeadline: 'Đang tuyển chọn Mùa I · Những Đêm Đọc Sách Cùng Đồi Mơ',
+    emptyDescription:
+      'Tuyển chọn kiệt tác văn chương và minh triết phương Đông – phương Tây làm giàu đời sống nội tâm tuổi đang lớn — dịch mới toàn văn và đọc nối tiếp từng đêm trước giờ ngủ.'
+  }
+];
+
+export function resolveBookClassicShelf(
+  book: Pick<Book, 'knowledgeMeta'>
+): ClassicShelfKind {
+  const raw = book.knowledgeMeta?.classicShelf;
+  if (raw === 'vietnam_classic' || raw === 'world_classic') {
+    return raw;
+  }
+  return 'original';
+}
+
+export function getClassicEditionBadge(
+  book: Pick<Book, 'knowledgeMeta'>
+): string | null {
+  const shelf = resolveBookClassicShelf(book);
+  const season = (book.knowledgeMeta?.readingSeason || '').trim();
+  if (shelf === 'vietnam_classic') {
+    return season
+      ? `Kinh điển Việt Nam · Toàn văn · ${season}`
+      : 'Kinh điển Việt Nam · Đồi Mơ tuyển chọn toàn văn';
+  }
+  if (shelf === 'world_classic') {
+    return season
+      ? `Kinh điển Thế giới · Toàn văn · ${season}`
+      : 'Kinh điển Thế giới · Đồi Mơ chuyển ngữ toàn văn';
+  }
+  if (season) {
+    return `Những Đêm Đọc Sách Cùng Đồi Mơ · ${season}`;
+  }
+  return null;
+}
+
+/**
+ * Quy tụ xuyên kệ các tác phẩm đang mở của chuyên mục "Những Đêm Đọc Sách Cùng Đồi Mơ"
+ * (bao gồm Kinh điển Văn chương ở Kệ VII, Sử học kinh điển ở Kệ II, Minh triết ở Kệ VI...).
+ * Tự động trả về mảng rỗng khi chưa nạp/gắn sách cụ thể để Sảnh chính ẩn gọn 100%.
+ */
+export function buildSeasonalReadingShowcase(
+  books: HydratedBook[],
+  audienceFilter: AudienceFilterKey
+): {
+  seasonLabel: string;
+  books: HydratedBook[];
+} {
+  const candidates = books.filter((book) => {
+    if (!matchesAudienceFilter(book, audienceFilter)) return false;
+    const season = (book.knowledgeMeta?.readingSeason || '').trim();
+    if (season) return true;
+    const shelf = resolveBookClassicShelf(book);
+    if (shelf === 'vietnam_classic' || shelf === 'world_classic') {
+      return (
+        book.episodes.length > 0 ||
+        Boolean(book.coverUrl) ||
+        book.parts.some((p) => (p.plannedEpisodes || []).length > 0)
+      );
+    }
+    return false;
+  });
+
+  const sorted = sortBooksAudioFirst(candidates);
+  const firstSeason =
+    sorted.map((b) => (b.knowledgeMeta?.readingSeason || '').trim()).find(Boolean) || 'Mùa I';
+
+  return {
+    seasonLabel: firstSeason,
+    books: sorted
+  };
 }

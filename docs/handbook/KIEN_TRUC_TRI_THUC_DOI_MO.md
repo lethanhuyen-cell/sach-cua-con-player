@@ -173,3 +173,45 @@ flowchart TD
 | **2. Khám phá Vũ trụ, Văn minh & Đất Việt** | **`30%`** *(~18 tập)* | • **Những Ngọn Đèn Bên Kia Bầu Trời (`I.1`):** `5` tập<br>• **Giải Mã Các Nền Văn Minh (`II.1`):** nâng lên `6` tập<br>• **Những Khúc Quanh Lịch Sử (`II.2`)** & **Đèn Lồng Đất Việt (`II.3`):** `4` tập/bộ | **Trụ cột Tò mò & Bản sắc**: Kết nối đối thoại Đông – Tây và trải nghiệm nghe chung liên độ tuổi trong gia đình. |
 | **3. Hiểu mình, Tư duy & Câu hỏi lớn** | **`20%`** *(~12 tập)* | • **1001 Chuyện Để Nghĩ (`VI.1` — Giáo sư Cú):** nâng lên `8` tập<br>• **Mùa Cây Thay Lá Mới (`IV.1`):** `5` tập đầu | **Điểm tựa Tâm hồn**: Đồng hành tin cậy cùng tuổi dậy thì và chuyển cấp. |
 | **4. Thế giới Số & Thẩm mỹ Đương đại** | **`15%`** *(~8 tập)* | • **Chiếc La Bàn Giữa Rừng Thông Tin (`III.1`):** `5` tập đầu (Internet, Thuật toán, AI)<br>• **GU. (`VII.5`):** nghiệm thu Pilot `3` tập + `1` dẫn nhập | **Bản lĩnh Thời đại**: Nuôi dưỡng sức đề kháng thông tin số và gu thẩm mỹ cá nhân. |
+
+---
+
+## PHẦN 5. KIẾN TRÚC 3 NGĂN KỆ VII & ẤN HIỆU XUYÊN KỆ “NHỮNG ĐÊM ĐỌC SÁCH CÙNG ĐỒI MƠ”
+
+> **Triết lý tuyển chọn cốt lõi:** Thư viện Đồi Mơ không ôm đồm toàn bộ sách văn học kinh điển thiếu nhi đại trà, mà chỉ tuyển chọn những tác phẩm **đẹp về văn chương, giàu trí tưởng tượng, sâu sắc về nhân văn, không nặng tính giáo huấn** — có khả năng làm giàu đời sống nội tâm của một đứa trẻ khi được lắng nghe từng chút một mỗi tối trước giờ đi ngủ.
+
+### 5.1. Kiến trúc 3 Ngăn bên trong `Kệ VII — Văn chương & Nghệ thuật` và Cơ chế Liên kệ
+1. **Giữ trọn lưới `8 Kệ Toàn Diện` (`2×4` di động · `4×2` máy tính)** trên Sảnh chính; bên trong **Kệ VII (`/halls/van-chuong-nghe-thuat`)** tách bạch thành **3 Ngăn kệ gỗ sồi** theo tư cách tác giả (`classicShelf` trong `KnowledgeMetadata`):
+   - **Ngăn I — Tác phẩm Nguyên bản Đồi Mơ (`original`):** Sáng tác hư cấu, vẻ đẹp tiếng Việt, cảm thụ nghệ thuật và các bộ tuyển tập do đội ngũ Đồi Mơ biên soạn.
+   - **Ngăn II — Kinh điển Văn chương Việt Nam (`vietnam_classic`):** Trang văn, truyện lịch sử và cổ tích kinh điển Việt Nam thuộc phạm vi công cộng — Đồi Mơ tuyển chọn và đọc đêm toàn văn.
+   - **Ngăn III — Kinh điển Văn chương Thế giới (`world_classic`):** Kiệt tác văn chương và minh triết phương Đông – phương Tây thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ mới và đọc đêm toàn văn.
+   - *Trạng thái khung kệ chờ tuyển chọn:* Khi Ngăn II hoặc Ngăn III chưa nạp đầu sách cụ thể, giao diện hiển thị tấm thẻ thư phòng trang nhã *“Đang tuyển chọn Mùa I · Những Đêm Đọc Sách Cùng Đồi Mơ”* đặt trên thanh gỗ sồi (0 emoji).
+2. **Quy tắc Định vị & Liên kệ cho Sách Lịch sử và Minh triết Kinh điển:**
+   - **Văn học lịch sử, dã sử & huyền tích văn chương** *(ví dụ: Nguyễn Huy Tưởng, Lĩnh Nam chích quái, Truyền kỳ mạn lục, tiểu thuyết lịch sử)*: Đặt Kệ chính tại **Kệ VII** (Ngăn II hoặc Ngăn III, `VII.2` / `VII.1`) và gắn dòng phụ `secondaryLines: ['II.2']` hoặc `['II.3']` để hệ thống **tự động hiển thị đồng thời bên Kệ II — Dòng chảy Nhân loại**.
+   - **Sử học & Khảo cứu lịch sử kinh điển thuần túy** *(ví dụ: trích tuyển Việt Nam sử lược — Trần Trọng Kim, Câu chuyện Nhân loại — Van Loon)*: Đặt Kệ chính tại **Kệ II — Dòng chảy Nhân loại** (`II.2` / `II.1`).
+   - **Minh triết & Triết học cổ điển phương Đông** *(ví dụ: Ngụ ngôn Trang Tử, Liệt Tử, Trà thư)*: Liên thông giữa **Kệ VII (Ngăn III)** và **Kệ VI — Tư duy & Triết học (`VI.1`)**.
+3. **Chuyên mục Xuyên kệ theo Mùa ngoài Sảnh chính (`Những Đêm Đọc Sách Cùng Đồi Mơ`):**
+   - Mỗi mùa chỉ chọn `2–4` tác phẩm đặc biệt (gắn nhãn `readingSeason`, ví dụ `"Mùa I"` kèm `librarianNote` trong `/admin`), quy tụ xuyên kệ từ Kệ VII, Kệ II, Kệ VI.
+   - Khi chưa gắn sách Mùa đọc, dải chuyên mục trên Sảnh chính **tự động ẩn gọn 100%**; ngay khi có đầu sách đầu tiên lên kệ, chuyên mục **tự động bật sáng**.
+
+### 5.2. Chuẩn Ấn bản Toàn văn (`Unabridged 100%`) & Nghi thức “Người Thủ Thư”
+1. **Chuyển ngữ & Đọc Toàn văn Nguyên tác 100% (`25–45 đêm/cuốn` với tiểu thuyết dài):**
+   - Dịch trọn vẹn câu chữ nguyên tác, tuyệt đối không tóm tắt khô hay cắt lược cốt truyện.
+   - Chương nào dài `35–40 phút` được chia thành `Đêm A / Đêm B` tại một **điểm lắng tự nhiên (`Zero Cliffhanger`)** để mỗi đêm vừa vặn `15–20 phút` (`~2.000–3.200 từ`), mặc định `Hết tập dừng êm`.
+2. **Nghi thức Người Thủ Thư (Bảo toàn quyền nhân thân tác giả gốc & Điều 1 `GEMINI.md`):**
+   - **`Tập 00` — Lời Mở Quyển (`3–4 phút`):** Giới thiệu tác giả, hoàn cảnh ra đời và lý do Đồi Mơ chọn đọc cuốn sách này trong Mùa đọc.
+   - **Đầu mỗi đêm (`20–30 giây` · `2–3 câu`):** Đặt đoạn dẫn ngắn in nghiêng ngăn cách bằng dấu `* * *` trước văn bản nguyên tác (nhắc khẽ mạch đêm trước hoặc giải nghĩa trước 1 cổ ngữ/điển tích khó để không ngắt mạch văn).
+   - **Cuối mỗi đêm (`0 lời bình`):** Dừng thẳng ở câu văn nguyên tác và hạ âm êm; cấm tuyệt đối phần bình giảng rút bài học hay hộp phụ cuối tập để văn chương tự thực hiện công việc của nó.
+
+### 5.3. Cổng Thẩm định Pháp chế Bản quyền & Đạo đức Tiếp nhận (Điều 6)
+1. **Sạch Bản quyền Văn bản, Bản dịch & Nhãn hiệu (`Luật SHTT VN — mốc > 50 năm sau năm tác giả mất`):**
+   - Chỉ khai thác nguyên tác đã thuộc *Public Domain* (tác giả mất trước `1976`), giữ nguyên tên tác giả gốc trên trường `author`.
+   - **Bắt buộc tự dịch/chuyển ngữ mới từ nguyên tác:** nghiêm cấm dùng các bản dịch tiếng Việt chưa hết 50 năm bảo hộ sau năm dịch giả mất (ví dụ bản dịch của học giả Nguyễn Hiến Lê — mất `1984`, còn bảo hộ đến hết `2034`; hoặc tác phẩm của Thanh Tịnh — mất `1988`).
+   - **Tạm gác các đầu sách vướng Nhãn hiệu thương mại (Trademark) quốc tế gắt** (*Hoàng tử bé / Le Petit Prince*, *Thế giới thỏ Peter / Peter Rabbit™*) sang giai đoạn có NXB liên kết chính thức; loại ngay từ vòng chọn sách các cuốn nặng định kiến chủng tộc/tôn giáo xuyên suốt (*The Water-Babies*).
+2. **Đặt bối cảnh thời đại & Phân tầng tâm thế buổi tối:**
+   - Với kiệt tác có đôi chỗ mang dấu ấn ngôn ngữ thế kỷ 19 hoặc kết cục buồn giàu lòng trắc ẩn (*Oscar Wilde, Andersen, Khu vườn bí mật, Bên kia ngọn gió phương Bắc*): giữ trung thực văn bản toàn văn, dùng 1 câu trong Lời khơi của Thủ thư để đặt bối cảnh lịch sử, gắn dải tuổi *Suy tưởng (`10–18 tuổi`, `curious_evening`)* để không tự động phát ngẫu nhiên vào giờ ngủ của trẻ nhỏ.
+
+### 5.4. Hồ sơ Nguồn Tuyển chọn Dự kiến cho Các Mùa Đọc (Chưa nạp cứng lên DB trước khi mở Mùa)
+- **Nhóm Kinh điển & Tinh hoa Việt Nam (Ngăn II · Liên kệ II):** *Thạch Lam* (mất `1942` — vẻ đẹp đời sống bình dị), *Nguyễn Huy Tưởng* (mất `1960` — lịch sử, trí tưởng tượng và tinh thần dân tộc), *Lĩnh Nam chích quái & Truyền kỳ mạn lục* (tuyển chọn các thiên huyền thoại nhân hậu), *Truyện cổ dân gian Việt Nam* (bản văn chương đọc đêm).
+- **Nhóm Minh triết & Văn chương Phương Đông (Ngăn III · Liên kệ VI):** *Trăng non (The Crescent Moon)* & *Lời dâng (Gitanjali)* — Rabindranath Tagore (mất `1941`), *Tuyển chọn ngụ ngôn Trang Tử (Nam Hoa Kinh)* & *Liệt Tử* (dịch mới từ cổ văn), *Trà thư (The Book of Tea)* — Okakura Kakuzō (mất `1913`), *Panchatantra*, *Truyện Jataka*, *Truyện cổ Nhật Bản*, *Nghìn lẻ một đêm* (tuyển lọc).
+- **Nhóm Tác phẩm Gần Bản sắc Đồi Mơ & Chiều sâu Tâm hồn Phương Tây (Ngăn III):** *Gió qua rặng liễu* — Kenneth Grahame (mất `1932`), *Khu vườn bí mật* & *Công chúa nhỏ* — Frances Hodgson Burnett (mất `1924`), *Tuyển tập truyện cổ tích Oscar Wilde* (mất `1900`), *Heidi* — Johanna Spyri (mất `1901`), *Con chim xanh* — Maurice Maeterlinck (mất `1949`), *Anne tóc đỏ dưới chái nhà xanh* — L.M. Montgomery (mất `1942`), *Bên kia ngọn gió phương Bắc* & *The Light Princess* — George MacDonald (mất `1905`), *Những đứa trẻ đường sắt* — Edith Nesbit (mất `1924`), *The King of the Golden River* — John Ruskin (mất `1900`), *Andersen*, *Những người phụ nữ bé nhỏ* — Louisa May Alcott, *Pollyanna* — Eleanor H. Porter, *Không gia đình* — Hector Malot.
