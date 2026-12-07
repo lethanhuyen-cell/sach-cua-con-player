@@ -307,6 +307,7 @@ export function HallShelfClient({
           <StorybookHeroStage
             src={isNight ? hall.nightHeroUrl : hall.dayHeroUrl}
             alt={hall.title}
+            objectPositionClass="object-[50%_58%] md:object-center"
             washBg={washBg}
             variant="immersive"
           >

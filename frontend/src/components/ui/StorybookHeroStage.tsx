@@ -12,6 +12,7 @@ interface StorybookHeroStageProps {
   src?: string | null;
   alt: string;
   focalPoint?: CoverFocalPoint;
+  objectPositionClass?: string;
   preset?: BookPreset;
   codeLabel?: string;
   washBg?: string;
@@ -34,6 +35,7 @@ export function StorybookHeroStage({
   src,
   alt,
   focalPoint = 'center',
+  objectPositionClass,
   preset,
   codeLabel,
   washBg,
@@ -95,7 +97,7 @@ export function StorybookHeroStage({
                     fetchPriority="high"
                     decoding="async"
                     onError={() => setImgError(true)}
-                    className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                    className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                   <div
                     aria-hidden="true"
@@ -158,7 +160,7 @@ export function StorybookHeroStage({
                   fetchPriority="high"
                   decoding="async"
                   onError={() => setImgError(true)}
-                  className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                  className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                 />
               </button>
             ) : (
@@ -219,7 +221,7 @@ export function StorybookHeroStage({
                     fetchPriority="high"
                     decoding="async"
                     onError={() => setImgError(true)}
-                    className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                    className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                   <span
                     aria-hidden="true"
@@ -281,7 +283,7 @@ export function StorybookHeroStage({
                     fetchPriority="high"
                     decoding="async"
                     onError={() => setImgError(true)}
-                    className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                    className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                 </button>
               ) : (

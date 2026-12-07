@@ -43,8 +43,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Thiên nhiên & Vũ trụ',
     epigraph: 'Vũ trụ, Trái Đất, muôn loài, khám phá khoa học',
     preset: 'moss',
-    dayHeroUrl: '/images/halls/thien-nhien-ky-thu-day.jpg',
-    nightHeroUrl: '/images/halls/thien-nhien-ky-thu-night.jpg',
+    dayHeroUrl: '/images/halls/thien-nhien-vu-tru-day.jpg',
+    nightHeroUrl: '/images/halls/thien-nhien-vu-tru-night.jpg',
     kind: 'thematic'
   },
   {
@@ -53,8 +53,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Dòng chảy Nhân loại',
     epigraph: 'Văn minh, lịch sử, Đất Việt, người mở đường',
     preset: 'ochre',
-    dayHeroUrl: '/images/halls/chuyen-xua-va-the-gioi-day.jpg',
-    nightHeroUrl: '/images/halls/chuyen-xua-va-the-gioi-night.jpg',
+    dayHeroUrl: '/images/halls/dong-chay-nhan-loai-day.jpg',
+    nightHeroUrl: '/images/halls/dong-chay-nhan-loai-night.jpg',
     kind: 'thematic'
   },
   {
@@ -73,8 +73,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Hiểu mình & Trưởng thành',
     epigraph: 'Cơ thể, nội tâm, tình bạn, nghệ thuật tự chủ',
     preset: 'rosewood',
-    dayHeroUrl: '/images/halls/lon-len-moi-ngay-day.jpg',
-    nightHeroUrl: '/images/halls/lon-len-moi-ngay-night.jpg',
+    dayHeroUrl: '/images/halls/hieu-minh-truong-thanh-day.jpg',
+    nightHeroUrl: '/images/halls/hieu-minh-truong-thanh-night.jpg',
     kind: 'thematic'
   },
   {
@@ -83,8 +83,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Đời sống & Thực hành',
     epigraph: 'Ẩm thực, nếp nhà, sáng tạo thủ công, an toàn sống',
     preset: 'ochre',
-    dayHeroUrl: '/images/halls/am-thuc-nep-nha-day.jpg',
-    nightHeroUrl: '/images/halls/am-thuc-nep-nha-night.jpg',
+    dayHeroUrl: '/images/halls/doi-song-thuc-hanh-day.jpg',
+    nightHeroUrl: '/images/halls/doi-song-thuc-hanh-night.jpg',
     kind: 'thematic'
   },
   {
@@ -93,8 +93,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Tư duy & Triết học',
     epigraph: 'Câu hỏi lớn, tư duy phản biện, xác suất, nhân sinh',
     preset: 'lavender',
-    dayHeroUrl: '/images/halls/vuon-tri-tue-day.jpg',
-    nightHeroUrl: '/images/halls/vuon-tri-tue-night.jpg',
+    dayHeroUrl: '/images/halls/tu-duy-triet-hoc-day.jpg',
+    nightHeroUrl: '/images/halls/tu-duy-triet-hoc-night.jpg',
     kind: 'thematic'
   },
   {
@@ -103,8 +103,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Văn chương & Nghệ thuật',
     epigraph: 'Thần thoại, kinh điển, tiếng Việt, âm nhạc, cái đẹp',
     preset: 'lavender',
-    dayHeroUrl: '/images/halls/nghe-thuat-tho-nhac-day.jpg',
-    nightHeroUrl: '/images/halls/nghe-thuat-tho-nhac-night.jpg',
+    dayHeroUrl: '/images/halls/van-chuong-nghe-thuat-day.jpg',
+    nightHeroUrl: '/images/halls/van-chuong-nghe-thuat-night.jpg',
     kind: 'thematic'
   },
   {
@@ -113,8 +113,8 @@ export const THEMATIC_HALLS: ThematicHallDefinition[] = [
     shortTitle: 'Giải trí & Kỳ thú',
     epigraph: 'Chuyện cười, trinh thám, chòm sao, chuyện lạ có thật',
     preset: 'rosewood',
-    dayHeroUrl: '/images/halls/van-hoc-dong-thoai-day.jpg',
-    nightHeroUrl: '/images/halls/van-hoc-dong-thoai-night.jpg',
+    dayHeroUrl: '/images/halls/giai-tri-ky-thu-day.jpg',
+    nightHeroUrl: '/images/halls/giai-tri-ky-thu-night.jpg',
     kind: 'thematic'
   }
 ];
@@ -125,8 +125,8 @@ export const NEW_ARRIVALS_HALL: LibraryHallDefinition = {
   shortTitle: 'Mới lên kệ',
   epigraph: 'Sách và tập nghe vừa cập nhật',
   preset: 'ochre',
-  dayHeroUrl: '/images/halls/van-hoc-dong-thoai-day.jpg',
-  nightHeroUrl: '/images/halls/van-hoc-dong-thoai-night.jpg',
+  dayHeroUrl: '/images/halls/moi-len-ke-day.jpg',
+  nightHeroUrl: '/images/halls/moi-len-ke-night.jpg',
   kind: 'new_arrivals'
 };
 

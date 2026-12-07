@@ -1170,7 +1170,7 @@ export default function HomeLibraryPage() {
                       src={hallArtSrc}
                       alt={hall.title}
                       loading="lazy"
-                      className="w-full h-full object-cover object-center block select-none transition duration-500 group-hover:scale-[1.03]"
+                      className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
                     />
                   </Link>
 

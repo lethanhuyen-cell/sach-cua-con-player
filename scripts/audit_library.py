@@ -73,14 +73,14 @@ def collect_referenced_public_paths() -> set[str]:
                     ref_paths.add(m.split("?")[0])
 
     for hall_slug in [
-        "tu-nhien-vu-tru",
-        "lich-su-van-minh",
+        "thien-nhien-vu-tru",
+        "dong-chay-nhan-loai",
+        "the-gioi-hom-nay",
+        "hieu-minh-truong-thanh",
+        "doi-song-thuc-hanh",
         "tu-duy-triet-hoc",
-        "tam-hon-nhan-sinh",
-        "van-chuong-tinh-tuyen",
-        "nghe-thuat-tho-nhac",
-        "am-thuc-nep-nha",
-        "ky-ao-giai-tri",
+        "van-chuong-nghe-thuat",
+        "giai-tri-ky-thu",
         "moi-len-ke",
     ]:
         ref_paths.add(f"/images/halls/{hall_slug}-day.jpg")
