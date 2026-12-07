@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { BedtimeSleepChoice, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { resolveBookHall } from '@/lib/halls';
-import { formatClock } from '@/lib/presets';
+import { formatClock, formatReaderVoiceLabel } from '@/lib/presets';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
 import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
@@ -290,8 +290,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       )}
 
-      {/* Utility Bottom Sheet for Search & Saved Archive */}
+      {/* Subtle auto-dismissing feedback pill for Tonight Basket */}
+      {!isAdminRoute && basketNotice && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed top-[56px] md:top-[64px] inset-x-0 z-[60] flex justify-center px-4 pointer-events-none"
+        >
+          <div
+            style={{
+              backgroundColor: 'var(--bg-elevated)',
+              border: '1px solid var(--accent-warm)',
+              color: 'var(--text-primary)'
+            }}
+            className="px-3.5 py-1.5 rounded-full text-xs font-medium shadow-md"
+          >
+            {basketNotice}
+          </div>
+        </div>
+      )}
+
+      {/* Utility Bottom Sheet for Search & Saved Archive + Standalone Tonight Basket */}
       {!isAdminRoute && <SearchAndSavedSheet />}
+      {!isAdminRoute && <TonightBasketSheet />}
 
       {/* Màn hình 4: Full-screen Sleep Audio Player Drawer */}
       {isFullPlayerOpen && activeEpisode && activeBook && activeTrack && (
@@ -334,7 +355,35 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <span>{isKidLocked ? 'Đã khóa chạm' : 'Khóa chạm'}</span>
               </button>
 
-              <div className="flex items-center gap-1">
+              <div className="flex items-center gap-0.5">
+                <button
+                  type="button"
+                  aria-label="Giỏ sách tối nay"
+                  disabled={isKidLocked}
+                  onClick={openBasket}
+                  style={{
+                    color:
+                      tonightItems.length > 0
+                        ? 'var(--accent-warm-text)'
+                        : 'var(--text-secondary)',
+                    opacity: isKidLocked ? 0.3 : 1
+                  }}
+                  className="w-10 h-11 flex items-center justify-center relative"
+                >
+                  <BasketIcon size={18} filled={tonightItems.length > 0} />
+                  {tonightItems.length > 0 && (
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        backgroundColor: 'var(--accent-warm)',
+                        color: '#1B140A'
+                      }}
+                      className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1.5 right-0.5 tabular-nums"
+                    >
+                      {tonightItems.length}
+                    </span>
+                  )}
+                </button>
                 <button
                   type="button"
                   aria-label="Đánh dấu yêu thích"
@@ -347,7 +396,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       : 'var(--text-secondary)',
                     opacity: isKidLocked ? 0.3 : 1
                   }}
-                  className="w-11 h-11 flex items-center justify-center"
+                  className="w-10 h-11 flex items-center justify-center"
                 >
                   <BookmarkIcon size={18} filled={favorites.includes(activeEpisode.id)} />
                 </button>
@@ -360,7 +409,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     router.push(`/episodes/${activeEpisode.id}`);
                   }}
                   style={{ opacity: isKidLocked ? 0.3 : 1 }}
-                  className="w-11 h-11 flex items-center justify-center"
+                  className="w-10 h-11 flex items-center justify-center"
                 >
                   <BookOpenIcon size={19} />
                 </button>
@@ -377,6 +426,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   currentHall={resolveBookHall(activeBook)}
                   currentBook={activeBook}
                   currentEpisode={activeEpisode}
+                  surface="paper"
                   elevateZIndex
                   onBeforeNavigate={() => setFullPlayerOpen(false)}
                 />
@@ -432,7 +482,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   >
                     {activeEpisode.audioTracks.map((trk) => (
                       <option key={trk.id} value={trk.voiceProfile.voiceKey}>
-                        {trk.voiceProfile.displayName}
+                        {formatReaderVoiceLabel(
+                          trk.voiceProfile,
+                          activeEpisode.audioTracks.map((x) => x.voiceProfile)
+                        )}
                       </option>
                     ))}
                   </select>
@@ -448,7 +501,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 className="mt-3 inline-flex items-center gap-1.5 h-9 px-3.5 rounded-[8px] text-xs"
               >
                 <MicIcon size={13} />
-                <span>{activeTrack.voiceProfile.displayName}</span>
+                <span>{formatReaderVoiceLabel(activeTrack.voiceProfile)}</span>
               </div>
             )}
 

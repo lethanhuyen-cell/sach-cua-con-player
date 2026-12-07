@@ -30,6 +30,7 @@ export interface LibraryWayfinderProps {
   currentBook?: HydratedBook | null;
   currentEpisode?: HydratedEpisode | null;
   variant?: 'default' | 'reader';
+  surface?: 'masthead' | 'paper';
   disabled?: boolean;
   elevateZIndex?: boolean;
   onBeforeNavigate?: () => void;
@@ -42,6 +43,7 @@ export function LibraryWayfinder({
   currentBook = null,
   currentEpisode = null,
   variant = 'default',
+  surface = 'masthead',
   disabled = false,
   elevateZIndex = false,
   onBeforeNavigate
@@ -236,38 +238,44 @@ export function LibraryWayfinder({
   const popoverZ = elevateZIndex ? 'z-[60]' : 'z-40';
   const popoverTop = elevateZIndex
     ? 'top-[96px] md:top-[104px]'
-    : 'top-[50px] md:top-[56px]';
+    : 'top-[80px] md:top-[62px]';
 
   const isReaderCompact = variant === 'reader' && Boolean(currentBook);
+  const isMasthead = surface === 'masthead';
 
   return (
     <div
-      className={`min-w-0 flex items-center ${
+      className={`min-w-0 flex-1 flex items-center ${
         disabled ? 'opacity-35 pointer-events-none' : ''
       }`}
     >
       {isReaderCompact && currentBook ? (
         <nav
           aria-label="Lộ trình thoát nhanh trang đọc"
-          className="flex items-center min-w-0 overflow-x-auto no-scrollbar"
+          className="flex items-center min-w-0 w-full gap-0.5"
         >
           <button
             type="button"
             disabled={disabled}
             onClick={() => handleStepClick('book')}
-            style={{ color: 'var(--accent-primary)', lineHeight: 1.45 }}
-            className="h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-0.5 text-[12px] md:text-[13px] font-semibold shrink-0 transition hover:opacity-85 min-w-0"
+            style={{
+              color: isMasthead ? 'var(--masthead-fg)' : 'var(--accent-primary)',
+              lineHeight: 1.45
+            }}
+            className="h-[34px] md:h-[38px] px-1 inline-flex items-center gap-0.5 text-[12px] md:text-[13.5px] font-bold min-w-0 shrink transition hover:opacity-90"
           >
-            <ChevronLeftIcon size={15} className="shrink-0" />
-            <span className="truncate max-w-[118px] sm:max-w-[190px] md:max-w-[260px] py-0.5">
+            <ChevronLeftIcon size={15} strokeWidth={2.3} className="shrink-0" />
+            <span className="truncate max-w-[172px] sm:max-w-[230px] md:max-w-[260px] py-0.5">
               {currentBook.title}
             </span>
           </button>
 
           <span
             aria-hidden="true"
-            style={{ color: 'var(--border-hairline)' }}
-            className="px-1 md:px-1.5 text-[11.5px] md:text-[13px] font-medium select-none shrink-0"
+            style={{
+              color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
+            }}
+            className="px-0.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
           >
             /
           </span>
@@ -276,16 +284,21 @@ export function LibraryWayfinder({
             type="button"
             disabled={disabled}
             onClick={() => handleStepClick('foyer')}
-            style={{ color: 'var(--text-secondary)', lineHeight: 1.45 }}
-            className="h-[38px] md:h-[42px] px-1.5 inline-flex items-center text-[12px] md:text-[13px] font-medium whitespace-nowrap shrink-0 transition hover:opacity-85"
+            style={{
+              color: isMasthead ? 'var(--masthead-fg-muted)' : 'var(--text-secondary)',
+              lineHeight: 1.45
+            }}
+            className="h-[34px] md:h-[38px] px-1 inline-flex items-center text-[11.5px] md:text-[13px] font-bold whitespace-nowrap shrink-0 transition hover:opacity-90"
           >
             Trang chủ
           </button>
 
           <span
             aria-hidden="true"
-            style={{ color: 'var(--border-hairline)' }}
-            className="px-1 md:px-1.5 text-[11.5px] md:text-[13px] font-medium select-none shrink-0"
+            style={{
+              color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
+            }}
+            className="px-0.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
           >
             /
           </span>
@@ -296,19 +309,31 @@ export function LibraryWayfinder({
             aria-current="page"
             aria-expanded={isOpen}
             onClick={() => handleStepClick('episode')}
-            style={{
-              color: 'var(--accent-primary)',
-              borderBottom: '2px solid var(--accent-warm)',
-              lineHeight: 1.45
-            }}
-            className="h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-0.5 text-[12px] md:text-[13px] font-bold whitespace-nowrap shrink-0 transition hover:opacity-85"
+            style={
+              isMasthead
+                ? {
+                    backgroundColor: 'var(--masthead-active-bg)',
+                    color: 'var(--masthead-active-fg)',
+                    lineHeight: 1.4
+                  }
+                : {
+                    color: 'var(--accent-primary)',
+                    borderBottom: '2px solid var(--accent-warm)',
+                    lineHeight: 1.45
+                  }
+            }
+            className={
+              isMasthead
+                ? 'h-[28px] md:h-[33px] px-2.5 md:px-3 rounded-full inline-flex items-center gap-0.5 text-[11.5px] md:text-[13px] font-extrabold whitespace-nowrap shrink-0 shadow-sm transition hover:brightness-105'
+                : 'h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-0.5 text-[12px] md:text-[13px] font-bold whitespace-nowrap shrink-0 transition hover:opacity-85'
+            }
           >
             <span className="py-0.5">
               {currentEpisode ? `Tập ${currentEpisode.episodeCode}` : 'Tập'}
             </span>
             <ChevronDownIcon
-              size={13}
-              strokeWidth={1.9}
+              size={12}
+              strokeWidth={2.4}
               className={`shrink-0 md:w-[14px] md:h-[14px] transition-transform ${
                 isOpen ? 'rotate-180' : ''
               }`}
@@ -318,7 +343,9 @@ export function LibraryWayfinder({
       ) : (
         <nav
           aria-label="Lộ trình thư viện"
-          className="flex items-center min-w-0 overflow-x-auto no-scrollbar"
+          className={`flex items-center min-w-0 overflow-x-auto no-scrollbar ${
+            isMasthead ? 'w-full justify-between sm:justify-start sm:gap-1' : ''
+          }`}
         >
           {steps.map((st, idx) => {
             const isCurrent = st.id === currentStep;
@@ -328,8 +355,10 @@ export function LibraryWayfinder({
                 {idx > 0 && (
                   <span
                     aria-hidden="true"
-                    style={{ color: 'var(--border-hairline)' }}
-                    className="px-1 md:px-1.5 text-[11.5px] md:text-[13px] font-medium select-none shrink-0"
+                    style={{
+                      color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
+                    }}
+                    className="px-1 md:px-1.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
                   >
                     /
                   </span>
@@ -340,17 +369,38 @@ export function LibraryWayfinder({
                   aria-current={isCurrent ? 'page' : undefined}
                   aria-expanded={isCurrent ? isOpen : undefined}
                   onClick={() => handleStepClick(st.id)}
-                  style={{
-                    color: isCurrent ? 'var(--accent-primary)' : 'var(--text-secondary)',
-                    borderBottom: isCurrent
-                      ? '2px solid var(--accent-warm)'
-                      : '2px solid transparent',
-                    opacity: isDisabledStep && !disabled ? 0.4 : 1,
-                    lineHeight: 1.45
-                  }}
-                  className={`h-[38px] md:h-[42px] px-1 md:px-1.5 inline-flex items-center gap-0.5 text-[11.5px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.03em] whitespace-nowrap shrink-0 transition hover:opacity-85 ${
-                    isCurrent ? 'font-bold' : 'font-semibold'
-                  }`}
+                  style={
+                    isMasthead
+                      ? {
+                          backgroundColor: isCurrent
+                            ? 'var(--masthead-active-bg)'
+                            : 'transparent',
+                          color: isCurrent
+                            ? 'var(--masthead-active-fg)'
+                            : 'var(--masthead-fg)',
+                          opacity: isDisabledStep && !disabled ? 0.48 : 1,
+                          lineHeight: 1.4
+                        }
+                      : {
+                          color: isCurrent ? 'var(--accent-primary)' : 'var(--text-secondary)',
+                          borderBottom: isCurrent
+                            ? '2px solid var(--accent-warm)'
+                            : '2px solid transparent',
+                          opacity: isDisabledStep && !disabled ? 0.4 : 1,
+                          lineHeight: 1.45
+                        }
+                  }
+                  className={
+                    isMasthead
+                      ? `inline-flex items-center gap-0.5 text-[12px] sm:text-[12.5px] md:text-[13.5px] uppercase tracking-[0.03em] whitespace-nowrap shrink-0 transition ${
+                          isCurrent
+                            ? 'h-[26px] md:h-[32px] px-2.5 md:px-3 rounded-full font-extrabold shadow-sm hover:brightness-105'
+                            : 'h-[28px] md:h-[36px] px-1.5 rounded-[6px] font-bold hover:bg-white/10'
+                        }`
+                      : `h-[38px] md:h-[42px] px-1 md:px-1.5 inline-flex items-center gap-0.5 text-[11.5px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.03em] whitespace-nowrap shrink-0 transition hover:opacity-85 ${
+                          isCurrent ? 'font-bold' : 'font-semibold'
+                        }`
+                  }
                 >
                   <span
                     className={
@@ -364,7 +414,7 @@ export function LibraryWayfinder({
                   {isCurrent && (
                     <ChevronDownIcon
                       size={13}
-                      strokeWidth={1.9}
+                      strokeWidth={2.4}
                       className={`shrink-0 md:w-[14px] md:h-[14px] transition-transform ${
                         isOpen ? 'rotate-180' : ''
                       }`}

@@ -1,4 +1,57 @@
-import { BookPreset, CoverFocalPoint } from './types';
+import { BookPreset, CoverFocalPoint, VoiceProfile } from './types';
+
+function detectVoiceGender(
+  vp: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'>
+): 'female' | 'male' | 'neutral' {
+  const key = (vp.voiceKey || '').normalize('NFC').toLowerCase();
+  const text = `${vp.displayName || ''} ${vp.narratorName || ''} ${vp.notes || ''}`
+    .normalize('NFC')
+    .toLowerCase();
+
+  if (
+    key.startsWith('female') ||
+    key.includes('_nu_') ||
+    /\bnữ\b/.test(text) ||
+    text.includes('giọng đọc nữ') ||
+    text.includes('giọng nữ')
+  ) {
+    return 'female';
+  }
+  if (
+    key.startsWith('male') ||
+    key.includes('thien-minh') ||
+    key.includes('_nam_') ||
+    /\bnam\b/.test(text) ||
+    text.includes('giọng đọc nam') ||
+    text.includes('giọng nam') ||
+    text.includes('trầm ấm') ||
+    text.includes('giáo sư')
+  ) {
+    return 'male';
+  }
+  return 'neutral';
+}
+
+export function formatReaderVoiceLabel(
+  vp: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'> | null | undefined,
+  allVoices?: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'>[]
+): string {
+  if (!vp) return 'Giọng đọc';
+  const gender = detectVoiceGender(vp);
+  const baseLabel =
+    gender === 'female' ? 'Giọng Nữ' : gender === 'male' ? 'Giọng Nam' : 'Giọng đọc';
+
+  if (allVoices && allVoices.length > 1) {
+    const sameGender = allVoices.filter((item) => detectVoiceGender(item) === gender);
+    if (sameGender.length > 1) {
+      const idx = sameGender.findIndex((item) => item.voiceKey === vp.voiceKey);
+      if (idx >= 0) {
+        return `${baseLabel} ${idx + 1}`;
+      }
+    }
+  }
+  return baseLabel;
+}
 
 export interface PresetStyle {
   key: BookPreset;

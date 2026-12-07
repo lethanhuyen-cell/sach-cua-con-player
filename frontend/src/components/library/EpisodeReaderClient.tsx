@@ -5,10 +5,17 @@ import Link from 'next/link';
 import { HydratedBook, HydratedEpisode } from '@/lib/types';
 import { resolveBookHall } from '@/lib/halls';
 import { collectEpisodeIllustrations, parseStoryMarkdown } from '@/lib/markdown';
-import { BOOK_PRESETS, formatClock, formatDurationShort, isEpisodeReadingOnly } from '@/lib/presets';
+import {
+  BOOK_PRESETS,
+  formatClock,
+  formatDurationShort,
+  formatReaderVoiceLabel,
+  isEpisodeReadingOnly
+} from '@/lib/presets';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
-import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { SemanticTitle } from '@/lib/vietnameseTypography';
+import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import {
   CloseIcon,
   ExpandIcon,
@@ -352,7 +359,7 @@ export function EpisodeReaderClient({
       </div>
 
       <h1 className="text-[20px] md:text-[19.5px] font-bold font-editorial mt-1.5 leading-snug">
-        {episode.title}
+        <SemanticTitle text={episode.title} />
       </h1>
 
       {/* 3. Single-Line Slim 38px Audio & Voice Strip (Hidden completely when isTextOnly) */}
@@ -394,7 +401,10 @@ export function EpisodeReaderClient({
                 >
                   {episode.audioTracks.map((t) => (
                     <option key={t.id} value={t.voiceProfile.voiceKey}>
-                      {t.voiceProfile.displayName}
+                      {formatReaderVoiceLabel(
+                        t.voiceProfile,
+                        episode.audioTracks.map((x) => x.voiceProfile)
+                      )}
                     </option>
                   ))}
                 </select>
@@ -404,7 +414,7 @@ export function EpisodeReaderClient({
                 className="text-xs truncate max-w-[130px]"
                 style={{ color: 'var(--text-secondary)' }}
               >
-                {episode.audioTracks[0]?.voiceProfile.displayName}
+                {formatReaderVoiceLabel(episode.audioTracks[0]?.voiceProfile)}
               </span>
             )}
 
@@ -427,91 +437,83 @@ export function EpisodeReaderClient({
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* 1. Sticky Compact 5-Step Wayfinder (44px Mobile / 50px Desktop), Micro-Audio & Typography Bar */}
-      <header
-        style={{
-          backgroundColor: 'var(--bg-canvas)',
-          borderBottom: '1.5px solid var(--border-hairline)'
+      <LibraryMasthead
+        compactReader
+        wayfinder={{
+          currentStep: 'episode',
+          currentHall: hall,
+          currentBook: book,
+          currentEpisode: episode,
+          variant: 'reader'
         }}
-        className="sticky top-0 z-20 h-[44px] md:h-[50px] px-2 sm:px-3 md:px-6 flex items-center justify-between gap-1"
-      >
-        <LibraryWayfinder
-          currentStep="episode"
-          currentHall={hall}
-          currentBook={book}
-          currentEpisode={episode}
-          variant="reader"
-        />
+        actions={
+          <>
+            {showStickyMicroControl && (
+              <button
+                type="button"
+                onClick={handlePlayClick}
+                aria-label={isThisEpisodePlaying ? 'Tạm dừng nghe' : 'Phát tiếp'}
+                style={{
+                  backgroundColor: isThisEpisodePlaying
+                    ? 'var(--masthead-active-bg)'
+                    : 'var(--masthead-icon-bg)',
+                  color: isThisEpisodePlaying
+                    ? 'var(--masthead-active-fg)'
+                    : 'var(--masthead-fg)',
+                  border: '1px solid rgba(248, 244, 236, 0.22)'
+                }}
+                className="h-[30px] md:h-[34px] px-2.5 rounded-full inline-flex items-center gap-1 text-[11.5px] font-bold tabular-nums"
+              >
+                {isThisEpisodePlaying ? <PauseIcon size={12} /> : <PlayIcon size={12} />}
+                {isThisEpisodeActive && duration > 0 && (
+                  <span className="hidden sm:inline">{formatClock(currentTime)}</span>
+                )}
+              </button>
+            )}
 
-        <div className="flex items-center gap-1 shrink-0">
-          {showStickyMicroControl && (
+            {viewMode === 'story' && (
+              <>
+                <button
+                  type="button"
+                  aria-label="Giảm cỡ chữ"
+                  onClick={() => adjustReaderFontSize(-1)}
+                  className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] text-[12px] md:text-[13.5px] font-bold flex items-center justify-center"
+                >
+                  A-
+                </button>
+                <button
+                  type="button"
+                  aria-label="Tăng cỡ chữ"
+                  onClick={() => adjustReaderFontSize(1)}
+                  className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] text-[12.5px] md:text-[14px] font-extrabold flex items-center justify-center"
+                >
+                  A+
+                </button>
+              </>
+            )}
             <button
               type="button"
-              onClick={handlePlayClick}
-              aria-label={isThisEpisodePlaying ? 'Tạm dừng nghe' : 'Phát tiếp'}
-              style={{
-                backgroundColor: isThisEpisodePlaying
-                  ? 'var(--accent-primary)'
-                  : 'var(--bg-surface)',
-                color: isThisEpisodePlaying
-                  ? 'var(--accent-primary-fg)'
-                  : 'var(--accent-primary)',
-                border: '1px solid var(--border-hairline)'
-              }}
-              className="h-[30px] md:h-[34px] px-2 md:px-2.5 rounded-full inline-flex items-center gap-1 text-[11.5px] font-semibold tabular-nums"
+              aria-label={isNight ? 'Giao diện giấy sáng' : 'Giao diện ban đêm'}
+              onClick={toggleNight}
+              className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] flex items-center justify-center"
             >
-              {isThisEpisodePlaying ? <PauseIcon size={12} /> : <PlayIcon size={12} />}
-              {isThisEpisodeActive && duration > 0 && (
-                <span className="hidden sm:inline">{formatClock(currentTime)}</span>
+              {isNight ? (
+                <SunIcon
+                  size={18}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              ) : (
+                <MoonIcon
+                  size={18}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
               )}
             </button>
-          )}
-
-          {viewMode === 'story' && (
-            <>
-              <button
-                type="button"
-                aria-label="Giảm cỡ chữ"
-                onClick={() => adjustReaderFontSize(-1)}
-                style={{ color: 'var(--text-secondary)' }}
-                className="w-[34px] h-[36px] md:w-[36px] md:h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] text-[12.5px] md:text-[14px] font-bold flex items-center justify-center transition"
-              >
-                A-
-              </button>
-              <button
-                type="button"
-                aria-label="Tăng cỡ chữ"
-                onClick={() => adjustReaderFontSize(1)}
-                style={{ color: 'var(--text-primary)' }}
-                className="w-[34px] h-[36px] md:w-[36px] md:h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] text-[13px] md:text-[14.5px] font-extrabold flex items-center justify-center transition"
-              >
-                A+
-              </button>
-            </>
-          )}
-          <button
-            type="button"
-            aria-label={isNight ? 'Giao diện giấy sáng' : 'Giao diện ban đêm'}
-            onClick={toggleNight}
-            style={{ color: 'var(--text-primary)' }}
-            className="ml-1.5 w-[36px] h-[36px] md:w-[38px] md:h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center transition"
-          >
-            {isNight ? (
-              <SunIcon
-                size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-              />
-            ) : (
-              <MoonIcon
-                size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-              />
-            )}
-          </button>
-        </div>
-      </header>
+          </>
+        }
+      />
 
       {isPreview && (
         <div

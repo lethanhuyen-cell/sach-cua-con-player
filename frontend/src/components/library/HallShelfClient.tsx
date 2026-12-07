@@ -32,48 +32,18 @@ import {
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
-import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { SemanticTitle, vnFlow } from '@/lib/vietnameseTypography';
 import {
+  BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
-  CompassIcon,
-  CuratedSparkIcon,
-  FeatherIcon,
-  HearthCupIcon,
-  InventionSparkIcon,
-  LanternIcon,
-  LeafIcon,
   MoonIcon,
   PauseIcon,
   PlayIcon,
   SearchIcon,
-  StarConstellationIcon,
-  SunIcon,
-  ThoughtScaleIcon
+  SunIcon
 } from '@/components/ui/Icons';
-
-function HallGlyph({ slug }: { slug: LibraryHallDefinition['slug'] }) {
-  switch (slug) {
-    case 'thien-nhien-vu-tru':
-      return <LeafIcon size={15} />;
-    case 'dong-chay-nhan-loai':
-      return <CompassIcon size={15} />;
-    case 'the-gioi-hom-nay':
-      return <InventionSparkIcon size={15} />;
-    case 'hieu-minh-truong-thanh':
-      return <LanternIcon size={15} />;
-    case 'doi-song-thuc-hanh':
-      return <HearthCupIcon size={15} />;
-    case 'tu-duy-triet-hoc':
-      return <ThoughtScaleIcon size={15} />;
-    case 'van-chuong-nghe-thuat':
-      return <FeatherIcon size={15} />;
-    case 'giai-tri-ky-thu':
-      return <StarConstellationIcon size={15} />;
-    case 'moi-len-ke':
-      return <CuratedSparkIcon size={15} />;
-  }
-}
 
 export function HallShelfClient({
   hall,
@@ -88,6 +58,9 @@ export function HallShelfClient({
     isNight,
     toggleNight,
     favorites,
+    savedBookIds,
+    tonightItems,
+    openBasket,
     progressMap,
     readingProgressMap,
     openedEpisodeIds,
@@ -232,75 +205,102 @@ export function HallShelfClient({
 
   return (
     <div className="pb-6">
-      <header
-        style={{
-          backgroundColor: 'var(--bg-canvas)',
-          borderBottom: '1.5px solid var(--border-hairline)'
-        }}
-        className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
-      >
-        <LibraryWayfinder currentStep="shelf" shelfBranch="hall" currentHall={hall} />
-
-        <div className="flex items-center gap-1 shrink-0">
-          <button
-            type="button"
-            onClick={() => openUtilitySheet('search')}
-            aria-label="Tìm kiếm"
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center transition"
-          >
-            <SearchIcon
-              size={19}
-              strokeWidth={1.85}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-          </button>
-          <button
-            type="button"
-            onClick={() => openUtilitySheet('saved')}
-            aria-label="Đã lưu"
-            style={{
-              color: favorites.length > 0 ? 'var(--accent-berry)' : 'var(--text-primary)'
-            }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
-          >
-            <BookmarkIcon
-              size={19}
-              strokeWidth={1.85}
-              filled={favorites.length > 0}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-            {favorites.length > 0 && (
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: 'var(--accent-warm)' }}
-                className="w-1.5 h-1.5 rounded-full absolute top-1.5 right-1.5"
-              />
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={toggleNight}
-            aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center transition"
-          >
-            {isNight ? (
-              <SunIcon
+      <LibraryMasthead
+        wayfinder={{ currentStep: 'shelf', shelfBranch: 'hall', currentHall: hall }}
+        actions={
+          <>
+            <button
+              type="button"
+              onClick={() => openUtilitySheet('search')}
+              aria-label="Tìm kiếm"
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+            >
+              <SearchIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            ) : (
-              <MoonIcon
+            </button>
+            <button
+              type="button"
+              onClick={openBasket}
+              aria-label="Giỏ sách tối nay"
+              style={{
+                color:
+                  tonightItems.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BasketIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                filled={tonightItems.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            )}
-          </button>
-        </div>
-      </header>
+              {tonightItems.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    backgroundColor: 'var(--masthead-active-bg)',
+                    color: 'var(--masthead-active-fg)'
+                  }}
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                >
+                  {tonightItems.length}
+                </span>
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={() => openUtilitySheet('saved')}
+              aria-label="Đã lưu"
+              style={{
+                color:
+                  favorites.length + savedBookIds.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BookmarkIcon
+                size={19}
+                strokeWidth={2.25}
+                filled={favorites.length + savedBookIds.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+              />
+              {favorites.length + savedBookIds.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{ backgroundColor: 'var(--masthead-active-bg)' }}
+                  className="w-1.5 h-1.5 rounded-full absolute top-1.5 right-1.5"
+                />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={toggleNight}
+              aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+            >
+              {isNight ? (
+                <SunIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              ) : (
+                <MoonIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              )}
+            </button>
+          </>
+        }
+      />
 
       <div className="md:grid md:grid-cols-[216px_1fr] lg:grid-cols-[236px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start">
         <div className="md:sticky md:top-[68px]">
@@ -311,24 +311,18 @@ export function HallShelfClient({
             variant="immersive"
           >
             <div className="space-y-0.5">
-              <div className="flex items-center gap-1.5">
-                <span
-                  style={{
-                    color: isNewArrivalsHall
-                      ? 'var(--accent-warm)'
-                      : isNight
-                        ? preset.nightAccent
-                        : preset.dayAccent
-                  }}
-                >
-                  <HallGlyph slug={hall.slug} />
-                </span>
-                <h1 className="text-[17px] font-bold font-editorial leading-snug">{hall.title}</h1>
-              </div>
-              <p className="text-[11.5px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                {isNewArrivalsHall
-                  ? 'Tổng hợp các bộ sách và tập truyện vừa đẩy lên kệ gần nhất'
-                  : hall.epigraph}
+              <h1
+                className="text-[17px] font-bold font-editorial leading-snug"
+                style={{ color: 'var(--text-primary)' }}
+              >
+                <SemanticTitle text={hall.title} />
+              </h1>
+              <p className="text-[12px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                {vnFlow(
+                  isNewArrivalsHall
+                    ? 'Tổng hợp các bộ sách và tập truyện vừa đẩy lên kệ gần nhất'
+                    : hall.epigraph
+                )}
               </p>
             </div>
           </StorybookHeroStage>
@@ -437,13 +431,13 @@ export function HallShelfClient({
                       </span>
                     </div>
                     <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
-                      {sub.title}
+                      {vnFlow(sub.title)}
                     </h2>
                     <p
                       className="text-[12px] leading-relaxed"
                       style={{ color: 'var(--text-secondary)' }}
                     >
-                      {sub.subtitle}
+                      {vnFlow(sub.subtitle)}
                     </p>
                   </div>
 
@@ -475,23 +469,17 @@ export function HallShelfClient({
                           </div>
                         ) : (
                           <>
-                            <div className="flex items-center gap-2">
-                              <span style={{ color: 'var(--accent-warm-text)' }} className="shrink-0">
-                                {sub.key === 'original' ? (
-                                  <FeatherIcon size={15} />
-                                ) : (
-                                  <BookOpenIcon size={15} />
-                                )}
-                              </span>
-                              <h3 className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial italic leading-[1.45]">
-                                {sub.emptyHeadline}
-                              </h3>
-                            </div>
+                            <h3
+                              className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial italic leading-[1.45]"
+                              style={{ color: 'var(--text-primary)' }}
+                            >
+                              {vnFlow(sub.emptyHeadline)}
+                            </h3>
                             <p
                               className="text-[12px] leading-relaxed max-w-[620px]"
                               style={{ color: 'var(--text-secondary)' }}
                             >
-                              {sub.emptyDescription}
+                              {vnFlow(sub.emptyDescription)}
                             </p>
                           </>
                         )}
@@ -537,51 +525,20 @@ export function HallShelfClient({
                           />
 
                           <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                            {row.map((book) => {
-                              const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
-                              const latestNewEp =
-                                unreadNewEps.length > 0
-                                  ? unreadNewEps[unreadNewEps.length - 1]
-                                  : null;
-                              const progressText = formatBookStats(book);
-                              const seasonTag = (book.knowledgeMeta?.readingSeason || '').trim();
-
-                              return (
-                                <Link
-                                  key={book.id}
-                                  href={`/books/${book.slug}`}
-                                  className="block min-w-0"
+                            {row.map((book) => (
+                              <Link
+                                key={book.id}
+                                href={`/books/${book.slug}`}
+                                className="block min-w-0"
+                              >
+                                <h3
+                                  className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                                  style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
                                 >
-                                  <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial leading-[1.45] line-clamp-2">
-                                    {book.title}
-                                  </h3>
-                                  {book.author && (
-                                    <p
-                                      className="text-[11px] truncate mt-0.5"
-                                      style={{ color: 'var(--text-secondary)' }}
-                                    >
-                                      {book.author}
-                                    </p>
-                                  )}
-                                  <p
-                                    className="text-[11px] mt-0.5 tabular-nums truncate"
-                                    style={{ color: 'var(--text-secondary)' }}
-                                  >
-                                    {seasonTag ? `${seasonTag} · ${progressText}` : progressText}
-                                  </p>
-                                  {latestNewEp && (
-                                    <p
-                                      className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
-                                      style={{ color: 'var(--accent-warm-text)' }}
-                                    >
-                                      {unreadNewEps.length > 1
-                                        ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
-                                        : `Mới: Tập ${latestNewEp.episodeCode}`}
-                                    </p>
-                                  )}
-                                </Link>
-                              );
-                            })}
+                                  {vnFlow(book.title, 'compact')}
+                                </h3>
+                              </Link>
+                            ))}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                               <div
                                 key={`empty-meta-${sub.key}-o-${rowIdx}-${emptyIdx}`}
@@ -631,23 +588,12 @@ export function HallShelfClient({
                                 href={`/books/${book.slug}`}
                                 className="block min-w-0"
                               >
-                                <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial leading-[1.45] line-clamp-2">
-                                  {book.title}
-                                </h3>
-                                {book.author && (
-                                  <p
-                                    className="text-[11px] truncate mt-0.5"
-                                    style={{ color: 'var(--text-secondary)' }}
-                                  >
-                                    {book.author}
-                                  </p>
-                                )}
-                                <p
-                                  className="text-[11px] mt-0.5 tabular-nums truncate"
-                                  style={{ color: 'var(--text-secondary)' }}
+                                <h3
+                                  className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                                  style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
                                 >
-                                  {formatBookStats(book)}
-                                </p>
+                                  {vnFlow(book.title, 'compact')}
+                                </h3>
                               </Link>
                             ))}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
@@ -777,24 +723,14 @@ export function HallShelfClient({
                     />
 
                     <div className={`${gridColsClass} pt-2`}>
-                      {row.map(({ book, statusNote, latestPushIso }) => (
+                      {row.map(({ book }) => (
                         <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
-                          <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
-                            {book.title}
+                          <h3
+                            className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {vnFlow(book.title, 'compact')}
                           </h3>
-                          <p
-                            suppressHydrationWarning
-                            className="text-[11px] font-medium leading-snug line-clamp-2 mt-0.5"
-                            style={{ color: 'var(--accent-warm-text)' }}
-                          >
-                            {statusNote} · {formatRelativePublishDate(latestPushIso)}
-                          </p>
-                          <p
-                            className="text-[11px] mt-0.5 tabular-nums truncate"
-                            style={{ color: 'var(--text-secondary)' }}
-                          >
-                            {formatBookStats(book)}
-                          </p>
                         </Link>
                       ))}
                       {Array.from({ length: emptySlots }).map((_, emptyIdx) => (
@@ -855,8 +791,11 @@ export function HallShelfClient({
                           >
                             {isUnread ? 'Mới' : 'Cập nhật'} · {formatRelativePublishDate(pushedIso)}
                           </p>
-                          <h3 className="text-[13.5px] font-bold font-editorial leading-snug line-clamp-1">
-                            Tập {episode.episodeCode}: {episode.title}
+                          <h3
+                            className="text-[13.5px] font-bold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {vnFlow(`Tập ${episode.episodeCode}: ${episode.title}`)}
                           </h3>
                           <p
                             className="text-[11px] truncate tabular-nums"
@@ -941,44 +880,16 @@ export function HallShelfClient({
                     />
 
                     <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                      {row.map((book) => {
-                        const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
-                        const latestNewEp =
-                          unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
-                        const progressText = formatBookStats(book);
-
-                        return (
-                          <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
-                            <h2 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
-                              {book.title}
-                            </h2>
-                            {book.author && (
-                              <p
-                                className="text-[11px] truncate mt-0.5"
-                                style={{ color: 'var(--text-secondary)' }}
-                              >
-                                {book.author}
-                              </p>
-                            )}
-                            <p
-                              className="text-[11px] mt-0.5 tabular-nums truncate"
-                              style={{ color: 'var(--text-secondary)' }}
-                            >
-                              {progressText}
-                            </p>
-                            {latestNewEp && (
-                              <p
-                                className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
-                                style={{ color: 'var(--accent-warm-text)' }}
-                              >
-                                {unreadNewEps.length > 1
-                                  ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
-                                  : `Mới: Tập ${latestNewEp.episodeCode}`}
-                              </p>
-                            )}
-                          </Link>
-                        );
-                      })}
+                      {row.map((book) => (
+                        <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
+                          <h2
+                            className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {vnFlow(book.title, 'compact')}
+                          </h2>
+                        </Link>
+                      ))}
                       {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                         <div key={`empty-meta-o-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
                       ))}
@@ -998,11 +909,11 @@ export function HallShelfClient({
                 className={openedBooksInHall.length > 0 ? 'pt-5 space-y-4' : 'space-y-4'}
               >
                 <div className="flex items-baseline justify-between gap-2 px-1">
-                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-primary)' }}>
                     Dự kiến biên tập trên kệ này
                   </h2>
                   <span
-                    className="text-[11px] font-medium tabular-nums"
+                    className="text-[11.5px] font-semibold tabular-nums"
                     style={{ color: 'var(--accent-warm-text)' }}
                   >
                     {plannedBooksInHall.length} bộ
@@ -1041,23 +952,12 @@ export function HallShelfClient({
                     <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
                       {row.map((book) => (
                         <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
-                          <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2">
-                            {book.title}
-                          </h3>
-                          {book.ageRange && (
-                            <p
-                              className="text-[11px] truncate mt-0.5 tabular-nums"
-                              style={{ color: 'var(--text-secondary)' }}
-                            >
-                              {book.ageRange}
-                            </p>
-                          )}
-                          <p
-                            className="text-[11px] mt-0.5 tabular-nums truncate"
-                            style={{ color: 'var(--text-secondary)' }}
+                          <h3
+                            className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
                           >
-                            {formatBookStats(book)}
-                          </p>
+                            {vnFlow(book.title, 'compact')}
+                          </h3>
                         </Link>
                       ))}
                       {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (

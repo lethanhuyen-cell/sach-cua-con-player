@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
-import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { vnFlow } from '@/lib/vietnameseTypography';
 import {
   BasketIcon,
   ChevronDownIcon,
@@ -128,65 +129,64 @@ export default function BooksShelfPage() {
 
   return (
     <div className="pb-6">
-      {/* Compact Sticky Pinned Wayfinder (48px Mobile / 54px Desktop) */}
-      <header
-        style={{
-          backgroundColor: 'var(--bg-canvas)',
-          borderBottom: '1.5px solid var(--border-hairline)'
-        }}
-        className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
-      >
-        <LibraryWayfinder currentStep="shelf" shelfBranch="all_books" />
-        <div className="flex items-center gap-1 shrink-0">
-          <button
-            type="button"
-            onClick={openBasket}
-            aria-label="Giỏ sách tối nay"
-            style={{
-              color:
-                tonightItems.length > 0 ? 'var(--accent-warm-text)' : 'var(--text-primary)'
-            }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
-          >
-            <BasketIcon
-              size={19}
-              strokeWidth={1.85}
-              filled={tonightItems.length > 0}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-            {tonightItems.length > 0 && (
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: 'var(--accent-warm)', color: '#1B140A' }}
-                className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1 right-0.5 tabular-nums"
-              >
-                {tonightItems.length}
-              </span>
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={toggleNight}
-            aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
-          >
-            {isNight ? (
-              <SunIcon
+      <LibraryMasthead
+        wayfinder={{ currentStep: 'shelf', shelfBranch: 'all_books' }}
+        actions={
+          <>
+            <button
+              type="button"
+              onClick={openBasket}
+              aria-label="Giỏ sách tối nay"
+              style={{
+                color:
+                  tonightItems.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BasketIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                filled={tonightItems.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            ) : (
-              <MoonIcon
-                size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-              />
-            )}
-          </button>
-        </div>
-      </header>
+              {tonightItems.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    backgroundColor: 'var(--masthead-active-bg)',
+                    color: 'var(--masthead-active-fg)'
+                  }}
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                >
+                  {tonightItems.length}
+                </span>
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={toggleNight}
+              aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
+            >
+              {isNight ? (
+                <SunIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              ) : (
+                <MoonIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              )}
+            </button>
+          </>
+        }
+      />
 
       <div className="md:grid md:grid-cols-[212px_1fr] lg:grid-cols-[232px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start">
         <div className="md:sticky md:top-[68px]">
@@ -214,7 +214,7 @@ export default function BooksShelfPage() {
         }}
         className="input-shell h-10 px-3 rounded-[8px] flex items-center gap-2"
       >
-        <SearchIcon size={14} className="shrink-0 opacity-70" />
+        <SearchIcon size={14} className="shrink-0" />
         <input
           type="search"
           value={query}
@@ -227,7 +227,7 @@ export default function BooksShelfPage() {
             type="button"
             aria-label="Xóa từ khóa"
             onClick={() => setQuery('')}
-            className="w-8 h-8 -mr-1 flex items-center justify-center opacity-70"
+            className="w-8 h-8 -mr-1 flex items-center justify-center"
           >
             <CloseIcon size={14} />
           </button>
@@ -367,65 +367,28 @@ export default function BooksShelfPage() {
                 </div>
               )}
 
-              <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-3.5">
-                {openedBooks.map((book) => {
-                  const completedAudioCount = book.episodes.filter(
-                    (ep) => progressMap[ep.id]?.completed
-                  ).length;
-                  const unreadNewEps = book.episodes.filter((ep) => isEpisodeNew(ep));
-                  const latestNewEp =
-                    unreadNewEps.length > 0 ? unreadNewEps[unreadNewEps.length - 1] : null;
-                  return (
-                    <Link
-                      key={book.id}
-                      href={`/books/${book.slug}`}
-                      className="block space-y-1.5"
+              <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
+                {openedBooks.map((book) => (
+                  <Link
+                    key={book.id}
+                    href={`/books/${book.slug}`}
+                    className="block space-y-1.5"
+                  >
+                    <BookCover
+                      src={book.coverUrl}
+                      alt={book.title}
+                      focalPoint={book.coverFocalPoint}
+                      preset={book.themePreset}
+                      codeLabel={book.knowledgeMeta?.primaryLine}
+                    />
+                    <h3
+                      className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                      style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
                     >
-                      <BookCover
-                        src={book.coverUrl}
-                        alt={book.title}
-                        focalPoint={book.coverFocalPoint}
-                        preset={book.themePreset}
-                        codeLabel={book.knowledgeMeta?.primaryLine}
-                      />
-                      <div>
-                        <span
-                          className="text-[10px] font-semibold uppercase tracking-[0.05em] block truncate tabular-nums"
-                          style={{ color: 'var(--accent-primary)' }}
-                        >
-                          {formatBookCompactEyebrow(book)}
-                        </span>
-                        <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2 mt-0.5">
-                          {book.title}
-                        </h3>
-                        {!book.coverUrl && book.subtitle && (
-                          <p
-                            className="text-[11px] line-clamp-1 mt-0.5"
-                            style={{ color: 'var(--text-secondary)' }}
-                          >
-                            {book.subtitle}
-                          </p>
-                        )}
-                        <p
-                          className="text-[11px] mt-0.5 tabular-nums truncate"
-                          style={{ color: 'var(--text-secondary)' }}
-                        >
-                          {formatBookAvailabilityLabel(book, completedAudioCount)}
-                        </p>
-                        {latestNewEp && (
-                          <p
-                            className="text-[10.5px] font-medium mt-0.5 truncate tabular-nums"
-                            style={{ color: 'var(--accent-warm-text)' }}
-                          >
-                            {unreadNewEps.length > 1
-                              ? `${unreadNewEps.length} tập mới · Tập ${latestNewEp.episodeCode}`
-                              : `Mới: Tập ${latestNewEp.episodeCode}`}
-                          </p>
-                        )}
-                      </div>
-                    </Link>
-                  );
-                })}
+                      {vnFlow(book.title, 'compact')}
+                    </h3>
+                  </Link>
+                ))}
               </div>
             </section>
           )}
@@ -442,11 +405,11 @@ export default function BooksShelfPage() {
             >
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-baseline gap-2 min-w-0">
-                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+                  <h2 className="vn-eyebrow" style={{ color: 'var(--text-primary)' }}>
                     Danh mục quy hoạch sắp biên tập
                   </h2>
                   <span
-                    className="text-[11px] font-medium tabular-nums shrink-0"
+                    className="text-[11.5px] font-semibold tabular-nums shrink-0"
                     style={{ color: 'var(--accent-warm-text)' }}
                   >
                     {plannedBooks.length} bộ
@@ -456,7 +419,7 @@ export default function BooksShelfPage() {
                   type="button"
                   aria-expanded={showPlannedSection}
                   onClick={() => setShowPlannedSection((v) => !v)}
-                  style={{ color: 'var(--text-secondary)' }}
+                  style={{ color: 'var(--text-primary)' }}
                   className="h-9 px-2.5 rounded-[7px] hover:bg-[var(--bg-surface)] inline-flex items-center gap-1 text-[11.5px] font-medium shrink-0 transition"
                 >
                   <span>{showPlannedSection ? 'Thu gọn' : 'Mở xem'}</span>
@@ -468,7 +431,7 @@ export default function BooksShelfPage() {
               </div>
 
               {showPlannedSection && (
-                <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-3.5">
+                <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
                   {plannedBooks.map((book) => (
                     <Link
                       key={book.id}
@@ -482,31 +445,12 @@ export default function BooksShelfPage() {
                         preset={book.themePreset}
                         codeLabel={book.knowledgeMeta?.primaryLine}
                       />
-                      <div>
-                        <span
-                          className="text-[10px] font-semibold uppercase tracking-[0.05em] block truncate tabular-nums"
-                          style={{ color: 'var(--accent-primary)' }}
-                        >
-                          {formatBookCompactEyebrow(book)}
-                        </span>
-                        <h3 className="text-[13.5px] md:text-[14px] font-semibold font-editorial line-clamp-2 mt-0.5">
-                          {book.title}
-                        </h3>
-                        {book.subtitle && (
-                          <p
-                            className="text-[11px] line-clamp-1 mt-0.5"
-                            style={{ color: 'var(--text-secondary)' }}
-                          >
-                            {book.subtitle}
-                          </p>
-                        )}
-                        <p
-                          className="text-[11px] mt-0.5 tabular-nums truncate"
-                          style={{ color: 'var(--text-secondary)' }}
-                        >
-                          {formatBookAvailabilityLabel(book)}
-                        </p>
-                      </div>
+                      <h3
+                        className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                      >
+                        {vnFlow(book.title, 'compact')}
+                      </h3>
                     </Link>
                   ))}
                 </div>
@@ -519,7 +463,7 @@ export default function BooksShelfPage() {
       {/* Matching Episodes Section when searching */}
       {matchedEpisodes.length > 0 && (
         <section className="pt-2 space-y-2.5">
-          <h3 className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
+          <h3 className="vn-eyebrow" style={{ color: 'var(--text-primary)' }}>
             Tập truyện khớp từ khóa ({matchedEpisodes.length})
           </h3>
           <div
@@ -532,13 +476,18 @@ export default function BooksShelfPage() {
             {matchedEpisodes.map(({ book, episode }) => (
               <div
                 key={episode.id}
-                className="px-3.5 py-2.5 flex items-center justify-between gap-3"
+                className="px-3.5 py-2.5 flex items-start justify-between gap-3"
               >
-                <Link href={`/episodes/${episode.id}`} className="min-w-0 flex-1">
-                  <p className="text-[11px] truncate" style={{ color: 'var(--text-secondary)' }}>
-                    {book.title} · Tập {episode.episodeCode}
+                <Link href={`/episodes/${episode.id}`} className="min-w-0 flex-1 space-y-0.5">
+                  <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                    {vnFlow(`${book.title} · Tập ${episode.episodeCode}`)}
                   </p>
-                  <p className="text-sm font-semibold font-editorial truncate">{episode.title}</p>
+                  <p
+                    className="text-sm font-semibold font-editorial"
+                    style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                  >
+                    {vnFlow(episode.title)}
+                  </p>
                   <p className="text-xs tabular-nums" style={{ color: 'var(--text-secondary)' }}>
                     {getEpisodeDurationLabel(episode, { prefixTextOnly: true })}
                   </p>

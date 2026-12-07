@@ -4,28 +4,21 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link';
 import { ContinueSuggestion, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
-import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { vnFlow } from '@/lib/vietnameseTypography';
 import {
+  BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
   ChevronDownIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
   CloseIcon,
-  CompassIcon,
-  CuratedSparkIcon,
-  FeatherIcon,
-  HearthCupIcon,
-  InventionSparkIcon,
-  LanternIcon,
-  LeafIcon,
   MoonIcon,
   PauseIcon,
   PlayIcon,
   SearchIcon,
-  StarConstellationIcon,
-  SunIcon,
-  ThoughtScaleIcon
+  SunIcon
 } from '@/components/ui/Icons';
 import {
   bookHasPublishedAudio,
@@ -73,29 +66,6 @@ function getContinuePercent(item: ContinueSuggestion): number {
   return 0;
 }
 
-function HallIcon({ slug, size = 16 }: { slug: LibraryHallSlug; size?: number }) {
-  switch (slug) {
-    case 'thien-nhien-vu-tru':
-      return <LeafIcon size={size} />;
-    case 'dong-chay-nhan-loai':
-      return <CompassIcon size={size} />;
-    case 'the-gioi-hom-nay':
-      return <InventionSparkIcon size={size} />;
-    case 'hieu-minh-truong-thanh':
-      return <LanternIcon size={size} />;
-    case 'doi-song-thuc-hanh':
-      return <HearthCupIcon size={size} />;
-    case 'tu-duy-triet-hoc':
-      return <ThoughtScaleIcon size={size} />;
-    case 'van-chuong-nghe-thuat':
-      return <FeatherIcon size={size} />;
-    case 'giai-tri-ky-thu':
-      return <StarConstellationIcon size={size} />;
-    case 'moi-len-ke':
-      return <CuratedSparkIcon size={size} />;
-  }
-}
-
 export default function HomeLibraryPage() {
   const {
     books,
@@ -103,6 +73,9 @@ export default function HomeLibraryPage() {
     isNight,
     toggleNight,
     favorites,
+    savedBookIds,
+    tonightItems,
+    openBasket,
     progressMap,
     readingProgressMap,
     openedEpisodeIds,
@@ -118,6 +91,7 @@ export default function HomeLibraryPage() {
   const [isOpeningGate, setIsOpeningGate] = useState(false);
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [isHeroZoomOpen, setIsHeroZoomOpen] = useState(false);
+  const [expandedHallSlugs, setExpandedHallSlugs] = useState<Record<string, boolean>>({});
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
   const [activeRecIdx, setActiveRecIdx] = useState(0);
   const [recScrollState, setRecScrollState] = useState({ canPrev: false, canNext: false });
@@ -482,78 +456,105 @@ export default function HomeLibraryPage() {
 
   return (
     <div className="pb-6">
-      {/* Compact Sticky Pinned Menu (48px Mobile / 54px Desktop) */}
-      <header
-        style={{
-          backgroundColor: 'var(--bg-canvas)',
-          borderBottom: '1.5px solid var(--border-hairline)'
-        }}
-        className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
-      >
-        <LibraryWayfinder currentStep="foyer" />
-
-        <div className="flex items-center gap-1 shrink-0">
-          <button
-            type="button"
-            onClick={() => openUtilitySheet('search')}
-            aria-label="Tìm kiếm"
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center transition"
-          >
-            <SearchIcon
-              size={19}
-              strokeWidth={1.85}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-          </button>
-
-          <button
-            type="button"
-            onClick={() => openUtilitySheet('saved')}
-            aria-label="Đã lưu"
-            style={{
-              color: favorites.length > 0 ? 'var(--accent-berry)' : 'var(--text-primary)'
-            }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
-          >
-            <BookmarkIcon
-              size={19}
-              strokeWidth={1.85}
-              filled={favorites.length > 0}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-            {favorites.length > 0 && (
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: 'var(--accent-warm)' }}
-                className="w-1.5 h-1.5 rounded-full absolute top-1.5 right-1.5"
-              />
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={toggleNight}
-            aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center transition"
-          >
-            {isNight ? (
-              <SunIcon
+      <LibraryMasthead
+        wayfinder={{ currentStep: 'foyer' }}
+        actions={
+          <>
+            <button
+              type="button"
+              onClick={() => openUtilitySheet('search')}
+              aria-label="Tìm kiếm"
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+            >
+              <SearchIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            ) : (
-              <MoonIcon
+            </button>
+
+            <button
+              type="button"
+              onClick={openBasket}
+              aria-label="Giỏ sách tối nay"
+              style={{
+                color:
+                  tonightItems.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BasketIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                filled={tonightItems.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            )}
-          </button>
-        </div>
-      </header>
+              {tonightItems.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    backgroundColor: 'var(--masthead-active-bg)',
+                    color: 'var(--masthead-active-fg)'
+                  }}
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                >
+                  {tonightItems.length}
+                </span>
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => openUtilitySheet('saved')}
+              aria-label="Đã lưu"
+              style={{
+                color:
+                  favorites.length + savedBookIds.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BookmarkIcon
+                size={19}
+                strokeWidth={2.25}
+                filled={favorites.length + savedBookIds.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+              />
+              {favorites.length + savedBookIds.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{ backgroundColor: 'var(--masthead-active-bg)' }}
+                  className="w-1.5 h-1.5 rounded-full absolute top-1.5 right-1.5"
+                />
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={toggleNight}
+              aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+            >
+              {isNight ? (
+                <SunIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              ) : (
+                <MoonIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              )}
+            </button>
+          </>
+        }
+      />
 
       {/* Scenic Hero Stage + Centered "Không gian chung" + Minimalist 1-Line Collapsible Resume */}
       <section aria-label="Không gian chung" className="md:px-6 md:pt-3.5">
@@ -677,8 +678,11 @@ export default function HomeLibraryPage() {
                       {eyebrowLabel}
                     </span>
                     <Link href={`/episodes/${cardEpisode.id}`}>
-                      <h2 className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial truncate mt-0.5">
-                        Tập {cardEpisode.episodeCode}: {cardEpisode.title}
+                      <h2
+                        className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial mt-0.5"
+                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                      >
+                        {vnFlow(`Tập ${cardEpisode.episodeCode}: ${cardEpisode.title}`)}
                       </h2>
                     </Link>
                     <p
@@ -819,7 +823,7 @@ export default function HomeLibraryPage() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-1.5 shrink-0">
+              <div className="flex items-center gap-1 shrink-0">
                 <span
                   suppressHydrationWarning
                   className="text-[11.5px] font-semibold tabular-nums"
@@ -904,7 +908,7 @@ export default function HomeLibraryPage() {
                         {reason}
                       </p>
                       <h3 className="text-[13.5px] md:text-[14.5px] font-bold font-editorial leading-[1.45] line-clamp-2">
-                        Tập {episode.episodeCode}: {episode.title}
+                        {vnFlow(`Tập ${episode.episodeCode}: ${episode.title}`)}
                       </h3>
                       <p
                         className="text-[11px] truncate tabular-nums"
@@ -1005,7 +1009,6 @@ export default function HomeLibraryPage() {
                 style={{ color: 'var(--accent-warm-text)' }}
                 className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
               >
-                <FeatherIcon size={13} />
                 <span>Tủ sách Kinh điển</span>
                 <ChevronRightIcon size={12} />
               </Link>
@@ -1060,7 +1063,7 @@ export default function HomeLibraryPage() {
                         {badgeText}
                       </p>
                       <h3 className="text-[14px] md:text-[15px] font-bold font-editorial leading-[1.45] line-clamp-2">
-                        {book.title}
+                        {vnFlow(book.title)}
                       </h3>
                       <p
                         className="text-[11px] truncate tabular-nums"
@@ -1073,7 +1076,7 @@ export default function HomeLibraryPage() {
                           className="text-[11.5px] font-editorial italic line-clamp-1 pt-0.5"
                           style={{ color: 'var(--text-secondary)' }}
                         >
-                          {noteText}
+                          {vnFlow(noteText)}
                         </p>
                       )}
                     </Link>
@@ -1128,9 +1131,6 @@ export default function HomeLibraryPage() {
               <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
                 Các kệ sách
               </h2>
-              <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
-                8 không gian tri thức, trưởng thành, đời sống và giải trí
-              </p>
             </div>
 
             <Link
@@ -1138,37 +1138,33 @@ export default function HomeLibraryPage() {
               style={{ color: 'var(--accent-warm-text)' }}
               className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
             >
-              <CuratedSparkIcon size={13} />
               <span>Mới lên kệ</span>
               <ChevronRightIcon size={12} />
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 md:gap-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3.5 items-start">
             {THEMATIC_HALLS.map((hall) => {
-              const hallBooks = booksByHall.get(hall.slug) || [];
-              const isLit = hallBooks.length > 0;
-              const totalEps = hallBooks.reduce((sum, b) => sum + b.episodes.length, 0);
               const preset = BOOK_PRESETS[hall.preset];
-              const accentColor = isNight ? preset.nightAccent : preset.dayAccent;
               const hallArtSrc = isNight ? hall.nightHeroUrl : hall.dayHeroUrl;
+              const isNoteExpanded = Boolean(expandedHallSlugs[hall.slug]);
 
               return (
-                <Link
+                <div
                   key={hall.slug}
-                  href={`/halls/${hall.slug}`}
                   style={{
                     backgroundColor: 'var(--bg-elevated)',
                     border: '1px solid var(--border-hairline)'
                   }}
-                  className="group rounded-[10px] overflow-hidden flex flex-col shadow-sm transition hover:shadow-md active:scale-[0.99]"
+                  className="group rounded-[10px] overflow-hidden flex flex-col shadow-sm transition hover:shadow-md"
                 >
-                  <div
+                  <Link
+                    href={`/halls/${hall.slug}`}
                     style={{
                       backgroundColor: isNight ? preset.nightWash : preset.dayWash,
                       borderBottom: '1px solid var(--border-hairline)'
                     }}
-                    className="w-full aspect-[4/3] overflow-hidden relative"
+                    className="w-full aspect-[4/3] overflow-hidden relative block active:scale-[0.99]"
                   >
                     <img
                       src={hallArtSrc}
@@ -1176,59 +1172,59 @@ export default function HomeLibraryPage() {
                       loading="lazy"
                       className="w-full h-full object-cover object-center block select-none transition duration-500 group-hover:scale-[1.03]"
                     />
-                  </div>
+                  </Link>
 
-                  <div className="p-2.5 flex-1 flex flex-col justify-between">
-                    <div>
-                      <div className="flex items-start gap-1">
-                        <span
-                          style={{
-                            color: isLit ? accentColor : 'var(--text-secondary)'
-                          }}
-                          className="shrink-0 mt-0.5"
+                  <div className="px-2 sm:px-2.5 py-2 flex flex-col">
+                    <div className="min-h-[30px] flex items-center justify-between gap-0.5">
+                      <Link href={`/halls/${hall.slug}`} className="flex-1 min-w-0 py-0.5">
+                        <h3
+                          className="text-[11.5px] sm:text-[13px] md:text-[13.5px] font-bold font-editorial whitespace-nowrap tracking-[-0.015em]"
+                          style={{ color: 'var(--text-primary)', lineHeight: 1.4 }}
                         >
-                          <HallIcon slug={hall.slug} size={13} />
-                        </span>
-                        <h3 className="text-[13px] md:text-[14px] font-bold font-editorial leading-snug line-clamp-2">
                           {hall.shortTitle}
                         </h3>
-                      </div>
+                      </Link>
 
-                      <p
-                        className="text-[11.5px] mt-0.5 line-clamp-1"
-                        style={{ color: 'var(--text-secondary)' }}
-                      >
-                        {hall.epigraph}
-                      </p>
-                    </div>
-
-                    <div
-                      style={{ borderTop: '1px solid var(--border-hairline)' }}
-                      className="mt-2 pt-1.5 flex items-center justify-between gap-1 text-[11.5px] tabular-nums"
-                    >
-                      <span
-                        className="font-semibold truncate"
+                      <button
+                        type="button"
+                        aria-label={
+                          isNoteExpanded
+                            ? `Ẩn giới thiệu kệ ${hall.shortTitle}`
+                            : `Xem giới thiệu kệ ${hall.shortTitle}`
+                        }
+                        aria-expanded={isNoteExpanded}
+                        onClick={() =>
+                          setExpandedHallSlugs((prev) => ({
+                            ...prev,
+                            [hall.slug]: !prev[hall.slug]
+                          }))
+                        }
                         style={{
-                          color: isLit ? 'var(--text-primary)' : 'var(--text-secondary)'
+                          color: 'var(--text-primary)',
+                          backgroundColor: isNoteExpanded ? 'var(--bg-surface)' : 'transparent'
                         }}
+                        className="w-6 h-6 -mr-1 rounded-[5px] flex items-center justify-center shrink-0 hover:bg-[var(--bg-surface)] transition"
                       >
-                        {isLit
-                          ? totalEps > 0
-                            ? `${hallBooks.length} bộ · ${totalEps} tập`
-                            : `${hallBooks.length} bộ quy hoạch`
-                          : 'Sắp có sách'}
-                      </span>
-
-                      <span
-                        style={{ color: isLit ? 'var(--accent-warm-text)' : 'var(--text-secondary)' }}
-                        className="font-semibold inline-flex items-center gap-0.5 shrink-0"
-                      >
-                        <span>{isLit ? 'Mở' : 'Xem'}</span>
-                        <ChevronRightIcon size={12} />
-                      </span>
+                        <ChevronDownIcon
+                          size={12}
+                          className={`transition-transform ${isNoteExpanded ? 'rotate-180' : ''}`}
+                        />
+                      </button>
                     </div>
+
+                    {isNoteExpanded && (
+                      <p
+                        style={{
+                          color: 'var(--text-secondary)',
+                          borderTop: '1px solid var(--border-hairline)'
+                        }}
+                        className="text-[11.5px] leading-relaxed mt-1.5 pt-1.5"
+                      >
+                        {vnFlow(hall.epigraph)}
+                      </p>
+                    )}
                   </div>
-                </Link>
+                </div>
               );
             })}
           </div>
@@ -1247,7 +1243,7 @@ export default function HomeLibraryPage() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-1.5 shrink-0">
+              <div className="flex items-center gap-1 shrink-0">
                 <div className="hidden md:inline-flex items-center gap-1 mr-1">
                   <button
                     type="button"
@@ -1357,7 +1353,7 @@ export default function HomeLibraryPage() {
                   className="h-[8px] rounded-[4px] mt-0.5 w-full"
                 />
 
-                {/* Hàng 3: Tên bộ sách & số tập */}
+                {/* Hàng 3: Chỉ hiển thị Tên cuốn sách đầy đủ, chữ đậm rõ nét */}
                 <div className="flex items-start gap-3 md:gap-4 px-0.5 pt-2">
                   {foyerShowcaseBooks.map((book) => (
                     <Link
@@ -1365,15 +1361,12 @@ export default function HomeLibraryPage() {
                       href={`/books/${book.slug}`}
                       className="w-[96px] sm:w-[108px] md:w-[116px] shrink-0 block min-w-0"
                     >
-                      <h3 className="text-[12.5px] md:text-[13px] font-semibold font-editorial leading-snug line-clamp-2">
-                        {book.title}
-                      </h3>
-                      <p
-                        className="text-[10.5px] mt-0.5 tabular-nums truncate"
-                        style={{ color: 'var(--text-secondary)' }}
+                      <h3
+                        className="text-[12.5px] md:text-[13.5px] font-semibold font-editorial"
+                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
                       >
-                        {formatBookAvailabilityLabel(book)}
-                      </p>
+                        {vnFlow(book.title, 'compact')}
+                      </h3>
                     </Link>
                   ))}
                   {visibleBooks.length > foyerShowcaseBooks.length && (
@@ -1382,17 +1375,11 @@ export default function HomeLibraryPage() {
                       className="w-[96px] sm:w-[108px] md:w-[116px] shrink-0 block min-w-0"
                     >
                       <h3
-                        className="text-[12.5px] md:text-[13px] font-semibold font-editorial leading-snug"
-                        style={{ color: 'var(--accent-primary)' }}
+                        className="text-[12.5px] md:text-[13.5px] font-semibold font-editorial"
+                        style={{ color: 'var(--accent-primary)', lineHeight: 1.45 }}
                       >
                         Toàn bộ tủ sách
                       </h3>
-                      <p
-                        className="text-[10.5px] mt-0.5 tabular-nums truncate"
-                        style={{ color: 'var(--text-secondary)' }}
-                      >
-                        +{visibleBooks.length - foyerShowcaseBooks.length} bộ quy hoạch
-                      </p>
                     </Link>
                   )}
                 </div>

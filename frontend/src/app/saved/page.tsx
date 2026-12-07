@@ -4,7 +4,8 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
-import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
+import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { vnFlow } from '@/lib/vietnameseTypography';
 import {
   BasketIcon,
   BookmarkIcon,
@@ -67,64 +68,64 @@ export default function SavedArchivePage() {
 
   return (
     <div className="pb-6">
-      <header
-        style={{
-          backgroundColor: 'var(--bg-canvas)',
-          borderBottom: '1.5px solid var(--border-hairline)'
-        }}
-        className="sticky top-0 z-20 h-[48px] md:h-[54px] px-2.5 sm:px-3.5 md:px-6 flex items-center justify-between gap-1.5"
-      >
-        <LibraryWayfinder currentStep="shelf" shelfBranch="saved" />
-        <div className="flex items-center gap-1 shrink-0">
-          <button
-            type="button"
-            onClick={openBasket}
-            aria-label="Giỏ sách tối nay"
-            style={{
-              color:
-                tonightItems.length > 0 ? 'var(--accent-warm-text)' : 'var(--text-primary)'
-            }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center relative transition"
-          >
-            <BasketIcon
-              size={19}
-              strokeWidth={1.85}
-              filled={tonightItems.length > 0}
-              className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-            />
-            {tonightItems.length > 0 && (
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: 'var(--accent-warm)', color: '#1B140A' }}
-                className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-bold flex items-center justify-center absolute top-1 right-0.5 tabular-nums"
-              >
-                {tonightItems.length}
-              </span>
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={toggleNight}
-            aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-            style={{ color: 'var(--text-primary)' }}
-            className="w-[38px] h-[38px] rounded-[8px] hover:bg-[var(--bg-surface)] flex items-center justify-center shrink-0 transition"
-          >
-            {isNight ? (
-              <SunIcon
+      <LibraryMasthead
+        wayfinder={{ currentStep: 'shelf', shelfBranch: 'saved' }}
+        actions={
+          <>
+            <button
+              type="button"
+              onClick={openBasket}
+              aria-label="Giỏ sách tối nay"
+              style={{
+                color:
+                  tonightItems.length > 0
+                    ? 'var(--masthead-icon-active)'
+                    : 'var(--masthead-fg)'
+              }}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+            >
+              <BasketIcon
                 size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
+                strokeWidth={2.25}
+                filled={tonightItems.length > 0}
+                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
               />
-            ) : (
-              <MoonIcon
-                size={19}
-                strokeWidth={1.85}
-                className="w-[18px] h-[18px] md:w-[20px] md:h-[20px]"
-              />
-            )}
-          </button>
-        </div>
-      </header>
+              {tonightItems.length > 0 && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    backgroundColor: 'var(--masthead-active-bg)',
+                    color: 'var(--masthead-active-fg)'
+                  }}
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                >
+                  {tonightItems.length}
+                </span>
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={toggleNight}
+              aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
+              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
+            >
+              {isNight ? (
+                <SunIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              ) : (
+                <MoonIcon
+                  size={19}
+                  strokeWidth={2.25}
+                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                />
+              )}
+            </button>
+          </>
+        }
+      />
 
       <div className="px-4 md:px-6 pt-3.5 md:pt-4 space-y-4 max-w-[700px] mx-auto w-full">
         <div>
@@ -354,7 +355,7 @@ export default function SavedArchivePage() {
                           {formatBookDisplayGenre(book)}
                         </p>
                         <h3 className="text-sm font-semibold font-editorial leading-[1.45] break-words">
-                          {book.title}
+                          {vnFlow(book.title)}
                         </h3>
                         <p
                           className="text-xs mt-0.5 tabular-nums"
@@ -436,7 +437,7 @@ export default function SavedArchivePage() {
                           {book.title} · Tập {episode.episodeCode}
                         </p>
                         <h3 className="text-sm font-semibold font-editorial leading-[1.45] break-words">
-                          {episode.title}
+                          {vnFlow(episode.title)}
                         </h3>
                         <p
                           className="text-xs mt-0.5 tabular-nums"

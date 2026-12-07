@@ -6,7 +6,7 @@ import { focalPointClass } from '@/lib/presets';
 import { BookCover } from '@/components/ui/BookCover';
 import { CloseIcon } from '@/components/ui/Icons';
 
-export type HeroStageVariant = 'immersive' | 'bookplate' | 'bookplate-expanded';
+export type HeroStageVariant = 'immersive' | 'bookplate' | 'bookplate-expanded' | 'showcase';
 
 interface StorybookHeroStageProps {
   src?: string | null;
@@ -25,10 +25,10 @@ interface StorybookHeroStageProps {
  * Sân Khấu Tranh Mở Đầu Đa Tầng & Sách Tranh Mở Đôi (GEMINI.md — Botanical Paper Edition):
  * - Điện thoại (< 768px):
  *   + `immersive` (Sảnh, Kệ, Tủ sách): Tranh tràn sát hai mép khung, chân tranh tan sương đón thẻ nổi.
- *   + `bookplate` (Bộ sách, Tập truyện): Khung ấn bản bo viền giấy kem 6px ôm liền tranh & tiêu đề.
+ *   + `showcase` (Trang chi tiết Bộ sách): Sân khấu Bìa Sách Trung Tâm Nổi Bật (~188px 3:4 có chiều sâu sách in trên nền giấy wash dịu).
+ *   + `bookplate` (Tập truyện): Khung ấn bản bo viền giấy kem 6px ôm liền tranh & tiêu đề.
  * - Máy tính & iPad (>= 768px):
- *   + Tự động định hình thành Trang Trái của cuốn sách mở đôi (Passe-partout Art Plate 8px) đặt song song
- *     cùng Trang Phải chứa danh sách kệ / mục lục / văn bản.
+ *   + Tự động định hình thành Trang Trái của cuốn sách mở đôi đặt song song cùng Trang Phải.
  */
 export function StorybookHeroStage({
   src,
@@ -176,6 +176,82 @@ export function StorybookHeroStage({
               <div className="px-2.5 pt-3 pb-2 md:px-1.5 md:pt-2.5 md:pb-1">
                 {children}
               </div>
+            )}
+          </div>
+        </section>
+      ) : variant === 'showcase' ? (
+        <section className={`relative ${paddingXClass} pt-3.5 pb-1.5 md:p-0`}>
+          {washBg && (
+            <div
+              aria-hidden="true"
+              style={{
+                background: `linear-gradient(180deg, ${washBg} 0%, var(--bg-canvas) 100%)`
+              }}
+              className="absolute inset-x-0 top-0 h-[240px] pointer-events-none md:hidden"
+            />
+          )}
+          <div className="relative z-10 w-full rounded-[14px] md:rounded-[12px] px-4 pt-4 pb-3.5 md:p-2.5 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-[0_10px_28px_-12px_rgba(20,26,22,0.12)] md:shadow-sm overflow-hidden">
+            {washBg && (
+              <div
+                aria-hidden="true"
+                style={{
+                  background: `linear-gradient(180deg, ${washBg} 0%, transparent 100%)`
+                }}
+                className="absolute inset-x-0 top-0 h-[176px] opacity-90 pointer-events-none md:hidden"
+              />
+            )}
+
+            <div className="relative z-10 w-[186px] sm:w-[202px] md:w-full mx-auto">
+              {hasValidImage ? (
+                <button
+                  type="button"
+                  onClick={() => setIsZoomOpen(true)}
+                  aria-label={`Chạm để xem toàn màn hình: ${alt}`}
+                  style={{
+                    boxShadow:
+                      '0 16px 32px -10px rgba(20, 28, 22, 0.28), 0 2px 6px rgba(20, 28, 22, 0.10)'
+                  }}
+                  className="block relative w-full aspect-[3/4] rounded-[8px] overflow-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] transition active:scale-[0.99]"
+                >
+                  <img
+                    src={src!}
+                    alt={alt}
+                    fetchPriority="high"
+                    decoding="async"
+                    onError={() => setImgError(true)}
+                    className={`w-full h-full object-cover ${focalPointClass(focalPoint)} block select-none`}
+                  />
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      background:
+                        'linear-gradient(90deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.04) 4%, rgba(0,0,0,0.06) 6%, rgba(0,0,0,0) 12%)'
+                    }}
+                    className="absolute inset-0 pointer-events-none"
+                  />
+                </button>
+              ) : (
+                <div
+                  style={{
+                    boxShadow:
+                      '0 14px 28px -10px rgba(20, 28, 22, 0.20), 0 2px 6px rgba(20, 28, 22, 0.06)'
+                  }}
+                  className="rounded-[8px]"
+                >
+                  <BookCover
+                    src={src || ''}
+                    alt={alt}
+                    focalPoint={focalPoint}
+                    preset={preset}
+                    codeLabel={codeLabel}
+                    className="rounded-[8px]"
+                  />
+                </div>
+              )}
+            </div>
+
+            {children && (
+              <div className="relative z-10 pt-3.5 md:px-1 md:pt-3 md:pb-0.5">{children}</div>
             )}
           </div>
         </section>

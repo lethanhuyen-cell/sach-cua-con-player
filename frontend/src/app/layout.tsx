@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Be_Vietnam_Pro, Lora } from 'next/font/google';
+import { Be_Vietnam_Pro, Lora, Playfair_Display } from 'next/font/google';
 import './globals.css';
 import { serverFetchPublishedLibrary } from '@/lib/apiClient';
 import { LibraryPlayerProvider } from '@/context/LibraryPlayerContext';
@@ -11,6 +11,14 @@ const lora = Lora({
   weight: ['400', '500', '600', '700'],
   style: ['normal', 'italic'],
   variable: '--font-lora',
+  display: 'swap'
+});
+
+const playfairDisplay = Playfair_Display({
+  subsets: ['vietnamese', 'latin'],
+  weight: ['600', '700', '800'],
+  style: ['normal', 'italic'],
+  variable: '--font-playfair',
   display: 'swap'
 });
 
@@ -85,7 +93,7 @@ export default async function RootLayout({
     <html
       lang="vi"
       suppressHydrationWarning
-      className={`${lora.variable} ${beVietnamPro.variable}`}
+      className={`${lora.variable} ${playfairDisplay.variable} ${beVietnamPro.variable}`}
     >
       <head>
         <script

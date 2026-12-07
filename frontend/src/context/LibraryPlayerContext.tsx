@@ -11,7 +11,7 @@ import React, {
 } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { apiUrl } from '@/lib/apiClient';
-import { isEpisodeReadingOnly } from '@/lib/presets';
+import { formatReaderVoiceLabel, isEpisodeReadingOnly } from '@/lib/presets';
 import {
   HydratedAudioTrack,
   HydratedBook,
@@ -1565,7 +1565,9 @@ export function LibraryPlayerProvider({
   // Media Session API for Lock Screen Controls (Prev/Next Episode + Scrubber Bar)
   const activeEpisodeTitle = activeEpisode?.title || '';
   const activeBookTitle = activeBook?.title || '';
-  const activeVoiceName = activeTrack?.voiceProfile.displayName || 'Thư viện Đồi Mơ';
+  const activeVoiceName = activeTrack
+    ? formatReaderVoiceLabel(activeTrack.voiceProfile)
+    : 'Thư viện Đồi Mơ';
   const activeCoverUrl = activeEpisode?.effectiveCoverUrl || '';
   const hasPrevAudioEpisode = Boolean(prevAudioEpisode);
   const hasNextAudioEpisode = Boolean(nextAudioEpisode);
