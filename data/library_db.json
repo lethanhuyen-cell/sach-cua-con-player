@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T07:16:42.276Z",
+  "exportedAt": "2026-12-08T07:19:55.257Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -385,7 +385,7 @@
       "ageRange": "10–16 tuổi",
       "genreTag": "Thế giới Hôm nay + Tư duy & Triết học · Thế giới số, Thuật toán & AI",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/chiec-la-ban-giua-rung-thong-tin-cover.jpg",
+      "coverUrl": "/images/books/chiec-la-ban-giua-rung-thong-tin-cover-8e9f1075.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -394,7 +394,7 @@
       "sortOrder": 7,
       "status": "published",
       "createdAt": "2026-12-04T17:04:10.016Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:19:55.216Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "III",
@@ -887,7 +887,7 @@
       "ageRange": "11–18 tuổi",
       "genreTag": "Dòng chảy Nhân loại + Thế giới Hôm nay · Giao thương & Bản đồ nhân loại",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/nhung-con-duong-noi-the-gioi-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -896,7 +896,7 @@
       "sortOrder": 17,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:19:43.713Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -13047,7 +13047,8 @@
       "bookSlug": "chiec-la-ban-giua-rung-thong-tin",
       "tokenHash": "609009724038734e95b5b8f20751b63a670369cb88b8d35c88346d8df46d5662",
       "tokenPreview": "dms_chiec-la...78c9",
-      "createdAt": "2026-12-04T17:04:10.106Z"
+      "createdAt": "2026-12-04T17:04:10.106Z",
+      "lastUsedAt": "2026-12-08T07:19:55.138Z"
     },
     {
       "id": "532b18f4-8f60-448b-ace8-73178882b170",
@@ -13132,7 +13133,8 @@
       "bookSlug": "nhung-con-duong-noi-the-gioi",
       "tokenHash": "b48679e12ad2857c69401380160fee046e81ee601f209b8e2189d6a7a9dd5ed9",
       "tokenPreview": "dms_nhung-co...b0dd",
-      "createdAt": "2026-12-07T08:07:22.647Z"
+      "createdAt": "2026-12-07T08:07:22.647Z",
+      "lastUsedAt": "2026-12-08T07:19:43.597Z"
     },
     {
       "id": "7a52a728-bacd-400b-8567-82580522b32c",
@@ -13336,6 +13338,30 @@
   ],
   "ingestLogs": [
     {
+      "id": "e638acd4-edb7-4ab5-91f6-33d709e71785",
+      "timestamp": "2026-12-08T07:19:55.216Z",
+      "source": "cli",
+      "bookSlug": "chiec-la-ban-giua-rung-thong-tin",
+      "episodeCode": "COVER",
+      "episodeId": "c3a9067c-3a7c-4338-b067-d9ee4e2b296d",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Chiếc La Bàn Giữa Rừng Thông Tin",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "25a647fe-7967-4042-afdf-02a7189a3e8f",
+      "timestamp": "2026-12-08T07:19:43.713Z",
+      "source": "cli",
+      "bookSlug": "nhung-con-duong-noi-the-gioi",
+      "episodeCode": "COVER",
+      "episodeId": "8a532e6d-156e-5c36-b52a-e84827469d4a",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Những Con Đường Nối Thế Giới",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "109e34f9-636d-48e0-9004-30873cd2b194",
       "timestamp": "2026-12-08T07:16:42.248Z",
       "source": "cli",
@@ -13345,7 +13371,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Khi Họ Trạc Tuổi Mười Hai",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "51d4d059-78cb-4851-9d2f-3f876e6a9d04",
@@ -13982,36 +14009,6 @@
       "episodeCode": "06",
       "episodeId": "ep-lim-06",
       "title": "Tập 06: Bác dê Bramble và vách đá không bậc",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "ccf5621d-7a31-47e7-ab2d-3507f364adcc",
-      "timestamp": "2026-12-07T19:53:10.098Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "05",
-      "episodeId": "ep-lim-05",
-      "title": "Tập 05: Anh ngựa Tawny và bước chạy một ngón",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "adf0f8f7-5d18-482e-a1aa-9ffe5624d476",
-      "timestamp": "2026-12-07T19:52:48.038Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "04",
-      "episodeId": "ep-lim-04",
-      "title": "Tập 04: Bác trâu Brook và chiếc áo bùn",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
