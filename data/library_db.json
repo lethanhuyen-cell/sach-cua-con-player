@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:03:14.872Z",
+  "exportedAt": "2026-12-08T09:07:21.970Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1228,7 +1228,7 @@
       "ageRange": "9–17 tuổi",
       "genreTag": "Đời sống & Thực hành + Hiểu mình & Trưởng thành · Tinh thần thể thao",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/phia-sau-vach-dich-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -1237,7 +1237,7 @@
       "sortOrder": 27,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:07:21.960Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -13231,7 +13231,8 @@
       "bookSlug": "phia-sau-vach-dich",
       "tokenHash": "043938863b98d5f84a1968c7c488a2dff12cf8b0250558d3d410bdd08f573dda",
       "tokenPreview": "dms_phia-sau...e4ce",
-      "createdAt": "2026-12-07T08:07:23.783Z"
+      "createdAt": "2026-12-07T08:07:23.783Z",
+      "lastUsedAt": "2026-12-08T09:07:21.931Z"
     },
     {
       "id": "6c80adb3-e418-4239-81fb-597869647274",
@@ -13355,6 +13356,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "235e1674-027b-421b-8b79-33004bfab58f",
+      "timestamp": "2026-12-08T09:07:21.960Z",
+      "source": "cli",
+      "bookSlug": "phia-sau-vach-dich",
+      "episodeCode": "COVER",
+      "episodeId": "8695cda1-bfc2-5cf0-a189-f8f81369ae8e",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Phía Sau Vạch Đích",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "3ac84b42-cfd7-4e30-8cd7-716d66b197cf",
       "timestamp": "2026-12-08T09:03:14.862Z",
       "source": "cli",
@@ -13364,7 +13377,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Bình Tĩnh Xoay Xở Giữa Đời Thực",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "cf6771fc-920d-43fc-97b1-b8fc62a2dfc2",
@@ -13989,21 +14003,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "1e4f07dc-1355-4299-9fca-8a6642bb85bd",
-      "timestamp": "2026-12-07T19:56:43.319Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "17",
-      "episodeId": "ep-lim-17",
-      "title": "Tập 17: Cô ong Clover và bông cúc trăm hoa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
