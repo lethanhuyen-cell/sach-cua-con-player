@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:50:00.489Z",
+  "exportedAt": "2026-12-08T09:51:27.724Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1673,7 +1673,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Văn chương & Nghệ thuật + Thiên nhiên & Vũ trụ · Khoa học viễn tưởng nhân văn",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/tram-khong-gian-so-9-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1682,7 +1682,7 @@
       "sortOrder": 40,
       "status": "published",
       "createdAt": "2026-12-07T00:00:00.000Z",
-      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-08T09:51:27.715Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -13337,7 +13337,8 @@
       "bookSlug": "tram-khong-gian-so-9",
       "tokenHash": "b0624989e5cec2a53b8ff7bb74bec96a5dccc2af5528c449874840f3b1bb177f",
       "tokenPreview": "dms_tram-kho...e604",
-      "createdAt": "2026-12-07T08:07:25.167Z"
+      "createdAt": "2026-12-07T08:07:25.167Z",
+      "lastUsedAt": "2026-12-08T09:51:27.684Z"
     },
     {
       "id": "53a0f51b-9cdd-4648-b2dc-3c9555440925",
@@ -13360,6 +13361,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "c7e16bd7-4cfa-4f2b-8990-bab0714e5655",
+      "timestamp": "2026-12-08T09:51:27.715Z",
+      "source": "cli",
+      "bookSlug": "tram-khong-gian-so-9",
+      "episodeCode": "COVER",
+      "episodeId": "book-tram-khong-gian-so-9",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Trạm Không Gian Số 9",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "29ce9315-ad4e-414f-941d-fcfbcebe7964",
       "timestamp": "2026-12-08T09:50:00.468Z",
       "source": "cli",
@@ -13369,7 +13382,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Thật Kỳ Quặc!",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "33e37b3d-c94b-4a31-ab22-617fdc13ab4d",
@@ -13981,19 +13995,6 @@
       "episodeCode": "01",
       "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
       "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "923dc39a-d917-4cd9-93f6-8197555a09aa",
-      "timestamp": "2026-12-07T20:20:42.074Z",
-      "source": "cli",
-      "bookSlug": "the-gioi-that-ky-quac",
-      "episodeCode": "01",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
