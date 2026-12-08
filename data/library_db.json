@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:02:11.824Z",
+  "exportedAt": "2026-12-08T09:03:14.872Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1194,7 +1194,7 @@
       "ageRange": "9–16 tuổi",
       "genreTag": "Đời sống & Thực hành · Kỹ năng an toàn & Tự lập",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/binh-tinh-xoay-xo-giua-doi-thuc-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -1203,7 +1203,7 @@
       "sortOrder": 26,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:03:14.862Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -13222,7 +13222,8 @@
       "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
       "tokenHash": "e985904b05a0994b60514d3df012bac982ce75a3d00af706a8c0d30adbf78358",
       "tokenPreview": "dms_binh-tin...d92c",
-      "createdAt": "2026-12-07T08:07:23.672Z"
+      "createdAt": "2026-12-07T08:07:23.672Z",
+      "lastUsedAt": "2026-12-08T09:03:14.836Z"
     },
     {
       "id": "e8138b49-5a35-4d98-89c6-2e5f99c70933",
@@ -13354,6 +13355,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "3ac84b42-cfd7-4e30-8cd7-716d66b197cf",
+      "timestamp": "2026-12-08T09:03:14.862Z",
+      "source": "cli",
+      "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
+      "episodeCode": "COVER",
+      "episodeId": "74b4a8ea-89b5-573f-8be0-8ab4e219e7ec",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bình Tĩnh Xoay Xở Giữa Đời Thực",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "cf6771fc-920d-43fc-97b1-b8fc62a2dfc2",
       "timestamp": "2026-12-08T09:02:11.816Z",
       "source": "cli",
@@ -13363,7 +13376,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Đôi Tay Khéo & Không Gian Sống",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "31faef7c-ab79-49dd-b2e5-1b3a37cb86ca",
@@ -13985,21 +13999,6 @@
       "episodeCode": "17",
       "episodeId": "ep-lim-17",
       "title": "Tập 17: Cô ong Clover và bông cúc trăm hoa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "c53b7ea1-5f04-4415-9e61-4dfa2126ed54",
-      "timestamp": "2026-12-07T19:56:28.185Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "16",
-      "episodeId": "ep-lim-16",
-      "title": "Tập 16: Bác lửng Alder và tấm thảm rêu",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
