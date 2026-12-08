@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:12:14.162Z",
+  "exportedAt": "2026-12-08T09:16:57.494Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1364,7 +1364,7 @@
       "ageRange": "11–18 tuổi",
       "genreTag": "Văn chương & Nghệ thuật + Đời sống & Thực hành · Thẩm mỹ, Màu sắc & Phong cách",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/gu-thoi-trang-va-phong-cach-cover.jpg",
+      "coverUrl": "/images/books/gu-thoi-trang-va-phong-cach-cover-77c4f2ba.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1373,7 +1373,7 @@
       "sortOrder": 31,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T20:33:17.624Z",
+      "updatedAt": "2026-12-08T09:16:53.956Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -1467,7 +1467,7 @@
       "ageRange": "9–15 tuổi",
       "genreTag": "Văn chương & Nghệ thuật + Giải trí & Kỳ thú · Truyện hư cấu độc quyền",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/bien-nien-su-xu-mu-suong-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1476,7 +1476,7 @@
       "sortOrder": 34,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:16:55.703Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -1535,7 +1535,7 @@
       "ageRange": "9–16 tuổi",
       "genreTag": "Giải trí & Kỳ thú + Tư duy & Triết học · Trinh thám suy luận",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/cau-lac-bo-tham-tu-dem-khuya-cover.jpg",
+      "coverUrl": "/images/books/cau-lac-bo-tham-tu-dem-khuya-cover-543b577e.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -1544,7 +1544,7 @@
       "sortOrder": 36,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T20:36:26.742Z",
+      "updatedAt": "2026-12-08T09:16:57.486Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -13283,7 +13283,8 @@
       "bookSlug": "bien-nien-su-xu-mu-suong",
       "tokenHash": "5e6be945ea8391f9fe6b852251a7120809ef6180885fff4cdd2b0c8757e8d7e0",
       "tokenPreview": "dms_bien-nie...da9d",
-      "createdAt": "2026-12-07T08:07:24.440Z"
+      "createdAt": "2026-12-07T08:07:24.440Z",
+      "lastUsedAt": "2026-12-08T09:16:55.675Z"
     },
     {
       "id": "db5f4ab0-4590-4e43-9ba1-fd7fab7fea7d",
@@ -13301,7 +13302,7 @@
       "tokenHash": "4fdc714d537422b96267f2a189a3532f874f13f314b74094d23623242e7c474c",
       "tokenPreview": "dms_cau-lac-...7288",
       "createdAt": "2026-12-07T08:07:24.659Z",
-      "lastUsedAt": "2026-12-08T06:42:20.715Z"
+      "lastUsedAt": "2026-12-08T09:16:57.457Z"
     },
     {
       "id": "f2125a93-6f35-4e1b-a4e9-1fe611b07cf9",
@@ -13354,10 +13355,46 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-07T20:32:43.020Z"
+      "lastUsedAt": "2026-12-08T09:16:53.927Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "33e37b3d-c94b-4a31-ab22-617fdc13ab4d",
+      "timestamp": "2026-12-08T09:16:57.486Z",
+      "source": "cli",
+      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
+      "episodeCode": "COVER",
+      "episodeId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Câu Lạc Bộ Thám Tử Đêm Khuya",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "12ae930c-a1b1-47e2-94ee-64a695085aee",
+      "timestamp": "2026-12-08T09:16:55.703Z",
+      "source": "cli",
+      "bookSlug": "bien-nien-su-xu-mu-suong",
+      "episodeCode": "COVER",
+      "episodeId": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thị Trấn Ngoài Bản Đồ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "48e5cea5-be73-43ac-a411-f68862eaf6db",
+      "timestamp": "2026-12-08T09:16:53.956Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "COVER",
+      "episodeId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): GU. — Thời Trang, Màu Sắc & Nghệ Thuật Phong Cách",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "cc9cbca9-6b83-4b10-a04a-8a08c2a7b8d2",
       "timestamp": "2026-12-08T09:12:14.154Z",
@@ -13368,7 +13405,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Tư Duy Toán Học & Xác Suất",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "391d7d80-3459-4280-b2cc-8e0f6c29c6aa",
@@ -13959,47 +13997,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "507f531c-45c3-4837-b5af-0281a5a4da1b",
-      "timestamp": "2026-12-07T20:08:44.138Z",
-      "source": "cli",
-      "bookSlug": "tieng-cuoi-duoi-tan-soi",
-      "episodeCode": "01",
-      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
-      "title": "Trạng Quỳnh Và Mâm Cỗ Đãi Khách 'Mầm Đá' — Khi Cơn Đói Trở Thành Gia Vị Ngon Nhất Trần Đời",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "33d59c36-00a4-4aee-b95e-4d1a763bed5a",
-      "timestamp": "2026-12-07T20:02:27.477Z",
-      "source": "cli",
-      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
-      "episodeCode": "01",
-      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
-      "title": "Đường Hoàng Đạo Là Gì Trên Bầu Trời Thật? Hành Trình Mặt Trời Đi Qua Mười Hai Vùng Sao Trong Năm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "60da68b6-cab6-4f33-ae20-9a7ff023fc73",
-      "timestamp": "2026-12-07T19:57:41.675Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "20",
-      "episodeId": "ep-lim-20",
-      "title": "Tập 20: Bác lửng Alder và đốm đèn nấm rừng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
