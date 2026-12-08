@@ -81,7 +81,8 @@ export function HallShelfClient({
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('litibook_audience_filter_v1');
+      localStorage.removeItem('litibook_audience_filter_v1');
+      const saved = sessionStorage.getItem('litibook_session_audience_v2');
       if (saved) {
         setAudienceFilter(parseSavedAudienceFilter(saved));
       }
@@ -91,7 +92,7 @@ export function HallShelfClient({
   const handleAudienceChange = (next: AudienceFilterKey) => {
     setAudienceFilter(next);
     try {
-      localStorage.setItem('litibook_audience_filter_v1', next);
+      sessionStorage.setItem('litibook_session_audience_v2', next);
     } catch {}
   };
 

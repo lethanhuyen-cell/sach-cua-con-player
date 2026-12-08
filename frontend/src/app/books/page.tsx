@@ -42,7 +42,8 @@ import {
   AudienceFilterKey,
   matchesAudienceFilter,
   matchesBookKnowledgeQuery,
-  matchesEpisodeKnowledgeQuery
+  matchesEpisodeKnowledgeQuery,
+  parseSavedAudienceFilter
 } from '@/lib/knowledge';
 
 function normalizeSearch(s: string): string {
@@ -73,6 +74,11 @@ export default function BooksShelfPage() {
 
   useEffect(() => {
     try {
+      localStorage.removeItem('litibook_audience_filter_v1');
+      const saved = sessionStorage.getItem('litibook_session_audience_v2');
+      if (saved) {
+        setAudienceFilter(parseSavedAudienceFilter(saved));
+      }
       const params = new URLSearchParams(window.location.search);
       const rawLine = params.get('line');
       if (rawLine === 'original' || rawLine === 'curated') {
@@ -80,6 +86,13 @@ export default function BooksShelfPage() {
       }
     } catch {}
   }, []);
+
+  const handleAudienceChange = (next: AudienceFilterKey) => {
+    setAudienceFilter(next);
+    try {
+      sessionStorage.setItem('litibook_session_audience_v2', next);
+    } catch {}
+  };
 
   const handleLineFilterChange = (next: LibraryLineFilterKey) => {
     setLineFilter(next);
@@ -329,7 +342,7 @@ export default function BooksShelfPage() {
               key={pill.key}
               type="button"
               aria-pressed={active}
-              onClick={() => setAudienceFilter(pill.key)}
+              onClick={() => handleAudienceChange(pill.key)}
               style={{
                 backgroundColor: active ? 'var(--bg-elevated)' : 'var(--bg-surface)',
                 color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
@@ -427,7 +440,7 @@ export default function BooksShelfPage() {
               setQuery('');
               handleLineFilterChange('ALL');
               setSelectedHallSlug('ALL');
-              setAudienceFilter('ALL');
+              handleAudienceChange('ALL');
               setAudioOnly(false);
             }}
             style={{ color: 'var(--accent-primary)' }}

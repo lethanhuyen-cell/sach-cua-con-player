@@ -102,9 +102,20 @@ export default function HomeLibraryPage() {
   const originalStripRef = useRef<HTMLDivElement | null>(null);
   const curatedStripRef = useRef<HTMLDivElement | null>(null);
 
+  const totalOriginalCount = useMemo(
+    () => books.filter((b) => !isCuratedLibraryBook(b)).length,
+    [books]
+  );
+
+  const totalCuratedCount = useMemo(
+    () => books.filter((b) => isCuratedLibraryBook(b)).length,
+    [books]
+  );
+
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('litibook_audience_filter_v1');
+      localStorage.removeItem('litibook_audience_filter_v1');
+      const saved = sessionStorage.getItem('litibook_session_audience_v2');
       if (saved) {
         setAudienceFilter(parseSavedAudienceFilter(saved));
       }
@@ -114,7 +125,7 @@ export default function HomeLibraryPage() {
   const handleAudienceChange = (next: AudienceFilterKey) => {
     setAudienceFilter(next);
     try {
-      localStorage.setItem('litibook_audience_filter_v1', next);
+      sessionStorage.setItem('litibook_session_audience_v2', next);
     } catch {}
   };
 
@@ -615,7 +626,10 @@ export default function HomeLibraryPage() {
             className="text-[11.5px] mt-0.5 tabular-nums"
             style={{ color: 'var(--text-secondary)' }}
           >
-            {visibleBooks.length} bộ sách · {THEMATIC_HALLS.length} kệ sách · {totalPublishedEpisodes} tập
+            {audienceFilter === 'ALL'
+              ? `${books.length} bộ sách`
+              : `${visibleBooks.length}/${books.length} bộ sách`}{' '}
+            · {THEMATIC_HALLS.length} kệ sách · {totalPublishedEpisodes} tập
           </p>
 
           {/* Thanh lọc chiều sâu tiếp nhận (Tất cả · Khởi mở 8–11 · Suy tưởng 12–18) */}
@@ -1232,7 +1246,11 @@ export default function HomeLibraryPage() {
                     style={{ color: 'var(--accent-warm-text)' }}
                     className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
                   >
-                    <span>Tất cả ({originalBooks.length})</span>
+                    <span>
+                      {audienceFilter === 'ALL'
+                        ? `Tất cả (${totalOriginalCount})`
+                        : `Tất cả (${originalBooks.length}/${totalOriginalCount})`}
+                    </span>
                     <ChevronRightIcon size={13} />
                   </Link>
                 </div>
@@ -1404,7 +1422,11 @@ export default function HomeLibraryPage() {
                   className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
                 >
                   <span>
-                    {curatedBooks.length > 0 ? `Tất cả (${curatedBooks.length})` : 'Mở tủ sách'}
+                    {totalCuratedCount > 0
+                      ? audienceFilter === 'ALL'
+                        ? `Tất cả (${totalCuratedCount})`
+                        : `Tất cả (${curatedBooks.length}/${totalCuratedCount})`
+                      : 'Mở tủ sách'}
                   </span>
                   <ChevronRightIcon size={13} />
                 </Link>
