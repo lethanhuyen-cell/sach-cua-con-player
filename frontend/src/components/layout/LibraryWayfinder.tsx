@@ -20,7 +20,7 @@ import {
   SearchIcon
 } from '@/components/ui/Icons';
 
-export type WayfinderStep = 'gate' | 'foyer' | 'shelf' | 'book' | 'episode';
+export type WayfinderStep = 'gate' | 'foyer' | 'cabinet' | 'shelf' | 'book' | 'episode';
 export type ShelfSubBranch = 'hall' | 'all_books' | 'saved';
 
 export interface LibraryWayfinderProps {
@@ -172,6 +172,9 @@ export function LibraryWayfinder({
       case 'foyer':
         navigateToFoyer();
         return;
+      case 'cabinet':
+        router.push('/cabinets');
+        return;
       case 'shelf':
         router.push(`/halls/${targetHall.slug}`);
         return;
@@ -196,6 +199,7 @@ export function LibraryWayfinder({
   const steps: { id: WayfinderStep; label: string; isUnavailable?: boolean }[] = [
     { id: 'gate', label: 'CỔNG' },
     { id: 'foyer', label: 'SẢNH' },
+    { id: 'cabinet', label: 'TỦ' },
     { id: 'shelf', label: 'KỆ' },
     { id: 'book', label: 'BỘ', isUnavailable: !targetBook },
     { id: 'episode', label: episodeLabel, isUnavailable: !targetEpisode }
@@ -358,7 +362,7 @@ export function LibraryWayfinder({
                     style={{
                       color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
                     }}
-                    className="px-1 md:px-1.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
+                    className="px-0.5 sm:px-1 md:px-1.5 text-[11px] md:text-[13px] font-bold select-none shrink-0"
                   >
                     /
                   </span>
@@ -392,12 +396,12 @@ export function LibraryWayfinder({
                   }
                   className={
                     isMasthead
-                      ? `inline-flex items-center gap-0.5 text-[12px] sm:text-[12.5px] md:text-[13.5px] uppercase tracking-[0.03em] whitespace-nowrap shrink-0 transition ${
+                      ? `inline-flex items-center gap-0.5 text-[11px] min-[380px]:text-[11.5px] sm:text-[12.5px] md:text-[13.5px] uppercase tracking-[0.025em] whitespace-nowrap shrink-0 cursor-pointer transition ${
                           isCurrent
-                            ? 'h-[26px] md:h-[32px] px-2.5 md:px-3 rounded-full font-extrabold shadow-sm hover:brightness-105'
-                            : 'h-[28px] md:h-[36px] px-1.5 rounded-[6px] font-bold hover:bg-white/10'
+                            ? 'h-[26px] md:h-[32px] px-2 sm:px-2.5 md:px-3 rounded-full font-extrabold shadow-sm hover:brightness-105'
+                            : 'h-[28px] md:h-[36px] px-1 sm:px-1.5 rounded-[6px] font-bold hover:bg-white/10'
                         }`
-                      : `h-[38px] md:h-[42px] px-1 md:px-1.5 inline-flex items-center gap-0.5 text-[11.5px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.03em] whitespace-nowrap shrink-0 transition hover:opacity-85 ${
+                      : `h-[38px] md:h-[42px] px-1 md:px-1.5 inline-flex items-center gap-0.5 text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.025em] whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85 ${
                           isCurrent ? 'font-bold' : 'font-semibold'
                         }`
                   }
@@ -546,6 +550,65 @@ export function LibraryWayfinder({
                     >
                       <ArchDoorIcon size={13} />
                       <span>Ra Cổng</span>
+                    </button>
+                  </div>
+                </>
+              )}
+
+              {currentStep === 'cabinet' && (
+                <>
+                  <p
+                    className="text-[11px] font-medium uppercase tracking-wider"
+                    style={{ color: 'var(--text-secondary)' }}
+                  >
+                    Đi thẳng vào từng Kệ sách
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {LIBRARY_HALLS.map((h) => (
+                      <button
+                        key={h.slug}
+                        type="button"
+                        onClick={() => navigateToHref(`/halls/${h.slug}`)}
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          color: 'var(--text-primary)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="h-8 px-2.5 rounded-[7px] text-xs font-medium cursor-pointer"
+                      >
+                        {h.shortTitle}
+                      </button>
+                    ))}
+                  </div>
+                  <div
+                    style={{ borderTop: '1px solid var(--border-hairline)' }}
+                    className="pt-2 flex items-center gap-1.5"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => navigateToHref('/books')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        color: 'var(--text-secondary)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <BookOpenIcon size={13} />
+                      <span>Tất cả sách ({books.length})</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigateToHref('/saved')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        color: 'var(--text-secondary)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <BookmarkIcon size={13} />
+                      <span>Lưu trữ</span>
                     </button>
                   </div>
                 </>

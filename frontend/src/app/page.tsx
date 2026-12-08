@@ -35,8 +35,7 @@ import {
 } from '@/lib/halls';
 import {
   buildLibraryRecommendations,
-  buildNewArrivalsShelfData,
-  pickTonightStarterEpisode
+  buildNewArrivalsShelfData
 } from '@/lib/recommendations';
 import {
   BOOK_PRESETS,
@@ -77,6 +76,7 @@ export default function HomeLibraryPage() {
     progressMap,
     readingProgressMap,
     openedEpisodeIds,
+    activeBook,
     activeEpisode,
     isPlaying,
     playEpisode,
@@ -87,6 +87,7 @@ export default function HomeLibraryPage() {
   } = useLibraryPlayer();
 
   const [isOpeningGate, setIsOpeningGate] = useState(false);
+  const [isNowListeningOpen, setIsNowListeningOpen] = useState(false);
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [isHeroZoomOpen, setIsHeroZoomOpen] = useState(false);
   const [expandedHallSlugs, setExpandedHallSlugs] = useState<Record<string, boolean>>({});
@@ -190,12 +191,7 @@ export default function HomeLibraryPage() {
     [activeResumes, primaryAudioResume]
   );
 
-  const tonightStarter = useMemo(
-    () => pickTonightStarterEpisode(books, audienceFilter),
-    [books, audienceFilter]
-  );
-
-  // Group visible published books into the 5 thematic Halls
+  // Group visible published books into the 8 thematic Halls
   const booksByHall = useMemo(() => {
     const map = new Map<LibraryHallSlug, typeof books>();
     for (const h of LIBRARY_HALLS) {
@@ -655,23 +651,32 @@ export default function HomeLibraryPage() {
             })}
           </div>
 
-          {/* THẺ NGHE TỐI NAY 1 CHẠM (Audio-first & Bedtime-first · Mặc định Hết tập dừng êm) */}
+          {/* VIÊN THUỐC NHỎ "ĐANG NGHE ▾" (< 1/10 diện tích cũ; ẩn hẳn khi chưa nghe tập nào, bấm mũi tên mới xổ toàn khối) */}
           {(() => {
-            const activeResumeTarget = isHydrated ? primaryAudioResume : null;
-            const cardBook = activeResumeTarget?.book || tonightStarter?.book || null;
-            const cardEpisode = activeResumeTarget?.episode || tonightStarter?.episode || null;
+            if (!isHydrated) return null;
+            const livePlayingBook =
+              activeBook && activeEpisode && !isEpisodeReadingOnly(activeEpisode)
+                ? activeBook
+                : null;
+            const livePlayingEpisode = livePlayingBook ? activeEpisode : null;
+            const activeResumeTarget = primaryAudioResume;
+
+            const cardBook = livePlayingBook || activeResumeTarget?.book || null;
+            const cardEpisode = livePlayingEpisode || activeResumeTarget?.episode || null;
             if (!cardBook || !cardEpisode) return null;
 
             const isCardPlaying = Boolean(activeEpisode?.id === cardEpisode.id && isPlaying);
             const resumePct = activeResumeTarget ? getContinuePercent(activeResumeTarget) : 0;
-            const eyebrowLabel = activeResumeTarget
-              ? activeResumeTarget.kind === 'next_up'
+            const eyebrowLabel = isCardPlaying
+              ? 'Đang phát · Hết tập dừng êm'
+              : activeResumeTarget?.kind === 'next_up'
                 ? 'Tập tiếp theo tối nay · Hết tập dừng êm'
-                : `Đang nghe · ${resumePct}% · Hết tập dừng êm`
-              : 'Gợi ý nghe tối nay · Hết tập dừng êm';
+                : `Đang nghe · ${resumePct}% · Hết tập dừng êm`;
 
             const durationSubtitle =
-              activeResumeTarget && activeResumeTarget.kind === 'in_progress'
+              activeResumeTarget &&
+              activeResumeTarget.episode.id === cardEpisode.id &&
+              activeResumeTarget.kind === 'in_progress'
                 ? `${formatClock(activeResumeTarget.progressSeconds)} / ${formatClock(
                     activeResumeTarget.durationSeconds
                   )}`
@@ -680,151 +685,184 @@ export default function HomeLibraryPage() {
                   });
 
             return (
-              <div className="mt-2.5 w-full max-w-[560px] flex flex-col items-center">
-                <div
+              <div className="mt-2 w-full max-w-[560px] flex flex-col items-center">
+                <button
+                  type="button"
+                  aria-expanded={isNowListeningOpen}
+                  aria-label={isNowListeningOpen ? 'Thu gọn khối Đang nghe' : 'Mở khối Đang nghe'}
+                  onClick={() => setIsNowListeningOpen((prev) => !prev)}
                   style={{
                     backgroundColor: 'var(--bg-elevated)',
-                    border: '1px solid var(--border-hairline)'
+                    border: '1px solid rgba(196, 154, 82, 0.42)',
+                    color: 'var(--accent-warm-text)'
                   }}
-                  className="w-full rounded-[11px] p-2.5 md:p-3 flex items-center gap-3 text-left shadow-sm"
+                  className="h-[28px] px-3 rounded-full text-[11px] font-semibold inline-flex items-center gap-1.5 shadow-sm cursor-pointer transition hover:opacity-90"
                 >
-                  <Link
-                    href={`/episodes/${cardEpisode.id}`}
-                    className="w-[46px] sm:w-[50px] shrink-0 block transition active:scale-[0.98]"
-                  >
-                    <BookCover
-                      src={cardEpisode.effectiveCoverUrl}
-                      alt={cardEpisode.title}
-                      focalPoint={cardBook.coverFocalPoint}
-                    />
-                  </Link>
+                  <span
+                    aria-hidden="true"
+                    style={{ backgroundColor: 'var(--accent-warm)' }}
+                    className={`w-1.5 h-1.5 rounded-full shrink-0 ${
+                      isCardPlaying ? 'animate-pulse' : ''
+                    }`}
+                  />
+                  <span>Đang nghe</span>
+                  <ChevronDownIcon
+                    size={12}
+                    strokeWidth={2.2}
+                    className={`shrink-0 transition-transform ${
+                      isNowListeningOpen ? 'rotate-180' : ''
+                    }`}
+                  />
+                </button>
 
-                  <div className="flex-1 min-w-0">
-                    <span
-                      suppressHydrationWarning
-                      className="text-[10px] font-bold uppercase tracking-wider block truncate tabular-nums"
-                      style={{ color: 'var(--accent-warm-text)' }}
+                {isNowListeningOpen && (
+                  <>
+                    <div
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="mt-2 w-full rounded-[11px] p-2.5 md:p-3 flex items-center gap-3 text-left shadow-sm"
                     >
-                      {eyebrowLabel}
-                    </span>
-                    <Link href={`/episodes/${cardEpisode.id}`}>
-                      <h2
-                        className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial mt-0.5"
-                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                      <Link
+                        href={`/episodes/${cardEpisode.id}`}
+                        className="w-[46px] sm:w-[50px] shrink-0 block transition active:scale-[0.98]"
                       >
-                        {vnFlow(`Tập ${cardEpisode.episodeCode}: ${cardEpisode.title}`)}
-                      </h2>
-                    </Link>
-                    <p
-                      suppressHydrationWarning
-                      className="text-[11px] truncate tabular-nums"
-                      style={{ color: 'var(--text-secondary)' }}
-                    >
-                      {cardBook.title} · {durationSubtitle}
-                    </p>
-                  </div>
-
-                  <button
-                    type="button"
-                    aria-label={
-                      isCardPlaying
-                        ? `Tạm dừng ${cardEpisode.title}`
-                        : `Nghe ngay ${cardEpisode.title}`
-                    }
-                    onClick={() => playEpisode(cardBook, cardEpisode)}
-                    style={{
-                      backgroundColor: 'var(--accent-primary)',
-                      color: 'var(--accent-primary-fg)'
-                    }}
-                    className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 shadow-sm transition hover:opacity-90 active:scale-[0.96]"
-                  >
-                    {isCardPlaying ? <PauseIcon size={15} /> : <PlayIcon size={15} />}
-                  </button>
-                </div>
-
-                {isHydrated && secondaryResumeItem && (
-                  <div className="mt-1.5 w-full flex justify-center">
-                    <button
-                      type="button"
-                      aria-expanded={isResumeOpen}
-                      onClick={() => setIsResumeOpen((prev) => !prev)}
-                      style={{ color: 'var(--text-secondary)' }}
-                      className="min-h-[36px] px-3 rounded-full text-[11px] font-medium inline-flex items-center gap-1 transition hover:opacity-85"
-                    >
-                      <span className="truncate max-w-[280px] sm:max-w-[380px]">
-                        {secondaryResumeItem.mode === 'reading' ? 'Đang đọc dở' : 'Bộ đang mở khác'}: Tập{' '}
-                        {secondaryResumeItem.episode.episodeCode} · {secondaryResumeItem.episode.title}
-                      </span>
-                      <ChevronDownIcon
-                        size={12}
-                        strokeWidth={1.85}
-                        className={`shrink-0 transition-transform ${isResumeOpen ? 'rotate-180' : ''}`}
-                      />
-                    </button>
-                  </div>
-                )}
-
-                {isHydrated && secondaryResumeItem && isResumeOpen && (
-                  <div
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)'
-                    }}
-                    className="mt-1.5 w-full rounded-[10px] p-2.5 flex items-center gap-2.5 text-left shadow-sm"
-                  >
-                    <Link
-                      href={`/episodes/${secondaryResumeItem.episode.id}`}
-                      className="w-[40px] shrink-0 block"
-                    >
-                      <BookCover
-                        src={secondaryResumeItem.episode.effectiveCoverUrl}
-                        alt={secondaryResumeItem.episode.title}
-                        focalPoint={secondaryResumeItem.book.coverFocalPoint}
-                      />
-                    </Link>
-                    <div className="flex-1 min-w-0">
-                      <Link href={`/episodes/${secondaryResumeItem.episode.id}`}>
-                        <h3 className="text-[13px] font-semibold font-editorial truncate">
-                          Tập {secondaryResumeItem.episode.episodeCode}: {secondaryResumeItem.episode.title}
-                        </h3>
+                        <BookCover
+                          src={cardEpisode.effectiveCoverUrl}
+                          alt={cardEpisode.title}
+                          focalPoint={cardBook.coverFocalPoint}
+                        />
                       </Link>
-                      <p
-                        className="text-[11px] truncate tabular-nums"
-                        style={{ color: 'var(--text-secondary)' }}
-                      >
-                        {secondaryResumeItem.book.title} · {getContinuePercent(secondaryResumeItem)}%
-                      </p>
-                    </div>
-                    {secondaryResumeItem.mode === 'audio' &&
-                    !isEpisodeReadingOnly(secondaryResumeItem.episode) ? (
+
+                      <div className="flex-1 min-w-0">
+                        <span
+                          suppressHydrationWarning
+                          className="text-[10px] font-bold uppercase tracking-wider block truncate tabular-nums"
+                          style={{ color: 'var(--accent-warm-text)' }}
+                        >
+                          {eyebrowLabel}
+                        </span>
+                        <Link href={`/episodes/${cardEpisode.id}`}>
+                          <h2
+                            className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial mt-0.5"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {vnFlow(`Tập ${cardEpisode.episodeCode}: ${cardEpisode.title}`)}
+                          </h2>
+                        </Link>
+                        <p
+                          suppressHydrationWarning
+                          className="text-[11px] truncate tabular-nums"
+                          style={{ color: 'var(--text-secondary)' }}
+                        >
+                          {cardBook.title} · {durationSubtitle}
+                        </p>
+                      </div>
+
                       <button
                         type="button"
-                        aria-label={`Nghe tiếp ${secondaryResumeItem.episode.title}`}
-                        onClick={() =>
-                          playEpisode(secondaryResumeItem.book, secondaryResumeItem.episode)
+                        aria-label={
+                          isCardPlaying
+                            ? `Tạm dừng ${cardEpisode.title}`
+                            : `Nghe ngay ${cardEpisode.title}`
                         }
+                        onClick={() => playEpisode(cardBook, cardEpisode)}
                         style={{
                           backgroundColor: 'var(--accent-primary)',
                           color: 'var(--accent-primary-fg)'
                         }}
-                        className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
+                        className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 shadow-sm cursor-pointer transition hover:opacity-90 active:scale-[0.96]"
                       >
-                        <PlayIcon size={13} />
+                        {isCardPlaying ? <PauseIcon size={15} /> : <PlayIcon size={15} />}
                       </button>
-                    ) : (
-                      <Link
-                        href={`/episodes/${secondaryResumeItem.episode.id}`}
-                        aria-label={`Đọc tiếp ${secondaryResumeItem.episode.title}`}
-                        style={{
-                          backgroundColor: 'var(--accent-primary)',
-                          color: 'var(--accent-primary-fg)'
-                        }}
-                        className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
-                      >
-                        <BookOpenIcon size={14} />
-                      </Link>
+                    </div>
+
+                    {secondaryResumeItem && (
+                      <div className="mt-1.5 w-full flex justify-center">
+                        <button
+                          type="button"
+                          aria-expanded={isResumeOpen}
+                          onClick={() => setIsResumeOpen((prev) => !prev)}
+                          style={{ color: 'var(--text-secondary)' }}
+                          className="min-h-[34px] px-3 rounded-full text-[11px] font-medium inline-flex items-center gap-1 cursor-pointer transition hover:opacity-85"
+                        >
+                          <span className="truncate max-w-[280px] sm:max-w-[380px]">
+                            {secondaryResumeItem.mode === 'reading' ? 'Đang đọc dở' : 'Bộ đang mở khác'}: Tập{' '}
+                            {secondaryResumeItem.episode.episodeCode} · {secondaryResumeItem.episode.title}
+                          </span>
+                          <ChevronDownIcon
+                            size={12}
+                            strokeWidth={1.85}
+                            className={`shrink-0 transition-transform ${isResumeOpen ? 'rotate-180' : ''}`}
+                          />
+                        </button>
+                      </div>
                     )}
-                  </div>
+
+                    {secondaryResumeItem && isResumeOpen && (
+                      <div
+                        style={{
+                          backgroundColor: 'var(--bg-elevated)',
+                          border: '1px solid var(--border-hairline)'
+                        }}
+                        className="mt-1.5 w-full rounded-[10px] p-2.5 flex items-center gap-2.5 text-left shadow-sm"
+                      >
+                        <Link
+                          href={`/episodes/${secondaryResumeItem.episode.id}`}
+                          className="w-[40px] shrink-0 block"
+                        >
+                          <BookCover
+                            src={secondaryResumeItem.episode.effectiveCoverUrl}
+                            alt={secondaryResumeItem.episode.title}
+                            focalPoint={secondaryResumeItem.book.coverFocalPoint}
+                          />
+                        </Link>
+                        <div className="flex-1 min-w-0">
+                          <Link href={`/episodes/${secondaryResumeItem.episode.id}`}>
+                            <h3 className="text-[13px] font-semibold font-editorial truncate">
+                              Tập {secondaryResumeItem.episode.episodeCode}: {secondaryResumeItem.episode.title}
+                            </h3>
+                          </Link>
+                          <p
+                            className="text-[11px] truncate tabular-nums"
+                            style={{ color: 'var(--text-secondary)' }}
+                          >
+                            {secondaryResumeItem.book.title} · {getContinuePercent(secondaryResumeItem)}%
+                          </p>
+                        </div>
+                        {secondaryResumeItem.mode === 'audio' &&
+                        !isEpisodeReadingOnly(secondaryResumeItem.episode) ? (
+                          <button
+                            type="button"
+                            aria-label={`Nghe tiếp ${secondaryResumeItem.episode.title}`}
+                            onClick={() =>
+                              playEpisode(secondaryResumeItem.book, secondaryResumeItem.episode)
+                            }
+                            style={{
+                              backgroundColor: 'var(--accent-primary)',
+                              color: 'var(--accent-primary-fg)'
+                            }}
+                            className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 cursor-pointer"
+                          >
+                            <PlayIcon size={13} />
+                          </button>
+                        ) : (
+                          <Link
+                            href={`/episodes/${secondaryResumeItem.episode.id}`}
+                            aria-label={`Đọc tiếp ${secondaryResumeItem.episode.title}`}
+                            style={{
+                              backgroundColor: 'var(--accent-primary)',
+                              color: 'var(--accent-primary-fg)'
+                            }}
+                            className="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
+                          >
+                            <BookOpenIcon size={14} />
+                          </Link>
+                        )}
+                      </div>
+                    )}
+                  </>
                 )}
               </div>
             );
@@ -834,7 +872,125 @@ export default function HomeLibraryPage() {
 
       {/* Main Compact Editorial Body */}
       <div className="px-3.5 md:px-6 mt-4 md:mt-5 space-y-5 md:space-y-6 min-w-0">
-        {/* TẦNG 1: CÓ THỂ BẠN SẼ THÍCH (Slide gạt ngang tối đa 5 tập gợi ý theo hành vi) */}
+        {/* TẦNG 1: 8 KỆ TOÀN DIỆN (Lưới 2×4 di động / 4×2 máy tính cân đối + lối vào trang TỦ & Mới lên kệ) */}
+        <section aria-label="Các kệ sách">
+          <div className="flex items-end justify-between gap-2 mb-2.5">
+            <div className="min-w-0">
+              <Link href="/cabinets" className="inline-block hover:underline">
+                <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
+                  Các kệ sách
+                </h2>
+              </Link>
+            </div>
+
+            <div className="flex items-center gap-3 shrink-0">
+              <Link
+                href="/cabinets"
+                style={{ color: 'var(--accent-warm-text)' }}
+                className="text-xs font-semibold inline-flex items-center gap-0.5 hover:underline py-0.5"
+              >
+                <span>Toàn cảnh 8 kệ</span>
+                <ChevronRightIcon size={12} />
+              </Link>
+              <Link
+                href={`/halls/${NEW_ARRIVALS_HALL_SLUG}`}
+                style={{ color: 'var(--accent-warm-text)' }}
+                className="text-xs font-semibold inline-flex items-center gap-0.5 hover:underline py-0.5"
+              >
+                <span>Mới lên kệ</span>
+                <ChevronRightIcon size={12} />
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3.5 items-start">
+            {THEMATIC_HALLS.map((hall) => {
+              const preset = BOOK_PRESETS[hall.preset];
+              const hallArtSrc = isNight ? hall.nightHeroUrl : hall.dayHeroUrl;
+              const isNoteExpanded = Boolean(expandedHallSlugs[hall.slug]);
+
+              return (
+                <div
+                  key={hall.slug}
+                  style={{
+                    backgroundColor: 'var(--bg-elevated)',
+                    border: '1px solid var(--border-hairline)'
+                  }}
+                  className="group rounded-[10px] overflow-hidden flex flex-col shadow-sm transition hover:shadow-md"
+                >
+                  <Link
+                    href={`/halls/${hall.slug}`}
+                    style={{
+                      backgroundColor: isNight ? preset.nightWash : preset.dayWash,
+                      borderBottom: '1px solid var(--border-hairline)'
+                    }}
+                    className="w-full aspect-[4/3] overflow-hidden relative block active:scale-[0.99]"
+                  >
+                    <img
+                      src={hallArtSrc}
+                      alt={hall.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
+                    />
+                  </Link>
+
+                  <div className="px-2 sm:px-2.5 py-2 flex flex-col">
+                    <div className="min-h-[30px] flex items-center justify-between gap-0.5">
+                      <Link href={`/halls/${hall.slug}`} className="flex-1 min-w-0 py-0.5">
+                        <h3
+                          className="text-[11.5px] sm:text-[13px] md:text-[13.5px] font-bold font-editorial whitespace-nowrap tracking-[-0.015em]"
+                          style={{ color: 'var(--text-primary)', lineHeight: 1.4 }}
+                        >
+                          {hall.shortTitle}
+                        </h3>
+                      </Link>
+
+                      <button
+                        type="button"
+                        aria-label={
+                          isNoteExpanded
+                            ? `Ẩn giới thiệu kệ ${hall.shortTitle}`
+                            : `Xem giới thiệu kệ ${hall.shortTitle}`
+                        }
+                        aria-expanded={isNoteExpanded}
+                        onClick={() =>
+                          setExpandedHallSlugs((prev) => ({
+                            ...prev,
+                            [hall.slug]: !prev[hall.slug]
+                          }))
+                        }
+                        style={{
+                          color: 'var(--text-primary)',
+                          backgroundColor: isNoteExpanded ? 'var(--bg-surface)' : 'transparent'
+                        }}
+                        className="w-6 h-6 -mr-1 rounded-[5px] flex items-center justify-center shrink-0 cursor-pointer hover:bg-[var(--bg-surface)] transition"
+                      >
+                        <ChevronDownIcon
+                          size={12}
+                          className={`transition-transform ${isNoteExpanded ? 'rotate-180' : ''}`}
+                        />
+                      </button>
+                    </div>
+
+                    {isNoteExpanded && (
+                      <p
+                        style={{
+                          color: 'var(--text-secondary)',
+                          borderTop: '1px solid var(--border-hairline)'
+                        }}
+                        className="text-[11.5px] leading-relaxed mt-1.5 pt-1.5"
+                      >
+                        {vnFlow(hall.epigraph)}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* TẦNG 2: CÓ THỂ BẠN SẼ THÍCH (Đặt dưới Các kệ sách & trên khối 2 dòng Sách Đồi Mơ / Đồi Mơ Giới thiệu) */}
         {recommendedEpisodes.length > 0 && (
           <section aria-label="Có thể bạn sẽ thích" className="min-w-0">
             <div className="flex items-end justify-between gap-2 mb-2.5">
@@ -873,7 +1029,7 @@ export default function HomeLibraryPage() {
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--text-primary)'
                       }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-85 disabled:opacity-35"
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
                     >
                       <ChevronLeftIcon size={15} />
                     </button>
@@ -887,7 +1043,7 @@ export default function HomeLibraryPage() {
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--text-primary)'
                       }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-85 disabled:opacity-35"
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
                     >
                       <ChevronRightIcon size={15} />
                     </button>
@@ -964,7 +1120,7 @@ export default function HomeLibraryPage() {
                             : 'var(--accent-primary)',
                           border: '1px solid var(--border-hairline)'
                         }}
-                        className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 transition"
+                        className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 cursor-pointer transition"
                       >
                         {isItemPlaying ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
                       </button>
@@ -1004,7 +1160,7 @@ export default function HomeLibraryPage() {
                       style={{
                         backgroundColor: active ? 'var(--accent-warm)' : 'var(--border-hairline)'
                       }}
-                      className={`h-1.5 rounded-full transition-all ${
+                      className={`h-1.5 rounded-full cursor-pointer transition-all ${
                         active ? 'w-4' : 'w-1.5'
                       }`}
                     />
@@ -1015,178 +1171,78 @@ export default function HomeLibraryPage() {
           </section>
         )}
 
-        {/* TẦNG 2: 8 KỆ TOÀN DIỆN (Lưới 2×4 di động / 4×2 máy tính cân đối + lối vào Mới lên kệ) */}
-        <section aria-label="Các kệ sách">
-          <div className="flex items-end justify-between gap-2 mb-2.5">
-            <div className="min-w-0">
-              <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
-                Các kệ sách
-              </h2>
-            </div>
-
-            <Link
-              href={`/halls/${NEW_ARRIVALS_HALL_SLUG}`}
-              style={{ color: 'var(--accent-warm-text)' }}
-              className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
-            >
-              <span>Mới lên kệ</span>
-              <ChevronRightIcon size={12} />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3.5 items-start">
-            {THEMATIC_HALLS.map((hall) => {
-              const preset = BOOK_PRESETS[hall.preset];
-              const hallArtSrc = isNight ? hall.nightHeroUrl : hall.dayHeroUrl;
-              const isNoteExpanded = Boolean(expandedHallSlugs[hall.slug]);
-
-              return (
-                <div
-                  key={hall.slug}
-                  style={{
-                    backgroundColor: 'var(--bg-elevated)',
-                    border: '1px solid var(--border-hairline)'
-                  }}
-                  className="group rounded-[10px] overflow-hidden flex flex-col shadow-sm transition hover:shadow-md"
-                >
-                  <Link
-                    href={`/halls/${hall.slug}`}
-                    style={{
-                      backgroundColor: isNight ? preset.nightWash : preset.dayWash,
-                      borderBottom: '1px solid var(--border-hairline)'
-                    }}
-                    className="w-full aspect-[4/3] overflow-hidden relative block active:scale-[0.99]"
-                  >
-                    <img
-                      src={hallArtSrc}
-                      alt={hall.title}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
-                    />
-                  </Link>
-
-                  <div className="px-2 sm:px-2.5 py-2 flex flex-col">
-                    <div className="min-h-[30px] flex items-center justify-between gap-0.5">
-                      <Link href={`/halls/${hall.slug}`} className="flex-1 min-w-0 py-0.5">
-                        <h3
-                          className="text-[11.5px] sm:text-[13px] md:text-[13.5px] font-bold font-editorial whitespace-nowrap tracking-[-0.015em]"
-                          style={{ color: 'var(--text-primary)', lineHeight: 1.4 }}
-                        >
-                          {hall.shortTitle}
-                        </h3>
-                      </Link>
-
-                      <button
-                        type="button"
-                        aria-label={
-                          isNoteExpanded
-                            ? `Ẩn giới thiệu kệ ${hall.shortTitle}`
-                            : `Xem giới thiệu kệ ${hall.shortTitle}`
-                        }
-                        aria-expanded={isNoteExpanded}
-                        onClick={() =>
-                          setExpandedHallSlugs((prev) => ({
-                            ...prev,
-                            [hall.slug]: !prev[hall.slug]
-                          }))
-                        }
-                        style={{
-                          color: 'var(--text-primary)',
-                          backgroundColor: isNoteExpanded ? 'var(--bg-surface)' : 'transparent'
-                        }}
-                        className="w-6 h-6 -mr-1 rounded-[5px] flex items-center justify-center shrink-0 hover:bg-[var(--bg-surface)] transition"
-                      >
-                        <ChevronDownIcon
-                          size={12}
-                          className={`transition-transform ${isNoteExpanded ? 'rotate-180' : ''}`}
-                        />
-                      </button>
-                    </div>
-
-                    {isNoteExpanded && (
-                      <p
-                        style={{
-                          color: 'var(--text-secondary)',
-                          borderTop: '1px solid var(--border-hairline)'
-                        }}
-                        className="text-[11.5px] leading-relaxed mt-1.5 pt-1.5"
-                      >
-                        {vnFlow(hall.epigraph)}
-                      </p>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* TẦNG 3: TỦ I — SÁCH ĐỒI MƠ (Dải kệ bìa 3:4 trên thanh gỗ sồi) */}
+        {/* TẦNG 3: KHUNG THƯ PHÒNG NỔI 1 — DÒNG I · SÁCH ĐỒI MƠ */}
         {originalBooks.length > 0 && (
-          <section aria-label="Sách Đồi Mơ" className="min-w-0">
-            <div className="flex items-end justify-between gap-2 mb-2.5">
-              <div className="min-w-0">
-                <p
-                  className="text-[10.5px] font-bold uppercase tracking-wider"
-                  style={{ color: 'var(--accent-primary)' }}
-                >
-                  Dòng I · Sáng tác &amp; Khảo cứu Nguyên bản
-                </p>
-                <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
-                  Sách Đồi Mơ
-                </h2>
-                <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
-                  Các bộ sách do đội ngũ Đồi Mơ trực tiếp biên soạn, kể mới và sản xuất
-                </p>
-              </div>
+          <section
+            aria-label="Sách Đồi Mơ"
+            className="gilded-bookcase-panel rounded-[13px] p-3.5 sm:p-4 md:p-5 min-w-0"
+          >
+            <div className="mb-3 space-y-0.5">
+              <p
+                className="text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
+                style={{ color: 'var(--accent-warm-text)' }}
+              >
+                Dòng I · Sáng tác &amp; Khảo cứu Nguyên bản
+              </p>
 
-              <div className="flex items-center gap-1 shrink-0">
-                <div className="hidden md:inline-flex items-center gap-1 mr-1">
-                  <button
-                    type="button"
-                    aria-label="Trượt tủ Sách Đồi Mơ sang trái"
-                    disabled={!originalScrollState.canPrev}
-                    onClick={() => scrollTrackBy(originalStripRef, -1)}
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
-                    }}
-                    className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                  >
-                    <ChevronLeftIcon size={15} />
-                  </button>
-                  <button
-                    type="button"
-                    aria-label="Trượt tủ Sách Đồi Mơ sang phải"
-                    disabled={!originalScrollState.canNext}
-                    onClick={() => scrollTrackBy(originalStripRef, 1)}
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
-                    }}
-                    className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                  >
-                    <ChevronRightIcon size={15} />
-                  </button>
+              <div className="flex items-end justify-between gap-2">
+                <div className="min-w-0">
+                  <h2 className="text-[16.5px] md:text-[18px] font-bold font-editorial leading-[1.42]">
+                    Sách Đồi Mơ
+                  </h2>
+                  <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                    Các bộ sách do đội ngũ Đồi Mơ trực tiếp biên soạn, kể mới và sản xuất
+                  </p>
                 </div>
 
-                <Link
-                  href="/books?line=original"
-                  style={{ color: 'var(--accent-primary)' }}
-                  className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
-                >
-                  <span>Tất cả ({originalBooks.length})</span>
-                  <ChevronRightIcon size={13} />
-                </Link>
+                <div className="flex items-center gap-1 shrink-0">
+                  <div className="hidden md:inline-flex items-center gap-1 mr-1">
+                    <button
+                      type="button"
+                      aria-label="Trượt tủ Sách Đồi Mơ sang trái"
+                      disabled={!originalScrollState.canPrev}
+                      onClick={() => scrollTrackBy(originalStripRef, -1)}
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
+                    >
+                      <ChevronLeftIcon size={15} />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Trượt tủ Sách Đồi Mơ sang phải"
+                      disabled={!originalScrollState.canNext}
+                      onClick={() => scrollTrackBy(originalStripRef, 1)}
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
+                    >
+                      <ChevronRightIcon size={15} />
+                    </button>
+                  </div>
+
+                  <Link
+                    href="/books?line=original"
+                    style={{ color: 'var(--accent-warm-text)' }}
+                    className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
+                  >
+                    <span>Tất cả ({originalBooks.length})</span>
+                    <ChevronRightIcon size={13} />
+                  </Link>
+                </div>
               </div>
             </div>
 
             <div
               ref={originalStripRef}
               onScroll={syncOriginalScroll}
-              className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-1 -mx-3.5 px-3.5 md:mx-0 md:px-0"
+              className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-0.5"
             >
               <div className="inline-flex flex-col min-w-full">
                 {/* Hàng 1: Dãy bìa sách 3:4 đứng trên kệ */}
@@ -1223,7 +1279,7 @@ export default function HomeLibraryPage() {
                           className="w-7 h-7 rounded-full flex items-center justify-center"
                           style={{
                             backgroundColor: 'var(--bg-surface)',
-                            color: 'var(--accent-primary)',
+                            color: 'var(--accent-warm-text)',
                             border: '1px solid var(--border-hairline)'
                           }}
                         >
@@ -1273,7 +1329,7 @@ export default function HomeLibraryPage() {
                     >
                       <h3
                         className="text-[12.5px] md:text-[13.5px] font-semibold font-editorial"
-                        style={{ color: 'var(--accent-primary)', lineHeight: 1.45 }}
+                        style={{ color: 'var(--accent-warm-text)', lineHeight: 1.45 }}
                       >
                         Xem tất cả
                       </h3>
@@ -1285,75 +1341,81 @@ export default function HomeLibraryPage() {
           </section>
         )}
 
-        {/* TẦNG 4: TỦ II — ĐỒI MƠ GIỚI THIỆU (Tinh hoa Văn chương & Tri thức Việt Nam – Thế giới) */}
-        <section aria-label="Đồi Mơ Giới thiệu" className="min-w-0">
-          <div className="flex items-end justify-between gap-2 mb-2.5">
-            <div className="min-w-0">
-              <p
-                className="text-[10.5px] font-bold uppercase tracking-wider"
-                style={{ color: 'var(--accent-warm-text)' }}
-              >
-                Dòng II · Tinh hoa Việt Nam &amp; Thế giới
-              </p>
-              <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
-                Đồi Mơ Giới thiệu
-              </h2>
-              <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
-                Tác phẩm kinh điển &amp; sách hay sẵn có được Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm
-              </p>
-            </div>
+        {/* TẦNG 4: KHUNG THƯ PHÒNG NỔI 2 — DÒNG II · ĐỒI MƠ GIỚI THIỆU */}
+        <section
+          aria-label="Đồi Mơ Giới thiệu"
+          className="gilded-bookcase-panel rounded-[13px] p-3.5 sm:p-4 md:p-5 min-w-0"
+        >
+          <div className="mb-3 space-y-0.5">
+            <p
+              className="text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
+              style={{ color: 'var(--accent-warm-text)' }}
+            >
+              Dòng II · Tinh hoa Việt Nam &amp; Thế giới
+            </p>
 
-            <div className="flex items-center gap-1 shrink-0">
-              {curatedShowcaseBooks.length > 2 && (
-                <div className="hidden md:inline-flex items-center gap-1 mr-1">
-                  <button
-                    type="button"
-                    aria-label="Trượt tủ Đồi Mơ Giới thiệu sang trái"
-                    disabled={!curatedScrollState.canPrev}
-                    onClick={() => scrollTrackBy(curatedStripRef, -1)}
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
-                    }}
-                    className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                  >
-                    <ChevronLeftIcon size={15} />
-                  </button>
-                  <button
-                    type="button"
-                    aria-label="Trượt tủ Đồi Mơ Giới thiệu sang phải"
-                    disabled={!curatedScrollState.canNext}
-                    onClick={() => scrollTrackBy(curatedStripRef, 1)}
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
-                    }}
-                    className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                  >
-                    <ChevronRightIcon size={15} />
-                  </button>
-                </div>
-              )}
+            <div className="flex items-end justify-between gap-2">
+              <div className="min-w-0">
+                <h2 className="text-[16.5px] md:text-[18px] font-bold font-editorial leading-[1.42]">
+                  Đồi Mơ Giới thiệu
+                </h2>
+                <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
+                  Tác phẩm kinh điển &amp; sách hay sẵn có được Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm
+                </p>
+              </div>
 
-              <Link
-                href="/books?line=curated"
-                style={{ color: 'var(--accent-warm-text)' }}
-                className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
-              >
-                <span>
-                  {curatedBooks.length > 0 ? `Tất cả (${curatedBooks.length})` : 'Mở tủ sách'}
-                </span>
-                <ChevronRightIcon size={13} />
-              </Link>
+              <div className="flex items-center gap-1 shrink-0">
+                {curatedShowcaseBooks.length > 2 && (
+                  <div className="hidden md:inline-flex items-center gap-1 mr-1">
+                    <button
+                      type="button"
+                      aria-label="Trượt tủ Đồi Mơ Giới thiệu sang trái"
+                      disabled={!curatedScrollState.canPrev}
+                      onClick={() => scrollTrackBy(curatedStripRef, -1)}
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
+                    >
+                      <ChevronLeftIcon size={15} />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Trượt tủ Đồi Mơ Giới thiệu sang phải"
+                      disabled={!curatedScrollState.canNext}
+                      onClick={() => scrollTrackBy(curatedStripRef, 1)}
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
+                    >
+                      <ChevronRightIcon size={15} />
+                    </button>
+                  </div>
+                )}
+
+                <Link
+                  href="/books?line=curated"
+                  style={{ color: 'var(--accent-warm-text)' }}
+                  className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
+                >
+                  <span>
+                    {curatedBooks.length > 0 ? `Tất cả (${curatedBooks.length})` : 'Mở tủ sách'}
+                  </span>
+                  <ChevronRightIcon size={13} />
+                </Link>
+              </div>
             </div>
           </div>
 
           <div
             ref={curatedStripRef}
             onScroll={syncCuratedScroll}
-            className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-1 -mx-3.5 px-3.5 md:mx-0 md:px-0"
+            className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-0.5"
           >
             <div className="inline-flex flex-col min-w-full">
               {/* Hàng 1: Bìa 3:4 của các đầu sách Đồi Mơ Giới thiệu + Thẻ thông báo Mùa tuyển chọn trang nhã */}
