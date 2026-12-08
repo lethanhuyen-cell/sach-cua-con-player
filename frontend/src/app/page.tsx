@@ -1185,12 +1185,9 @@ export default function HomeLibraryPage() {
           </section>
         )}
 
-        {/* TẦNG 3: KHUNG THƯ PHÒNG NỔI 1 — DÒNG I · SÁCH ĐỒI MƠ */}
+        {/* TẦNG 3: DÒNG I · SÁCH ĐỒI MƠ */}
         {originalBooks.length > 0 && (
-          <section
-            aria-label="Sách Đồi Mơ"
-            className="gilded-bookcase-panel rounded-[13px] p-3.5 sm:p-4 md:p-5 min-w-0"
-          >
+          <section aria-label="Sách Đồi Mơ" className="min-w-0">
             <div className="mb-3 space-y-0.5">
               <p
                 className="text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
@@ -1359,11 +1356,8 @@ export default function HomeLibraryPage() {
           </section>
         )}
 
-        {/* TẦNG 4: KHUNG THƯ PHÒNG NỔI 2 — DÒNG II · ĐỒI MƠ GIỚI THIỆU */}
-        <section
-          aria-label="Đồi Mơ Giới thiệu"
-          className="gilded-bookcase-panel rounded-[13px] p-3.5 sm:p-4 md:p-5 min-w-0"
-        >
+        {/* TẦNG 4: DÒNG II · ĐỒI MƠ GIỚI THIỆU */}
+        <section aria-label="Đồi Mơ Giới thiệu" className="min-w-0">
           <div className="mb-3 space-y-0.5">
             <p
               className="text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
