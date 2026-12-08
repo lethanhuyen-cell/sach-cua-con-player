@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:16:57.494Z",
+  "exportedAt": "2026-12-08T09:50:00.489Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1639,7 +1639,7 @@
       "ageRange": "8–16 tuổi",
       "genreTag": "Giải trí & Kỳ thú + Thế giới Hôm nay · Chuyện lạ có thật & Văn hóa trẻ",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/the-gioi-that-ky-quac-cover.jpg",
+      "coverUrl": "/images/books/the-gioi-that-ky-quac-cover-e4d7f0e9.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -1648,7 +1648,7 @@
       "sortOrder": 39,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T20:36:28.233Z",
+      "updatedAt": "2026-12-08T09:50:00.468Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -13329,7 +13329,7 @@
       "tokenHash": "0daf242e008cfc074b8c35086669cb976b313d92fb718b16b504f7cd53b0640e",
       "tokenPreview": "dms_the-gioi...f3b0",
       "createdAt": "2026-12-07T08:07:25.055Z",
-      "lastUsedAt": "2026-12-08T06:59:42.693Z"
+      "lastUsedAt": "2026-12-08T09:50:00.440Z"
     },
     {
       "id": "976c5b5b-e9ce-42b2-a6c9-b74a6e86f47f",
@@ -13360,6 +13360,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "29ce9315-ad4e-414f-941d-fcfbcebe7964",
+      "timestamp": "2026-12-08T09:50:00.468Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-that-ky-quac",
+      "episodeCode": "COVER",
+      "episodeId": "0505125c-9ec9-5a0b-b66d-8fa2bfea10e3",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Thật Kỳ Quặc!",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "33e37b3d-c94b-4a31-ab22-617fdc13ab4d",
       "timestamp": "2026-12-08T09:16:57.486Z",
       "source": "cli",
@@ -13369,7 +13381,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Câu Lạc Bộ Thám Tử Đêm Khuya",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "12ae930c-a1b1-47e2-94ee-64a695085aee",
@@ -13981,19 +13994,6 @@
       "episodeCode": "01",
       "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
       "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "55304922-55f0-44a1-b74d-cf3d15c44696",
-      "timestamp": "2026-12-07T20:16:00.242Z",
-      "source": "cli",
-      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
-      "episodeCode": "01",
-      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
-      "title": "Cỗ Máy Antikythera Dưới Xác Tàu Đắm Hy Lạp — Máy Tính Cơ Khí Bánh Răng Hai Nghìn Năm Tuổi",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
