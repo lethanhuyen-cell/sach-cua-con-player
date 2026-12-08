@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T07:11:00.923Z",
+  "exportedAt": "2026-12-08T07:16:42.276Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -819,7 +819,7 @@
       "ageRange": "9–16 tuổi",
       "genreTag": "Dòng chảy Nhân loại · Địa văn hóa & Đời sống các dân tộc",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/nhung-mai-nha-duoi-cung-bau-troi-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -828,7 +828,7 @@
       "sortOrder": 15,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:16:35.018Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -853,7 +853,7 @@
       "ageRange": "9–16 tuổi",
       "genreTag": "Dòng chảy Nhân loại + Hiểu mình & Trưởng thành · Tiểu sử & Người mở đường",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/khi-ho-trac-tuoi-muoi-hai-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -862,7 +862,7 @@
       "sortOrder": 16,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:16:42.248Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -9597,7 +9597,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:10.699Z",
       "createdAt": "2026-12-07T16:55:10.699Z",
-      "updatedAt": "2026-12-07T20:36:27.879Z",
+      "updatedAt": "2026-12-08T07:12:57.521Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -10578,18 +10578,6 @@
       "updatedAt": "2026-12-07T20:31:25.746Z"
     },
     {
-      "id": "4282b745-ecee-40d0-aedf-5e42c45501cc",
-      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ho-so-nhung-bi-an-chua-khep-lai/01_HSBA_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 942,
-      "fileSizeBytes": 7910344,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-07T20:36:27.879Z"
-    },
-    {
       "id": "53716847-d5c0-4daf-b92a-354b1c8662d5",
       "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
       "voiceProfileId": "vp-female-quynh-anh",
@@ -10672,6 +10660,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-08T06:59:42.740Z"
+    },
+    {
+      "id": "8d1fea57-e309-417a-80a0-0694d980098d",
+      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ho-so-nhung-bi-an-chua-khep-lai/01_HSBA_01_Thien_Tam_Duc_48kHz_f81c93bb.mp3",
+      "durationSeconds": 975,
+      "fileSizeBytes": 8163570,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-08T07:12:57.521Z"
     }
   ],
   "illustrations": [
@@ -12980,6 +12980,10 @@
     {
       "url": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-10T06:59:42.760Z"
+    },
+    {
+      "url": "/audio/ho-so-nhung-bi-an-chua-khep-lai/01_HSBA_01_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-10T07:12:57.537Z"
     }
   ],
   "studioBindings": [
@@ -13110,7 +13114,8 @@
       "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
       "tokenHash": "2971475920723ec78f2b2ce82733246b90b3293deac4318458ff752a9fe19e13",
       "tokenPreview": "dms_nhung-ma...5282",
-      "createdAt": "2026-12-07T08:07:22.428Z"
+      "createdAt": "2026-12-07T08:07:22.428Z",
+      "lastUsedAt": "2026-12-08T07:16:34.950Z"
     },
     {
       "id": "36e7c6d1-094a-4c89-91ba-9f3231bc0c9d",
@@ -13118,7 +13123,8 @@
       "bookSlug": "khi-ho-trac-tuoi-muoi-hai",
       "tokenHash": "20e97316fdc0f1d89363ad61b21f553c699131973d4836720ff14000079bd2f8",
       "tokenPreview": "dms_khi-ho-t...544d",
-      "createdAt": "2026-12-07T08:07:22.535Z"
+      "createdAt": "2026-12-07T08:07:22.535Z",
+      "lastUsedAt": "2026-12-08T07:16:42.147Z"
     },
     {
       "id": "ccbbc913-2ea6-4f61-b95e-ff3cbf526b4d",
@@ -13281,7 +13287,7 @@
       "tokenHash": "fe6fe1d1e07bb88dda1385541b371c21440372668d293e8b398922e487779ac6",
       "tokenPreview": "dms_ho-so-nh...b662",
       "createdAt": "2026-12-07T08:07:24.766Z",
-      "lastUsedAt": "2026-12-07T20:36:27.850Z"
+      "lastUsedAt": "2026-12-08T07:12:57.461Z"
     },
     {
       "id": "2cde4b07-cf60-451a-9ded-b317eaaddb02",
@@ -13330,6 +13336,43 @@
   ],
   "ingestLogs": [
     {
+      "id": "109e34f9-636d-48e0-9004-30873cd2b194",
+      "timestamp": "2026-12-08T07:16:42.248Z",
+      "source": "cli",
+      "bookSlug": "khi-ho-trac-tuoi-muoi-hai",
+      "episodeCode": "COVER",
+      "episodeId": "0998959b-5463-5d47-9792-99f9d239bedf",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Khi Họ Trạc Tuổi Mười Hai",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "51d4d059-78cb-4851-9d2f-3f876e6a9d04",
+      "timestamp": "2026-12-08T07:16:35.018Z",
+      "source": "cli",
+      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
+      "episodeCode": "COVER",
+      "episodeId": "b3447552-b900-5740-a3bd-b6a5e1d57919",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bản Đồ Văn Hóa Năm Châu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "2b7b76ee-7d1c-4571-8282-ff894d099646",
+      "timestamp": "2026-12-08T07:12:57.521Z",
+      "source": "cli",
+      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
+      "episodeCode": "01",
+      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
+      "title": "Cỗ Máy Antikythera Dưới Xác Tàu Đắm Hy Lạp — Máy Tính Cơ Khí Bánh Răng Hai Nghìn Năm Tuổi",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
       "id": "31490ad5-6eea-490f-87d8-c9e52f0ec42b",
       "timestamp": "2026-12-08T07:11:00.881Z",
       "source": "cli",
@@ -13339,7 +13382,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Bốn Tỷ Năm Sự Sống",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "4b1ef773-13ac-4b25-8769-33c2b73467db",
@@ -13972,51 +14016,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "2f27f0d4-3297-4e7b-88ec-be66cf74ff27",
-      "timestamp": "2026-12-07T19:52:26.813Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "03",
-      "episodeId": "ep-lim-03",
-      "title": "Tập 03: Bác bò Bruno và bữa cỏ hai lần",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6f98e12d-6f17-459a-afb3-ea14c3e47b03",
-      "timestamp": "2026-12-07T19:51:59.492Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "02",
-      "episodeId": "ep-lim-02",
-      "title": "Tập 02: Cô mèo Amber và bước chân thầm lặng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "5462e232-b4c0-41a3-9c27-7c08a44d24cd",
-      "timestamp": "2026-12-07T19:51:41.749Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "01",
-      "episodeId": "ep-lim-01",
-      "title": "Tập 01: Bác chó Barley và con đường vô hình",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 7 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
