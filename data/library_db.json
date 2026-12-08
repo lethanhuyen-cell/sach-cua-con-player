@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T09:07:21.970Z",
+  "exportedAt": "2026-12-08T09:12:14.162Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1262,7 +1262,7 @@
       "ageRange": "11–18 tuổi",
       "genreTag": "Tư duy & Triết học · Lịch sử tư tưởng & Triết học nhân sinh",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/nhung-la-thu-tu-khu-vuon-triet-hoc-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1271,7 +1271,7 @@
       "sortOrder": 28,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:12:10.318Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -1296,7 +1296,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Tư duy & Triết học + Thế giới Hôm nay · Tư duy phản biện & Ngụy biện",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/chiec-kinh-lup-cua-tri-oc-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1305,7 +1305,7 @@
       "sortOrder": 29,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:12:12.395Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -1330,7 +1330,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Tư duy & Triết học + Thiên nhiên & Vũ trụ · Tư duy toán học & Xác suất",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/nhung-con-so-ke-chuyen-dem-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "lavender",
       "tocMode": "thematic",
@@ -1339,7 +1339,7 @@
       "sortOrder": 30,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:12:14.154Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -13240,7 +13240,8 @@
       "bookSlug": "nhung-la-thu-tu-khu-vuon-triet-hoc",
       "tokenHash": "f8b975996a663e80ca2af600d7edb76e5380a02da003c9cca5f1b930d1ba24e7",
       "tokenPreview": "dms_nhung-la...a4d4",
-      "createdAt": "2026-12-07T08:07:23.890Z"
+      "createdAt": "2026-12-07T08:07:23.890Z",
+      "lastUsedAt": "2026-12-08T09:12:10.290Z"
     },
     {
       "id": "1550adc6-0ff1-4e0b-a1f4-9ab9c500e3a7",
@@ -13248,7 +13249,8 @@
       "bookSlug": "chiec-kinh-lup-cua-tri-oc",
       "tokenHash": "431dc6c5804501a8ceead2cae9632f01b7d8e78cc4a9ee925553570d623ed7ca",
       "tokenPreview": "dms_chiec-ki...fd09",
-      "createdAt": "2026-12-07T08:07:24.002Z"
+      "createdAt": "2026-12-07T08:07:24.002Z",
+      "lastUsedAt": "2026-12-08T09:12:12.364Z"
     },
     {
       "id": "db1f6e2e-ea45-48d7-addf-2e9c432ed313",
@@ -13256,7 +13258,8 @@
       "bookSlug": "nhung-con-so-ke-chuyen-dem",
       "tokenHash": "b2f6326e20f055e1e5e9fdbb94ca3ee9f8deb656cae95e92bb74920bc3a986ff",
       "tokenPreview": "dms_nhung-co...ef65",
-      "createdAt": "2026-12-07T08:07:24.108Z"
+      "createdAt": "2026-12-07T08:07:24.108Z",
+      "lastUsedAt": "2026-12-08T09:12:14.123Z"
     },
     {
       "id": "8297ba2b-e34c-4e20-96dc-cf6a1123480a",
@@ -13356,6 +13359,42 @@
   ],
   "ingestLogs": [
     {
+      "id": "cc9cbca9-6b83-4b10-a04a-8a08c2a7b8d2",
+      "timestamp": "2026-12-08T09:12:14.154Z",
+      "source": "cli",
+      "bookSlug": "nhung-con-so-ke-chuyen-dem",
+      "episodeCode": "COVER",
+      "episodeId": "62ea581b-9902-53f1-9410-538bb687b7d7",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Tư Duy Toán Học & Xác Suất",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "391d7d80-3459-4280-b2cc-8e0f6c29c6aa",
+      "timestamp": "2026-12-08T09:12:12.395Z",
+      "source": "cli",
+      "bookSlug": "chiec-kinh-lup-cua-tri-oc",
+      "episodeCode": "COVER",
+      "episodeId": "324debbb-866f-52fa-a70a-638703298cf0",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bẫy Tư Duy & Ngụy Biện",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "7597af5c-c6ed-4ec6-a122-6fcc05a9eb70",
+      "timestamp": "2026-12-08T09:12:10.318Z",
+      "source": "cli",
+      "bookSlug": "nhung-la-thu-tu-khu-vuon-triet-hoc",
+      "episodeCode": "COVER",
+      "episodeId": "f08793be-a4c8-5a86-805b-2dcbf2fe5ae7",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Đối Thoại Cùng Các Triết Gia",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "235e1674-027b-421b-8b79-33004bfab58f",
       "timestamp": "2026-12-08T09:07:21.960Z",
       "source": "cli",
@@ -13365,7 +13404,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Phía Sau Vạch Đích",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3ac84b42-cfd7-4e30-8cd7-716d66b197cf",
@@ -13960,49 +14000,6 @@
       "warnings": [
         "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
-      "cloudSynced": true
-    },
-    {
-      "id": "79cbce3d-19df-4dcb-8a61-458ca68d2eb0",
-      "timestamp": "2026-12-07T19:57:26.997Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "19",
-      "episodeId": "ep-lim-19",
-      "title": "Tập 19: Cô ong Clover và quả ớt không cay",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "205b5693-6d6e-4c6e-80e1-849147b3051e",
-      "timestamp": "2026-12-07T19:57:01.151Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "18",
-      "episodeId": "ep-lim-18",
-      "title": "Tập 18: Bác lửng Alder và lá cuộn đàn cầm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": false
-    },
-    {
-      "id": "2fdf770c-c540-486d-bec0-5cc5216a6499",
-      "timestamp": "2026-12-07T19:56:57.481Z",
-      "source": "cli",
-      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
-      "episodeCode": "01",
-      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
-      "title": "Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
       "cloudSynced": true
     }
   ]
