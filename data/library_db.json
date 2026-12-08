@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T08:59:22.614Z",
+  "exportedAt": "2026-12-08T09:02:11.824Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1058,7 +1058,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Hiểu mình & Trưởng thành · Tình bạn, Gia đình & Thấu cảm",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/nhung-chiec-cau-giua-chung-ta-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -1067,7 +1067,7 @@
       "sortOrder": 22,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:01:05.927Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -1092,7 +1092,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Hiểu mình & Trưởng thành + Tư duy & Triết học · Tự học sâu & Tự chủ",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/la-ban-cua-nguoi-tu-chu-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -1101,7 +1101,7 @@
       "sortOrder": 23,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:02:09.853Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -1160,7 +1160,7 @@
       "ageRange": "8–15 tuổi",
       "genreTag": "Đời sống & Thực hành · Đôi tay khéo léo & Không gian sống",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/goc-nho-tinh-tuom-va-doi-tay-tao-tac-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -1169,7 +1169,7 @@
       "sortOrder": 25,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T09:02:11.816Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -13187,7 +13187,8 @@
       "bookSlug": "nhung-chiec-cau-giua-chung-ta",
       "tokenHash": "5bfa7c0722e9b8b178cf5d3b8502a9ebd30edece64239fdcf5cfdc52f0c3c0e7",
       "tokenPreview": "dms_nhung-ch...6979",
-      "createdAt": "2026-12-07T08:07:23.216Z"
+      "createdAt": "2026-12-07T08:07:23.216Z",
+      "lastUsedAt": "2026-12-08T09:01:05.901Z"
     },
     {
       "id": "0384565a-56e0-49c5-8e15-d6bb127f00ce",
@@ -13195,7 +13196,8 @@
       "bookSlug": "la-ban-cua-nguoi-tu-chu",
       "tokenHash": "c65e74d021742885d36fc8be554ae420f973bd2ebe1ae176669d73592e520512",
       "tokenPreview": "dms_la-ban-c...7075",
-      "createdAt": "2026-12-07T08:07:23.333Z"
+      "createdAt": "2026-12-07T08:07:23.333Z",
+      "lastUsedAt": "2026-12-08T09:02:09.823Z"
     },
     {
       "id": "aa4d68e6-ffed-4789-baa4-8351f5b15bc2",
@@ -13211,7 +13213,8 @@
       "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
       "tokenHash": "5e398de57744a579bc4ba0184d4cb9adf32432fdad41393e5743c2ecd3801f4f",
       "tokenPreview": "dms_goc-nho-...2d32",
-      "createdAt": "2026-12-07T08:07:23.555Z"
+      "createdAt": "2026-12-07T08:07:23.555Z",
+      "lastUsedAt": "2026-12-08T09:02:11.782Z"
     },
     {
       "id": "3c079146-46b8-44c0-91a9-511829ff684d",
@@ -13351,6 +13354,42 @@
   ],
   "ingestLogs": [
     {
+      "id": "cf6771fc-920d-43fc-97b1-b8fc62a2dfc2",
+      "timestamp": "2026-12-08T09:02:11.816Z",
+      "source": "cli",
+      "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
+      "episodeCode": "COVER",
+      "episodeId": "55b0b212-e0de-52a0-bd37-23d7c8a65258",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Đôi Tay Khéo & Không Gian Sống",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "31faef7c-ab79-49dd-b2e5-1b3a37cb86ca",
+      "timestamp": "2026-12-08T09:02:09.853Z",
+      "source": "cli",
+      "bookSlug": "la-ban-cua-nguoi-tu-chu",
+      "episodeCode": "COVER",
+      "episodeId": "f551f7c4-ee48-5361-a530-87711d01bea1",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Nghệ Thuật Tự Học & Tập Trung",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "ab523c17-0f09-4e42-aa97-aa82c408d50e",
+      "timestamp": "2026-12-08T09:01:05.927Z",
+      "source": "cli",
+      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
+      "episodeCode": "COVER",
+      "episodeId": "bfc47b99-2532-5b07-b8c5-cc1083b40d3a",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Giữa Mình Với Mọi Người",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "2abe7c46-2577-460e-8d97-e9df26419ce3",
       "timestamp": "2026-12-08T08:59:22.605Z",
       "source": "cli",
@@ -13360,7 +13399,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Bên Trong Mình",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "80b90ef9-fb9f-4172-a8fa-b6ec841425bf",
@@ -13960,51 +14000,6 @@
       "episodeCode": "16",
       "episodeId": "ep-lim-16",
       "title": "Tập 16: Bác lửng Alder và tấm thảm rêu",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "bd1c4793-7427-4078-9bb3-3a73810f4733",
-      "timestamp": "2026-12-07T19:56:09.406Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "15",
-      "episodeId": "ep-lim-15",
-      "title": "Tập 15: Bác lửng Alder và chiếc ô nấm hương",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "fb393b8b-9985-4326-8248-d26e7e61dcd7",
-      "timestamp": "2026-12-07T19:55:49.527Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "14",
-      "episodeId": "ep-lim-14",
-      "title": "Tập 14: Anh dơi Vesper và đôi cánh ngón tay",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "8589ba18-e1ba-4a3b-8956-00f349a750af",
-      "timestamp": "2026-12-07T19:55:21.853Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "13",
-      "episodeId": "ep-lim-13",
-      "title": "Tập 13: Cô nhím Holly và chiếc áo nghìn gai",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
