@@ -249,12 +249,12 @@ export default function BooksShelfPage() {
         <div className="md:sticky md:top-[68px]">
           <StorybookHeroStage
             src={isNight ? FOYER_HERO_ART.night : FOYER_HERO_ART.day}
-            alt="Tủ sách Thư viện Đồi Mơ"
+            alt="Danh mục toàn bộ sách Thư viện Đồi Mơ"
             washBg={washBg}
             variant="immersive"
           >
             <div className="flex items-baseline justify-between gap-2">
-              <h1 className="text-[17px] font-bold font-editorial leading-snug">Tủ sách</h1>
+              <h1 className="text-[17px] font-bold font-editorial leading-snug">Tất cả bộ sách</h1>
               <span className="text-[11.5px] tabular-nums" style={{ color: 'var(--text-secondary)' }}>
                 {books.length} bộ
               </span>
