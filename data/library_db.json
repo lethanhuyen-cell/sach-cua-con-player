@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T06:42:32.188Z",
+  "exportedAt": "2026-12-08T07:04:16.104Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -704,7 +704,7 @@
       "ageRange": "10–18 tuổi",
       "genreTag": "Thiên nhiên & Vũ trụ + Thế giới Hôm nay · Quy luật vạn vật & Phát kiến",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover-bc0a7332.jpg",
+      "coverUrl": "/images/books/the-gioi-vi-mo-va-quy-luat-van-vat-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "moss",
       "tocMode": "thematic",
@@ -713,7 +713,7 @@
       "sortOrder": 12,
       "status": "published",
       "createdAt": "2026-12-04T11:05:10.599Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:04:16.080Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -9536,7 +9536,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:09.896Z",
       "createdAt": "2026-12-07T16:55:09.896Z",
-      "updatedAt": "2026-12-07T20:36:27.106Z",
+      "updatedAt": "2026-12-08T06:49:34.689Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -9628,7 +9628,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:11.120Z",
       "createdAt": "2026-12-07T16:55:11.120Z",
-      "updatedAt": "2026-12-07T20:36:28.233Z",
+      "updatedAt": "2026-12-08T06:59:42.740Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -10578,18 +10578,6 @@
       "updatedAt": "2026-12-07T20:31:25.746Z"
     },
     {
-      "id": "2a62e7fe-1534-46a6-be24-89deb3ca4b66",
-      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
-      "voiceProfileId": "vp-female-quynh-anh",
-      "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz.mp3",
-      "durationSeconds": 666,
-      "fileSizeBytes": 5985641,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-07T20:36:27.106Z"
-    },
-    {
       "id": "4282b745-ecee-40d0-aedf-5e42c45501cc",
       "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
       "voiceProfileId": "vp-male-tam-duc",
@@ -10600,18 +10588,6 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-07T20:36:27.879Z"
-    },
-    {
-      "id": "f3492384-1e7a-4da2-9973-12753864880c",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "voiceProfileId": "voice-thien-minh",
-      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz.mp3",
-      "durationSeconds": 616,
-      "fileSizeBytes": 6402382,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-07T20:36:28.233Z"
     },
     {
       "id": "53716847-d5c0-4daf-b92a-354b1c8662d5",
@@ -10672,6 +10648,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-08T06:42:20.757Z"
+    },
+    {
+      "id": "d7b82042-8178-4c27-a777-cec9ad905bef",
+      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
+      "voiceProfileId": "vp-female-quynh-anh",
+      "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz_f355302e.mp3",
+      "durationSeconds": 712,
+      "fileSizeBytes": 6233582,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-08T06:49:34.689Z"
+    },
+    {
+      "id": "dc082fd8-e411-4af9-b0dd-d3d0a0d52c09",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "voiceProfileId": "voice-thien-minh",
+      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz_64883f3b.mp3",
+      "durationSeconds": 659,
+      "fileSizeBytes": 6657992,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-08T06:59:42.740Z"
     }
   ],
   "illustrations": [
@@ -12972,6 +12972,14 @@
     {
       "url": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-10T06:42:20.772Z"
+    },
+    {
+      "url": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-10T06:49:34.704Z"
+    },
+    {
+      "url": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-10T06:59:42.760Z"
     }
   ],
   "studioBindings": [
@@ -13009,7 +13017,7 @@
       "tokenHash": "e1e484f44254b66c85ffab32c50d770633d45a43e72968a37f3fc523ad22cdac",
       "tokenPreview": "dms_the-gioi...814c",
       "createdAt": "2026-12-04T11:05:10.577Z",
-      "lastUsedAt": "2026-12-04T11:42:24.771Z"
+      "lastUsedAt": "2026-12-08T07:04:16.004Z"
     },
     {
       "id": "c23a00ca-1f94-48e4-8cb6-4249946f91fe",
@@ -13281,7 +13289,7 @@
       "tokenHash": "41c929c3a27854f955281e44af253434760f20a8de3970a2437f6074943b1ee2",
       "tokenPreview": "dms_muoi-hai...5808",
       "createdAt": "2026-12-07T08:07:24.872Z",
-      "lastUsedAt": "2026-12-07T20:36:27.077Z"
+      "lastUsedAt": "2026-12-08T06:49:34.650Z"
     },
     {
       "id": "65974404-6be5-42d5-bed0-11078b0362e2",
@@ -13290,7 +13298,7 @@
       "tokenHash": "0daf242e008cfc074b8c35086669cb976b313d92fb718b16b504f7cd53b0640e",
       "tokenPreview": "dms_the-gioi...f3b0",
       "createdAt": "2026-12-07T08:07:25.055Z",
-      "lastUsedAt": "2026-12-07T20:36:28.203Z"
+      "lastUsedAt": "2026-12-08T06:59:42.693Z"
     },
     {
       "id": "976c5b5b-e9ce-42b2-a6c9-b74a6e86f47f",
@@ -13320,6 +13328,44 @@
     }
   ],
   "ingestLogs": [
+    {
+      "id": "4b1ef773-13ac-4b25-8769-33c2b73467db",
+      "timestamp": "2026-12-08T07:04:16.080Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-vi-mo-va-quy-luat-van-vat",
+      "episodeCode": "COVER",
+      "episodeId": "c761a5d6-ffae-4292-a8cd-5f4460063a26",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Vi Mô & Quy Luật Vạn Vật",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "4ca11924-8c27-4255-a4a5-2c0238683cef",
+      "timestamp": "2026-12-08T06:59:42.740Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-that-ky-quac",
+      "episodeCode": "01",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
+      "id": "b9e40805-59c7-4269-be1a-e155319543d7",
+      "timestamp": "2026-12-08T06:49:34.689Z",
+      "source": "cli",
+      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
+      "episodeCode": "01",
+      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
+      "title": "Đường Hoàng Đạo Là Gì Trên Bầu Trời Thật? Hành Trình Mặt Trời Đi Qua Mười Hai Vùng Sao Trong Năm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
     {
       "id": "183f58cc-343b-44a9-842e-dd471ac89ebd",
       "timestamp": "2026-12-08T06:42:20.757Z",
@@ -13974,43 +14020,6 @@
         "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
-    },
-    {
-      "id": "65162111-1414-4097-857b-c5770687f31a",
-      "timestamp": "2026-12-07T19:50:07.605Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "04e44d7b-ed38-4394-8667-09a70aff0f9a",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "0250b249-04ce-45ea-98d2-e866cb75a6a3",
-      "timestamp": "2026-12-07T16:55:12.041Z",
-      "source": "cli",
-      "bookSlug": "nhung-ngon-den-ben-kia-bau-troi",
-      "episodeCode": "01",
-      "episodeId": "34090360-6cc7-4938-9444-70d17a7d20d8",
-      "title": "Mặt Trăng — Người bạn lặng lẽ giữ nhịp thủy triều cho biển cả",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
-    },
-    {
-      "id": "bd3fbe09-f27c-4ab3-88bb-8eae3a3e8197",
-      "timestamp": "2026-12-07T16:55:11.570Z",
-      "source": "cli",
-      "bookSlug": "chuyen-tau-dem",
-      "episodeCode": "01",
-      "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
-      "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
     }
   ]
 }
