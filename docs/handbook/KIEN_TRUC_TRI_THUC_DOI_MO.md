@@ -1,5 +1,5 @@
 # KIẾN TRÚC NỘI DUNG TỔNG THỂ & QUY HOẠCH DANH MỤC 10 NĂM — THƯ VIỆN ĐỒI MƠ (`v3.1`)
-### *"Định vị hẹp, tri thức rộng, triết lý sâu" · Audio-First & Bedtime-First · 8 Kệ Toàn Diện · 30 Dòng Nội Dung · 41 Bộ Sách*
+### *"Định vị hẹp, tri thức rộng, triết lý sâu" · Audio-First & Bedtime-First · 8 Kệ Toàn Diện · 30 Dòng Nội Dung · 37 Bộ Sách Gốc + Khung Tuyển Chọn Kinh Điển*
 
 | Thuộc tính Hồ sơ | Nội dung Định chuẩn |
 | :--- | :--- |
@@ -21,7 +21,7 @@ Thư viện Đồi Mơ không cạnh tranh trực diện với các nền tảng
 
 ### 1.2. Phân biệt Rạch ròi "Nghe trước giờ đi ngủ" với "Nội dung ru ngủ"
 1. **Không đóng khung ru ngủ máy móc:** Không bắt buộc mọi tác phẩm phải chậm đều, thủ thỉ một màu, kết thúc bằng cảnh nhân vật ngáp ngủ hay lặp lại lời chúc ngủ ngon công thức.
-2. **Đa dạng cơ chế tự sự (*Narrative Mechanics*):** Kết hợp khảo cứu kể chuyện, tiểu sử nhập vai, radio đối thoại triết học, trinh thám suy luận thanh lịch, khoa học viễn tưởng nhân văn, lịch sử vật nhỏ quanh giường và hành trình du hành âm thanh tĩnh lặng (*Chuyến Tàu Đêm*) cho những tối quá tải bài vở.
+2. **Đa dạng cơ chế tự sự (*Narrative Mechanics*):** Kết hợp khảo cứu kể chuyện, tiểu sử nhập vai, radio đối thoại triết học, giải mã bí ẩn thực chứng, lịch sử vật nhỏ quanh giường và đọc văn chương kinh điển toàn văn Việt Nam – Thế giới cho những tối cần lắng dịu.
 3. **Giải quyết sự phù hợp buổi tối bằng Khoa học Giấc ngủ & Công thái học Sản phẩm:**
    - **Củng cố trí nhớ phụ thuộc giấc ngủ (*Rasch & Born, 2013; Wilhelm et al., 2008*):** Tiếp nhận tự sự ở trạng thái thư giãn *trước* khi ngủ giúp não củng cố ký ức dài hạn trong pha ngủ sóng chậm (*Slow-Wave Sleep*), miễn là âm thanh **dừng hẳn trước khi não chớm vào pha ngủ N1**.
    - **Kiểm soát kích thích nhận thức trước ngủ (*Descending Arousal Curve — Bartel, Gradisar & Williamson, 2015*):** Thời lượng chuẩn **`14–20 phút/tập` (`~1.800–3.200 từ`)**; 3–5 phút cuối giải quyết trọn vẹn câu hỏi trong tập (**`Zero Cliffhanger`** — cấm bỏ lửng gây ức chế đòi nghe tiếp), âm lượng ấm đồng đều (`-16 LUFS` đến `-18 LUFS`), không tiếng động SFX giật mình, và khóa cứng mặc định **`defaultAutoNext: false` (`Hết tập dừng êm`)**.
@@ -102,7 +102,7 @@ flowchart TD
 
 ---
 
-## PHẦN 3. DANH MỤC CHÍNH THỨC 41 BỘ SÁCH ĐỒI MƠ (`v3.1`)
+## PHẦN 3. DANH MỤC CHÍNH THỨC 37 BỘ SÁCH ĐỒI MƠ (`v3.2` — Tinh gọn hư cấu tự sáng tác, chờ bổ sung Kinh điển Văn học Thế giới & Việt Nam)
 
 ### Kệ I — Thiên nhiên & Vũ trụ (`5 Bộ`)
 1. **`[ĐÃ MỞ XƯỞNG]` Lim và Vacci trong thế giới diệu kỳ** (`lim-va-me-vacci` · `I.3` · `6–10t` Khởi mở): `21/195` tập đồng thoại sinh học thực chứng qua 10 Cuốn tự nhiên.
@@ -111,55 +111,51 @@ flowchart TD
 4. **`[ĐÃ MỞ XƯỞNG]` Thế Giới Vi Mô & Quy Luật Vạn Vật** (`the-gioi-vi-mo-va-quy-luat-van-vat` · `I.4` · `10–18t`): Nghịch lý vật lý, hóa học đời thường và **tiểu sử bí mật của những vật dụng nhỏ quanh giường ngủ** (chiếc gối, kính cận, bút chì, khóa kéo...).
 5. **`[QUY HOẠCH MÙA 1]` Bốn Tỷ Năm Sự Sống** (`ban-giao-huong-bon-ty-nam` · `I.3` · `10–17t`): Lịch sử tiến hóa kịch tính từ tế bào đầu tiên dưới đáy biển nóng, kỷ nguyên khủng long, mạng lưới nấm rừng già đến chuỗi xoắn DNA.
 
-### Kệ II — Dòng chảy Nhân loại (`7 Bộ`)
+### Kệ II — Dòng chảy Nhân loại (`6 Bộ`)
 6. **`[ĐÃ MỞ XƯỞNG]` Giải Mã Các Nền Văn Minh** (`giai-ma-cac-nen-van-minh` · `II.1` · `11–18t`): Thám hiểm khảo cổ các nền văn minh cổ – trung đại qua những hiện vật ngủ yên dưới lòng đất.
 7. **`[ĐÃ MỞ XƯỞNG]` Những Khúc Quanh Lịch Sử** (`nhung-khuc-quanh-lich-su` · `II.2` · `10–18t`): Bước ngoặt định mệnh của lịch sử **Việt Nam (`50%`) & Thế giới (`50%`)** qua bằng chứng khảo cổ, thủy văn và địa chiến lược.
 8. **`[ĐÃ MỞ XƯỞNG]` Đèn Lồng Kể Chuyện Đất Việt** (`den-long-ke-chuyen-dat-viet` · `II.3` · `8–14t`): Bốn mùa quê hương, bàn tay nghệ nhân làng nghề cổ, phong tục và huyền tích dân gian Việt.
 9. **`[QUY HOẠCH MÙA 1]` Bản Đồ Văn Hóa Năm Châu** (`nhung-mai-nha-duoi-cung-bau-troi` · `II.4` · `9–16t`): Khảo cứu nhân học sống động về nếp nhà, bữa ăn, chợ phiên và lễ hội của các dân tộc từ Bắc Cực, thảo nguyên Mông Cổ tới Andes và Địa Trung Hải.
 10. **`[QUY HOẠCH MÙA 1]` Khi Họ Trạc Tuổi Mười Hai** (`khi-ho-trac-tuoi-muoi-hai` · `II.5` · `9–16t`): Tiểu sử nhập vai về tuổi niên thiếu đầy bỡ ngỡ và bước ngoặt tìm thấy lẽ sống của danh nhân **Việt Nam (`50%`: Hải Thượng Lãn Ông, Lê Quý Đôn, Yersin, Đặng Văn Ngữ, Lương Định Của...)** và **Thế giới (`50%`: Faraday, Marie Curie, Da Vinci, Darwin...)**.
 11. **`[QUY HOẠCH MÙA 1]` Những Con Đường Nối Thế Giới** (`nhung-con-duong-noi-the-gioi` · `II.1 + II.4` · `11–18t`): Lịch sử giao thương qua Con đường Tơ lụa, Hải trình Gia vị Đông Nam Á, thương cảng Óc Eo – Hội An và những tuyến đường đổi thay bản đồ nhân loại.
-12. **`[ƯU TIÊN ĐỢT 1]` Chuyến Tàu Đêm** (`chuyen-tau-dem` · `II.4 + VII.5` · `8–18t` Liên độ tuổi): Du hành âm thanh tĩnh lặng (*Atmospheric Slow Journeys — Nhịp Lắng Dịu*) dành riêng cho những tối quá tải bài vở: nhắm mắt đi trên toa tàu đêm qua đèo Hải Vân mưa bay, trực canh trên hải đăng Trường Sa, ghé xưởng làm đàn violin Cremona hay hiệu sách cổ ngày tuyết ở Kyoto (`50% Việt Nam : 50% Thế giới`).
 
 ### Kệ III — Thế giới Hôm nay (`4 Bộ`)
-13. **`[ĐÃ MỞ XƯỞNG]` Chiếc La Bàn Giữa Rừng Thông Tin** (`chiec-la-ban-giua-rung-thong-tin` · `III.1` · `10–16t`): Chuyên sâu thuần khiết về Internet, thuật toán gợi ý, trí tuệ nhân tạo, deepfake, sức đề kháng tin đồn và văn hóa an toàn số.
-14. **`[QUY HOẠCH MÙA 1]` Câu Chuyện Của Đồng Tiền** (`tu-chiec-vi-nho-ra-the-gioi-lon` · `III.2` · `9–16t`): Kinh tế học đời thường — lịch sử tiền tệ, giá trị sức lao động, lạm phát, tâm lý tiêu dùng và hành trình chuỗi cung ứng toàn cầu.
-15. **`[QUY HOẠCH MÙA 1]` Luật Chơi Của Xã Hội Văn Minh** (`luat-choi-cua-xa-hoi-van-minh` · `III.3` · `10–17t`): Qua những phiên tòa giả định và tình huống thực tế, giải thích bản chất luật pháp, công bằng, quyền trẻ em và trách nhiệm công dân.
-16. **`[QUY HOẠCH MÙA 1]` Một Ngày Trong Thế Giới Nghề Nghiệp** (`mot-ngay-trong-the-gioi-nghe-nghiep` · `III.4` · `11–18t`): Theo chân một ca làm việc thật của bác sĩ, kiến trúc sư, kỹ sư cầu đường, nhà khảo cổ, kỹ sư AI, nghệ nhân... để hiểu các nghề nghiệp giải quyết vấn đề gì cho xã hội.
+12. **`[ĐÃ MỞ XƯỞNG]` Chiếc La Bàn Giữa Rừng Thông Tin** (`chiec-la-ban-giua-rung-thong-tin` · `III.1` · `10–16t`): Chuyên sâu thuần khiết về Internet, thuật toán gợi ý, trí tuệ nhân tạo, deepfake, sức đề kháng tin đồn và văn hóa an toàn số.
+13. **`[QUY HOẠCH MÙA 1]` Câu Chuyện Của Đồng Tiền** (`tu-chiec-vi-nho-ra-the-gioi-lon` · `III.2` · `9–16t`): Kinh tế học đời thường — lịch sử tiền tệ, giá trị sức lao động, lạm phát, tâm lý tiêu dùng và hành trình chuỗi cung ứng toàn cầu.
+14. **`[QUY HOẠCH MÙA 1]` Luật Chơi Của Xã Hội Văn Minh** (`luat-choi-cua-xa-hoi-van-minh` · `III.3` · `10–17t`): Qua những phiên tòa giả định và tình huống thực tế, giải thích bản chất luật pháp, công bằng, quyền trẻ em và trách nhiệm công dân.
+15. **`[QUY HOẠCH MÙA 1]` Một Ngày Trong Thế Giới Nghề Nghiệp** (`mot-ngay-trong-the-gioi-nghe-nghiep` · `III.4` · `11–18t`): Theo chân một ca làm việc thật của bác sĩ, kiến trúc sư, kỹ sư cầu đường, nhà khảo cổ, kỹ sư AI, nghệ nhân... để hiểu các nghề nghiệp giải quyết vấn đề gì cho xã hội.
 
 ### Kệ IV — Hiểu mình & Trưởng thành (`4 Bộ`)
-17. **`[ĐÃ MỞ XƯỞNG]` Mùa Cây Thay Lá Mới** (`mua-cay-thay-la-moi` · `IV.1` · `9–14t`): Chuyên sâu y sinh học ấm áp về cơ thể dậy thì, tái cấu trúc bộ não tuổi 12, đồng hồ sinh học giấc ngủ và bảo vệ sức bền thể chất.
-18. **`[QUY HOẠCH MÙA 1]` Thế Giới Bên Trong Mình** (`the-gioi-ben-trong-minh` · `IV.2` · `11–18t`): Tâm lý học thiếu niên không phán xét — đọc tên sự cô đơn, áp lực so sánh, nỗi sợ thất bại, xây dựng lòng tự trọng và bản lĩnh nội tâm.
-19. **`[QUY HOẠCH MÙA 1]` Giữa Mình Với Mọi Người** (`nhung-chiec-cau-giua-chung-ta` · `IV.3` · `10–17t`): Kể đa điểm nhìn về tình bạn, áp lực đám đông, cách giữ ranh giới cá nhân, rung động đầu đời và sự thấu hiểu hai thế hệ trong gia đình.
-20. **`[QUY HOẠCH MÙA 1]` Nghệ Thuật Tự Học & Tập Trung** (`la-ban-cua-nguoi-tu-chu` · `IV.4` · `10–17t`): Khoa học thần kinh về sự tập trung sâu, cơ chế ghi nhớ dài hạn không học vẹt, cách đặt câu hỏi tự học và rèn thói quen tự chủ.
+16. **`[ĐÃ MỞ XƯỞNG]` Mùa Cây Thay Lá Mới** (`mua-cay-thay-la-moi` · `IV.1` · `9–14t`): Chuyên sâu y sinh học ấm áp về cơ thể dậy thì, tái cấu trúc bộ não tuổi 12, đồng hồ sinh học giấc ngủ và bảo vệ sức bền thể chất.
+17. **`[QUY HOẠCH MÙA 1]` Thế Giới Bên Trong Mình** (`the-gioi-ben-trong-minh` · `IV.2` · `11–18t`): Tâm lý học thiếu niên không phán xét — đọc tên sự cô đơn, áp lực so sánh, nỗi sợ thất bại, xây dựng lòng tự trọng và bản lĩnh nội tâm.
+18. **`[QUY HOẠCH MÙA 1]` Giữa Mình Với Mọi Người** (`nhung-chiec-cau-giua-chung-ta` · `IV.3` · `10–17t`): Kể đa điểm nhìn về tình bạn, áp lực đám đông, cách giữ ranh giới cá nhân, rung động đầu đời và sự thấu hiểu hai thế hệ trong gia đình.
+19. **`[QUY HOẠCH MÙA 1]` Nghệ Thuật Tự Học & Tập Trung** (`la-ban-cua-nguoi-tu-chu` · `IV.4` · `10–17t`): Khoa học thần kinh về sự tập trung sâu, cơ chế ghi nhớ dài hạn không học vẹt, cách đặt câu hỏi tự học và rèn thói quen tự chủ.
 
 ### Kệ V — Đời sống & Thực hành (`5 Bộ`)
-21. **`[ĐÃ MỞ XƯỞNG]` Tiểu Hạt Dẻ Thích Ăn Vụng** (`tieu-hat-de-thich-an-vung` · `V.1` · `8–15t`): `23` tập truyện góc bếp đa văn hóa và hóa lý thực phẩm qua đôi mắt chú mèo tai cụp.
-22. **`[QUY HOẠCH MÙA 1]` Lịch Sử Muối, Trà & Gia Vị** (`lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi` · `V.1 + II.4` · `9–17t`): Hành trình văn hóa và hàng hải của muối, trà, tiêu, quế, cacao, nước mắm — những nguyên liệu định hình lịch sử bàn ăn Việt Nam và thế giới.
-23. **`[QUY HOẠCH MÙA 1]` Đôi Tay Khéo & Không Gian Sống** (`goc-nho-tinh-tuom-va-doi-tay-tao-tac` · `V.2` · `8–15t`): Niềm vui tự tay trồng cây, sửa vật dụng nhỏ, làm đồ thủ công mộc mạc và sắp xếp góc học tập thoáng đãng.
-24. **`[QUY HOẠCH MÙA 1]` Bình Tĩnh Xoay Xở Giữa Đời Thực** (`binh-tinh-xoay-xo-giua-doi-thuc` · `V.3` · `9–16t`): Cẩm nang tình huống về an toàn và tự lập — sơ cứu cơ bản, xử lý khi lạc đường, an toàn điện/lửa/nước, ứng phó thiên tai và tự bảo vệ nơi công cộng.
-25. **`[QUY HOẠCH MÙA 1]` Phía Sau Vạch Đích** (`phia-sau-vach-dich` · `V.4` · `9–17t`): Những câu chuyện có thật về ý chí, chiến thuật và lòng cao thượng trên sân cỏ, đường chạy Olympic, đỉnh núi cao và bàn cờ vua.
+20. **`[ĐÃ MỞ XƯỞNG]` Tiểu Hạt Dẻ Thích Ăn Vụng** (`tieu-hat-de-thich-an-vung` · `V.1` · `8–15t`): `23` tập truyện góc bếp đa văn hóa và hóa lý thực phẩm qua đôi mắt chú mèo tai cụp.
+21. **`[QUY HOẠCH MÙA 1]` Lịch Sử Muối, Trà & Gia Vị** (`lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi` · `V.1 + II.4` · `9–17t`): Hành trình văn hóa và hàng hải của muối, trà, tiêu, quế, cacao, nước mắm — những nguyên liệu định hình lịch sử bàn ăn Việt Nam và thế giới.
+22. **`[QUY HOẠCH MÙA 1]` Đôi Tay Khéo & Không Gian Sống** (`goc-nho-tinh-tuom-va-doi-tay-tao-tac` · `V.2` · `8–15t`): Niềm vui tự tay trồng cây, sửa vật dụng nhỏ, làm đồ thủ công mộc mạc và sắp xếp góc học tập thoáng đãng.
+23. **`[QUY HOẠCH MÙA 1]` Bình Tĩnh Xoay Xở Giữa Đời Thực** (`binh-tinh-xoay-xo-giua-doi-thuc` · `V.3` · `9–16t`): Cẩm nang tình huống về an toàn và tự lập — sơ cứu cơ bản, xử lý khi lạc đường, an toàn điện/lửa/nước, ứng phó thiên tai và tự bảo vệ nơi công cộng.
+24. **`[QUY HOẠCH MÙA 1]` Phía Sau Vạch Đích** (`phia-sau-vach-dich` · `V.4` · `9–17t`): Những câu chuyện có thật về ý chí, chiến thuật và lòng cao thượng trên sân cỏ, đường chạy Olympic, đỉnh núi cao và bàn cờ vua.
 
 ### Kệ VI — Tư duy & Triết học (`4 Bộ`)
-26. **`[ĐÃ MỞ XƯỞNG]` 1001 Chuyện Để Nghĩ** (`1001-chuyen-de-nghi` · `VI.1` · `11–18t`): Radio Đồi Mơ 21:00 cùng Giáo sư Cú giải đáp 50 câu hỏi nhân sinh, đạo đức và lựa chọn không có trong đề thi.
-27. **`[QUY HOẠCH MÙA 1]` Đối Thoại Cùng Các Triết Gia** (`nhung-la-thu-tu-khu-vuon-triet-hoc` · `VI.1` · `11–18t`): Hành trình lịch sử tư tưởng đối thoại Đông – Tây từ Đức Phật, Khổng Tử, Lão Tử, Nguyễn Trãi tới Socrates, Aristotle và triết học Khắc kỷ.
-28. **`[QUY HOẠCH MÙA 1]` Bẫy Tư Duy & Ngụy Biện** (`chiec-kinh-lup-cua-tri-oc` · `VI.2` · `10–17t`): Giải phẫu các thiên kiến nhận thức và lỗi ngụy biện phổ biến nhất trong trường học, quảng cáo, mạng xã hội và tranh luận đời thường.
-29. **`[QUY HOẠCH MÙA 1]` Tư Duy Toán Học & Xác Suất** (`nhung-con-so-ke-chuyen-dem` · `VI.3` · `10–17t`): Vẻ đẹp của toán học không công thức — số 0, mật mã học, hình học tự nhiên, nghịch lý thống kê và tư duy xác suất giúp ra quyết định sáng suốt.
+25. **`[ĐÃ MỞ XƯỞNG]` 1001 Chuyện Để Nghĩ** (`1001-chuyen-de-nghi` · `VI.1` · `11–18t`): Radio Đồi Mơ 21:00 cùng Giáo sư Cú giải đáp 50 câu hỏi nhân sinh, đạo đức và lựa chọn không có trong đề thi.
+26. **`[QUY HOẠCH MÙA 1]` Đối Thoại Cùng Các Triết Gia** (`nhung-la-thu-tu-khu-vuon-triet-hoc` · `VI.1` · `11–18t`): Hành trình lịch sử tư tưởng đối thoại Đông – Tây từ Đức Phật, Khổng Tử, Lão Tử, Nguyễn Trãi tới Socrates, Aristotle và triết học Khắc kỷ.
+27. **`[QUY HOẠCH MÙA 1]` Bẫy Tư Duy & Ngụy Biện** (`chiec-kinh-lup-cua-tri-oc` · `VI.2` · `10–17t`): Giải phẫu các thiên kiến nhận thức và lỗi ngụy biện phổ biến nhất trong trường học, quảng cáo, mạng xã hội và tranh luận đời thường.
+28. **`[QUY HOẠCH MÙA 1]` Tư Duy Toán Học & Xác Suất** (`nhung-con-so-ke-chuyen-dem` · `VI.3` · `10–17t`): Vẻ đẹp của toán học không công thức — số 0, mật mã học, hình học tự nhiên, nghịch lý thống kê và tư duy xác suất giúp ra quyết định sáng suốt.
 
-### Kệ VII — Văn chương & Nghệ thuật (`7 Bộ`)
-30. **`[ĐÃ MỞ XƯỞNG]` Hạt Giống Trong Từng Tiếng Nói** (`hat-giong-trong-tung-tieng-noi` · `VII.4` · `9–16t`): Chuyên sâu từ nguyên tiếng Việt, từ láy, ca dao lục bát, thi ca Việt Nam qua các thời kỳ và nghệ thuật lắng nghe – trò chuyện.
-31. **`[ĐÃ MỞ XƯỞNG]` Thanh Âm, Sắc Màu & Nghệ Thuật Sống** (`thanh-am-sac-mau-va-nghe-thuat-song` · `VII.5` · `10–18t`): Thường thức âm nhạc cổ điển – dân gian, câu chuyện đằng sau các bức danh họa, kiến trúc và điện ảnh.
-32. **`[ĐANG TRIỂN KHAI XƯỞNG]` GU. — Thời Trang, Màu Sắc & Nghệ Thuật Phong Cách** (`gu-thoi-trang-va-phong-cach` · `VII.5 + V.2` · `11–18t`): Giáo dục thẩm mỹ cá nhân, quy luật màu sắc – chất liệu, lịch sử trang phục và phong cách sống tinh tế (`8 Phần · 64 Chương`).
-33. **`[QUY HOẠCH MÙA 1]` Thần Thoại & Sử Thi Thế Giới** (`nhung-huyen-thoai-thuo-binh-minh` · `VII.1` · `9–16t`): Thần thoại Hy Lạp, Bắc Âu, Ai Cập, Ấn Độ và sử thi Đông Nam Á – Việt Nam kể lại bằng ngôn ngữ văn chương sang trọng.
-34. **`[QUY HOẠCH MÙA 1]` Tuyển Tập Truyện Ngắn Kinh Điển** (`den-khuya-doc-truyen-kinh-dien` · `VII.2` · `9–18t`): Tuyển chọn kiệt tác *Public Domain* **Việt Nam (`50%`: Thạch Lam, Thanh Tịnh, Nguyễn Khuyến, truyện xưa chọn lọc...)** và **Thế giới (`50%`: O. Henry, Andersen, Wilde, Chekhov, Tagore...)** biên tập vừa vặn 18 phút nghe đêm.
-35. **`[QUY HOẠCH MÙA 1]` Thị Trấn Ngoài Bản Đồ** (`bien-nien-su-xu-mu-suong` · `VII.3` · `9–15t`): Truyện phiêu lưu kỳ ảo dài kỳ nguyên bản Đồi Mơ — thế giới giàu trí tưởng tượng với cấu trúc mỗi tập khép kín êm dịu (`Zero Cliffhanger`).
-36. **`[QUY HOẠCH MÙA 1]` Trạm Không Gian Số 9** (`tram-khong-gian-so-9` · `VII.3 + I.1` · `10–17t`): Khoa học viễn tưởng nhân văn (*Humanistic Sci-Fi*) xoay quanh một trạm nghiên cứu không gian bảo tồn hạt giống Trái Đất — kết hợp vật lý vũ trụ thực chứng và suy ngẫm sâu lắng về con người.
+### Kệ VII — Văn chương & Nghệ thuật (`5 Bộ Gốc + Ngăn Kinh Điển Việt Nam & Thế Giới`)
+29. **`[ĐÃ MỞ XƯỞNG]` Hạt Giống Trong Từng Tiếng Nói** (`hat-giong-trong-tung-tieng-noi` · `VII.4` · `9–16t`): Chuyên sâu từ nguyên tiếng Việt, từ láy, ca dao lục bát, thi ca Việt Nam qua các thời kỳ và nghệ thuật lắng nghe – trò chuyện.
+30. **`[ĐÃ MỞ XƯỞNG]` Thanh Âm, Sắc Màu & Nghệ Thuật Sống** (`thanh-am-sac-mau-va-nghe-thuat-song` · `VII.5` · `10–18t`): Thường thức âm nhạc cổ điển – dân gian, câu chuyện đằng sau các bức danh họa, kiến trúc và điện ảnh.
+31. **`[ĐANG TRIỂN KHAI XƯỞNG]` GU. — Thời Trang, Màu Sắc & Nghệ Thuật Phong Cách** (`gu-thoi-trang-va-phong-cach` · `VII.5 + V.2` · `11–18t`): Giáo dục thẩm mỹ cá nhân, quy luật màu sắc – chất liệu, lịch sử trang phục và phong cách sống tinh tế (`8 Phần · 64 Chương`).
+32. **`[QUY HOẠCH MÙA 1]` Thần Thoại & Sử Thi Thế Giới** (`nhung-huyen-thoai-thuo-binh-minh` · `VII.1` · `9–16t`): Thần thoại Hy Lạp, Bắc Âu, Ai Cập, Ấn Độ và sử thi Đông Nam Á – Việt Nam kể lại bằng ngôn ngữ văn chương sang trọng.
+33. **`[QUY HOẠCH MÙA 1]` Tuyển Tập Truyện Ngắn Kinh Điển** (`den-khuya-doc-truyen-kinh-dien` · `VII.2` · `9–18t`): Tuyển chọn kiệt tác *Public Domain* **Việt Nam (`50%`: Thạch Lam, Thanh Tịnh, Nguyễn Khuyến, truyện xưa chọn lọc...)** và **Thế giới (`50%`: O. Henry, Andersen, Wilde, Chekhov, Tagore...)** biên tập vừa vặn 18 phút nghe đêm.
 
-### Kệ VIII — Giải trí & Kỳ thú (`5 Bộ`)
-37. **`[ƯU TIÊN ĐỢT 1]` Tiếng Cười Dưới Tán Sồi** (`tieng-cuoi-duoi-tan-soi` · `VIII.1` · `8–16t`): Truyện cười thông minh dân gian **Việt Nam (`50%`: Trạng Quỳnh, Bác Ba Phi, tiếu lâm trí tuệ, chuyện hóm hỉnh học trò)** và **Thế giới (`50%`: Nasreddin, giai thoại danh nhân dí dỏm)** xả sạch mệt mỏi cuối ngày.
-38. **`[ƯU TIÊN ĐỢT 1]` Câu Lạc Bộ Thám Tử Đêm Khuya** (`cau-lac-bo-tham-tu-dem-khuya` · `VIII.2` · `9–16t`): Những vụ án suy luận logic thanh lịch (mật thư thất lạc, hiện vật biến mất trong bảo tàng, lời khai mâu thuẫn — tuyệt đối 0 máu me kinh dị), người nghe nhắm mắt suy luận cùng nhóm thám tử trẻ.
-39. **`[QUY HOẠCH MÙA 1]` Hồ Sơ Những Bí Ẩn Chưa Khép Lại** (`ho-so-nhung-bi-an-chua-khep-lai` · `VIII.2 + I.2` · `10–18t`): Giải mã các bí ẩn lịch sử và tự nhiên kỳ thú (Bản thảo Voynich, tượng đá đảo Phục Sinh, cơ chế Antikythera, di chỉ cổ dưới đáy biển...) bằng tư duy khoa học thực chứng.
-40. **`[ƯU TIÊN ĐỢT 1]` 12 Chòm Sao & 12 Con Giáp** (`muoi-hai-chom-sao-va-con-giap-ke-chuyen` · `VIII.3` · `9–17t`): Truyền thuyết bầu trời 12 cung hoàng đạo phương Tây, 12 con giáp & 24 tiết khí phương Đông cùng tâm lý học tính cách tích cực giúp thấu hiểu bản thân và bao dung với bạn bè (**0% bói toán mê tín hay hù dọa vận hạn**).
-41. **`[QUY HOẠCH MÙA 1]` Thế Giới Thật Kỳ Quặc!** (`the-gioi-that-ky-quac` · `VIII.4` · `8–16t`): Những phát minh tình cờ làm đổi thay đời sống, kỷ lục sinh học khó tin và chuyện hậu trường sinh ra Lego, cờ vua, Doraemon, Studio Ghibli...
+### Kệ VIII — Giải trí & Kỳ thú (`4 Bộ`)
+34. **`[ƯU TIÊN ĐỢT 1]` Tiếng Cười Dưới Tán Sồi** (`tieng-cuoi-duoi-tan-soi` · `VIII.1` · `8–16t`): Truyện cười thông minh dân gian **Việt Nam (`50%`: Trạng Quỳnh, Bác Ba Phi, tiếu lâm trí tuệ, chuyện hóm hỉnh học trò)** và **Thế giới (`50%`: Nasreddin, giai thoại danh nhân dí dỏm)** xả sạch mệt mỏi cuối ngày.
+35. **`[QUY HOẠCH MÙA 1]` Hồ Sơ Những Bí Ẩn Chưa Khép Lại** (`ho-so-nhung-bi-an-chua-khep-lai` · `VIII.2 + I.2` · `10–18t`): Giải mã các bí ẩn lịch sử và tự nhiên kỳ thú (Bản thảo Voynich, tượng đá đảo Phục Sinh, cơ chế Antikythera, di chỉ cổ dưới đáy biển...) bằng tư duy khoa học thực chứng.
+36. **`[ƯU TIÊN ĐỢT 1]` 12 Chòm Sao & 12 Con Giáp** (`muoi-hai-chom-sao-va-con-giap-ke-chuyen` · `VIII.3` · `9–17t`): Truyền thuyết bầu trời 12 cung hoàng đạo phương Tây, 12 con giáp & 24 tiết khí phương Đông cùng tâm lý học tính cách tích cực giúp thấu hiểu bản thân và bao dung với bạn bè (**0% bói toán mê tín hay hù dọa vận hạn**).
+37. **`[QUY HOẠCH MÙA 1]` Thế Giới Thật Kỳ Quặc!** (`the-gioi-that-ky-quac` · `VIII.4` · `8–16t`): Những phát minh tình cờ làm đổi thay đời sống, kỷ lục sinh học khó tin và chuyện hậu trường sinh ra Lego, cờ vua, Doraemon, Studio Ghibli...
 
 ---
 
@@ -169,7 +165,7 @@ flowchart TD
 
 | Nhóm Nhu cầu Buổi tối | Tỷ trọng | Bộ sách Mũi nhọn Đặt hàng Xưởng Đợt 1 (`5–8 tập Audio 48kHz/bộ`) | Vai trò Chiến lược |
 | :--- | :-: | :--- | :--- |
-| **1. Bộ Tứ Mở Màn Kệ VIII & Du Hành Đêm** | **`35%`** *(~22 tập)* | • **Câu Lạc Bộ Thám Tử Đêm Khuya (`VIII.2`):** `6` tập<br>• **12 Chòm Sao & 12 Con Giáp (`VIII.3`):** `6` tập<br>• **Tiếng Cười Dưới Tán Sồi (`VIII.1`):** `5` tập<br>• **Chuyến Tàu Đêm (`II.4`):** `5` tập | **Phễu thu hút tự nhiên & Xả căng thẳng tối muộn**: Thắp sáng Kệ VIII đang trống và cung cấp lựa chọn nghe thư giãn tức thì sau giờ học. |
+| **1. Mở Màn Kệ VIII & Văn Chương Kinh Điển** | **`35%`** *(~22 tập)* | • **12 Chòm Sao & 12 Con Giáp (`VIII.3`):** `6` tập<br>• **Tiếng Cười Dưới Tán Sồi (`VIII.1`):** `5` tập<br>• **Hồ Sơ Những Bí Ẩn Chưa Khép Lại (`VIII.2`):** `5` tập<br>• **Tuyển Tập / Đầu sách Kinh điển VH Thế giới & Việt Nam (`VII.2`):** `6` tập | **Phễu thu hút tự nhiên & Xả căng thẳng tối muộn**: Thắp sáng Kệ VIII và đưa các tác phẩm văn chương kinh điển vào phục vụ giờ nghe tối. |
 | **2. Khám phá Vũ trụ, Văn minh & Đất Việt** | **`30%`** *(~18 tập)* | • **Những Ngọn Đèn Bên Kia Bầu Trời (`I.1`):** `5` tập<br>• **Giải Mã Các Nền Văn Minh (`II.1`):** nâng lên `6` tập<br>• **Những Khúc Quanh Lịch Sử (`II.2`)** & **Đèn Lồng Đất Việt (`II.3`):** `4` tập/bộ | **Trụ cột Tò mò & Bản sắc**: Kết nối đối thoại Đông – Tây và trải nghiệm nghe chung liên độ tuổi trong gia đình. |
 | **3. Hiểu mình, Tư duy & Câu hỏi lớn** | **`20%`** *(~12 tập)* | • **1001 Chuyện Để Nghĩ (`VI.1` — Giáo sư Cú):** nâng lên `8` tập<br>• **Mùa Cây Thay Lá Mới (`IV.1`):** `5` tập đầu | **Điểm tựa Tâm hồn**: Đồng hành tin cậy cùng tuổi dậy thì và chuyển cấp. |
 | **4. Thế giới Số & Thẩm mỹ Đương đại** | **`15%`** *(~8 tập)* | • **Chiếc La Bàn Giữa Rừng Thông Tin (`III.1`):** `5` tập đầu (Internet, Thuật toán, AI)<br>• **GU. (`VII.5`):** nghiệm thu Pilot `3` tập + `1` dẫn nhập | **Bản lĩnh Thời đại**: Nuôi dưỡng sức đề kháng thông tin số và gu thẩm mỹ cá nhân. |

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
@@ -21,9 +21,14 @@ import {
   formatBookAvailabilityLabel,
   formatBookCompactEyebrow,
   FOYER_HERO_ART,
+  getCuratedCompactLabel,
   isBookPurelyPlanned,
+  isCuratedLibraryBook,
   LIBRARY_HALLS,
+  LIBRARY_LINE_FILTER_PILLS,
   LibraryHallSlug,
+  LibraryLineFilterKey,
+  matchesLibraryLineFilter,
   resolveBookHalls,
   sortBooksAudioFirst
 } from '@/lib/halls';
@@ -60,17 +65,55 @@ export default function BooksShelfPage() {
     playEpisode
   } = useLibraryPlayer();
   const [query, setQuery] = useState('');
+  const [lineFilter, setLineFilter] = useState<LibraryLineFilterKey>('ALL');
   const [selectedHallSlug, setSelectedHallSlug] = useState<LibraryHallSlug | 'ALL'>('ALL');
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
   const [audioOnly, setAudioOnly] = useState(false);
   const [showPlannedSection, setShowPlannedSection] = useState(true);
 
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const rawLine = params.get('line');
+      if (rawLine === 'original' || rawLine === 'curated') {
+        setLineFilter(rawLine);
+      }
+    } catch {}
+  }, []);
+
+  const handleLineFilterChange = (next: LibraryLineFilterKey) => {
+    setLineFilter(next);
+    try {
+      const url = new URL(window.location.href);
+      if (next === 'ALL') {
+        url.searchParams.delete('line');
+      } else {
+        url.searchParams.set('line', next);
+      }
+      window.history.replaceState({}, '', url.toString());
+    } catch {}
+  };
+
+  const lineCounts = useMemo(() => {
+    let original = 0;
+    let curated = 0;
+    for (const b of books) {
+      if (isCuratedLibraryBook(b)) curated += 1;
+      else original += 1;
+    }
+    return { original, curated };
+  }, [books]);
+
   const activeHalls = useMemo(
     () =>
       LIBRARY_HALLS.filter((hall) =>
-        books.some((b) => resolveBookHalls(b).some((bh) => bh.slug === hall.slug))
+        books.some(
+          (b) =>
+            matchesLibraryLineFilter(b, lineFilter) &&
+            resolveBookHalls(b).some((bh) => bh.slug === hall.slug)
+        )
       ),
-    [books]
+    [books, lineFilter]
   );
 
   const normalizedQuery = normalizeSearch(query);
@@ -78,6 +121,7 @@ export default function BooksShelfPage() {
   const filteredBooks = useMemo(() => {
     return sortBooksAudioFirst(
       books.filter((book) => {
+        if (!matchesLibraryLineFilter(book, lineFilter)) return false;
         if (audioOnly && !bookHasPublishedAudio(book)) return false;
         if (!matchesAudienceFilter(book, audienceFilter)) return false;
         if (
@@ -90,7 +134,7 @@ export default function BooksShelfPage() {
         return matchesBookKnowledgeQuery(book, normalizedQuery);
       })
     );
-  }, [audioOnly, audienceFilter, books, normalizedQuery, selectedHallSlug]);
+  }, [audioOnly, audienceFilter, books, lineFilter, normalizedQuery, selectedHallSlug]);
 
   const openedBooks = useMemo(
     () => filteredBooks.filter((b) => !isBookPurelyPlanned(b)),
@@ -234,8 +278,50 @@ export default function BooksShelfPage() {
         )}
       </div>
 
+      {/* 2-Line Library Switcher (Sách Đồi Mơ / Đồi Mơ Giới thiệu) */}
+      <div
+        role="group"
+        aria-label="Lọc theo dòng sách Thư viện"
+        className="flex flex-wrap items-center gap-2"
+      >
+        {LIBRARY_LINE_FILTER_PILLS.map((pill) => {
+          const active = lineFilter === pill.key;
+          const count =
+            pill.key === 'ALL'
+              ? books.length
+              : pill.key === 'original'
+                ? lineCounts.original
+                : lineCounts.curated;
+          return (
+            <button
+              key={pill.key}
+              type="button"
+              aria-pressed={active}
+              onClick={() => handleLineFilterChange(pill.key)}
+              style={{
+                backgroundColor: active
+                  ? pill.key === 'curated'
+                    ? 'var(--accent-warm)'
+                    : 'var(--accent-primary)'
+                  : 'var(--bg-elevated)',
+                color: active ? 'var(--accent-primary-fg)' : 'var(--text-primary)',
+                border: '1px solid var(--border-hairline)'
+              }}
+              className="h-9 px-3.5 rounded-[8px] text-[11.5px] font-semibold inline-flex items-center gap-1.5 cursor-pointer transition hover:opacity-90"
+            >
+              <span>{pill.shortLabel}</span>
+              <span className="text-[10.5px] opacity-85 tabular-nums">({count})</span>
+            </button>
+          );
+        })}
+      </div>
+
       {/* Audience & Audio Filter Pills */}
-      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
+      <div
+        role="group"
+        aria-label="Lọc theo độ tuổi và định dạng Audio"
+        className="flex flex-wrap items-center gap-2"
+      >
         {AUDIENCE_FILTER_PILLS.map((pill) => {
           const active = audienceFilter === pill.key;
           return (
@@ -339,12 +425,13 @@ export default function BooksShelfPage() {
             type="button"
             onClick={() => {
               setQuery('');
+              handleLineFilterChange('ALL');
               setSelectedHallSlug('ALL');
               setAudienceFilter('ALL');
               setAudioOnly(false);
             }}
             style={{ color: 'var(--accent-primary)' }}
-            className="text-xs font-semibold underline"
+            className="text-xs font-semibold underline cursor-pointer"
           >
             Hiển thị lại toàn bộ tủ sách
           </button>
@@ -368,27 +455,40 @@ export default function BooksShelfPage() {
               )}
 
               <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
-                {openedBooks.map((book) => (
-                  <Link
-                    key={book.id}
-                    href={`/books/${book.slug}`}
-                    className="block space-y-1.5"
-                  >
-                    <BookCover
-                      src={book.coverUrl}
-                      alt={book.title}
-                      focalPoint={book.coverFocalPoint}
-                      preset={book.themePreset}
-                      codeLabel={book.knowledgeMeta?.primaryLine}
-                    />
-                    <h3
-                      className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                      style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                {openedBooks.map((book) => {
+                  const curatedTag = getCuratedCompactLabel(book);
+                  return (
+                    <Link
+                      key={book.id}
+                      href={`/books/${book.slug}`}
+                      className="block space-y-1.5"
                     >
-                      {vnFlow(book.title, 'compact')}
-                    </h3>
-                  </Link>
-                ))}
+                      <BookCover
+                        src={book.coverUrl}
+                        alt={book.title}
+                        focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
+                      />
+                      <div className="space-y-0.5">
+                        <h3
+                          className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                          style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                        >
+                          {vnFlow(book.title, 'compact')}
+                        </h3>
+                        {curatedTag && (
+                          <p
+                            className="text-[11px] truncate"
+                            style={{ color: 'var(--accent-warm-text)' }}
+                          >
+                            {book.author ? `${book.author} · Đồi Mơ giới thiệu` : curatedTag}
+                          </p>
+                        )}
+                      </div>
+                    </Link>
+                  );
+                })}
               </div>
             </section>
           )}
@@ -432,27 +532,40 @@ export default function BooksShelfPage() {
 
               {showPlannedSection && (
                 <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
-                  {plannedBooks.map((book) => (
-                    <Link
-                      key={book.id}
-                      href={`/books/${book.slug}`}
-                      className="block space-y-1.5"
-                    >
-                      <BookCover
-                        src={book.coverUrl}
-                        alt={book.title}
-                        focalPoint={book.coverFocalPoint}
-                        preset={book.themePreset}
-                        codeLabel={book.knowledgeMeta?.primaryLine}
-                      />
-                      <h3
-                        className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                        style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                  {plannedBooks.map((book) => {
+                    const curatedTag = getCuratedCompactLabel(book);
+                    return (
+                      <Link
+                        key={book.id}
+                        href={`/books/${book.slug}`}
+                        className="block space-y-1.5"
                       >
-                        {vnFlow(book.title, 'compact')}
-                      </h3>
-                    </Link>
-                  ))}
+                        <BookCover
+                          src={book.coverUrl}
+                          alt={book.title}
+                          focalPoint={book.coverFocalPoint}
+                          preset={book.themePreset}
+                          codeLabel={book.knowledgeMeta?.primaryLine}
+                        />
+                        <div className="space-y-0.5">
+                          <h3
+                            className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          >
+                            {vnFlow(book.title, 'compact')}
+                          </h3>
+                          {curatedTag && (
+                            <p
+                              className="text-[11px] truncate"
+                              style={{ color: 'var(--accent-warm-text)' }}
+                            >
+                              {book.author ? `${book.author} · Đồi Mơ giới thiệu` : curatedTag}
+                            </p>
+                          )}
+                        </div>
+                      </Link>
+                    );
+                  })}
                 </div>
               )}
             </section>

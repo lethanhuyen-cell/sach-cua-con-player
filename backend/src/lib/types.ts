@@ -118,7 +118,8 @@ export type NarrativeForm =
   | 'trinh-tham-bi-an'
   | 'bieu-tuong-van-hoa';
 
-export type ClassicShelfKind = 'original' | 'vietnam_classic' | 'world_classic';
+export type ClassicShelfKind = 'original' | 'curated' | 'vietnam_classic' | 'world_classic';
+export type LibraryLineKind = 'original' | 'curated';
 
 export interface CuriosityTrailLink {
   targetEpisodeId: string;

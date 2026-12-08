@@ -1026,18 +1026,18 @@ export function AdminBookEditorClient({
             >
               <div>
                 <p className="text-xs font-semibold font-editorial">
-                  Phân ngăn Kinh điển &amp; Ấn hiệu “Những Đêm Đọc Sách Cùng Đồi Mơ”
+                  Phân loại 2 Dòng Thư viện: “Sách Đồi Mơ” &amp; “Đồi Mơ Giới thiệu”
                 </p>
                 <p className="text-[11px] mt-0.5" style={{ color: 'var(--text-secondary)' }}>
-                  Tách bạch Tác phẩm Nguyên bản Đồi Mơ với Kinh điển Việt Nam &amp; Thế giới trên Kệ Văn chương; điền Mùa đọc để tự động bật sáng chuyên mục ngoài Sảnh chính (áp dụng xuyên kệ cho cả Sử học Kệ II, Minh triết Kệ VI).
+                  Tách bạch rõ tác phẩm nguyên bản do Đồi Mơ sáng tác/khảo cứu với các tác phẩm kinh điển &amp; sách hay Việt Nam – Thế giới do Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm trên Sảnh chính và toàn bộ 8 Kệ.
                 </p>
               </div>
 
               <div>
                 <label className="block font-medium mb-1.5">
-                  Ngăn tư cách tác phẩm (Kệ Văn chương &amp; Nghệ thuật)
+                  Dòng sách &amp; Tư cách tác phẩm
                 </label>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {CLASSIC_SHELF_OPTIONS.map((opt) => {
                     const active = classicShelf === opt.value;
                     return (

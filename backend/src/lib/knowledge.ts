@@ -459,21 +459,27 @@ export const CLASSIC_SHELF_OPTIONS: {
 }[] = [
   {
     value: 'original',
-    label: 'Tác phẩm Nguyên bản Đồi Mơ',
-    shortLabel: 'Nguyên bản Đồi Mơ',
-    hint: 'Sáng tác hư cấu, tiếng Việt, cảm thụ nghệ thuật và các tuyển tập do Đồi Mơ biên soạn'
+    label: 'Sách Đồi Mơ',
+    shortLabel: 'Sách Đồi Mơ',
+    hint: 'Tác phẩm sáng tác, khảo cứu và kể mới nguyên bản của đội ngũ Đồi Mơ'
+  },
+  {
+    value: 'curated',
+    label: 'Đồi Mơ Giới thiệu · Tuyển chọn chung',
+    shortLabel: 'Đồi Mơ giới thiệu',
+    hint: 'Tuyển tập liên văn hóa hoặc tác phẩm tri thức chọn lọc do Đồi Mơ giới thiệu'
   },
   {
     value: 'vietnam_classic',
-    label: 'Kinh điển Văn chương Việt Nam',
+    label: 'Đồi Mơ Giới thiệu · Kinh điển Việt Nam',
     shortLabel: 'Kinh điển Việt Nam',
-    hint: 'Trang văn, huyền tích và cổ tích Việt — Đồi Mơ tuyển chọn, đọc đêm toàn văn'
+    hint: 'Trang văn, huyền tích và tác phẩm Việt Nam — Đồi Mơ tuyển chọn đọc đêm toàn văn'
   },
   {
     value: 'world_classic',
-    label: 'Kinh điển Văn chương Thế giới',
+    label: 'Đồi Mơ Giới thiệu · Kinh điển Thế giới',
     shortLabel: 'Kinh điển Thế giới',
-    hint: 'Kiệt tác phương Đông và phương Tây — Đồi Mơ chuyển ngữ, đọc đêm toàn văn'
+    hint: 'Kiệt tác phương Đông và phương Tây — Đồi Mơ chuyển ngữ mới đọc đêm toàn văn'
   }
 ];
 
@@ -721,7 +727,9 @@ export function sanitizeKnowledgeMetadata(
       : undefined;
 
   const classicShelf: ClassicShelfKind | undefined =
-    raw.classicShelf === 'vietnam_classic' || raw.classicShelf === 'world_classic'
+    raw.classicShelf === 'curated' ||
+    raw.classicShelf === 'vietnam_classic' ||
+    raw.classicShelf === 'world_classic'
       ? raw.classicShelf
       : undefined;
 

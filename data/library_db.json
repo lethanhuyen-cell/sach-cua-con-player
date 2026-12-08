@@ -1428,7 +1428,7 @@
       "title": "Tuyển Tập Truyện Ngắn Kinh Điển",
       "subtitle": "Kiệt tác văn chương Việt Nam và thế giới tuyển chọn cho giờ nghe buổi tối",
       "description": "Tuyển tập những truyện ngắn và tản văn kinh điển thuộc phạm vi công cộng của Việt Nam (50%) và thế giới (50%), biên tập và dịch mới tinh tế, vừa vặn 15–20 phút lắng nghe trước giờ đi ngủ.",
-      "author": "Nancy & Liti",
+      "author": "Nhiều tác giả kinh điển",
       "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
       "ageRange": "9–18 tuổi",
       "genreTag": "Văn chương & Nghệ thuật · Văn chương kinh điển kể đêm",
@@ -1453,41 +1453,9 @@
         "audienceBand": "cross_age",
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
-        "narrativeForm": "van-chuong-huyen-thoai"
-      }
-    },
-    {
-      "id": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
-      "slug": "bien-nien-su-xu-mu-suong",
-      "title": "Thị Trấn Ngoài Bản Đồ",
-      "subtitle": "Truyện phiêu lưu kỳ ảo dài kỳ nguyên bản Đồi Mơ, khép kín trọn vẹn từng tập",
-      "description": "Series tiểu thuyết phiêu lưu kỳ ảo – nhân văn viết độc quyền cho thính giả Đồi Mơ: hành trình của hai thiếu niên tại một thị trấn miền núi không nằm trên bản đồ số, nơi lưu giữ những bưu kiện ký ức và vật phẩm kỳ lạ.",
-      "author": "Nancy & Liti",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "9–15 tuổi",
-      "genreTag": "Văn chương & Nghệ thuật + Giải trí & Kỳ thú · Truyện hư cấu độc quyền",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/bien-nien-su-xu-mu-suong-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "lavender",
-      "tocMode": "thematic",
-      "defaultAutoNext": false,
-      "showEpisodeNumbers": true,
-      "sortOrder": 34,
-      "status": "published",
-      "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-08T09:16:55.703Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "VII",
-        "primaryLine": "VII.3",
-        "secondaryLines": [
-          "VIII.2"
-        ],
-        "audienceBand": "core_9_15",
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "du-ky-nhap-vai"
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "curated",
+        "librarianNote": "Tuyển chọn những kiệt tác truyện ngắn Việt Nam và Thế giới thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ và đọc trọn vẹn trước giờ ngủ."
       }
     },
     {
@@ -1522,40 +1490,6 @@
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
         "narrativeForm": "hai-huoc-di-dom"
-      }
-    },
-    {
-      "id": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "slug": "cau-lac-bo-tham-tu-dem-khuya",
-      "title": "Câu Lạc Bộ Thám Tử Đêm Khuya",
-      "subtitle": "Những vụ án suy luận logic thanh lịch trước giờ ngủ — 0% máu me kinh dị",
-      "description": "Series trinh thám suy luận văn minh dành cho tuổi 9–16: ba người bạn trong Câu lạc bộ Sách Cũ giải mã những vụ mất tích hiện vật, mật thư lịch sử và lời khai mâu thuẫn bằng quan sát khoa học — hoàn toàn không bạo lực hay hù dọa.",
-      "author": "Nancy & Liti",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "9–16 tuổi",
-      "genreTag": "Giải trí & Kỳ thú + Tư duy & Triết học · Trinh thám suy luận",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/cau-lac-bo-tham-tu-dem-khuya-cover-543b577e.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "rosewood",
-      "tocMode": "thematic",
-      "defaultAutoNext": false,
-      "showEpisodeNumbers": true,
-      "sortOrder": 36,
-      "status": "published",
-      "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-08T09:16:57.486Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "VIII",
-        "primaryLine": "VIII.2",
-        "secondaryLines": [
-          "VI.2"
-        ],
-        "audienceBand": "core_9_15",
-        "listeningRhythm": "curious_evening",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "trinh-tham-bi-an"
       }
     },
     {
@@ -1660,107 +1594,6 @@
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
         "narrativeForm": "lich-su-phat-kien"
-      }
-    },
-    {
-      "id": "book-tram-khong-gian-so-9",
-      "slug": "tram-khong-gian-so-9",
-      "title": "Trạm Không Gian Số 9",
-      "subtitle": "Khoa học viễn tưởng nhân văn về nhà kính vũ trụ, robot và ký ức Trái Đất",
-      "description": "Series truyện khoa học viễn tưởng nhân văn (Humanistic Sci-Fi) nguyên bản Đồi Mơ: nhật ký buổi tối của thiếu niên thực tập sinh Minh và robot bảo trì K-7 trên trạm nghiên cứu sinh học ngoài quỹ đạo Sao Mộc — nơi vật lý không gian thực chứng gặp gỡ những suy ngẫm sâu lắng về con người và mái nhà Trái Đất.",
-      "author": "Nancy & Liti",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "10–17 tuổi",
-      "genreTag": "Văn chương & Nghệ thuật + Thiên nhiên & Vũ trụ · Khoa học viễn tưởng nhân văn",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/tram-khong-gian-so-9-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "lavender",
-      "tocMode": "thematic",
-      "defaultAutoNext": false,
-      "showEpisodeNumbers": true,
-      "sortOrder": 40,
-      "status": "published",
-      "createdAt": "2026-12-07T00:00:00.000Z",
-      "updatedAt": "2026-12-08T09:51:27.715Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "VII",
-        "primaryLine": "VII.3",
-        "secondaryLines": [
-          "I.1",
-          "VI.1"
-        ],
-        "audienceBand": "core_9_15",
-        "recommendedGrades": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11
-        ],
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "van-chuong-huyen-thoai",
-        "liberalCompetencies": [
-          "tri-tuong-tuong-sang-tao",
-          "hieu-the-gioi-tu-nhien",
-          "nhan-ai-trach-nhiem"
-        ]
-      }
-    },
-    {
-      "id": "book-chuyen-tau-dem",
-      "slug": "chuyen-tau-dem",
-      "title": "Chuyến Tàu Đêm",
-      "subtitle": "Du hành âm thanh tĩnh lặng qua những miền đất Việt Nam và thế giới cho tối mệt mỏi",
-      "description": "Định dạng du hành nhắm mắt (Atmospheric Slow Journeys — Nhịp Lắng Dịu nhẹ nhàng) dành riêng cho những buổi tối quá tải bài vở: không ép nạp dữ kiện dày, chỉ thong thả theo nhịp tàu đêm, ngọn hải đăng, phố cổ mưa phùn và những góc yên bình khắp Việt Nam (50%) và thế giới (50%).",
-      "author": "Nancy & Liti",
-      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
-      "ageRange": "8–18 tuổi",
-      "genreTag": "Dòng chảy Nhân loại + Văn chương & Nghệ thuật · Du hành đêm & Địa văn hóa êm dịu",
-      "rightsConfirmed": true,
-      "coverUrl": "/images/books/chuyen-tau-dem-cover.jpg",
-      "coverFocalPoint": "center",
-      "themePreset": "ochre",
-      "tocMode": "thematic",
-      "defaultAutoNext": false,
-      "showEpisodeNumbers": true,
-      "sortOrder": 41,
-      "status": "published",
-      "createdAt": "2026-12-07T00:00:00.000Z",
-      "updatedAt": "2026-12-07T20:36:28.593Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.4",
-        "secondaryLines": [
-          "II.3",
-          "VII.5"
-        ],
-        "audienceBand": "cross_age",
-        "recommendedGrades": [
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12
-        ],
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "du-ky-nhap-vai",
-        "liberalCompetencies": [
-          "hieu-lich-su-van-hoa-xa-hoi",
-          "cam-thu-nghe-thuat-cai-dep",
-          "hieu-the-gioi-tu-nhien"
-        ]
       }
     }
   ],
@@ -6088,99 +5921,6 @@
       ]
     },
     {
-      "id": "bien-nien-su-xu-mu-suong-part-01",
-      "bookId": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
-      "title": "Phần 1: Chuyến Xe Buýt Cuối Ngày & Bưu Điện Đèn Đồng",
-      "description": "Bước chân đầu tiên vào thị trấn Vân Lâm và những món đồ biết giữ ký ức",
-      "coverUrl": "",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "01",
-          "title": "Trạm Dừng Thứ Mười Ba — Chuyến Xe Mưa Cuối Thu Đưa Hải Tới Thị Trấn Không Có Sóng Điện Thoại",
-          "summary": "Cuộc gặp gỡ ông ngoại giữ trạm bưu điện cổ và cô bạn Linh người vẽ bản đồ gió"
-        },
-        {
-          "code": "02",
-          "title": "Chiếc Đồng Hồ Bỏ Túi Chạy Chậm Đúng Mười Lăm Phút Cho Những Người Hay Nói Lời Hối Tiếc",
-          "summary": "Món bưu kiện đầu tiên được giao trả về người thợ mộc già ở đầu dốc đá"
-        },
-        {
-          "code": "03",
-          "title": "Tiệm Đóng Giày Của Ông Thợ Mù Đọc Được Những Con Đường Người Khách Đã Đi Qua",
-          "summary": "Mỗi vết mòn đế giày kể một câu chuyện về sự do dự hay lòng can đảm của chủ nhân"
-        },
-        {
-          "code": "04",
-          "title": "Đêm Phiên Chợ Đèn Dầu Mỗi Tháng Một Lần — Nơi Người Ta Đổi Câu Chuyện Thay Vì Trả Tiền",
-          "summary": "Luật lệ kỳ lạ nhưng ấm áp giữ cho thị trấn không ai bị lãng quên"
-        }
-      ]
-    },
-    {
-      "id": "bien-nien-su-xu-mu-suong-part-02",
-      "bookId": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
-      "title": "Phần 2: Thư Viện Trên Tầng Áp Mái & Khu Rừng Sương Trắng",
-      "description": "Những bí ẩn cổ xưa kết nối thiên nhiên và lời hứa các thế hệ",
-      "coverUrl": "",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "05",
-          "title": "Căn Phòng Lưu Trữ Những Cuốn Sách Chưa Được Viết Hết Chương Cuối",
-          "summary": "Khám phá ra nhật ký của người lập trấn trăm năm trước dưới mái ngói đá đen"
-        },
-        {
-          "code": "06",
-          "title": "Chiếc La Bàn Chỉ Về Thứ Người Cầm Đang Thực Sự Trân Trọng Nhất",
-          "summary": "Cuộc tìm kiếm con đường mòn cổ dẫn lên trạm khí tượng bỏ hoang trên đỉnh núi"
-        },
-        {
-          "code": "07",
-          "title": "Người Gác Rừng Thông Già & Cây Cầu Đá Chỉ Hiện Ra Khi Nước Hồ Rút Vào Đêm Trăng Tròn",
-          "summary": "Bí mật về hiệp ước bảo vệ mạch nước ngầm nuôi sống cả thung lũng"
-        },
-        {
-          "code": "08",
-          "title": "Bức Thư Bỏ Quên Bốn Mươi Năm Trong Hốc Đá Và Cuộc Hòa Giải Của Hai Gia Tộc Thợ Gốm",
-          "summary": "Khi sự thật dịu dàng gỡ bỏ mối hiểu lầm kéo dài suốt hai thế hệ"
-        }
-      ]
-    },
-    {
-      "id": "bien-nien-su-xu-mu-suong-part-03",
-      "bookId": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
-      "title": "Phần 3: Mùa Gió Chuyển & Lựa Chọn Của Những Người Trẻ Giữ Trấn",
-      "description": "Trưởng thành, trách nhiệm và ánh đèn ấm nơi cửa ngõ trở về",
-      "coverUrl": "",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "09",
-          "title": "Khi Đoàn Khảo Sát Mở Đường Cao Tốc Tiếp Cận Rìa Thung Lũng Vân Lâm",
-          "summary": "Thị trấn đứng trước bài toán: đóng cửa tự cô lập hay giữ hồn cốt giữa thời hiện đại?"
-        },
-        {
-          "code": "10",
-          "title": "Bản Đồ Âm Thanh Của Linh — Ghi Lại Tiếng Suối, Tiếng Chuông Gió Và Tiếng Lò Rèn Trước Mùa Đông",
-          "summary": "Cách người trẻ dùng sự sáng tạo để bảo vệ ký ức sống động của quê hương"
-        },
-        {
-          "code": "11",
-          "title": "Đêm Tuyết Hiếm Hoi Trên Đỉnh Núi & Ngọn Lửa Chung Giữ Ấm Ngôi Trường Nhỏ",
-          "summary": "Cả thị trấn cùng chung tay vượt qua cơn bão lạnh bằng sự đùm bọc lặng lẽ"
-        },
-        {
-          "code": "12",
-          "title": "Tấm Vé Khứ Hồi Không Ghi Ngày Hết Hạn — Nơi Luôn Có Một Ngọn Đèn Sáng Chờ Bạn Quay Về",
-          "summary": "Khép lại Mùa 1 trọn vẹn, thanh thản với dư âm ấm áp trước giấc ngủ"
-        }
-      ]
-    },
-    {
       "id": "tieng-cuoi-duoi-tan-soi-part-01",
       "bookId": "a1ee560c-01b7-58c5-965b-a29737471242",
       "title": "Phần 1: Tiếng Cười Sắc Sảo Dân Gian Đất Việt",
@@ -6270,99 +6010,6 @@
           "code": "12",
           "title": "Vì Sao Một Nụ Cười Thoải Mái Trước Giờ Ngủ Lại Là Liều Thuốc Thư Giãn Cơ Mặt Và Hệ Thần Kinh Tốt Nhất?",
           "summary": "Khoa học về tiếng cười hiền hòa giúp hạ hormone căng thẳng cortisol cuối ngày"
-        }
-      ]
-    },
-    {
-      "id": "cau-lac-bo-tham-tu-dem-khuya-part-01",
-      "bookId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "title": "Phần 1: Những Vụ Bí Ẩn Trong Trường Học & Thư Viện Cổ",
-      "description": "Quan sát chi tiết nhỏ, vật lý đời thường và suy luận loại trừ",
-      "coverUrl": "",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "01",
-          "title": "Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô",
-          "summary": "Vì sao lời khai 'vừa tập đàn xong lúc 7 giờ tối' lại tự tố cáo điểm mâu thuẫn vật lý?"
-        },
-        {
-          "code": "02",
-          "title": "Bức Mật Thư Kẹp Trong Cuốn Tự Điển Năm 1920 Tại Phòng Đọc Thư Viện Thành Phố",
-          "summary": "Giải mã hệ mật mã tọa độ trang sách dẫn tới bản thảo nhạc cổ bị thất lạc"
-        },
-        {
-          "code": "03",
-          "title": "Ai Đã Mở Tủ Kính Phòng Thí Nghiệm? Vết Phấn Màu Và Cơn Mưa Rào Lúc Năm Giờ Chiều",
-          "summary": "Dùng biểu đồ thời tiết và dấu giày khô – ướt để minh oan cho cậu học trò trực nhật"
-        },
-        {
-          "code": "04",
-          "title": "Bức Tranh Sơn Dầu Bị Đánh Tráo Trong Đêm Mất Điện — Bí Mật Của Mùi Dầu Hạt Lanh Chưa Khô",
-          "summary": "Kiến thức hóa học hội họa giúp nhóm thám tử trẻ nhận ra bản sao ngay trong ánh đèn pin"
-        }
-      ]
-    },
-    {
-      "id": "cau-lac-bo-tham-tu-dem-khuya-part-02",
-      "bookId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "title": "Phần 2: Những Câu Đố Ngoài Phố Cổ & Bảo Tàng Lịch Sử",
-      "description": "Thời gian biểu, âm thanh, quang học và dấu vết tự nhiên",
-      "coverUrl": "",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "05",
-          "title": "Chiếc Đồng Hồ Quả Lắc Dừng Lúc Chín Giờ Mười Lăm & Tiếng Chuông Nhà Thờ Vang Trong Đoạn Ghi Âm",
-          "summary": "Phân tích tạp âm nền để vạch trần chứng cứ ngoại phạm dựng sẵn"
-        },
-        {
-          "code": "06",
-          "title": "Đồng Xu Cổ Óc Eo Trong Triển Lãm Mùa Thu & Chiếc Cân Tiểu Ly Lệch Một Phần Mười Gam",
-          "summary": "Nguyên lý lực đẩy Archimedes tái xuất hiện tinh tế ngay trong phòng bảo tàng"
-        },
-        {
-          "code": "07",
-          "title": "Chuyến Tàu Hỏa Lên Phố Núi & Chiếc Vali Đổi Chủ Giữa Hai Sân Ga Ngắn",
-          "summary": "Suy luận vị trí toa tàu và hướng nắng chiều chiếu qua cửa sổ để tìm lại chiếc vali bản vẽ"
-        },
-        {
-          "code": "08",
-          "title": "Bí Ẩn Con Tem Hiếm Đảo Ngược Và Vết Nước Trà Hoa Cúc Trên Phong Bì Cũ",
-          "summary": "Khi một chi tiết nhỏ về thói quen thuận tay trái mở khóa toàn bộ vụ việc"
-        }
-      ]
-    },
-    {
-      "id": "cau-lac-bo-tham-tu-dem-khuya-part-03",
-      "bookId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "title": "Phần 3: Những Cuộc Đấu Trí Công Bằng & Minh Oan Tử Tế",
-      "description": "Trinh thám không chỉ để tìm thủ phạm mà để trả lại sự thật và lòng tin",
-      "coverUrl": "",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "09",
-          "title": "Công Thức Bánh Ngọt Gia Truyền Bị Rò Rỉ — Manh Mối Từ Tỷ Lệ Bột Nở Ở Độ Cao Đà Lạt",
-          "summary": "Vì sao cùng một công thức viết trên giấy nhưng nướng ở vùng núi cao lại có kết quả khác đồng bằng?"
-        },
-        {
-          "code": "10",
-          "title": "Bóng Đổ Trên Sân Cờ Đá Lúc Bốn Giờ Chiều — Khi Hướng Mặt Trời Mùa Đông Làm Nhân Chứng",
-          "summary": "Ứng dụng thiên văn học căn bản để xác định chính xác thời điểm bức ảnh được chụp"
-        },
-        {
-          "code": "11",
-          "title": "Vụ Mất Tích Của Chú Mèo Tam Thể Đực Hiếm Gặp & Kiến Thức Di Truyền Học Bất Ngờ",
-          "summary": "Vì sao hầu hết mèo tam thể đều là mèo cái — chi tiết sinh học giải quyết trọn vụ nhầm lẫn"
-        },
-        {
-          "code": "12",
-          "title": "Chiếc Chìa Khóa Đồng Của Câu Lạc Bộ — Bài Kiểm Tra Cuối Năm Dành Cho Chính Thính Giả Đang Nghe",
-          "summary": "Tất cả dữ kiện được bày công bằng để người nghe tự đoán ra đáp án ấm áp trước đoạn kết"
         }
       ]
     },
@@ -6642,181 +6289,6 @@
           "code": "12",
           "title": "Từ Thước Phim Hoạt Hình Vẽ Tay Tới Triết Lý Không Bao Giờ Coi Thường Trí Tuệ Trẻ Em Của Studio Ghibli",
           "summary": "Lao động nghệ thuật nghiêm túc phía sau những thế giới diệu kỳ nuôi lớn nhiều thế hệ"
-        }
-      ]
-    },
-    {
-      "id": "tram-khong-gian-so-9-part-01",
-      "bookId": "book-tram-khong-gian-so-9",
-      "title": "Phần 1: Vòm Nhà Kính Xanh Giữa Khoảng Không Tĩnh Lặng",
-      "description": "Nhịp sống không trọng lực, hạt giống Trái Đất và người bạn robot cũ",
-      "coverUrl": "",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "01",
-          "title": "Ca Trực Đêm Đầu Tiên Trên Trạm Số 9 & Ba Mươi Phút Trễ Của Một Tin Nhắn Gửi Về Hà Nội",
-          "summary": "Vì sao sóng vô tuyến đi nhanh bằng ánh sáng vẫn cần nửa giờ mới vượt qua khoảng cách Sao Mộc – Trái Đất?"
-        },
-        {
-          "code": "02",
-          "title": "Robot Làm Vườn K-7 Và Luống Rau Cải Xanh Trồng Không Cần Đất Giữa Vòng Quay Trọng Lực Nhân Tạo",
-          "summary": "Cơ chế lực ly tâm tạo trọng lực và cách rễ cây tìm hướng mọc ngoài không gian"
-        },
-        {
-          "code": "03",
-          "title": "Hộp Lưu Trữ Âm Thanh Trái Đất — Khi Người Trên Trạm Nhớ Tiếng Mưa Rơi Trên Mái Tôn Hơn Cả Mọi Bản Nhạc",
-          "summary": "Trong sự tĩnh lặng tuyệt đối của chân không vũ trụ, tiếng gió và tiếng mưa quê nhà quý giá nhường nào"
-        },
-        {
-          "code": "04",
-          "title": "Hạt Giống Sen Cổ Ngủ Đông Ba Trăm Năm Nảy Mầm Dưới Ánh Đèn Quang Hợp Tím",
-          "summary": "Sinh học kỳ diệu về lớp vỏ hạt chống chịu thời gian và bài học về sự kiên nhẫn"
-        }
-      ]
-    },
-    {
-      "id": "tram-khong-gian-so-9-part-02",
-      "bookId": "book-tram-khong-gian-so-9",
-      "title": "Phần 2: Những Mặt Trăng Băng & Câu Hỏi Của Trí Tuệ Máy",
-      "description": "Thám hiểm đại dương ngầm Europa và ranh giới giữa thuật toán với tâm hồn",
-      "coverUrl": "",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "05",
-          "title": "Tàu Thăm Dò Thả Xuống Lớp Băng Mặt Trăng Europa & Giấc Mơ Tìm Vi Sinh Vật Ngoài Trái Đất",
-          "summary": "Quy trình khử trùng nghiêm ngặt để con người không vô tình làm ô nhiễm một thế giới khác"
-        },
-        {
-          "code": "06",
-          "title": "Khi K-7 Hỏi: 'Vì Sao Con Người Lại Giữ Một Bức Ảnh Đã Phai Màu Không Còn Giá Trị Dữ Liệu?'",
-          "summary": "Cuộc trò chuyện đêm giữa cậu bé và cỗ máy về bản chất của kỷ niệm và tình thương"
-        },
-        {
-          "code": "07",
-          "title": "Cơn Bão Từ Mặt Trời & Hai Mươi Tư Giờ Cả Trạm Tắt Đèn Chuyển Về Khoang Chắn Bức Xạ",
-          "summary": "Vật lý bức xạ vũ trụ và sự bình tĩnh gắn kết của phi hành đoàn đa quốc tịch trong khoang hẹp"
-        },
-        {
-          "code": "08",
-          "title": "Trạm Tiếp Vận Cũ Bị Bỏ Hoang Từ Năm 2080 & Cuốn Nhật Ký Giấy Viết Bằng Bút Chì Không Đông Mực",
-          "summary": "Gặp lại dấu vết những người mở đường thế hệ trước giữa quỹ đạo xa xôi"
-        }
-      ]
-    },
-    {
-      "id": "tram-khong-gian-so-9-part-03",
-      "bookId": "book-tram-khong-gian-so-9",
-      "title": "Phần 3: Điểm Xanh Nhạt Từ Khoảng Cách Sáu Trăm Triệu Cây Số",
-      "description": "Nhìn về quê hương từ vũ trụ sâu để hiểu giá trị của sự sống",
-      "coverUrl": "",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "09",
-          "title": "Bữa Cơm Tất Niên Theo Giờ Quốc Tế UTC & Chiếc Bánh Chưng Hút Chân Không Gửi Lên Từ Chuyến Tàu Tiếp Tế",
-          "summary": "Hương vị văn hóa bản địa theo chân con người đi tới những biên giới xa nhất"
-        },
-        {
-          "code": "10",
-          "title": "Lựa Chọn Đạo Đức Của Đội Trưởng Trạm Khi Thuật Toán Tối Ưu Muốn Bỏ Lại Thiết Bị Lịch Sử",
-          "summary": "Vì sao hiệu suất tính toán không phải là thước đo duy nhất của nền văn minh nhân loại?"
-        },
-        {
-          "code": "11",
-          "title": "Bức Ảnh 'Đốm Xanh Mờ' Chụp Qua Kính Viễn Vọng Trạm Số 9 Trước Ngày Kết Thúc Nhiệm Kỳ",
-          "summary": "Mọi thành phố, dòng sông và người ta thương yêu đều nằm gọn trong một hạt sáng nhỏ giữa đêm đen"
-        },
-        {
-          "code": "12",
-          "title": "Khoang Đổ Bộ Hạ Cánh Xuống Biển Bình Minh — Cảm Giác Nặng Ấm Đầu Tiên Của Trọng Lực Quê Nhà",
-          "summary": "Khép lại Mùa 1 bằng hơi thở gió biển thật sự và lòng trân trọng hành tinh sống duy nhất"
-        }
-      ]
-    },
-    {
-      "id": "chuyen-tau-dem-part-01",
-      "bookId": "book-chuyen-tau-dem",
-      "title": "Phần 1: Những Cung Đường Đêm Yên Bình Khắp Dải Đất Việt",
-      "description": "Toa tàu qua đèo Hải Vân, hải đăng Trường Sa, phố cổ mưa đêm và sương núi",
-      "coverUrl": "",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "01",
-          "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-          "summary": "Nhịp bánh sắt đều đặn trên thanh ray, ánh đèn vàng hắt lên vách núi và giấc ngủ êm trên giường tầng"
-        },
-        {
-          "code": "02",
-          "title": "Đêm Trực Canh Trên Ngọn Hải Đăng Trường Sa — Ánh Đèn Quét Vòng Tròn Giữa Biển Sao Tĩnh Lặng",
-          "summary": "Gió biển mằn mặn, tiếng sóng vỗ bờ kè san hô và chùm đèn dẫn lối tàu cá bình yên trong đêm"
-        },
-        {
-          "code": "03",
-          "title": "Phố Cổ Hội An Sau Chín Giờ Tối Khi Khách Đã Vãn, Chỉ Còn Đèn Lồng Vải Lụa Và Dòng Sông Thu Bồn Trôi Chậm",
-          "summary": "Bước chân thong thả qua Chùa Cầu gỗ cổ và mái ngói âm dương phủ rêu dưới trăng thanh"
-        },
-        {
-          "code": "04",
-          "title": "Đêm Sương Trên Cao Nguyên Đá Đồng Văn — Bếp Lửa Hồng Sau Bờ Rào Đá Xếp Thủ Công Trăm Năm",
-          "summary": "Không gian tĩnh mịch vùng biên viễn nơi mây ngủ ngang sườn núi và mùi ngô nướng ấm sực"
-        },
-        {
-          "code": "05",
-          "title": "Buổi Tối Trên Con Thuyền Nhỏ Neo Giữa Vịnh Hạ Long Nghe Nước Thủy Triều Vỗ Nhẹ Vào Vách Đá Vôi",
-          "summary": "Mặt vịnh phẳng như gương phản chiếu vầng trăng non giữa hàng nghìn đảo đá trầm mặc"
-        },
-        {
-          "code": "06",
-          "title": "Đêm Rừng Thông Đà Lạt & Căn Gác Gỗ Nghe Mưa Rơi Đều Trên Mái Ngói Phố Núi",
-          "summary": "Hương nhựa thông ẩm mát, tách trà atisô ấm và nhịp thời gian trôi chậm lại thật hiền"
-        }
-      ]
-    },
-    {
-      "id": "chuyen-tau-dem-part-02",
-      "bookId": "book-chuyen-tau-dem",
-      "title": "Phần 2: Những Chuyến Tàu Và Góc Nhỏ Trầm Lắng Quanh Thế Giới",
-      "description": "Tàu xuyên tuyết, hiệu sách cổ Kyoto, xưởng đàn Ý và trạm gác cực quang",
-      "coverUrl": "",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T04:30:00.000Z",
-      "plannedEpisodes": [
-        {
-          "code": "07",
-          "title": "Chuyến Tàu Đêm Xuyên Rừng Bạch Dương Tuyết Trắng — Hơi Ấm Bình Trà Samovar Bên Ô Cửa Kính Mờ Sương",
-          "summary": "Hành trình đường sắt dài nhất hành tinh đưa tâm trí trôi êm qua đồng bằng tuyết bất tận"
-        },
-        {
-          "code": "08",
-          "title": "Chiều Tuyết Rơi Trong Một Tiệm Sách Cũ Gỗ Bách Ở Cố Đô Kyoto",
-          "summary": "Mùi giấy cũ, tiếng chuông gió hiên gỗ và ánh đèn bàn vàng ấm áp giữa con ngõ đá vắng"
-        },
-        {
-          "code": "09",
-          "title": "Buổi Tối Tĩnh Lặng Trong Xưởng Chế Tác Đàn Vĩ Cầm Thủ Công Ở Thị Trấn Cổ Cremona Nước Ý",
-          "summary": "Từng nhát bào gỗ vân sam mỏng như lụa và mùi vecni nhựa thông thơm dịu cuối ngày"
-        },
-        {
-          "code": "10",
-          "title": "Con Thuyền Kênh Đào Đi Chậm Qua Những Làng Đá Vôi Vùng Cotswolds Nước Anh Lúc Hoàng Hôn Buông",
-          "summary": "Mặt nước kênh phẳng lặng dưới vòm liễu rủ và những khung cửa sổ thắp nến bên bờ cỏ"
-        },
-        {
-          "code": "11",
-          "title": "Đêm Trong Căn Nhà Gỗ Phần Lan Ngắm Dải Cực Quang Xanh Lục Uốn Lượn Không Một Tiếng Động Trên Trời",
-          "summary": "Bầu trời phương Bắc mở màn múa ánh sáng dịu êm trong sự yên tĩnh tuyệt đối của rừng thông tuyết"
-        },
-        {
-          "code": "12",
-          "title": "Thư Viện Cổ Trinity Ở Dublin Sau Giờ Đóng Cửa — Hàng Vạn Gáy Sách Da Ngủ Yên Dưới Vòm Gỗ Sồi Cao",
-          "summary": "Hành trình kết thúc nơi thánh đường của những cuốn sách để tâm trí khép mắt vào giấc ngủ sâu"
         }
       ]
     },
@@ -9491,36 +8963,6 @@
       }
     },
     {
-      "id": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
-      "bookId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "partId": "cau-lac-bo-tham-tu-dem-khuya-part-01",
-      "episodeCode": "01",
-      "title": "Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô",
-      "summary": "Vì sao lời khai 'vừa tập đàn xong lúc 7 giờ tối' lại tự tố cáo điểm mâu thuẫn vật lý?",
-      "categoryTag": "Phần 1",
-      "coverUrl": "",
-      "contentMarkdown": "# Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô\n\nTiếng bảy chiếc chìa khóa đồng chạm lách cách ngoài cầu thang gỗ vừa dứt, hương giấy cũ và trà sen trên gác xép Tiệm Sách Cũ Cây Sồi bỗng lắng xuống một nhịp. Căn gác nhỏ cuối ngõ lát đá là nơi họp mặt tối cuối tuần của Câu lạc bộ Thám tử Đêm khuya. Ánh đèn vàng hắt lên bàn tròn gỗ lim và bảng ghim căng những sợi chỉ đỏ.\n\nBên ấm trà sen, Minh Khuê mười bốn tuổi đang kẹp thước kẻ đồng nhỏ vào cuốn sổ bìa vải xanh rêu. Khuê giữ sổ của nhóm, chuyên nối trục thời gian và bắt rất nhanh từng nhịp ngập ngừng trong lời kể. Cạnh đó, Gia Khôi bằng tuổi Khuê đang lau kính lúp gọng sừng đặt sát cây đèn pin ánh sáng ấm, đôi mắt luôn háo hức tìm dấu vết vật lý. Đối diện hai người là cô em út An Nhiên mười ba tuổi điềm tĩnh, ngón tay đặt nhẹ lên đồng hồ quả quýt cũ của ông ngoại để bấm giây khi cần lật ngược một giả định.\n\nCánh cửa gỗ mở ra, bác Hảo bước vào với đèn pin trên tay. Ngoài năm mươi tám tuổi, bác là thầy quản thư viện Bảo tàng Địa phương Phố Đông, kiêm trông coi kho nhạc cụ cổ của Trường Trung học Cơ sở Hiên Nắng đầu ngõ. Bác kéo ghế ngồi xuống, giọng trầm nhưng hơi gấp. \"Minh Khuê, Gia Khôi với An Nhiên chưa về thì may quá. Cây violon cổ mặt gỗ vân sam mượn mở màn đêm hòa nhạc tối mai vừa biến mất rồi.\"\n\nGia Khôi cất kính lúp vào túi áo, hỏi ngay. \"Sao lại mất được hả bác Hảo? Chiều nay dàn nhạc vẫn tập trên tầng hai mà?\"\n\nBác Hảo đặt chùm chìa khóa lên bàn, thuật rõ từng mốc giờ để Minh Khuê ghi sổ lúc bảy giờ ba mươi tối. Buổi tập chung tan lúc sáu giờ mười lăm, cô Thu phụ trách dàn nhạc và Gia Linh chơi độc tấu chính đã cất cây đàn cổ vào tủ kính trước khi về. Khi ấy chỉ còn Hoàng Lâm lớp tám ở lại xếp mười hai giá nhạc và tập bè phụ ở phòng nhỏ kế bên. Đúng bảy giờ mười lăm, bác Hảo lên tầng hai khóa cửa thì gặp Hoàng Lâm khoác hộp đàn nâu xuống cầu thang. Vào phòng nhạc cụ tắt đèn, bác thấy cánh tủ kính mở hé, còn hộp đàn đen trên bàn dài mở toang và trống không.\n\nAn Nhiên khẽ mở nắp đồng hồ quả quýt rồi ngước hỏi nhỏ. \"Bác Hảo đã hỏi cô Thu xem cô hay Gia Linh có quay lại lấy đàn không ạ?\"\n\nBác Hảo gật đầu, giọng điềm đạm. \"Bác gọi ngay tại chỗ rồi, cô Thu bảo từ sáu giờ mười lăm chưa ai quay lại. Chưa muốn đội nhạc hoang mang trước sáng mai, bác khóa tạm cổng sắt rồi sang nhờ ba đứa qua xem giúp.\"\n\n***\n\nGió thu lùa qua hàng xà cừ trước sân Trường Hiên Nắng nghe xào xạc. Bác Hảo mở khóa cổng sắt rồi chỉ khép hờ cánh cổng, dẫn cả ba lên phòng nhạc cụ tầng hai nhìn xuống tán cây đêm. Khi đèn hành lang bật sáng và đèn pin rọi vào phòng, chiếc bàn gỗ dài hiện ra tĩnh lặng cạnh dãy giá nhạc kim loại ngay ngắn.\n\nGia Khôi bật đèn pin ánh sáng ấm rọi ra cửa sổ, nảy ngay phán đoán đầu tiên theo thói quen nhanh nhảu. \"Cửa sổ sát mái hiên kìa. Hay lúc chạng vạng có kẻ trèo từ nhánh xà cừ qua mái hiên mở cửa lấy đàn đi?\"\n\nMinh Khuê bước tới soi chốt cửa rồi lắc đầu. \"Chốt sắt bên trong vẫn gài chặt, bụi mỏng trên bệ gỗ không có dấu tay hay vết giày nào đâu Khôi. Cậu lại xem hai hộp đàn trên bàn đi.\"\n\nGia Khôi cười khẽ tự gạt ngay suy đoán vội, quay lại soi kính lúp lên chiếc hộp đen lót nhung xanh đang mở nắp. Khuôn đỡ đàn trống rỗng, tấm khăn nhung xanh phủ đàn cũng mất, nhưng cây vĩ gỗ vẫn cài trên nắp hộp cùng hộp nhựa thông dự phòng ở góc. Sát bên trái là hộp vải xám đựng cây violon tập hằng ngày mà Gia Linh để lại trường cho buổi tổng duyệt sáng mai.\n\nBác Hảo mở hộp vải xám cho cả nhóm đối chiếu, còn Gia Khôi hạ đèn pin chiếu xiên ngang mặt gỗ cây đàn tập. Ngay khoảng gỗ dưới bốn dây đàn, giữa cuối cần đàn và ngựa đàn, một vệt bụi trắng mịn như phấn bám rõ trên mặt đàn. Khôi định đưa ngón tay chạm lên dải lông vĩ cài trên nắp hộp, nhưng An Nhiên đã khẽ nhắc. \"Đừng chạm tay trần vào lông vĩ Khôi ơi. Dầu trên da tay làm trơn lông ngựa, nhựa thông sẽ không bám nữa.\"\n\nGia Khôi rụt tay lại, chỉ rọi kính lúp dọc cây vĩ đã được Gia Linh nới chùng ốc đuôi đúng cách trước khi cất. Dải lông đuôi ngựa phủ phấn trắng ngà hơi nhám mờ, trên sống gỗ cây vĩ cũng vương bụi mịn. Khôi gật gù nói nhỏ với Khuê. \"Là bụi nhựa thông đấy. Lông đuôi ngựa vốn trơn, phải chà nhựa thông cô cứng từ nhựa cây thì vĩ mới bám dây kéo ra tiếng và rắc bụi trắng xuống mặt đàn. Chắc lúc chiều Gia Linh vội về ăn tối nên chưa kịp lau khăn khô.\"\n\nMinh Khuê vừa ghi sổ xong thì ngoài hành lang vang lên tiếng bước chân gấp gáp. Hoàng Lâm đeo ba lô sẫm, vai khoác hộp đàn violon màu nâu, đứng khựng ngay ngưỡng cửa. \"Ơ, bác Hảo? Cháu thấy cổng sắt khép hờ và tầng hai sáng đèn, sao bác với các bạn lại ở đây giờ này ạ?\"\n\nBác Hảo bước ra hiên, giọng ôn tồn. \"Cháu quay lại lấy đồ quên hả Lâm? Cây đàn cổ mặt gỗ vân sam không còn trong tủ kính nữa. Lúc bảy giờ mười lăm bác gặp cháu xuống cầu thang, cháu có thấy ai vào phòng lớn này không?\"\n\nHoàng Lâm lắc đầu ngay, giọng cao lên nửa quãng. \"Cháu không sang phòng lớn đâu bác Hảo. Xếp giá nhạc xong lúc sáu giờ rưỡi là cháu vào thẳng phòng tập nhỏ cuối hành lang. Cháu vừa tập đàn xong lúc bảy giờ tối rồi ra về, tới đầu phố nhớ quên quyển vở nhạc lý nên mới quay lại xin lấy.\"\n\nNgòi bút của Minh Khuê dừng trên trang sổ xanh rêu. Tai Khuê bắt ngay được một nhịp lệch: Lâm đáp trôi chảy như nhẩm sẵn, nhưng tay trái lại siết chặt quai hộp đàn nâu dù chỉ quay lại lấy quyển vở.\n\nAn Nhiên đặt ngón tay lên mặt đồng hồ quả quýt, hỏi nhẹ như không. \"Chiều nay tan học qua phố cổ, mình thấy Lâm bước ra từ tiệm nhạc cụ với cây vĩ vừa thay lông mới và một hộp nhựa thông mới tinh. Tối nay cậu tập suốt ba mươi phút bằng bộ lông vĩ ấy, tiếng đàn lên có đều không?\"\n\nHoàng Lâm chớp mắt rồi gật đầu liên tục. \"Đều chứ An Nhiên, thay lông mới xong kéo bám dây lắm, tiếng dày hẳn lên. Thôi cháu sang phòng nhỏ lấy vở rồi về kẻo muộn ạ.\"\n\nGia Khôi bước tới nửa bước, lễ phép nhưng dứt khoát. \"Lâm chờ hai phút nhé. Mai tổng duyệt rồi, bọn tớ đang kiểm tra các hộp đàn phòng khi ai cất nhầm. Cậu mở hộp đàn nâu cho bọn tớ xem một lát thôi.\"\n\n***\n\nHoàng Lâm thoáng khựng lại. Trước ánh mắt điềm đạm của bác Hảo, cậu đặt hộp đàn nâu lên bàn dài và bật hai khóa đồng. Bên trong là cây violon tập màu cánh gián quen thuộc của Lâm. Cây đàn cổ không nằm ở đó, nhưng ba thám tử trẻ lập tức chú ý tới những vật nhỏ bên trong.\n\nTrước tiên, Gia Khôi mở chiếc hộp gỗ tròn ở ngăn góc rồi soi kính lúp dưới đèn pin ấm. Bánh nhựa thông khô màu hổ phách vừa mua lúc chiều phẳng lì, láng bóng như mặt kính mới đúc. Quanh vành gỗ không dính hạt phấn nào, mặt nhựa cũng chưa hề có đường khía tạo nhám hay vết trầy mờ do lông vĩ cọ qua.\n\nTiếp theo, Khôi chiếu đèn xiên qua cây vĩ trên nắp hộp nâu và gõ nhẹ lên sống gỗ cây vĩ, nhưng không một hạt bụi trắng nào rơi xuống. Dải lông đuôi ngựa mới thay đã nới chùng hiện ra trắng trong, óng mượt từng sợi, khác hẳn cây vĩ phủ phấn mờ của Gia Linh ở đầu bàn kia.\n\nMinh Khuê nghiêng người nhìn sát khoảng gỗ dưới bốn dây Sol, Rê, La và Mi trên mặt đàn của Lâm. Mặt gỗ giữa cuối cần đàn và ngựa đàn bóng sạch, không vương một hạt bụi nhựa trắng nào. Chiếc khăn nhung mềm gấp ở ngăn phụ dùng để lau đàn cũng khô sạch, không dính chút bột phấn nào trên nếp vải.\n\nAn Nhiên mở nắp đồng hồ quả quýt nhìn kim giây trôi rồi ngước lên hỏi khẽ. \"Lâm nói vừa tập đàn đến bảy giờ tối và khen lông vĩ mới lên tiếng rất dày. Vậy kéo thử cây vĩ này trên đàn của Lâm thì tiếng thế nào?\"\n\nBác Hảo gật đầu cho phép thử. Gia Khôi nhấc cây đàn cánh gián lên, cầm đúng chuôi gỗ để ngón tay không chạm lông vĩ. Cậu vặn nhẹ ốc đồng ở đuôi vĩ cho dải lông căng vừa cữ rồi đặt lên dây La buông, kéo một đường đều tay và đẩy ngược lại.\n\nKhông một nốt nhạc nào vang lên giữa căn phòng yên ắng. Dải lông đuôi ngựa trượt trơn tuột qua mặt dây kim loại, chỉ phát ra tiếng sột soạt mỏng tang như tờ giấy lụa lướt trên thanh thép, gần như câm tiếng. Hoàng Lâm đứng lặng bên mép bàn, hai vành tai đỏ bừng dưới ánh đèn.\n\nMinh Khuê kẹp thước kẻ đồng vào sổ xanh rêu. Tới lúc này, hẳn bạn cũng đã nhận ra điểm tự mâu thuẫn nằm ngay trên bàn gỗ dài. Khuê nhìn cậu bạn cùng trường, nói rõ ràng. \"Bác Hảo với các cậu đều nghe rõ rồi. Từ sáu giờ rưỡi đến bảy giờ tối, Lâm chưa hề kéo một nốt nhạc nào trên cây đàn này.\"\n\nGia Khôi đặt đàn lại vào hộp nâu, chỉ sang hộp gỗ tròn mở nắp. \"Lúc đầu tớ đoán vội có người trèo từ mái hiên vào, nhưng cây vĩ mới và hộp nhựa thông khô đã chứng minh điều ngược lại. Lông đuôi ngựa tự nhiên rất trơn. Chưa phủ nhựa thông để tăng ma sát tĩnh thì vĩ không thể bắt dính lấy dây rồi thả cho dây bật ngược lại. Riêng trên dây La buông, chu kỳ ấy lặp lại bốn trăm bốn mươi lần mỗi giây mới ra tiếng nhạc.\"\n\nAn Nhiên khép nắp đồng hồ quả quýt nghe lách cách rất khẽ. Cô bé nối nốt mảnh ghép cuối bằng giọng điềm tĩnh. \"Lông vĩ mới thay chưa có nhựa, còn bánh nhựa thông mới lại láng cứng như kính nên muốn ăn phấn lần đầu phải khía nhám và chà kỹ hàng chục lượt. Thế nhưng bánh nhựa của Lâm chưa một vết xước, lông vĩ trắng trơn, mặt đàn lẫn khăn lau đều sạch bong. Nửa tiếng trước bảy giờ tối, cậu đã bận một việc khác ngay tại phòng này.\"\n\n***\n\nPhòng nhạc cụ lắng xuống vài giây, ngoài khung kính chỉ còn tiếng gió lùa qua tán xà cừ. An Nhiên nhìn chiếc hộp đen đang thiếu tấm khăn phủ màu xanh, hỏi thật dịu. \"Lúc xếp giá nhạc xong, cậu mở tủ xem cây đàn cổ rồi gặp sự cố ngoài ý muốn phải không Lâm?\"\n\nĐôi vai Hoàng Lâm chùng xuống. Cậu cúi nhìn mũi giày vải, đáp bằng giọng nhỏ và run. \"Cháu xin lỗi bác Hảo, tớ xin lỗi các cậu. Tớ không lấy đàn đi đâu, cây đàn vẫn ở ngay trong phòng này thôi.\"\n\nHoàng Lâm thành thật kể lại mười lăm phút luống cuống ấy. Xếp xong giá nhạc cạnh tủ kính, thấy cánh tủ khép hờ chưa khóa, Lâm ngưỡng mộ cây violon cổ mặt gỗ vân sam nên đặt hộp ra bàn mở ngắm. Khẽ búng thấy dây Mi cao nhất hơi chùng vì sương lạnh, Lâm muốn chỉnh giúp cho chuẩn âm. Trong lúc hồi hộp, cậu vặn nhầm trục gỗ lớn trên đầu đàn thay vì ốc tinh chỉnh nhỏ ở đuôi dây, khiến sợi dây Mi mỏng nhất đứt phựt lúc gần bảy giờ tối.\n\nLâm ngước nhìn bác Hảo đầy hối lỗi. \"Biết bảy giờ mười lăm bác lên kiểm tra mà mai Gia Linh độc tấu rồi, cháu hoảng quá. Cháu lấy khăn nhung xanh bọc cây đàn cổ, cất lên ngăn cao nhất của tủ giá nhạc sau rèm nhung, rồi khoác hộp đàn chạy ra tiệm nhạc cụ đầu phố lấy tiền tiết kiệm mua dây Mi mới. Nào ngờ bảy giờ tiệm đã đóng cửa. Cháu đành quay lại nói dối vừa tập xong để lên canh đàn, định sớm mai đi mua dây thay.\"\n\nBác Hảo không quở trách nặng lời. Bác bước tới vén rèm nhung góc phòng, mở ngăn cao nhất của tủ gỗ đựng giá nhạc. Gói khăn nhung xanh vẫn bọc êm cây violon cổ trên ngăn gỗ khô ráo. Gia Khôi rọi đèn kiểm tra mặt gỗ vân sam, cần đàn và ngựa đàn đều nguyên vẹn không vết xước, chỉ có sợi dây Mi mảnh xoắn nhẹ ở đầu trục.\n\nNét mặt bác Hảo dịu hẳn lại khi dùng chiếc chìa nhỏ nhất trong chùm bảy chìa khóa đồng mở ngăn kéo bàn giáo viên, lấy bao giấy đựng bộ dây dự phòng của kho lưu trữ. \"Dây Mi mảnh chịu lực căng lớn nên học trò lỡ tay vặn trục gỗ làm đứt dây là chuyện thường gặp, không ai trách cháu phá hoại đâu Lâm. Điều đáng tiếc là cháu sợ quá nên giấu đi một mình. Lần sau gặp sự cố, cháu cứ báo ngay cho bác hoặc cô Thu nhé.\"\n\nHoàng Lâm gật đầu mạnh, gương mặt giãn ra nhẹ nhõm. Dưới ánh đèn vàng ấm, bác Hảo hướng dẫn cả nhóm móc khuyên dây Mi mới vào ốc tinh chỉnh đuôi dây và đặt ống đệm nhỏ đúng rãnh ngựa đàn. Bác vặn trục gỗ từ tốn đến khi tiếng dây ngân trong trẻo. Trước khi khóa đàn cổ lại vào tủ kính, bác lấy cạnh chìa khóa đồng giúp Lâm khía nhẹ vài đường nhám mờ lên bánh nhựa thông màu hổ phách. Chà đều vài lượt, lớp phấn trắng đầu tiên đã phủ mịn lên bộ lông vĩ mới cho buổi tổng duyệt sáng mai.\n\n***\n\nTám giờ bốn mươi lăm phút tối, cổng sắt Trường Hiên Nắng khép lại yên ả sau lời chào tạm biệt của Hoàng Lâm ở đầu phố. Bác Hảo thong thả bước cùng Minh Khuê, Gia Khôi và An Nhiên dọc con ngõ lát đá dẫn về Tiệm Sách Cũ Cây Sồi.\n\nTrên gác xép gỗ thơm mùi giấy cũ, ấm trà sen đã nguội bớt nhưng hương vẫn thoang thoảng thanh lành. Minh Khuê viết dòng khép hồ sơ vào sổ bìa vải xanh rêu, kẹp thước kẻ đồng ngay ngắn rồi ghim tấm thẻ vụ án đầu tiên của mùa thu lên bảng sợi chỉ đỏ. Ngoài khung cửa sổ, vòm lá sồi già khẽ rì rào trong gió, đưa câu chuyện về chiếc hộp nhựa thông màu hổ phách lắng êm vào đêm thu.",
-      "wordCount": 2700,
-      "isTextOnly": false,
-      "sortOrder": 1,
-      "status": "published",
-      "publishedAt": "2026-12-07T16:55:09.485Z",
-      "createdAt": "2026-12-07T16:55:09.485Z",
-      "updatedAt": "2026-12-08T06:42:20.757Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "VIII",
-        "primaryLine": "VIII.2",
-        "secondaryLines": [
-          "VI.2"
-        ],
-        "audienceBand": "core_9_15",
-        "listeningRhythm": "curious_evening",
-        "cognitiveDensity": "balanced",
-        "narrativeForm": "trinh-tham-bi-an"
-      }
-    },
-    {
       "id": "8a188820-3dda-4b3b-8922-a52324d39dd9",
       "bookId": "bfc0f544-cb4e-5947-b800-bb967fbea676",
       "partId": "muoi-hai-chom-sao-va-con-giap-ke-chuyen-part-01",
@@ -9640,37 +9082,6 @@
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
         "narrativeForm": "lich-su-phat-kien"
-      }
-    },
-    {
-      "id": "fb0378b6-9742-4372-b578-b04f752c497e",
-      "bookId": "book-chuyen-tau-dem",
-      "partId": "chuyen-tau-dem-part-01",
-      "episodeCode": "01",
-      "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "summary": "Nhịp bánh sắt đều đặn trên thanh ray, ánh đèn vàng hắt lên vách núi và giấc ngủ êm trên giường tầng",
-      "categoryTag": "Phần 1",
-      "coverUrl": "/images/episodes/chuyen-tau-dem/01/cover.jpg",
-      "contentMarkdown": "# Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi\n\nQua khỏi ga Lăng Cô, mưa phùn bắt đầu rắc lên nóc toa những hạt nước mảnh như bụi sương. Trong khoang giường nằm bốn chỗ, chiếc đèn đọc sách ở đầu giường tỏa ra một quầng vàng nhỏ. Quầng sáng ấy chỉ đủ soi vân gỗ sẫm trên vách toa, nếp rèm vải xanh khép hờ, và cốc nước ấm còn bốc hơi trên chiếc bàn con cạnh cửa sổ.\n\nTrong khoang có mùi gỗ đánh bóng, mùi vải chăn mới giặt, và một chút hơi lạnh rịn ra từ mặt kính. Phía sau lưng đoàn tàu, mặt đầm Lập An đã lùi vào bóng tối, chỉ còn một vệt sáng xỉn như mặt gương cũ. Phía trước, bóng núi dựng lên sát mạn toa.\n\nAi tựa lưng vào vách và khép hờ mắt lại cũng sẽ nhận ra một thay đổi rất khẽ dưới sàn. Suốt quãng đồng bằng từ Huế vào, bánh sắt lăn nhanh, tiếng gõ dưới gầm toa dồn dập nối nhau không dứt. Đến chân đèo Hải Vân, đoàn tàu chậm dần, chuẩn bị leo dốc.\n\nCả dãy toa nối đuôi nhau, nghiêng nhẹ sang một bên, rồi bắt đầu men theo sườn núi. Tiếng gõ dưới gầm toa giãn ra, rơi xuống từng tiếng một, giống bước chân một người quen đường đang leo bậc thang trong đêm.\n\nKhoang tàu yên hẳn. Tiếng quạt thông gió trên trần chỉ còn là một tiếng ù trầm, gần như tan vào tiếng mưa lách tách trên kính.\n\nBên trái, nơi sườn dốc đổ xuống mép nước, vịnh Lăng Cô là một vùng tối sẫm, không nhìn thấy đâu là bờ bên kia. Sóng đêm không gầm gào. Sóng chỉ vỗ vào ghềnh đá dưới chân núi từng nhịp chậm, để lại những vệt bọt trắng thoáng hiện, rồi tan ngay trong màn mưa.\n\nMỗi lần có ai mở cửa đầu toa, một luồng gió lạnh lùa vào hành lang, mang theo mùi lá rừng ướt và vị mằn mặn của biển. Rồi cánh cửa trượt khép lại bằng một tiếng lạch cạch nhỏ, hơi ấm trong khoang lại đầy lên như cũ.\n\nỞ giường tầng dưới đối diện, một hành khách lớn tuổi đã gấp cuốn báo giấy, đặt chiếc kính lão vào hộp da trên mặt bàn nhôm. Ngoài hành lang hẹp dọc theo toa, tấm thảm trải sàn sẫm màu nuốt gọn tiếng bước chân của nhân viên trực đêm đi kiểm tra từng chốt cửa. Cả toa tàu giống một căn nhà nhỏ bằng gỗ và thép đang chậm rãi rời khỏi đồng bằng để bước vào sương núi.\n\n***\n\nĐoàn tàu tiếp tục leo. Lạ một điều là chạy chậm đến thế, tiếng gõ dưới gầm toa vẫn giữ được một nhịp tròn, gần như không lệch phách nào. Nhịp ấy đến từ chính những thanh ray đang nằm ngoài sườn núi kia.\n\nĐường sắt Bắc Nam là đường khổ hẹp, hai thanh ray chỉ cách nhau đúng một mét. Ở những quãng đường cũ như đoạn đèo này, ray không phải một dải thép liền từ ga này sang ga khác. Người ta nối từng thanh dài mười hai mét rưỡi hoặc hai mươi lăm mét. Ở chỗ hai đầu ray gặp nhau, bao giờ cũng chừa một khe nhỏ, rộng chừng vài mi-li-mét.\n\nKhe hở ấy là chỗ để thép có đường mà nở ra. Những trưa hè miền Trung, nắng nung thanh ray nóng đến bỏng tay, và thép dài ra thêm một chút. Nếu hai đầu ray đặt khít vào nhau, phần thép nở ra sẽ không còn chỗ nào để đi. Nó chỉ còn cách đẩy nhau, xô lệch, làm đường ray cong vênh. Còn vào những đêm mưa lạnh như đêm nay, thép co lại, và khe hở nới rộng thêm một chút.\n\nMỗi lần bánh xe lăn qua chỗ hở ấy, bánh hơi hẫng xuống, rồi chạm vào đầu thanh ray kế tiếp, bật lên một tiếng cạch gọn. Dưới mỗi toa có những cặp bánh đặt gần nhau, nên tiếng cạch thường đi thành đôi. Cạch cạch, rồi lặng, rồi lại cạch cạch.\n\nTrên đồng bằng, khi tàu chạy nhanh, những tiếng cạch nối nhau gần như liền thành một chuỗi. Lên đèo, tàu chỉ còn chạy chừng hai mươi đến ba mươi cây số mỗi giờ. Quãng lặng giữa hai đôi tiếng gõ vì thế dài ra, đủ để đếm thầm vài nhịp. Tiếng gõ thôi giục giã. Nó trở thành một chiếc đồng hồ chậm, đếm từng bước của đoàn tàu trên sườn núi.\n\n***\n\nÁnh đèn vàng của một ga nhỏ lướt qua ô cửa, rồi lùi vào sương. Đó là ga Hải Vân Bắc, nép mình bên triền dốc, đêm nay không có ai lên xuống. Không xa sau đó, đoàn tàu đi lên cầu vòm đá Đồn Cả, bắc ngang một khe suối.\n\nÁnh đèn từ các ô cửa sổ nối thành một vệt vàng dài, rọi xuống lòng khe tối, nơi nước suối đang réo về phía biển. Cây cầu xếp bằng những khối đá đẽo từ hơn một trăm năm trước. Đêm nay, nó vẫn lặng lẽ đỡ cả đoàn tàu đi qua trong mưa.\n\nNhững người thợ đã đục núi, xếp đá, uốn đường ray quanh sườn đèo từ năm một nghìn chín trăm linh hai đến năm một nghìn chín trăm linh sáu. Một bên là vách đá dựng đứng, một bên là sườn dốc đổ xuống biển. Trên quãng đèo dài chừng hai mươi cây số ấy có sáu đường hầm xuyên núi, cùng không biết bao nhiêu khúc cua tay áo.\n\nỞ vài khúc quanh gắt, người ngồi ở toa giữa có thể nhìn thấy ánh đèn đầu máy quét một vệt sáng lên vách núi phía trước. Như thể đoàn tàu đang tự soi đường cho chính mình.\n\nRồi tiếng bánh xe bỗng trầm xuống và vang hẳn lên. Đoàn tàu vừa chui vào một đường hầm. Bên ngoài khung kính tối bưng. Tiếng máy, tiếng gió và tiếng gõ ray dội vào vòm đá ẩm, ấm và sâu như tiếng vọng trong lòng một cây đàn gỗ lớn.\n\nTrong khoang, ánh đèn vàng như đậm lại, vì bên ngoài không còn gì để soi. Ở giường bên, người đang đọc sách khẽ kéo tấm chăn mỏng lên ngang vai.\n\nMột lát sau, đoàn tàu ra khỏi hầm, trở lại với sườn núi ngập sương. Mưa phùn bị gió biển thổi tạt từ dưới vịnh lên, bay ngang, bám thành vô số giọt li ti trên kính. Vệt sáng từ dãy cửa sổ hắt lên vách đá hoa cương ướt sẫm. Có quãng vách núi sát đến mức chỉ thấy những lá dương xỉ rung khẽ khi toa tàu đi qua.\n\n***\n\nTrên cao kia, nơi đỉnh đèo gần năm trăm mét, là Hải Vân Quan. Giữa đêm mưa mù, từ cửa sổ toa tàu không ai nhìn thấy cửa ải. Nhưng mỗi khi nhớ rằng nó đang đứng đó, dãy núi trong đêm dường như sâu thêm một tầng.\n\nCửa ải được xây vào năm một nghìn tám trăm hai mươi sáu, dưới triều vua Minh Mạng, bằng thứ gạch vồ to và nặng. Mặt cổng nhìn về phía Huế mang sáu chữ Thiên hạ đệ nhất hùng quan, nghĩa là cửa ải hùng vĩ nhất thiên hạ. Mặt cổng nhìn về phía Đà Nẵng mang ba chữ Hải Vân Quan, cửa ải của biển và mây.\n\nNgót hai trăm năm, người đi bộ, người gánh hàng, rồi những đoàn xe, lần lượt qua cửa ải ấy. Đường tàu thì không lên tới đỉnh. Nó chọn lối vòng quanh sườn núi phía biển, chậm hơn, nhưng bền bỉ.\n\nĐêm nay, trên đỉnh đèo chắc chỉ có gió biển thổi qua vòm gạch, và sương phủ kín mặt đường đá. Còn ở lưng chừng núi, đoàn tàu đi qua ga Hải Vân nằm giữa chập chùng vách đá. Trên ke ga vắng lặng ướt bóng nước mưa, bóng áo mưa sẫm của người gác ghi đứng thẳng dưới hiên ngói nhỏ, giơ chiếc đèn tín hiệu ánh xanh bình yên tiễn từng toa tàu lướt qua. Thân tàu hơi nghiêng ở mỗi khúc quanh, rồi lại trả về thế cân bằng êm ái.\n\nNgoài kính, có lúc tầng mây mỏng trôi đi, để lộ mặt biển đen thẫm dưới chân vách. Từ trên cao, không còn nghe rõ từng đợt sóng như lúc ở dưới chân đèo. Lắng tai, chỉ còn một tiếng rì rầm trầm và xa, hòa với gió luồn khe núi và tiếng bánh sắt đếm ray.\n\nÁnh đèn toa tàu soi sáng một khoảng hơi nước lơ lửng ngay ngoài cửa sổ. Như thể toa tàu đang đi xuyên qua một đám mây.\n\n***\n\nQua ga Hải Vân Nam, đường bắt đầu xuống dốc. Những khúc cua gắt nới dần thành những đường cong thoai thoải.\n\nNgười nằm trong khoang cảm thấy cả đoàn tàu hơi ghì lại. Người lái tàu đang hãm nhẹ, giữ cho tàu xuống dốc thật chậm. Tiếng phanh xì ra một hơi dài, khẽ và trầm, rồi lại nhường chỗ cho tiếng bánh xe.\n\nGió lùa qua khe cửa đã bớt buốt. Bên trái, một vòng cung vịnh rộng mở ra dưới màn mưa thưa dần. Đó là vịnh Đà Nẵng.\n\nMặt nước khuất gió nằm phẳng lặng. Trên đó có vài đốm đèn vàng của thuyền đánh cá đêm, đứng gần như yên một chỗ.\n\nXa hơn, dọc bờ vịnh, đèn đường nối thành một chuỗi hạt mờ qua làn hơi nước trên kính. Từ chỗ này nhìn lại, thành phố không có tiếng còi xe, chỉ có những đốm sáng nhỏ và hiền.\n\nĐoàn tàu đi ngang ga Kim Liên dưới chân đèo phía Nam, rồi xuống vùng đất bằng. Trên thành toa vẫn còn vương chút hơi sương của núi.\n\nĐường ray duỗi thẳng. Tiếng gõ dưới sàn lại gần nhau hơn, nhẹ hơn. Mưa ngoài cửa sổ đã ngớt, chỉ còn vài vệt nước mảnh trôi chéo trên mặt kính.\n\nTrên chiếc bàn con, cốc nước đã nguội bớt, bốc lên làn hơi cuối cùng thật mỏng. Tấm rèm xanh đung đưa theo nhịp lắc dịu của toa, khép hờ lại khoảng tối mát lành ngoài khung cửa. Chăn vải bông khô ấm giữ lại hơi người giữa đêm miền Trung se lạnh sau cơn mưa biển.\n\nNúi Hải Vân giờ đã lùi hẳn về sau lưng, một khối tối trầm mặc nằm canh giữa trời và biển. Đoạn đường đèo cao nhất của hành trình xuyên đêm đã đi qua, chậm rãi, kiên nhẫn từng khe ray một, không một lời giục giã.\n\nTrong khoang nhỏ, chiếc đèn đọc sách vẫn tỏa quầng vàng êm như lúc mới rời ga Lăng Cô. Tiếng bánh sắt lăn đều dưới sàn, cạch cạch, rồi lặng, nối dài trên dải đất bằng xuôi về phương Nam, hiền hòa như nhịp thở sâu của một người đi đường xa đã quen với bóng đêm.",
-      "wordCount": 1865,
-      "isTextOnly": false,
-      "sortOrder": 1,
-      "status": "published",
-      "publishedAt": "2026-12-07T16:55:11.570Z",
-      "createdAt": "2026-12-07T16:55:11.570Z",
-      "updatedAt": "2026-12-08T08:29:52.848Z",
-      "deletedAt": null,
-      "knowledgeMeta": {
-        "primaryPillar": "II",
-        "primaryLine": "II.4",
-        "secondaryLines": [
-          "II.3",
-          "VII.5"
-        ],
-        "audienceBand": "cross_age",
-        "listeningRhythm": "wind_down",
-        "cognitiveDensity": "gentle",
-        "narrativeForm": "du-ky-nhap-vai"
       }
     },
     {
@@ -10602,18 +10013,6 @@
       "updatedAt": "2026-12-08T06:29:18.434Z"
     },
     {
-      "id": "1b589e09-7b23-4c6d-beb5-9f18c827b553",
-      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
-      "voiceProfileId": "voice-thien-minh",
-      "audioUrl": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz_f4bc7f1f.mp3",
-      "durationSeconds": 728,
-      "fileSizeBytes": 7320091,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-08T06:42:20.757Z"
-    },
-    {
       "id": "d7b82042-8178-4c27-a777-cec9ad905bef",
       "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
       "voiceProfileId": "vp-female-quynh-anh",
@@ -10660,18 +10059,6 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-08T07:55:06.795Z"
-    },
-    {
-      "id": "18f30bbb-3240-487a-b2a2-08919956a213",
-      "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
-      "voiceProfileId": "vp-female-quynh-anh",
-      "audioUrl": "/audio/chuyen-tau-dem/01_CTD_01_Quynh_Anh_48kHz_46d86a15.mp3",
-      "durationSeconds": 566,
-      "fileSizeBytes": 4900754,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-08T08:29:52.848Z"
     }
   ],
   "illustrations": [
@@ -12970,10 +12357,6 @@
       "scheduledDeleteAfter": "2026-12-10T06:29:18.453Z"
     },
     {
-      "url": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz.mp3",
-      "scheduledDeleteAfter": "2026-12-10T06:42:20.772Z"
-    },
-    {
       "url": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-10T06:49:34.704Z"
     },
@@ -12988,10 +12371,6 @@
     {
       "url": "/audio/nhung-ngon-den-ben-kia-bau-troi/01_NDBT_01_Thien_Tam_Duc_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-10T07:55:06.819Z"
-    },
-    {
-      "url": "/audio/chuyen-tau-dem/01_CTD_01_Quynh_Anh_48kHz.mp3",
-      "scheduledDeleteAfter": "2026-12-10T08:29:52.871Z"
     }
   ],
   "studioBindings": [
@@ -13282,15 +12661,6 @@
       "lastUsedAt": "2026-12-08T11:04:28.162Z"
     },
     {
-      "id": "b2ee8646-07c2-463c-96c4-940fe1885578",
-      "studioName": "Xưởng Thị Trấn Ngoài Bản Đồ",
-      "bookSlug": "bien-nien-su-xu-mu-suong",
-      "tokenHash": "5e6be945ea8391f9fe6b852251a7120809ef6180885fff4cdd2b0c8757e8d7e0",
-      "tokenPreview": "dms_bien-nie...da9d",
-      "createdAt": "2026-12-07T08:07:24.440Z",
-      "lastUsedAt": "2026-12-08T09:16:55.675Z"
-    },
-    {
       "id": "db5f4ab0-4590-4e43-9ba1-fd7fab7fea7d",
       "studioName": "Xưởng Tiếng Cười Dưới Tán Sồi",
       "bookSlug": "tieng-cuoi-duoi-tan-soi",
@@ -13298,15 +12668,6 @@
       "tokenPreview": "dms_tieng-cu...a6c7",
       "createdAt": "2026-12-07T08:07:24.553Z",
       "lastUsedAt": "2026-12-08T06:29:18.380Z"
-    },
-    {
-      "id": "299b604a-be88-4b6b-b465-a5ec90783563",
-      "studioName": "Xưởng Câu Lạc Bộ Thám Tử Đêm Khuya",
-      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
-      "tokenHash": "4fdc714d537422b96267f2a189a3532f874f13f314b74094d23623242e7c474c",
-      "tokenPreview": "dms_cau-lac-...7288",
-      "createdAt": "2026-12-07T08:07:24.659Z",
-      "lastUsedAt": "2026-12-08T09:16:57.457Z"
     },
     {
       "id": "f2125a93-6f35-4e1b-a4e9-1fe611b07cf9",
@@ -13334,24 +12695,6 @@
       "tokenPreview": "dms_the-gioi...f3b0",
       "createdAt": "2026-12-07T08:07:25.055Z",
       "lastUsedAt": "2026-12-08T09:50:00.440Z"
-    },
-    {
-      "id": "976c5b5b-e9ce-42b2-a6c9-b74a6e86f47f",
-      "studioName": "Xưởng Trạm Không Gian Số 9",
-      "bookSlug": "tram-khong-gian-so-9",
-      "tokenHash": "b0624989e5cec2a53b8ff7bb74bec96a5dccc2af5528c449874840f3b1bb177f",
-      "tokenPreview": "dms_tram-kho...e604",
-      "createdAt": "2026-12-07T08:07:25.167Z",
-      "lastUsedAt": "2026-12-08T09:51:27.684Z"
-    },
-    {
-      "id": "53a0f51b-9cdd-4648-b2dc-3c9555440925",
-      "studioName": "Xưởng Chuyến Tàu Đêm",
-      "bookSlug": "chuyen-tau-dem",
-      "tokenHash": "3083f2cfbf0e0adc126879bb1827f501e538cc35e0a78274d21908a2ca727c45",
-      "tokenPreview": "dms_chuyen-t...5d8e",
-      "createdAt": "2026-12-07T08:07:25.273Z",
-      "lastUsedAt": "2026-12-08T08:29:52.778Z"
     },
     {
       "id": "24dab5d7-11d8-4410-9973-f90f1df9a740",
@@ -13437,19 +12780,6 @@
       "warnings": []
     },
     {
-      "id": "c7e16bd7-4cfa-4f2b-8990-bab0714e5655",
-      "timestamp": "2026-12-08T09:51:27.715Z",
-      "source": "cli",
-      "bookSlug": "tram-khong-gian-so-9",
-      "episodeCode": "COVER",
-      "episodeId": "book-tram-khong-gian-so-9",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Trạm Không Gian Số 9",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
       "id": "29ce9315-ad4e-414f-941d-fcfbcebe7964",
       "timestamp": "2026-12-08T09:50:00.468Z",
       "source": "cli",
@@ -13461,31 +12791,6 @@
       "actionType": "updated",
       "warnings": [],
       "cloudSynced": true
-    },
-    {
-      "id": "33e37b3d-c94b-4a31-ab22-617fdc13ab4d",
-      "timestamp": "2026-12-08T09:16:57.486Z",
-      "source": "cli",
-      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
-      "episodeCode": "COVER",
-      "episodeId": "e23b0d72-ba1c-54f2-9739-0ffd61122b87",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Câu Lạc Bộ Thám Tử Đêm Khuya",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "12ae930c-a1b1-47e2-94ee-64a695085aee",
-      "timestamp": "2026-12-08T09:16:55.703Z",
-      "source": "cli",
-      "bookSlug": "bien-nien-su-xu-mu-suong",
-      "episodeCode": "COVER",
-      "episodeId": "1b27af5c-fe45-50bb-8243-6e8ec16224b4",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thị Trấn Ngoài Bản Đồ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     },
     {
       "id": "48e5cea5-be73-43ac-a411-f68862eaf6db",
@@ -13662,19 +12967,6 @@
       "warnings": []
     },
     {
-      "id": "0b955fd0-e901-42d7-b84a-346e92023295",
-      "timestamp": "2026-12-08T08:29:52.848Z",
-      "source": "cli",
-      "bookSlug": "chuyen-tau-dem",
-      "episodeCode": "01",
-      "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
-      "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
       "id": "fa683216-c5c1-4b48-b6ec-0eca8761f0e2",
       "timestamp": "2026-12-08T07:55:06.795Z",
       "source": "cli",
@@ -13797,19 +13089,6 @@
       "episodeCode": "01",
       "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
       "title": "Đường Hoàng Đạo Là Gì Trên Bầu Trời Thật? Hành Trình Mặt Trời Đi Qua Mười Hai Vùng Sao Trong Năm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "183f58cc-343b-44a9-842e-dd471ac89ebd",
-      "timestamp": "2026-12-08T06:42:20.757Z",
-      "source": "cli",
-      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
-      "episodeCode": "01",
-      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
-      "title": "Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
@@ -13940,19 +13219,6 @@
       "warnings": [
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
-      "cloudSynced": true
-    },
-    {
-      "id": "4db70aad-9ac1-4909-a358-480710e351b2",
-      "timestamp": "2026-12-07T20:36:28.593Z",
-      "source": "cli",
-      "bookSlug": "chuyen-tau-dem",
-      "episodeCode": "01",
-      "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
-      "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
       "cloudSynced": true
     },
     {

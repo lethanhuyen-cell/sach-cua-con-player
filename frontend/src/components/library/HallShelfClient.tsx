@@ -5,12 +5,17 @@ import Link from 'next/link';
 import { HydratedBook } from '@/lib/types';
 import {
   formatBookAvailabilityLabel,
+  getCuratedCompactLabel,
+  HALL_LINE_SECTIONS,
+  HallLineSectionDefinition,
   isBookPurelyPlanned,
+  isCuratedLibraryBook,
   LIBRARY_HALLS,
+  LIBRARY_LINE_FILTER_PILLS,
   LibraryHallDefinition,
-  LITERATURE_SUB_SHELVES,
-  LiteratureSubShelfDefinition,
-  resolveBookClassicShelf,
+  LibraryLineFilterKey,
+  matchesLibraryLineFilter,
+  resolveBookLibraryLine,
   sortBooksAudioFirst
 } from '@/lib/halls';
 import {
@@ -72,6 +77,7 @@ export function HallShelfClient({
   } = useLibraryPlayer();
 
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
+  const [lineFilter, setLineFilter] = useState<LibraryLineFilterKey>('ALL');
 
   useEffect(() => {
     try {
@@ -90,9 +96,21 @@ export function HallShelfClient({
   };
 
   const isNewArrivalsHall = hall.kind === 'new_arrivals';
-  const isLiteratureHall = hall.slug === 'van-chuong-nghe-thuat';
   const preset = BOOK_PRESETS[hall.preset] || BOOK_PRESETS.moss;
   const washBg = isNight ? preset.nightWash : preset.dayWash;
+
+  const lineCountsInHall = useMemo(() => {
+    let original = 0;
+    let curated = 0;
+    for (const b of booksInHall) {
+      if (isCuratedLibraryBook(b)) curated += 1;
+      else original += 1;
+    }
+    return { original, curated };
+  }, [booksInHall]);
+
+  const hasBothLinesInHall =
+    !isNewArrivalsHall && lineCountsInHall.original > 0 && lineCountsInHall.curated > 0;
 
   const newArrivalsData = useMemo(() => {
     if (!isNewArrivalsHall) return null;
@@ -117,9 +135,13 @@ export function HallShelfClient({
       return newArrivalsData?.books.map((item) => item.book) || [];
     }
     return sortBooksAudioFirst(
-      booksInHall.filter((b) => matchesAudienceFilter(b, audienceFilter))
+      booksInHall.filter(
+        (b) =>
+          matchesAudienceFilter(b, audienceFilter) &&
+          (!hasBothLinesInHall || matchesLibraryLineFilter(b, lineFilter))
+      )
     );
-  }, [isNewArrivalsHall, newArrivalsData, booksInHall, audienceFilter]);
+  }, [isNewArrivalsHall, newArrivalsData, booksInHall, audienceFilter, hasBothLinesInHall, lineFilter]);
 
   const { openedBooksInHall, plannedBooksInHall, openedShelfRows, plannedShelfRows } = useMemo(() => {
     const opened = filteredBooksInHall.filter((b) => !isBookPurelyPlanned(b));
@@ -139,8 +161,8 @@ export function HallShelfClient({
     };
   }, [filteredBooksInHall]);
 
-  const literatureSubShelfGroups = useMemo(() => {
-    if (!isLiteratureHall) return [];
+  const hallLineGroups = useMemo(() => {
+    if (!hasBothLinesInHall || lineFilter !== 'ALL') return [];
     const toRows = (list: HydratedBook[]) => {
       const rows: HydratedBook[][] = [];
       for (let i = 0; i < list.length; i += 3) {
@@ -149,24 +171,24 @@ export function HallShelfClient({
       return rows;
     };
 
-    return LITERATURE_SUB_SHELVES.map((sub: LiteratureSubShelfDefinition) => {
+    return HALL_LINE_SECTIONS.map((sec: HallLineSectionDefinition) => {
       const totalUnfilteredCount = booksInHall.filter(
-        (b) => resolveBookClassicShelf(b) === sub.key
+        (b) => resolveBookLibraryLine(b) === sec.key
       ).length;
-      const booksInSub = filteredBooksInHall.filter(
-        (b) => resolveBookClassicShelf(b) === sub.key
+      const booksInSec = filteredBooksInHall.filter(
+        (b) => resolveBookLibraryLine(b) === sec.key
       );
-      const opened = booksInSub.filter((b) => !isBookPurelyPlanned(b));
-      const planned = booksInSub.filter((b) => isBookPurelyPlanned(b));
+      const opened = booksInSec.filter((b) => !isBookPurelyPlanned(b));
+      const planned = booksInSec.filter((b) => isBookPurelyPlanned(b));
       return {
-        sub,
+        sec,
         totalUnfilteredCount,
-        booksInSub,
+        booksInSec,
         openedRows: toRows(opened),
         plannedRows: toRows(planned)
       };
-    });
-  }, [isLiteratureHall, booksInHall, filteredBooksInHall]);
+    }).filter((g) => g.totalUnfilteredCount > 0);
+  }, [hasBothLinesInHall, lineFilter, booksInHall, filteredBooksInHall]);
 
   const newArrivalBookRows = useMemo(() => {
     if (!newArrivalsData) return [] as NewArrivalsBookItem[][];
@@ -330,128 +352,139 @@ export function HallShelfClient({
         </div>
 
         <section aria-label="Kệ sách" className="px-3.5 md:px-0 pt-3.5 md:pt-0 space-y-5 min-w-0">
-        {(booksInHall.length > 0 || isLiteratureHall) && (
+        {booksInHall.length > 0 && (
           <div className="space-y-2.5">
-            {booksInHall.length > 0 && (
-              <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible">
-                {AUDIENCE_FILTER_PILLS.map((pill) => {
-                  const active = audienceFilter === pill.key;
+            {hasBothLinesInHall && (
+              <div
+                role="group"
+                aria-label="Lọc theo dòng sách trên kệ"
+                className="flex flex-wrap items-center gap-2"
+              >
+                {LIBRARY_LINE_FILTER_PILLS.map((pill) => {
+                  const active = lineFilter === pill.key;
+                  const count =
+                    pill.key === 'ALL'
+                      ? booksInHall.length
+                      : pill.key === 'original'
+                        ? lineCountsInHall.original
+                        : lineCountsInHall.curated;
                   return (
                     <button
                       key={pill.key}
                       type="button"
                       aria-pressed={active}
-                      onClick={() => handleAudienceChange(pill.key)}
+                      onClick={() => setLineFilter(pill.key)}
                       style={{
-                        backgroundColor: active ? 'var(--bg-elevated)' : 'var(--bg-surface)',
-                        color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
-                        border: active
-                          ? '1.5px solid var(--accent-primary)'
-                          : '1px solid var(--border-hairline)'
+                        backgroundColor: active
+                          ? pill.key === 'curated'
+                            ? 'var(--accent-warm)'
+                            : 'var(--accent-primary)'
+                          : 'var(--bg-elevated)',
+                        color: active ? 'var(--accent-primary-fg)' : 'var(--text-primary)',
+                        border: '1px solid var(--border-hairline)'
                       }}
-                      className="h-9 px-3.5 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0 transition"
+                      className="h-9 px-3.5 rounded-[8px] text-[11.5px] font-semibold inline-flex items-center gap-1.5 cursor-pointer transition hover:opacity-90"
                     >
-                      {pill.label}
+                      <span>{pill.shortLabel}</span>
+                      <span className="text-[10.5px] opacity-85 tabular-nums">({count})</span>
                     </button>
                   );
                 })}
               </div>
             )}
 
-            {isLiteratureHall && (
-              <nav
-                aria-label="Ba ngăn Kệ Văn chương & Nghệ thuật"
-                className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 md:flex-wrap md:overflow-visible"
-              >
-                {literatureSubShelfGroups.map(({ sub, booksInSub }) => (
-                  <a
-                    key={`jump-${sub.key}`}
-                    href={`#${sub.sectionId}`}
+            <div
+              role="group"
+              aria-label="Lọc theo độ tuổi"
+              className="flex flex-wrap items-center gap-2"
+            >
+              {AUDIENCE_FILTER_PILLS.map((pill) => {
+                const active = audienceFilter === pill.key;
+                return (
+                  <button
+                    key={pill.key}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => handleAudienceChange(pill.key)}
                     style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
+                      backgroundColor: active ? 'var(--bg-elevated)' : 'var(--bg-surface)',
+                      color: active ? 'var(--accent-primary)' : 'var(--text-secondary)',
+                      border: active
+                        ? '1.5px solid var(--accent-primary)'
+                        : '1px solid var(--border-hairline)'
                     }}
-                    className="h-8 px-3 rounded-[8px] text-[11.5px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition hover:opacity-85"
+                    className="h-9 px-3.5 rounded-full text-[11.5px] font-medium cursor-pointer transition"
                   >
-                    <span
-                      className="text-[10.5px] font-semibold uppercase tracking-wider"
-                      style={{ color: 'var(--accent-warm-text)' }}
-                    >
-                      {sub.orderLabel}
-                    </span>
-                    <span>·</span>
-                    <span>{sub.shortTitle}</span>
-                    <span
-                      className="text-[10.5px] tabular-nums"
-                      style={{ color: 'var(--text-secondary)' }}
-                    >
-                      ({booksInSub.length > 0 ? booksInSub.length : 'Mùa I'})
-                    </span>
-                  </a>
-                ))}
-              </nav>
-            )}
+                    {pill.label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
         )}
 
-        {isLiteratureHall ? (
+        {hallLineGroups.length > 0 ? (
           <div className="space-y-8">
-            {literatureSubShelfGroups.map(
-              ({ sub, totalUnfilteredCount, booksInSub, openedRows, plannedRows }, subIdx) => (
+            {hallLineGroups.map(
+              ({ sec, totalUnfilteredCount, booksInSec, openedRows, plannedRows }, secIdx) => (
                 <div
-                  key={sub.key}
-                  id={sub.sectionId}
+                  key={sec.key}
+                  id={sec.sectionId}
                   style={
-                    subIdx > 0
+                    secIdx > 0
                       ? { borderTop: '1px solid var(--border-hairline)' }
                       : undefined
                   }
-                  className={subIdx > 0 ? 'pt-6 space-y-4 scroll-mt-16' : 'space-y-4 scroll-mt-16'}
+                  className={secIdx > 0 ? 'pt-6 space-y-4 scroll-mt-16' : 'space-y-4 scroll-mt-16'}
                 >
                   <div className="px-1 space-y-1">
                     <div className="flex items-baseline justify-between gap-2">
                       <p
                         className="text-[10.5px] font-bold uppercase tracking-wider"
-                        style={{ color: 'var(--accent-warm-text)' }}
+                        style={{
+                          color:
+                            sec.key === 'curated'
+                              ? 'var(--accent-warm-text)'
+                              : 'var(--accent-primary)'
+                        }}
                       >
-                        {sub.attributionBadge
-                          ? `${sub.orderLabel} · ${sub.attributionBadge}`
-                          : `${sub.orderLabel} · Sáng tác & Biên soạn Đồi Mơ`}
+                        {sec.key === 'curated'
+                          ? `${sec.orderLabel} · Tinh hoa Việt Nam & Thế giới`
+                          : `${sec.orderLabel} · Sáng tác & Khảo cứu Nguyên bản`}
                       </p>
                       <span
                         className="text-[11px] font-semibold tabular-nums shrink-0"
                         style={{
                           color:
-                            booksInSub.length > 0
+                            sec.key === 'curated'
                               ? 'var(--accent-warm-text)'
                               : 'var(--text-secondary)'
                         }}
                       >
-                        {booksInSub.length > 0 ? `${booksInSub.length} bộ sách` : 'Mùa I'}
+                        {booksInSec.length} bộ sách
                       </span>
                     </div>
                     <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial leading-[1.45]">
-                      {vnFlow(sub.title)}
+                      {vnFlow(sec.title)}
                     </h2>
                     <p
                       className="text-[12px] leading-relaxed"
                       style={{ color: 'var(--text-secondary)' }}
                     >
-                      {vnFlow(sub.subtitle)}
+                      {vnFlow(sec.subtitle)}
                     </p>
                   </div>
 
-                  {booksInSub.length === 0 ? (
+                  {booksInSec.length === 0 ? (
                     <div className="px-1">
                       <div
                         style={{
                           backgroundColor: 'var(--bg-elevated)',
                           border: '1px solid var(--border-hairline)'
                         }}
-                        className="rounded-t-[10px] rounded-b-[4px] px-4 py-5 md:px-5 md:py-6 space-y-2"
+                        className="rounded-t-[10px] rounded-b-[4px] px-4 py-5 space-y-2"
                       >
-                        {totalUnfilteredCount > 0 && audienceFilter !== 'ALL' ? (
+                        {totalUnfilteredCount > 0 && audienceFilter !== 'ALL' && (
                           <div className="space-y-2">
                             <p
                               className="text-[13px] font-editorial leading-relaxed"
@@ -463,26 +496,11 @@ export function HallShelfClient({
                               type="button"
                               onClick={() => handleAudienceChange('ALL')}
                               style={{ color: 'var(--accent-primary)' }}
-                              className="text-xs font-semibold underline"
+                              className="text-xs font-semibold underline cursor-pointer"
                             >
                               Xem tất cả độ tuổi trên kệ
                             </button>
                           </div>
-                        ) : (
-                          <>
-                            <h3
-                              className="text-[13.5px] md:text-[14.5px] font-semibold font-editorial italic leading-[1.45]"
-                              style={{ color: 'var(--text-primary)' }}
-                            >
-                              {vnFlow(sub.emptyHeadline)}
-                            </h3>
-                            <p
-                              className="text-[12px] leading-relaxed max-w-[620px]"
-                              style={{ color: 'var(--text-secondary)' }}
-                            >
-                              {vnFlow(sub.emptyDescription)}
-                            </p>
-                          </>
                         )}
                       </div>
                       <div
@@ -494,7 +512,7 @@ export function HallShelfClient({
                   ) : (
                     <div className="space-y-5">
                       {openedRows.map((row, rowIdx) => (
-                        <div key={`${sub.key}-opened-${rowIdx}`}>
+                        <div key={`${sec.key}-opened-${rowIdx}`}>
                           <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
                             {row.map((book) => (
                               <Link
@@ -513,7 +531,7 @@ export function HallShelfClient({
                             ))}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                               <div
-                                key={`empty-cover-${sub.key}-o-${rowIdx}-${emptyIdx}`}
+                                key={`empty-cover-${sec.key}-o-${rowIdx}-${emptyIdx}`}
                                 aria-hidden="true"
                               />
                             ))}
@@ -526,23 +544,34 @@ export function HallShelfClient({
                           />
 
                           <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                            {row.map((book) => (
-                              <Link
-                                key={book.id}
-                                href={`/books/${book.slug}`}
-                                className="block min-w-0"
-                              >
-                                <h3
-                                  className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                                  style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                            {row.map((book) => {
+                              const curatedTag = getCuratedCompactLabel(book);
+                              return (
+                                <Link
+                                  key={book.id}
+                                  href={`/books/${book.slug}`}
+                                  className="block min-w-0"
                                 >
-                                  {vnFlow(book.title, 'compact')}
-                                </h3>
-                              </Link>
-                            ))}
+                                  <h3
+                                    className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                                    style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                                  >
+                                    {vnFlow(book.title, 'compact')}
+                                  </h3>
+                                  {curatedTag && book.author && (
+                                    <p
+                                      className="text-[11px] truncate mt-0.5"
+                                      style={{ color: 'var(--accent-warm-text)' }}
+                                    >
+                                      {book.author}
+                                    </p>
+                                  )}
+                                </Link>
+                              );
+                            })}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                               <div
-                                key={`empty-meta-${sub.key}-o-${rowIdx}-${emptyIdx}`}
+                                key={`empty-meta-${sec.key}-o-${rowIdx}-${emptyIdx}`}
                                 aria-hidden="true"
                               />
                             ))}
@@ -551,7 +580,7 @@ export function HallShelfClient({
                       ))}
 
                       {plannedRows.map((row, rowIdx) => (
-                        <div key={`${sub.key}-planned-${rowIdx}`}>
+                        <div key={`${sec.key}-planned-${rowIdx}`}>
                           <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 items-end">
                             {row.map((book) => (
                               <Link
@@ -570,7 +599,7 @@ export function HallShelfClient({
                             ))}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                               <div
-                                key={`empty-cover-${sub.key}-p-${rowIdx}-${emptyIdx}`}
+                                key={`empty-cover-${sec.key}-p-${rowIdx}-${emptyIdx}`}
                                 aria-hidden="true"
                               />
                             ))}
@@ -583,23 +612,34 @@ export function HallShelfClient({
                           />
 
                           <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                            {row.map((book) => (
-                              <Link
-                                key={book.id}
-                                href={`/books/${book.slug}`}
-                                className="block min-w-0"
-                              >
-                                <h3
-                                  className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                                  style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                            {row.map((book) => {
+                              const curatedTag = getCuratedCompactLabel(book);
+                              return (
+                                <Link
+                                  key={book.id}
+                                  href={`/books/${book.slug}`}
+                                  className="block min-w-0"
                                 >
-                                  {vnFlow(book.title, 'compact')}
-                                </h3>
-                              </Link>
-                            ))}
+                                  <h3
+                                    className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                                    style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                                  >
+                                    {vnFlow(book.title, 'compact')}
+                                  </h3>
+                                  {curatedTag && book.author && (
+                                    <p
+                                      className="text-[11px] truncate mt-0.5"
+                                      style={{ color: 'var(--accent-warm-text)' }}
+                                    >
+                                      {book.author}
+                                    </p>
+                                  )}
+                                </Link>
+                              );
+                            })}
                             {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                               <div
-                                key={`empty-meta-${sub.key}-p-${rowIdx}-${emptyIdx}`}
+                                key={`empty-meta-${sec.key}-p-${rowIdx}-${emptyIdx}`}
                                 aria-hidden="true"
                               />
                             ))}
@@ -881,16 +921,27 @@ export function HallShelfClient({
                     />
 
                     <div className="grid grid-cols-3 gap-3 md:gap-4 px-1 pt-2">
-                      {row.map((book) => (
-                        <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
-                          <h2
-                            className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                            style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
-                          >
-                            {vnFlow(book.title, 'compact')}
-                          </h2>
-                        </Link>
-                      ))}
+                      {row.map((book) => {
+                        const curatedTag = getCuratedCompactLabel(book);
+                        return (
+                          <Link key={book.id} href={`/books/${book.slug}`} className="block min-w-0">
+                            <h2
+                              className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
+                              style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                            >
+                              {vnFlow(book.title, 'compact')}
+                            </h2>
+                            {curatedTag && book.author && (
+                              <p
+                                className="text-[11px] truncate mt-0.5"
+                                style={{ color: 'var(--accent-warm-text)' }}
+                              >
+                                {book.author}
+                              </p>
+                            )}
+                          </Link>
+                        );
+                      })}
                       {Array.from({ length: Math.max(0, 3 - row.length) }).map((_, emptyIdx) => (
                         <div key={`empty-meta-o-${rowIdx}-${emptyIdx}`} aria-hidden="true" />
                       ))}

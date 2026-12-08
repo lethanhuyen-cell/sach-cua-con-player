@@ -1,4 +1,4 @@
-import { Book, BookPreset, ClassicShelfKind, HydratedBook } from './types';
+import { Book, BookPreset, ClassicShelfKind, HydratedBook, LibraryLineKind } from './types';
 import { AudienceFilterKey, getBookLineByCode, matchesAudienceFilter } from './knowledge';
 
 export type ThematicHallSlug =
@@ -544,61 +544,44 @@ export function formatBookAvailabilityLabel(
   return 'Dự kiến biên tập';
 }
 
-export interface LiteratureSubShelfDefinition {
-  key: ClassicShelfKind;
+export type LibraryLineFilterKey = 'ALL' | LibraryLineKind;
+
+export const LIBRARY_LINE_FILTER_PILLS: {
+  key: LibraryLineFilterKey;
+  label: string;
+  shortLabel: string;
+}[] = [
+  { key: 'ALL', label: 'Tất cả dòng sách', shortLabel: 'Tất cả' },
+  { key: 'original', label: 'Sách Đồi Mơ', shortLabel: 'Sách Đồi Mơ' },
+  { key: 'curated', label: 'Đồi Mơ Giới thiệu', shortLabel: 'Đồi Mơ giới thiệu' }
+];
+
+export interface HallLineSectionDefinition {
+  key: LibraryLineKind;
   sectionId: string;
   orderLabel: string;
   title: string;
   shortTitle: string;
   subtitle: string;
-  attributionBadge: string | null;
-  emptyHeadline: string;
-  emptyDescription: string;
 }
 
-/**
- * Ba Ngăn kệ con bên trong Kệ VII — Văn chương & Nghệ thuật:
- * Tách bạch rõ tư cách tác giả nguyên bản Đồi Mơ với di sản Kinh điển Việt Nam & Thế giới.
- */
-export const LITERATURE_SUB_SHELVES: LiteratureSubShelfDefinition[] = [
+export const HALL_LINE_SECTIONS: HallLineSectionDefinition[] = [
   {
     key: 'original',
-    sectionId: 'ngan-nguyen-ban-doi-mo',
+    sectionId: 'ngan-sach-doi-mo',
     orderLabel: 'Ngăn I',
-    title: 'Tác phẩm Nguyên bản Đồi Mơ',
-    shortTitle: 'Nguyên bản Đồi Mơ',
-    subtitle:
-      'Sáng tác hư cấu, vẻ đẹp tiếng Việt, cảm thụ nghệ thuật và các tuyển tập do Đồi Mơ biên soạn',
-    attributionBadge: null,
-    emptyHeadline: 'Đang biên tập tác phẩm mới',
-    emptyDescription:
-      'Các bộ sách nguyên bản đang được biên tập và hoàn thiện cho mùa đọc sắp tới.'
+    title: 'Sách Đồi Mơ',
+    shortTitle: 'Sách Đồi Mơ',
+    subtitle: 'Tác phẩm sáng tác, khảo cứu và kể mới nguyên bản của đội ngũ Đồi Mơ'
   },
   {
-    key: 'vietnam_classic',
-    sectionId: 'ngan-kinh-dien-viet-nam',
+    key: 'curated',
+    sectionId: 'ngan-doi-mo-gioi-thieu',
     orderLabel: 'Ngăn II',
-    title: 'Kinh điển Văn chương Việt Nam',
-    shortTitle: 'Kinh điển Việt Nam',
+    title: 'Đồi Mơ Giới thiệu',
+    shortTitle: 'Đồi Mơ giới thiệu',
     subtitle:
-      'Trang văn, huyền tích và cổ tích Việt thuộc phạm vi công cộng — Đồi Mơ tuyển chọn, đọc đêm toàn văn',
-    attributionBadge: 'Đồi Mơ tuyển chọn · Ấn bản Toàn văn',
-    emptyHeadline: 'Đang tuyển chọn Mùa I · Những Đêm Đọc Sách Cùng Đồi Mơ',
-    emptyDescription:
-      'Tuyển chọn những trang văn, truyện lịch sử và cổ tích kinh điển Việt Nam giàu chiều sâu nhân văn — đọc trọn vẹn từng chương mỗi tối cùng lời dẫn ngắn của Người Thủ Thư.'
-  },
-  {
-    key: 'world_classic',
-    sectionId: 'ngan-kinh-dien-the-gioi',
-    orderLabel: 'Ngăn III',
-    title: 'Kinh điển Văn chương Thế giới',
-    shortTitle: 'Kinh điển Thế giới',
-    subtitle:
-      'Kiệt tác phương Đông và phương Tây thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ mới, đọc đêm toàn văn',
-    attributionBadge: 'Đồi Mơ chuyển ngữ · Ấn bản Toàn văn',
-    emptyHeadline: 'Đang tuyển chọn Mùa I · Những Đêm Đọc Sách Cùng Đồi Mơ',
-    emptyDescription:
-      'Tuyển chọn kiệt tác văn chương và minh triết phương Đông – phương Tây làm giàu đời sống nội tâm tuổi đang lớn — dịch mới toàn văn và đọc nối tiếp từng đêm trước giờ ngủ.'
+      'Tinh hoa văn chương & tri thức Việt Nam – Thế giới thuộc phạm vi công cộng do Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm'
   }
 ];
 
@@ -606,10 +589,30 @@ export function resolveBookClassicShelf(
   book: Pick<Book, 'knowledgeMeta'>
 ): ClassicShelfKind {
   const raw = book.knowledgeMeta?.classicShelf;
-  if (raw === 'vietnam_classic' || raw === 'world_classic') {
+  if (raw === 'curated' || raw === 'vietnam_classic' || raw === 'world_classic') {
     return raw;
   }
   return 'original';
+}
+
+export function resolveBookLibraryLine(
+  book: Pick<Book, 'knowledgeMeta'>
+): LibraryLineKind {
+  return resolveBookClassicShelf(book) === 'original' ? 'original' : 'curated';
+}
+
+export function isCuratedLibraryBook(
+  book: Pick<Book, 'knowledgeMeta'>
+): boolean {
+  return resolveBookLibraryLine(book) === 'curated';
+}
+
+export function matchesLibraryLineFilter(
+  book: Pick<Book, 'knowledgeMeta'>,
+  filter: LibraryLineFilterKey
+): boolean {
+  if (filter === 'ALL') return true;
+  return resolveBookLibraryLine(book) === filter;
 }
 
 export function getClassicEditionBadge(
@@ -619,17 +622,32 @@ export function getClassicEditionBadge(
   const season = (book.knowledgeMeta?.readingSeason || '').trim();
   if (shelf === 'vietnam_classic') {
     return season
-      ? `Kinh điển Việt Nam · Toàn văn · ${season}`
-      : 'Kinh điển Việt Nam · Đồi Mơ tuyển chọn toàn văn';
+      ? `Đồi Mơ giới thiệu · Kinh điển Việt Nam · ${season}`
+      : 'Đồi Mơ giới thiệu · Kinh điển Việt Nam';
   }
   if (shelf === 'world_classic') {
     return season
-      ? `Kinh điển Thế giới · Toàn văn · ${season}`
-      : 'Kinh điển Thế giới · Đồi Mơ chuyển ngữ toàn văn';
+      ? `Đồi Mơ giới thiệu · Kinh điển Thế giới · ${season}`
+      : 'Đồi Mơ giới thiệu · Kinh điển Thế giới';
+  }
+  if (shelf === 'curated') {
+    return season
+      ? `Đồi Mơ giới thiệu · Tuyển chọn đọc đêm · ${season}`
+      : 'Đồi Mơ giới thiệu · Tuyển chọn đọc đêm';
   }
   if (season) {
-    return `Những Đêm Đọc Sách Cùng Đồi Mơ · ${season}`;
+    return `Sách Đồi Mơ · ${season}`;
   }
+  return null;
+}
+
+export function getCuratedCompactLabel(
+  book: Pick<Book, 'knowledgeMeta'>
+): string | null {
+  const shelf = resolveBookClassicShelf(book);
+  if (shelf === 'vietnam_classic') return 'Đồi Mơ giới thiệu · Kinh điển VN';
+  if (shelf === 'world_classic') return 'Đồi Mơ giới thiệu · Kinh điển TG';
+  if (shelf === 'curated') return 'Đồi Mơ giới thiệu';
   return null;
 }
 
