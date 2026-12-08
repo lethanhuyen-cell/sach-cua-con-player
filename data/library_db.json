@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T08:49:26.504Z",
+  "exportedAt": "2026-12-08T08:59:22.614Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -320,7 +320,7 @@
       "ageRange": "9–14 tuổi",
       "genreTag": "Hiểu mình & Trưởng thành · Cơ thể, Não bộ & Giấc ngủ tuổi lớn",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/mua-cay-thay-la-moi-cover.jpg",
+      "coverUrl": "/images/books/mua-cay-thay-la-moi-cover-be66e0aa.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -329,7 +329,7 @@
       "sortOrder": 6,
       "status": "published",
       "createdAt": "2026-12-04T17:04:10.034Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T08:59:20.822Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -1024,7 +1024,7 @@
       "ageRange": "11–18 tuổi",
       "genreTag": "Hiểu mình & Trưởng thành · Nội tâm, Cảm xúc & Bản lĩnh",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/the-gioi-ben-trong-minh-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "rosewood",
       "tocMode": "thematic",
@@ -1033,7 +1033,7 @@
       "sortOrder": 21,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T08:59:22.605Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -13064,7 +13064,8 @@
       "bookSlug": "mua-cay-thay-la-moi",
       "tokenHash": "317bf58090921b3968147b9dcde10be05d5156fd3d714600c9f4813fcbec99fa",
       "tokenPreview": "dms_mua-cay-...1d35",
-      "createdAt": "2026-12-04T17:04:10.127Z"
+      "createdAt": "2026-12-04T17:04:10.127Z",
+      "lastUsedAt": "2026-12-08T08:59:20.795Z"
     },
     {
       "id": "f8ec7607-3bef-411f-b5ae-a51737403c82",
@@ -13177,7 +13178,8 @@
       "bookSlug": "the-gioi-ben-trong-minh",
       "tokenHash": "dda7a8ff9cb7f2298befd8dc635b003e278c29552b56f27380c630244d464b94",
       "tokenPreview": "dms_the-gioi...d0dc",
-      "createdAt": "2026-12-07T08:07:23.086Z"
+      "createdAt": "2026-12-07T08:07:23.086Z",
+      "lastUsedAt": "2026-12-08T08:59:22.577Z"
     },
     {
       "id": "745c21da-dabb-4fbc-a30c-7a21a29ebc4f",
@@ -13349,6 +13351,30 @@
   ],
   "ingestLogs": [
     {
+      "id": "2abe7c46-2577-460e-8d97-e9df26419ce3",
+      "timestamp": "2026-12-08T08:59:22.605Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-ben-trong-minh",
+      "episodeCode": "COVER",
+      "episodeId": "a43d0273-18f1-5561-80ec-5fea79c1a772",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Bên Trong Mình",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "80b90ef9-fb9f-4172-a8fa-b6ec841425bf",
+      "timestamp": "2026-12-08T08:59:20.822Z",
+      "source": "cli",
+      "bookSlug": "mua-cay-thay-la-moi",
+      "episodeCode": "COVER",
+      "episodeId": "30cb3ada-026e-48b3-8aae-2ea95604f0c4",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Mùa Cây Thay Lá Mới",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "d7c8e256-ac93-4f4c-8265-8557c32afe05",
       "timestamp": "2026-12-08T08:49:26.495Z",
       "source": "cli",
@@ -13358,7 +13384,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Một Ngày Trong Thế Giới Nghề Nghiệp",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "acaa559b-47c9-4db7-83fb-7827a5f376c9",
@@ -13978,36 +14005,6 @@
       "episodeCode": "13",
       "episodeId": "ep-lim-13",
       "title": "Tập 13: Cô nhím Holly và chiếc áo nghìn gai",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "923e74ed-1fb7-434e-9f99-77ad1c5863f1",
-      "timestamp": "2026-12-07T19:55:05.902Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "12",
-      "episodeId": "ep-lim-12",
-      "title": "Tập 12: Bác lửng Alder và mùa quả sồi rụng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "cea0035d-6e5e-4089-b39d-2fc0fa32c6b3",
-      "timestamp": "2026-12-07T19:54:50.038Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "11",
-      "episodeId": "ep-lim-11",
-      "title": "Tập 11: Anh sóc Pippin và kho báu dưới rễ",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
