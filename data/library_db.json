@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T01:49:08.581Z",
+  "exportedAt": "2026-12-08T06:42:32.188Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -98,7 +98,7 @@
       "ageRange": "11–18 tuổi",
       "genreTag": "Dòng chảy Nhân loại · Khảo cổ & Văn minh cổ đại",
       "rightsConfirmed": true,
-      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover.jpg",
+      "coverUrl": "/images/books/giai-ma-cac-nen-van-minh-cover-9fc3202b.jpg",
       "coverFocalPoint": "center",
       "themePreset": "ochre",
       "tocMode": "thematic",
@@ -107,7 +107,7 @@
       "sortOrder": 2,
       "status": "published",
       "createdAt": "2026-12-04T11:05:05.743Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T06:40:48.309Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -9506,7 +9506,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:09.485Z",
       "createdAt": "2026-12-07T16:55:09.485Z",
-      "updatedAt": "2026-12-07T20:36:26.742Z",
+      "updatedAt": "2026-12-08T06:42:20.757Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -9567,7 +9567,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:10.288Z",
       "createdAt": "2026-12-07T16:55:10.288Z",
-      "updatedAt": "2026-12-07T20:36:27.490Z",
+      "updatedAt": "2026-12-08T06:29:18.434Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -10578,18 +10578,6 @@
       "updatedAt": "2026-12-07T20:31:25.746Z"
     },
     {
-      "id": "88ccc6e8-760c-45ab-b0d1-4df9f5dc5f24",
-      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
-      "voiceProfileId": "voice-thien-minh",
-      "audioUrl": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz.mp3",
-      "durationSeconds": 674,
-      "fileSizeBytes": 7089925,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-07T20:36:26.742Z"
-    },
-    {
       "id": "2a62e7fe-1534-46a6-be24-89deb3ca4b66",
       "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
       "voiceProfileId": "vp-female-quynh-anh",
@@ -10600,18 +10588,6 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-07T20:36:27.106Z"
-    },
-    {
-      "id": "dd4c534f-3e91-4e0e-9262-a39ae22c2b1c",
-      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 814,
-      "fileSizeBytes": 6731297,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-07T20:36:27.490Z"
     },
     {
       "id": "4282b745-ecee-40d0-aedf-5e42c45501cc",
@@ -10672,6 +10648,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-08T01:49:08.561Z"
+    },
+    {
+      "id": "da299824-353b-4c7b-899f-ab19c3a0c038",
+      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz_46820fe2.mp3",
+      "durationSeconds": 844,
+      "fileSizeBytes": 6981741,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-08T06:29:18.434Z"
+    },
+    {
+      "id": "1b589e09-7b23-4c6d-beb5-9f18c827b553",
+      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
+      "voiceProfileId": "voice-thien-minh",
+      "audioUrl": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz_f4bc7f1f.mp3",
+      "durationSeconds": 728,
+      "fileSizeBytes": 7320091,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-08T06:42:20.757Z"
     }
   ],
   "illustrations": [
@@ -12960,6 +12960,18 @@
     {
       "url": "/images/episodes/lim-va-me-vacci/20/scene_06.jpg",
       "scheduledDeleteAfter": "2026-12-09T19:57:41.683Z"
+    },
+    {
+      "url": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-10T04:08:05.209Z"
+    },
+    {
+      "url": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz_7f23fa8c.mp3",
+      "scheduledDeleteAfter": "2026-12-10T06:29:18.453Z"
+    },
+    {
+      "url": "/audio/cau-lac-bo-tham-tu-dem-khuya/01_TTDK_01_Thien_Minh_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-10T06:42:20.772Z"
     }
   ],
   "studioBindings": [
@@ -12970,7 +12982,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-08T01:49:08.523Z"
+      "lastUsedAt": "2026-12-08T06:40:48.258Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -13242,7 +13254,7 @@
       "tokenHash": "5bb8fbc3f7851735db12f2c9b2adb3be2beb108c11d2c5d34e838370dc9d4fef",
       "tokenPreview": "dms_tieng-cu...a6c7",
       "createdAt": "2026-12-07T08:07:24.553Z",
-      "lastUsedAt": "2026-12-07T20:36:27.461Z"
+      "lastUsedAt": "2026-12-08T06:29:18.380Z"
     },
     {
       "id": "299b604a-be88-4b6b-b465-a5ec90783563",
@@ -13251,7 +13263,7 @@
       "tokenHash": "4fdc714d537422b96267f2a189a3532f874f13f314b74094d23623242e7c474c",
       "tokenPreview": "dms_cau-lac-...7288",
       "createdAt": "2026-12-07T08:07:24.659Z",
-      "lastUsedAt": "2026-12-07T20:36:26.713Z"
+      "lastUsedAt": "2026-12-08T06:42:20.715Z"
     },
     {
       "id": "f2125a93-6f35-4e1b-a4e9-1fe611b07cf9",
@@ -13309,6 +13321,58 @@
   ],
   "ingestLogs": [
     {
+      "id": "183f58cc-343b-44a9-842e-dd471ac89ebd",
+      "timestamp": "2026-12-08T06:42:20.757Z",
+      "source": "cli",
+      "bookSlug": "cau-lac-bo-tham-tu-dem-khuya",
+      "episodeCode": "01",
+      "episodeId": "e6e8275d-94c7-4068-901e-7c88a05fc9e6",
+      "title": "Vụ Án Chiếc Violon Biến Mất Trước Đêm Hòa Nhạc — Manh Mối Nằm Ở Hộp Nhựa Thông Khô",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
+      "id": "9994417b-1e41-4cd6-b527-04148386b5d7",
+      "timestamp": "2026-12-08T06:40:48.309Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "COVER",
+      "episodeId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Giải Mã Các Nền Văn Minh",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
+      "id": "a23deeff-ebb5-40b7-8f23-1900965bc953",
+      "timestamp": "2026-12-08T06:29:18.434Z",
+      "source": "cli",
+      "bookSlug": "tieng-cuoi-duoi-tan-soi",
+      "episodeCode": "01",
+      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
+      "title": "Trạng Quỳnh Và Mâm Cỗ Đãi Khách 'Mầm Đá' — Khi Cơn Đói Trở Thành Gia Vị Ngon Nhất Trần Đời",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
+      "id": "a6f876ab-681d-4500-96b6-9d2bcf405e7e",
+      "timestamp": "2026-12-08T04:08:05.187Z",
+      "source": "cli",
+      "bookSlug": "tieng-cuoi-duoi-tan-soi",
+      "episodeCode": "01",
+      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
+      "title": "Trạng Quỳnh Và Mâm Cỗ Đãi Khách 'Mầm Đá' — Khi Cơn Đói Trở Thành Gia Vị Ngon Nhất Trần Đời",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [],
+      "cloudSynced": true
+    },
+    {
       "id": "307aaa76-f471-4d10-a552-4f57b80c2863",
       "timestamp": "2026-12-08T01:49:08.561Z",
       "source": "cli",
@@ -13320,7 +13384,8 @@
       "actionType": "created",
       "warnings": [
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "f38acd20-0aef-4ccb-8269-00b24fa4e01f",
@@ -13943,54 +14008,6 @@
       "episodeCode": "01",
       "episodeId": "fb0378b6-9742-4372-b578-b04f752c497e",
       "title": "Toa Tàu Đêm Thống Nhất Chầm Chậm Qua Đèo Hải Vân Giữa Màn Mưa Phùn Và Sóng Biển Dưới Chân Núi",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
-    },
-    {
-      "id": "058732fb-0fe2-47be-a84d-2e1eb92dbb8e",
-      "timestamp": "2026-12-07T16:55:11.120Z",
-      "source": "cli",
-      "bookSlug": "the-gioi-that-ky-quac",
-      "episodeCode": "01",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
-    },
-    {
-      "id": "3701d493-3ecb-485e-b96e-8118a01ced44",
-      "timestamp": "2026-12-07T16:55:10.699Z",
-      "source": "cli",
-      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
-      "episodeCode": "01",
-      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
-      "title": "Cỗ Máy Antikythera Dưới Xác Tàu Đắm Hy Lạp — Máy Tính Cơ Khí Bánh Răng Hai Nghìn Năm Tuổi",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
-    },
-    {
-      "id": "33054bcd-4261-4acc-ade8-0c4646b159a9",
-      "timestamp": "2026-12-07T16:55:10.288Z",
-      "source": "cli",
-      "bookSlug": "tieng-cuoi-duoi-tan-soi",
-      "episodeCode": "01",
-      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
-      "title": "Trạng Quỳnh Và Mâm Cỗ Đãi Khách 'Mầm Đá' — Khi Cơn Đói Trở Thành Gia Vị Ngon Nhất Trần Đời",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": []
-    },
-    {
-      "id": "5ec712a2-d7a6-4acf-85ad-7e17e0efb696",
-      "timestamp": "2026-12-07T16:55:09.896Z",
-      "source": "cli",
-      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
-      "episodeCode": "01",
-      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
-      "title": "Đường Hoàng Đạo Là Gì Trên Bầu Trời Thật? Hành Trình Mặt Trời Đi Qua Mười Hai Vùng Sao Trong Năm",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": []
