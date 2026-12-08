@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T07:04:16.104Z",
+  "exportedAt": "2026-12-08T07:11:00.923Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -785,7 +785,7 @@
       "ageRange": "10–17 tuổi",
       "genreTag": "Thiên nhiên & Vũ trụ · Tiến hóa sự sống & Sinh thái",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/ban-giao-huong-bon-ty-nam-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "moss",
       "tocMode": "thematic",
@@ -794,7 +794,7 @@
       "sortOrder": 14,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-07T04:30:00.000Z",
+      "updatedAt": "2026-12-08T07:11:00.881Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -13101,7 +13101,8 @@
       "bookSlug": "ban-giao-huong-bon-ty-nam",
       "tokenHash": "52730b8cf794850cb28f12a2f84f47653643450a84f485e8020ce1a45bafb207",
       "tokenPreview": "dms_ban-giao...c192",
-      "createdAt": "2026-12-07T08:07:22.321Z"
+      "createdAt": "2026-12-07T08:07:22.321Z",
+      "lastUsedAt": "2026-12-08T07:11:00.809Z"
     },
     {
       "id": "bfdb725d-5b94-4dec-8e34-920ca20b8503",
@@ -13329,6 +13330,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "31490ad5-6eea-490f-87d8-c9e52f0ec42b",
+      "timestamp": "2026-12-08T07:11:00.881Z",
+      "source": "cli",
+      "bookSlug": "ban-giao-huong-bon-ty-nam",
+      "episodeCode": "COVER",
+      "episodeId": "bc47d5a0-0f13-56db-b52a-2b08960767c3",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bốn Tỷ Năm Sự Sống",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "4b1ef773-13ac-4b25-8769-33c2b73467db",
       "timestamp": "2026-12-08T07:04:16.080Z",
       "source": "cli",
@@ -13338,7 +13351,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Vi Mô & Quy Luật Vạn Vật",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "4ca11924-8c27-4255-a4a5-2c0238683cef",
@@ -14003,21 +14017,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 7 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "eaba41ad-e259-45c5-8824-c27acb11c02c",
-      "timestamp": "2026-12-07T19:50:50.112Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "00",
-      "episodeId": "ep-lim-00",
-      "title": "Tập 00: Chiếc túi rỗng và mùa thu đầu tiên",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
