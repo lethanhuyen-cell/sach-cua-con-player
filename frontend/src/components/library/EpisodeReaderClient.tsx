@@ -526,7 +526,7 @@ export function EpisodeReaderClient({
                   type="button"
                   aria-label="Giảm cỡ chữ"
                   onClick={() => adjustReaderFontSize(-1)}
-                  className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] text-[12px] md:text-[13.5px] font-bold flex items-center justify-center"
+                  className="masthead-icon-btn w-[34px] h-[34px] sm:w-9 sm:h-9 md:w-[38px] md:h-[38px] rounded-[8px] text-xs md:text-[13.5px] font-semibold flex items-center justify-center"
                 >
                   A-
                 </button>
@@ -534,7 +534,7 @@ export function EpisodeReaderClient({
                   type="button"
                   aria-label="Tăng cỡ chữ"
                   onClick={() => adjustReaderFontSize(1)}
-                  className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] text-[12.5px] md:text-[14px] font-extrabold flex items-center justify-center"
+                  className="masthead-icon-btn w-[34px] h-[34px] sm:w-9 sm:h-9 md:w-[38px] md:h-[38px] rounded-[8px] text-[13px] md:text-[14px] font-bold flex items-center justify-center"
                 >
                   A+
                 </button>
@@ -544,19 +544,19 @@ export function EpisodeReaderClient({
               type="button"
               aria-label={isNight ? 'Giao diện giấy sáng' : 'Giao diện ban đêm'}
               onClick={toggleNight}
-              className="masthead-icon-btn w-[31px] h-[31px] md:w-[36px] md:h-[36px] rounded-[8px] flex items-center justify-center"
+              className="masthead-icon-btn w-[34px] h-[34px] sm:w-9 sm:h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
             >
               {isNight ? (
                 <SunIcon
                   size={18}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               ) : (
                 <MoonIcon
                   size={18}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               )}
             </button>

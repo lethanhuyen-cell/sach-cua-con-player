@@ -18,8 +18,7 @@ import {
 } from '@/components/ui/Icons';
 import {
   bookHasPublishedAudio,
-  formatBookAvailabilityLabel,
-  formatBookCompactEyebrow,
+  formatCompactBookStatus,
   FOYER_HERO_ART,
   getCuratedCompactLabel,
   isBookPurelyPlanned,
@@ -200,13 +199,13 @@ export default function BooksShelfPage() {
                     ? 'var(--masthead-icon-active)'
                     : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
             >
               <BasketIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={tonightItems.length > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {tonightItems.length > 0 && (
                 <span
@@ -215,7 +214,7 @@ export default function BooksShelfPage() {
                     backgroundColor: 'var(--masthead-active-bg)',
                     color: 'var(--masthead-active-fg)'
                   }}
-                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
                 >
                   {tonightItems.length}
                 </span>
@@ -225,19 +224,19 @@ export default function BooksShelfPage() {
               type="button"
               onClick={toggleNight}
               aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
             >
               {isNight ? (
                 <SunIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               ) : (
                 <MoonIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               )}
             </button>
@@ -467,37 +466,53 @@ export default function BooksShelfPage() {
                 </div>
               )}
 
-              <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 md:gap-4">
+              <div className="grid grid-cols-3 sm:grid-cols-4 gap-x-3.5 gap-y-5 md:gap-x-4 md:gap-y-6">
                 {openedBooks.map((book) => {
                   const curatedTag = getCuratedCompactLabel(book);
+                  const completedCount = book.episodes.filter(
+                    (ep) => progressMap[ep.id]?.completed
+                  ).length;
+                  const status = formatCompactBookStatus(book, completedCount);
                   return (
                     <Link
                       key={book.id}
                       href={`/books/${book.slug}`}
-                      className="block space-y-1.5"
+                      className="group block min-w-0 space-y-2"
                     >
-                      <BookCover
-                        src={book.coverUrl}
-                        alt={book.title}
-                        focalPoint={book.coverFocalPoint}
-                        preset={book.themePreset}
-                        codeLabel={book.knowledgeMeta?.primaryLine}
-                      />
+                      <div className="transition-transform duration-200 ease-out group-hover:-translate-y-0.5 active:scale-[0.98]">
+                        <BookCover
+                          src={book.coverUrl}
+                          alt={book.title}
+                          focalPoint={book.coverFocalPoint}
+                          preset={book.themePreset}
+                          codeLabel={book.knowledgeMeta?.primaryLine}
+                        />
+                      </div>
                       <div className="space-y-0.5">
                         <h3
-                          className="text-[12.5px] sm:text-[13px] md:text-[14px] font-semibold font-editorial"
-                          style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                          className="text-[13px] md:text-[14px] font-semibold font-editorial group-hover:underline decoration-[var(--border-hairline)] underline-offset-4"
+                          style={{ color: 'var(--text-primary)', lineHeight: 1.46 }}
                         >
                           {vnFlow(book.title, 'compact')}
                         </h3>
-                        {curatedTag && (
+                        {curatedTag && book.author && (
                           <p
                             className="text-[11px] truncate"
                             style={{ color: 'var(--accent-warm-text)' }}
                           >
-                            {book.author ? `${book.author} · Đồi Mơ giới thiệu` : curatedTag}
+                            {book.author}
                           </p>
                         )}
+                        <p
+                          className="text-[11px] tabular-nums truncate"
+                          style={{
+                            color: status.isUpcoming
+                              ? 'var(--text-upcoming)'
+                              : 'var(--text-secondary)'
+                          }}
+                        >
+                          {status.label}
+                        </p>
                       </div>
                     </Link>
                   );

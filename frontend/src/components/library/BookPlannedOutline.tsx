@@ -181,7 +181,7 @@ export function BookPlannedOutline({
                             {vnFlow(item.title)}
                           </span>
                           <span
-                            className={`block text-[10.5px] mt-0.5 tracking-[0.01em] ${
+                            className={`block text-[11px] mt-0.5 tracking-[0.01em] ${
                               item.live ? 'font-semibold' : 'italic font-normal'
                             }`}
                             style={{
@@ -233,10 +233,10 @@ export function BookPlannedOutline({
                                   ? 'var(--bg-surface)'
                                   : 'transparent'
                               }}
-                              className="w-6 h-6 -mr-1 rounded-[5px] flex items-center justify-center shrink-0 hover:bg-[var(--bg-surface)] transition"
+                              className="w-8 h-8 -mr-1.5 -mt-0.5 rounded-[7px] flex items-center justify-center shrink-0 hover:bg-[var(--bg-surface)] transition cursor-pointer"
                             >
                               <ChevronDownIcon
-                                size={12}
+                                size={13}
                                 className={`transition-transform ${
                                   isSummaryOpen ? 'rotate-180' : ''
                                 }`}

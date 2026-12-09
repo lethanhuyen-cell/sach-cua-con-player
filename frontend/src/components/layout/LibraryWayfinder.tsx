@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { HydratedBook, HydratedEpisode } from '@/lib/types';
 import {
+  formatCompactBookStatus,
   LIBRARY_HALLS,
   LibraryHallDefinition,
   resolveBookHall,
@@ -36,6 +37,15 @@ export interface LibraryWayfinderProps {
   onBeforeNavigate?: () => void;
 }
 
+interface CrumbItem {
+  id: WayfinderStep;
+  label: string;
+  href?: string;
+  action?: () => void;
+  isCurrent: boolean;
+  maxWidthClass?: string;
+}
+
 export function LibraryWayfinder({
   currentStep,
   shelfBranch = 'hall',
@@ -62,7 +72,6 @@ export function LibraryWayfinder({
 
   const [isOpen, setIsOpen] = useState(false);
 
-  // Close tray automatically on route transitions or when disabled (e.g. Kid Lock)
   useEffect(() => {
     setIsOpen(false);
   }, [pathname, disabled]);
@@ -76,76 +85,21 @@ export function LibraryWayfinder({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [isOpen]);
 
-  const litHalls = useMemo(
-    () =>
-      LIBRARY_HALLS.filter((h) =>
-        h.kind === 'new_arrivals'
-          ? books.length > 0
-          : books.some((b) => resolveBookHalls(b).some((bh) => bh.slug === h.slug))
-      ),
-    [books]
-  );
+  const resolvedHall = useMemo<LibraryHallDefinition>(() => {
+    if (currentHall) return currentHall;
+    if (currentBook) return resolveBookHall(currentBook);
+    return LIBRARY_HALLS[1] || LIBRARY_HALLS[0];
+  }, [currentBook, currentHall]);
 
-  // Resolve smart forward targets for Kệ / Bộ / Tập when standing on higher tiers
-  const { targetBook, targetEpisode } = useMemo(() => {
-    if (currentBook && currentEpisode) {
-      return { targetBook: currentBook, targetEpisode: currentEpisode };
-    }
-
-    if (currentBook) {
-      const activeInBook =
-        activeEpisode && currentBook.episodes.some((e) => e.id === activeEpisode.id)
-          ? activeEpisode
-          : null;
-      const continueInBook =
-        continueItems.find((item) => item.book.id === currentBook.id)?.episode || null;
-      return {
-        targetBook: currentBook,
-        targetEpisode: activeInBook || continueInBook || currentBook.episodes[0] || null
-      };
-    }
-
-    if (currentHall) {
-      const activeInHall =
-        activeBook &&
-        activeEpisode &&
-        resolveBookHalls(activeBook).some((h) => h.slug === currentHall.slug)
-          ? { book: activeBook, episode: activeEpisode }
-          : null;
-      if (activeInHall) {
-        return { targetBook: activeInHall.book, targetEpisode: activeInHall.episode };
-      }
-
-      const continueInHall = continueItems.find((item) =>
-        resolveBookHalls(item.book).some((h) => h.slug === currentHall.slug)
-      );
-      if (continueInHall) {
-        return { targetBook: continueInHall.book, targetEpisode: continueInHall.episode };
-      }
-
-      const firstInHall = books.find((b) =>
-        resolveBookHalls(b).some((h) => h.slug === currentHall.slug)
-      );
-      if (firstInHall) {
-        return { targetBook: firstInHall, targetEpisode: firstInHall.episodes[0] || null };
-      }
-    }
-
+  const resumePair = useMemo(() => {
     if (activeBook && activeEpisode) {
-      return { targetBook: activeBook, targetEpisode: activeEpisode };
+      return { book: activeBook, episode: activeEpisode };
     }
     if (continueItems[0]) {
-      return { targetBook: continueItems[0].book, targetEpisode: continueItems[0].episode };
+      return { book: continueItems[0].book, episode: continueItems[0].episode };
     }
-    const fallbackBook = books[0] || null;
-    return { targetBook: fallbackBook, targetEpisode: fallbackBook?.episodes[0] || null };
-  }, [activeBook, activeEpisode, books, continueItems, currentBook, currentEpisode, currentHall]);
-
-  const targetHall = useMemo<LibraryHallDefinition>(() => {
-    if (currentHall) return currentHall;
-    if (targetBook) return resolveBookHall(targetBook);
-    return litHalls[0] || LIBRARY_HALLS[0];
-  }, [currentHall, litHalls, targetBook]);
+    return null;
+  }, [activeBook, activeEpisode, continueItems]);
 
   const navigateToHref = (href: string) => {
     setIsOpen(false);
@@ -155,63 +109,150 @@ export function LibraryWayfinder({
     }
   };
 
-  const handleStepClick = (step: WayfinderStep) => {
+  const goFoyer = () => {
+    setIsOpen(false);
+    onBeforeNavigate?.();
+    navigateToFoyer();
+  };
+
+  // Xây dựng dải điều hướng thực chứng: chỉ hiện cấp gốc (Sảnh / Tủ sách) + các cấp cha-con thực sự đang mở
+  const crumbs = useMemo<CrumbItem[]>(() => {
+    if (currentStep === 'foyer' || currentStep === 'gate') {
+      return [
+        {
+          id: 'foyer',
+          label: 'Sảnh',
+          action: goFoyer,
+          isCurrent: currentStep === 'foyer'
+        },
+        {
+          id: 'cabinet',
+          label: 'Tủ sách',
+          href: '/cabinets',
+          isCurrent: false
+        }
+      ];
+    }
+
+    if (currentStep === 'cabinet') {
+      return [
+        {
+          id: 'foyer',
+          label: 'Sảnh',
+          action: goFoyer,
+          isCurrent: false
+        },
+        {
+          id: 'cabinet',
+          label: 'Tủ sách',
+          href: '/cabinets',
+          isCurrent: true
+        }
+      ];
+    }
+
+    if (currentStep === 'shelf') {
+      const shelfLabel =
+        shelfBranch === 'all_books'
+          ? 'Tất cả bộ sách'
+          : shelfBranch === 'saved'
+            ? 'Lưu trữ'
+            : resolvedHall.shortTitle;
+      const shelfHref =
+        shelfBranch === 'all_books'
+          ? '/books'
+          : shelfBranch === 'saved'
+            ? '/saved'
+            : `/halls/${resolvedHall.slug}`;
+
+      return [
+        { id: 'foyer', label: 'Sảnh', action: goFoyer, isCurrent: false },
+        { id: 'cabinet', label: 'Tủ sách', href: '/cabinets', isCurrent: false },
+        {
+          id: 'shelf',
+          label: shelfLabel,
+          href: shelfHref,
+          isCurrent: true,
+          maxWidthClass: 'max-w-[175px] sm:max-w-[260px]'
+        }
+      ];
+    }
+
+    if (currentStep === 'book') {
+      return [
+        { id: 'foyer', label: 'Sảnh', action: goFoyer, isCurrent: false },
+        { id: 'cabinet', label: 'Tủ', href: '/cabinets', isCurrent: false },
+        {
+          id: 'shelf',
+          label: resolvedHall.shortTitle,
+          href: `/halls/${resolvedHall.slug}`,
+          isCurrent: false,
+          maxWidthClass: 'max-w-[104px] sm:max-w-[180px]'
+        },
+        {
+          id: 'book',
+          label: currentBook ? currentBook.title : 'Bộ sách',
+          href: currentBook ? `/books/${currentBook.slug}` : '/cabinets',
+          isCurrent: true,
+          maxWidthClass: 'max-w-[128px] sm:max-w-[220px] md:max-w-[260px]'
+        }
+      ];
+    }
+
+    // currentStep === 'episode' (e.g. FullScreenPlayer paper wayfinder)
+    return [
+      { id: 'foyer', label: 'Sảnh', action: goFoyer, isCurrent: false },
+      { id: 'cabinet', label: 'Tủ', href: '/cabinets', isCurrent: false },
+      {
+        id: 'shelf',
+        label: resolvedHall.shortTitle,
+        href: `/halls/${resolvedHall.slug}`,
+        isCurrent: false,
+        maxWidthClass: 'max-w-[92px] sm:max-w-[150px]'
+      },
+      ...(currentBook
+        ? [
+            {
+              id: 'book' as const,
+              label: currentBook.title,
+              href: `/books/${currentBook.slug}`,
+              isCurrent: false,
+              maxWidthClass: 'max-w-[108px] sm:max-w-[180px]'
+            }
+          ]
+        : []),
+      {
+        id: 'episode',
+        label: currentEpisode ? `Tập ${currentEpisode.episodeCode}` : 'Tập',
+        href: currentEpisode ? `/episodes/${currentEpisode.id}` : undefined,
+        isCurrent: true
+      }
+    ];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentBook, currentEpisode, currentStep, resolvedHall, shelfBranch]);
+
+  const handleCrumbClick = (crumb: CrumbItem) => {
     if (disabled) return;
-    if (step === currentStep) {
+    if (crumb.isCurrent) {
       setIsOpen((prev) => !prev);
       return;
     }
-
-    setIsOpen(false);
-    onBeforeNavigate?.();
-
-    switch (step) {
-      case 'gate':
-        navigateToGate();
-        return;
-      case 'foyer':
-        navigateToFoyer();
-        return;
-      case 'cabinet':
-        router.push('/cabinets');
-        return;
-      case 'shelf':
-        router.push(`/halls/${targetHall.slug}`);
-        return;
-      case 'book':
-        if (targetBook) {
-          router.push(`/books/${targetBook.slug}`);
-        }
-        return;
-      case 'episode':
-        if (targetEpisode) {
-          router.push(`/episodes/${targetEpisode.id}`);
-        }
-        return;
+    if (crumb.action) {
+      crumb.action();
+      return;
+    }
+    if (crumb.href) {
+      navigateToHref(crumb.href);
     }
   };
 
-  const episodeLabel =
-    currentStep === 'episode' && currentEpisode
-      ? `TẬP ${currentEpisode.episodeCode.toUpperCase()}`
-      : 'TẬP';
-
-  const steps: { id: WayfinderStep; label: string; isUnavailable?: boolean }[] = [
-    { id: 'gate', label: 'CỔNG' },
-    { id: 'foyer', label: 'SẢNH' },
-    { id: 'cabinet', label: 'TỦ' },
-    { id: 'shelf', label: 'KỆ' },
-    { id: 'book', label: 'BỘ', isUnavailable: !targetBook },
-    { id: 'episode', label: episodeLabel, isUnavailable: !targetEpisode }
-  ];
-
   // Adjacent & nearby episodes for 'episode' tray
   const episodeTrayData = useMemo(() => {
-    if (!targetBook || targetBook.episodes.length === 0) {
+    if (!currentBook || currentBook.episodes.length === 0) {
       return { prevEp: null, nextEp: null, nearby: [] as HydratedEpisode[] };
     }
-    const eps = targetBook.episodes;
-    const curId = currentEpisode?.id || targetEpisode?.id;
+    const eps = currentBook.episodes;
+    const curId = currentEpisode?.id;
     const idx = curId ? eps.findIndex((e) => e.id === curId) : 0;
     const safeIdx = idx >= 0 ? idx : 0;
     const start = Math.max(0, safeIdx - 2);
@@ -222,21 +263,18 @@ export function LibraryWayfinder({
       nextEp: safeIdx < eps.length - 1 ? eps[safeIdx + 1] : null,
       nearby: eps.slice(adjustedStart, end)
     };
-  }, [currentEpisode?.id, targetBook, targetEpisode?.id]);
+  }, [currentBook, currentEpisode?.id]);
 
-  // Books list for 'book' tray
+  // Books list for 'book' tray (same hall)
   const bookTrayData = useMemo(() => {
-    if (targetHall.kind === 'new_arrivals') {
-      return { heading: 'Bộ sách mới cập nhật trong Thư viện', items: books };
-    }
     const sameHallBooks = books.filter((b) =>
-      resolveBookHalls(b).some((h) => h.slug === targetHall.slug)
+      resolveBookHalls(b).some((h) => h.slug === resolvedHall.slug)
     );
     if (sameHallBooks.length <= 1 && books.length > 1) {
       return { heading: 'Các bộ sách trong Thư viện', items: books };
     }
-    return { heading: `Bộ sách trên ${targetHall.title}`, items: sameHallBooks };
-  }, [books, targetHall.kind, targetHall.slug, targetHall.title]);
+    return { heading: `Cùng trên ${resolvedHall.title}`, items: sameHallBooks };
+  }, [books, resolvedHall.slug, resolvedHall.title]);
 
   const backdropZ = elevateZIndex ? 'z-[55]' : 'z-30';
   const popoverZ = elevateZIndex ? 'z-[60]' : 'z-40';
@@ -261,15 +299,15 @@ export function LibraryWayfinder({
           <button
             type="button"
             disabled={disabled}
-            onClick={() => handleStepClick('book')}
+            onClick={() => navigateToHref(`/books/${currentBook.slug}`)}
             style={{
               color: isMasthead ? 'var(--masthead-fg)' : 'var(--accent-primary)',
               lineHeight: 1.45
             }}
-            className="h-[34px] md:h-[38px] px-1 inline-flex items-center gap-0.5 text-[12px] md:text-[13.5px] font-bold min-w-0 shrink transition hover:opacity-90"
+            className="h-[34px] md:h-[38px] px-1 inline-flex items-center gap-0.5 text-[12.5px] md:text-[13.5px] font-semibold min-w-0 shrink cursor-pointer transition hover:opacity-90"
           >
-            <ChevronLeftIcon size={15} strokeWidth={2.3} className="shrink-0" />
-            <span className="truncate max-w-[172px] sm:max-w-[230px] md:max-w-[260px] py-0.5">
+            <ChevronLeftIcon size={15} strokeWidth={1.9} className="shrink-0" />
+            <span className="truncate max-w-[168px] sm:max-w-[230px] md:max-w-[260px] py-0.5">
               {currentBook.title}
             </span>
           </button>
@@ -279,7 +317,7 @@ export function LibraryWayfinder({
             style={{
               color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
             }}
-            className="px-0.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
+            className="px-0.5 text-xs font-medium select-none shrink-0"
           >
             /
           </span>
@@ -287,12 +325,12 @@ export function LibraryWayfinder({
           <button
             type="button"
             disabled={disabled}
-            onClick={() => handleStepClick('foyer')}
+            onClick={goFoyer}
             style={{
               color: isMasthead ? 'var(--masthead-fg-muted)' : 'var(--text-secondary)',
               lineHeight: 1.45
             }}
-            className="h-[34px] md:h-[38px] px-1 inline-flex items-center text-[11.5px] md:text-[13px] font-bold whitespace-nowrap shrink-0 transition hover:opacity-90"
+            className="h-[34px] md:h-[38px] px-1.5 inline-flex items-center text-xs md:text-[13px] font-medium whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-90"
           >
             Trang chủ
           </button>
@@ -302,7 +340,7 @@ export function LibraryWayfinder({
             style={{
               color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
             }}
-            className="px-0.5 text-[11.5px] md:text-[13px] font-bold select-none shrink-0"
+            className="px-0.5 text-xs font-medium select-none shrink-0"
           >
             /
           </span>
@@ -312,7 +350,7 @@ export function LibraryWayfinder({
             disabled={disabled}
             aria-current="page"
             aria-expanded={isOpen}
-            onClick={() => handleStepClick('episode')}
+            onClick={() => setIsOpen((prev) => !prev)}
             style={
               isMasthead
                 ? {
@@ -328,8 +366,8 @@ export function LibraryWayfinder({
             }
             className={
               isMasthead
-                ? 'h-[28px] md:h-[33px] px-2.5 md:px-3 rounded-full inline-flex items-center gap-0.5 text-[11.5px] md:text-[13px] font-extrabold whitespace-nowrap shrink-0 shadow-sm transition hover:brightness-105'
-                : 'h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-0.5 text-[12px] md:text-[13px] font-bold whitespace-nowrap shrink-0 transition hover:opacity-85'
+                ? 'h-[28px] md:h-[32px] px-2.5 md:px-3 rounded-full inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 shadow-sm cursor-pointer transition hover:brightness-105'
+                : 'h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85'
             }
           >
             <span className="py-0.5">
@@ -337,42 +375,37 @@ export function LibraryWayfinder({
             </span>
             <ChevronDownIcon
               size={12}
-              strokeWidth={2.4}
-              className={`shrink-0 md:w-[14px] md:h-[14px] transition-transform ${
-                isOpen ? 'rotate-180' : ''
-              }`}
+              strokeWidth={2}
+              className={`shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`}
             />
           </button>
         </nav>
       ) : (
         <nav
           aria-label="Lộ trình thư viện"
-          className={`flex items-center min-w-0 overflow-x-auto no-scrollbar ${
-            isMasthead ? 'w-full justify-between sm:justify-start sm:gap-1' : ''
-          }`}
+          className="flex items-center justify-start gap-1 min-w-0 overflow-x-auto no-scrollbar"
         >
-          {steps.map((st, idx) => {
-            const isCurrent = st.id === currentStep;
-            const isDisabledStep = Boolean(disabled || (st.isUnavailable && !isCurrent));
+          {crumbs.map((crumb, idx) => {
+            const isCurrent = crumb.isCurrent;
             return (
-              <React.Fragment key={st.id}>
+              <React.Fragment key={`${crumb.id}-${idx}`}>
                 {idx > 0 && (
                   <span
                     aria-hidden="true"
                     style={{
                       color: isMasthead ? 'var(--masthead-divider)' : 'var(--border-hairline)'
                     }}
-                    className="px-0.5 sm:px-1 md:px-1.5 text-[11px] md:text-[13px] font-bold select-none shrink-0"
+                    className="px-0.5 text-xs select-none shrink-0"
                   >
                     /
                   </span>
                 )}
                 <button
                   type="button"
-                  disabled={isDisabledStep}
+                  disabled={disabled}
                   aria-current={isCurrent ? 'page' : undefined}
                   aria-expanded={isCurrent ? isOpen : undefined}
-                  onClick={() => handleStepClick(st.id)}
+                  onClick={() => handleCrumbClick(crumb)}
                   style={
                     isMasthead
                       ? {
@@ -382,44 +415,40 @@ export function LibraryWayfinder({
                           color: isCurrent
                             ? 'var(--masthead-active-fg)'
                             : 'var(--masthead-fg)',
-                          opacity: isDisabledStep && !disabled ? 0.48 : 1,
-                          lineHeight: 1.4
+                          lineHeight: 1.42
                         }
                       : {
                           color: isCurrent ? 'var(--accent-primary)' : 'var(--text-secondary)',
                           borderBottom: isCurrent
                             ? '2px solid var(--accent-warm)'
                             : '2px solid transparent',
-                          opacity: isDisabledStep && !disabled ? 0.4 : 1,
                           lineHeight: 1.45
                         }
                   }
                   className={
                     isMasthead
-                      ? `inline-flex items-center gap-0.5 text-[11px] min-[380px]:text-[11.5px] sm:text-[12.5px] md:text-[13.5px] uppercase tracking-[0.025em] whitespace-nowrap shrink-0 cursor-pointer transition ${
+                      ? `inline-flex items-center gap-1 text-xs md:text-[13px] whitespace-nowrap shrink-0 cursor-pointer transition ${
                           isCurrent
-                            ? 'h-[26px] md:h-[32px] px-2 sm:px-2.5 md:px-3 rounded-full font-extrabold shadow-sm hover:brightness-105'
-                            : 'h-[28px] md:h-[36px] px-1 sm:px-1.5 rounded-[6px] font-bold hover:bg-white/10'
+                            ? 'h-[28px] md:h-[32px] px-2.5 md:px-3 rounded-full font-bold shadow-sm hover:brightness-105'
+                            : 'h-[30px] md:h-[36px] px-1.5 md:px-2 rounded-[6px] font-medium hover:bg-white/10'
                         }`
-                      : `h-[38px] md:h-[42px] px-1 md:px-1.5 inline-flex items-center gap-0.5 text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.025em] whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85 ${
-                          isCurrent ? 'font-bold' : 'font-semibold'
+                      : `h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-1 text-xs md:text-[13px] whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85 ${
+                          isCurrent ? 'font-bold' : 'font-medium'
                         }`
                   }
                 >
                   <span
-                    className={
-                      st.id === 'episode'
-                        ? 'truncate max-w-[78px] md:max-w-[136px] py-0.5'
-                        : 'py-0.5'
-                    }
+                    className={`py-0.5 ${
+                      crumb.maxWidthClass ? `truncate ${crumb.maxWidthClass}` : ''
+                    }`}
                   >
-                    {st.label}
+                    {crumb.label}
                   </span>
                   {isCurrent && (
                     <ChevronDownIcon
-                      size={13}
-                      strokeWidth={2.4}
-                      className={`shrink-0 md:w-[14px] md:h-[14px] transition-transform ${
+                      size={12}
+                      strokeWidth={2}
+                      className={`shrink-0 transition-transform ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                     />
@@ -431,7 +460,7 @@ export function LibraryWayfinder({
         </nav>
       )}
 
-      {/* Same-level Quick-Switch Tray (Rendered fixed outside overflow-x-auto nav) */}
+      {/* Khay chuyển nhanh cùng tầng */}
       {isOpen && !disabled && (
         <>
           <div
@@ -454,37 +483,37 @@ export function LibraryWayfinder({
                 border: '1px solid var(--border-hairline)',
                 color: 'var(--text-primary)'
               }}
-              className={`rounded-[10px] p-3 shadow-lg space-y-2.5 ${
+              className={`rounded-[11px] p-3.5 shadow-lg space-y-2.5 ${
                 elevateZIndex ? 'md:max-w-[420px] md:mx-auto' : 'md:max-w-[420px]'
               }`}
             >
               {currentStep === 'foyer' && (
                 <>
                   <p
-                    className="text-[11px] font-medium uppercase tracking-wider"
+                    className="text-[11px] font-semibold uppercase tracking-wider"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    Lối tắt từ Không gian chung
+                    Lối tắt Thư viện
                   </p>
-                  {targetBook && targetEpisode && (
+                  {resumePair && (
                     <button
                       type="button"
-                      onClick={() => navigateToHref(`/episodes/${targetEpisode.id}`)}
+                      onClick={() => navigateToHref(`/episodes/${resumePair.episode.id}`)}
                       style={{
                         backgroundColor: 'var(--bg-surface)',
                         border: '1px solid var(--border-hairline)'
                       }}
-                      className="w-full px-3 py-2 rounded-[8px] flex items-center justify-between gap-2 text-left"
+                      className="w-full px-3 py-2.5 rounded-[8px] flex items-center justify-between gap-2 text-left cursor-pointer"
                     >
                       <div className="min-w-0">
                         <p
                           className="text-[11px] truncate"
                           style={{ color: 'var(--accent-primary)' }}
                         >
-                          {targetBook.title}
+                          {resumePair.book.title}
                         </p>
                         <p className="text-xs font-semibold font-editorial leading-[1.45] truncate">
-                          Tập {targetEpisode.episodeCode}: {targetEpisode.title}
+                          Tập {resumePair.episode.episodeCode}: {resumePair.episode.title}
                         </p>
                       </div>
                       <ChevronRightIcon size={14} className="shrink-0 opacity-70" />
@@ -499,10 +528,10 @@ export function LibraryWayfinder({
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--text-primary)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <BookOpenIcon size={13} />
-                      <span>Tất cả sách ({books.length})</span>
+                      <span>Tất cả bộ sách ({books.length})</span>
                     </button>
                     <button
                       type="button"
@@ -512,7 +541,7 @@ export function LibraryWayfinder({
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--text-primary)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <BookmarkIcon size={13} />
                       <span>Lưu trữ</span>
@@ -529,7 +558,7 @@ export function LibraryWayfinder({
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--text-primary)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <SearchIcon size={13} />
                       <span>Tìm kiếm</span>
@@ -546,90 +575,29 @@ export function LibraryWayfinder({
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--accent-warm-text)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <ArchDoorIcon size={13} />
-                      <span>Ra Cổng</span>
+                      <span>Ra Cổng Đồi Mơ</span>
                     </button>
                   </div>
                 </>
               )}
 
-              {currentStep === 'cabinet' && (
+              {(currentStep === 'cabinet' || currentStep === 'shelf') && (
                 <>
                   <p
-                    className="text-[11px] font-medium uppercase tracking-wider"
+                    className="text-[11px] font-semibold uppercase tracking-wider"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    Đi thẳng vào từng Kệ sách
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {LIBRARY_HALLS.map((h) => (
-                      <button
-                        key={h.slug}
-                        type="button"
-                        onClick={() => navigateToHref(`/halls/${h.slug}`)}
-                        style={{
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-primary)',
-                          border: '1px solid var(--border-hairline)'
-                        }}
-                        className="h-8 px-2.5 rounded-[7px] text-xs font-medium cursor-pointer"
-                      >
-                        {h.shortTitle}
-                      </button>
-                    ))}
-                  </div>
-                  <div
-                    style={{ borderTop: '1px solid var(--border-hairline)' }}
-                    className="pt-2 flex items-center gap-1.5"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => navigateToHref('/books')}
-                      style={{
-                        backgroundColor: 'var(--bg-surface)',
-                        color: 'var(--text-secondary)',
-                        border: '1px solid var(--border-hairline)'
-                      }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <BookOpenIcon size={13} />
-                      <span>Tất cả sách ({books.length})</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => navigateToHref('/saved')}
-                      style={{
-                        backgroundColor: 'var(--bg-surface)',
-                        color: 'var(--text-secondary)',
-                        border: '1px solid var(--border-hairline)'
-                      }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <BookmarkIcon size={13} />
-                      <span>Lưu trữ</span>
-                    </button>
-                  </div>
-                </>
-              )}
-
-              {currentStep === 'shelf' && (
-                <>
-                  <p
-                    className="text-[11px] font-medium leading-[1.45]"
-                    style={{ color: 'var(--text-secondary)' }}
-                  >
-                    {shelfBranch === 'all_books'
-                      ? 'Đang xem: Tất cả sách'
-                      : shelfBranch === 'saved'
-                        ? 'Đang xem: Lưu trữ'
-                        : `Đang ở: ${targetHall.title}`}
+                    Chuyển nhanh giữa các Kệ sách
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {LIBRARY_HALLS.map((h) => {
                       const isActiveHall =
-                        shelfBranch === 'hall' && h.slug === targetHall.slug;
+                        currentStep === 'shelf' &&
+                        shelfBranch === 'hall' &&
+                        h.slug === resolvedHall.slug;
                       return (
                         <button
                           key={h.slug}
@@ -644,7 +612,7 @@ export function LibraryWayfinder({
                               : 'var(--text-primary)',
                             border: '1px solid var(--border-hairline)'
                           }}
-                          className="h-8 px-2.5 rounded-[7px] text-xs font-medium"
+                          className="h-8 px-2.5 rounded-[7px] text-xs font-medium cursor-pointer"
                         >
                           {h.shortTitle}
                         </button>
@@ -653,42 +621,42 @@ export function LibraryWayfinder({
                   </div>
                   <div
                     style={{ borderTop: '1px solid var(--border-hairline)' }}
-                    className="pt-2 flex items-center gap-1.5"
+                    className="pt-2 flex flex-wrap items-center gap-1.5"
                   >
                     <button
                       type="button"
                       onClick={() => navigateToHref('/books')}
                       style={{
                         backgroundColor:
-                          shelfBranch === 'all_books'
+                          currentStep === 'shelf' && shelfBranch === 'all_books'
                             ? 'var(--accent-primary)'
                             : 'var(--bg-surface)',
                         color:
-                          shelfBranch === 'all_books'
+                          currentStep === 'shelf' && shelfBranch === 'all_books'
                             ? 'var(--accent-primary-fg)'
                             : 'var(--text-secondary)',
                         border: '1px solid var(--border-hairline)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <BookOpenIcon size={13} />
-                      <span>Tất cả sách ({books.length})</span>
+                      <span>Tất cả bộ sách ({books.length})</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => navigateToHref('/saved')}
                       style={{
                         backgroundColor:
-                          shelfBranch === 'saved'
+                          currentStep === 'shelf' && shelfBranch === 'saved'
                             ? 'var(--accent-primary)'
                             : 'var(--bg-surface)',
                         color:
-                          shelfBranch === 'saved'
+                          currentStep === 'shelf' && shelfBranch === 'saved'
                             ? 'var(--accent-primary-fg)'
                             : 'var(--text-secondary)',
                         border: '1px solid var(--border-hairline)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5"
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
                     >
                       <BookmarkIcon size={13} />
                       <span>Lưu trữ</span>
@@ -700,7 +668,7 @@ export function LibraryWayfinder({
               {currentStep === 'book' && (
                 <>
                   <p
-                    className="text-[11px] font-medium leading-[1.45]"
+                    className="text-[11px] font-semibold uppercase tracking-wider"
                     style={{ color: 'var(--text-secondary)' }}
                   >
                     {bookTrayData.heading}
@@ -708,6 +676,7 @@ export function LibraryWayfinder({
                   <div className="max-h-[240px] overflow-y-auto space-y-1">
                     {bookTrayData.items.map((b) => {
                       const isCurBook = currentBook?.id === b.id;
+                      const st = formatCompactBookStatus(b);
                       return (
                         <button
                           key={b.id}
@@ -721,7 +690,7 @@ export function LibraryWayfinder({
                               ? '1px solid var(--border-hairline)'
                               : '1px solid transparent'
                           }}
-                          className="w-full px-2.5 py-2 rounded-[7px] flex items-center justify-between gap-2 text-left"
+                          className="w-full px-2.5 py-2 rounded-[7px] flex items-center justify-between gap-2 text-left cursor-pointer"
                         >
                           <span className="text-xs font-semibold font-editorial leading-[1.45] truncate">
                             {b.title}
@@ -731,10 +700,12 @@ export function LibraryWayfinder({
                             style={{
                               color: isCurBook
                                 ? 'var(--accent-warm-text)'
-                                : 'var(--text-secondary)'
+                                : st.isUpcoming
+                                  ? 'var(--text-upcoming)'
+                                  : 'var(--text-secondary)'
                             }}
                           >
-                            {isCurBook ? 'Đang xem' : `${b.episodes.length} tập`}
+                            {isCurBook ? 'Đang xem' : st.label}
                           </span>
                         </button>
                       );
@@ -746,24 +717,24 @@ export function LibraryWayfinder({
                   >
                     <button
                       type="button"
-                      onClick={() => navigateToHref('/books')}
+                      onClick={() => navigateToHref('/cabinets')}
                       style={{ color: 'var(--accent-primary)' }}
-                      className="text-xs font-semibold inline-flex items-center gap-1"
+                      className="text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
                     >
-                      <span>Mở Tất cả sách ({books.length})</span>
+                      <span>Về Tủ sách ({books.length} bộ)</span>
                       <ChevronRightIcon size={13} />
                     </button>
                   </div>
                 </>
               )}
 
-              {currentStep === 'episode' && targetBook && (
+              {currentStep === 'episode' && currentBook && (
                 <>
                   <p
                     className="text-[11px] font-medium leading-[1.45] truncate"
                     style={{ color: 'var(--text-secondary)' }}
                   >
-                    {targetBook.title}
+                    {currentBook.title}
                   </p>
                   <div className="flex items-center justify-between gap-1.5">
                     {episodeTrayData.prevEp ? (
@@ -777,7 +748,7 @@ export function LibraryWayfinder({
                           border: '1px solid var(--border-hairline)',
                           color: 'var(--text-primary)'
                         }}
-                        className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1 shrink-0"
+                        className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1 shrink-0 cursor-pointer"
                       >
                         <ChevronLeftIcon size={12} />
                         <span>Tập {episodeTrayData.prevEp.episodeCode}</span>
@@ -788,16 +759,16 @@ export function LibraryWayfinder({
 
                     <button
                       type="button"
-                      onClick={() => navigateToHref(`/books/${targetBook.slug}`)}
+                      onClick={() => navigateToHref(`/books/${currentBook.slug}`)}
                       style={{
                         backgroundColor: 'var(--bg-surface)',
                         border: '1px solid var(--border-hairline)',
                         color: 'var(--accent-primary)'
                       }}
-                      className="h-8 px-2.5 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1 shrink-0"
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer"
                     >
                       <BookOpenIcon size={12} />
-                      <span>Mục lục ({targetBook.episodes.length} tập)</span>
+                      <span>Mục lục ({currentBook.episodes.length} tập)</span>
                     </button>
 
                     {episodeTrayData.nextEp ? (
@@ -811,7 +782,7 @@ export function LibraryWayfinder({
                           border: '1px solid var(--border-hairline)',
                           color: 'var(--accent-primary)'
                         }}
-                        className="h-8 px-2.5 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1 shrink-0"
+                        className="h-8 px-2.5 rounded-[7px] text-xs font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer"
                       >
                         <span>Tập {episodeTrayData.nextEp.episodeCode}</span>
                         <ChevronRightIcon size={12} />
@@ -837,7 +808,7 @@ export function LibraryWayfinder({
                               ? '1px solid var(--border-hairline)'
                               : '1px solid transparent'
                           }}
-                          className="w-full px-2.5 py-1.5 rounded-[7px] flex items-center justify-between gap-2 text-left"
+                          className="w-full px-2.5 py-2 rounded-[7px] flex items-center justify-between gap-2 text-left cursor-pointer"
                         >
                           <span className="text-xs leading-[1.45] truncate">
                             <span
@@ -860,48 +831,13 @@ export function LibraryWayfinder({
                                 : 'var(--text-secondary)'
                             }}
                           >
-                            {isCurEp ? 'Đang đọc' : 'Mở'}
+                            {isCurEp ? 'Đang mở' : 'Mở'}
                           </span>
                         </button>
                       );
                     })}
                   </div>
                 </>
-              )}
-
-              {currentStep === 'gate' && (
-                <div className="flex flex-wrap gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setIsOpen(false);
-                      onBeforeNavigate?.();
-                      navigateToFoyer();
-                    }}
-                    style={{
-                      backgroundColor: 'var(--accent-primary)',
-                      color: 'var(--accent-primary-fg)'
-                    }}
-                    className="h-9 px-3 rounded-[8px] text-xs font-semibold inline-flex items-center gap-1"
-                  >
-                    <span>Bước vào Không gian chung</span>
-                    <ChevronRightIcon size={13} />
-                  </button>
-                  {targetBook && targetEpisode && (
-                    <button
-                      type="button"
-                      onClick={() => navigateToHref(`/episodes/${targetEpisode.id}`)}
-                      style={{
-                        backgroundColor: 'var(--bg-surface)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="h-9 px-3 rounded-[8px] text-xs font-medium"
-                    >
-                      Đọc tiếp Tập {targetEpisode.episodeCode}
-                    </button>
-                  )}
-                </div>
               )}
             </div>
           </div>

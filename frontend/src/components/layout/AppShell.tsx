@@ -184,11 +184,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     { key: 'continuous', label: 'Liên tiếp' }
   ];
 
-  const shellWidthClass = isAdminRoute
-    ? 'max-w-[480px] md:max-w-[920px] md:border-x md:border-[var(--border-hairline)]'
-    : isAtClosedGate
-      ? 'w-full max-w-none'
-      : 'max-w-[480px] md:max-w-[920px] md:border-x md:border-[var(--border-hairline)]';
+  const shellWidthClass = isAtClosedGate
+    ? 'w-full max-w-none'
+    : 'max-w-[480px] md:max-w-[1040px]';
 
   return (
     <div

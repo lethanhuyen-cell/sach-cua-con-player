@@ -21,9 +21,15 @@ import {
   bookHasPublishedAudio,
   formatBookAvailabilityLabel,
   formatBookDisplayGenre,
+  formatCompactBookStatus,
+  isCuratedLibraryBook,
   LIBRARY_HALLS,
+  LIBRARY_LINE_FILTER_PILLS,
   LibraryHallSlug,
-  resolveBookHalls
+  LibraryLineFilterKey,
+  matchesLibraryLineFilter,
+  resolveBookHalls,
+  sortBooksAudioFirst
 } from '@/lib/halls';
 import {
   AUDIENCE_FILTER_PILLS,
@@ -60,6 +66,8 @@ export function SearchAndSavedSheet() {
   } = useLibraryPlayer();
 
   const [query, setQuery] = useState('');
+  const [lineFilter, setLineFilter] = useState<LibraryLineFilterKey>('ALL');
+  const [audioOnly, setAudioOnly] = useState(false);
   const [selectedHallSlug, setSelectedHallSlug] = useState<LibraryHallSlug | 'ALL'>('ALL');
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
   const [selectedConceptSlug, setSelectedConceptSlug] = useState<string>('ALL');
@@ -136,28 +144,42 @@ export function SearchAndSavedSheet() {
 
   const normalizedQuery = normalizeSearch(query);
 
+  const lineCounts = useMemo(() => {
+    let original = 0;
+    let curated = 0;
+    for (const b of books) {
+      if (isCuratedLibraryBook(b)) curated += 1;
+      else original += 1;
+    }
+    return { original, curated };
+  }, [books]);
+
   const filteredBooks = useMemo(() => {
-    return books.filter((book) => {
-      if (!matchesAudienceFilter(book, audienceFilter)) return false;
-      if (
-        selectedHallSlug !== 'ALL' &&
-        !resolveBookHalls(book).some((h) => h.slug === selectedHallSlug)
-      ) {
-        return false;
-      }
-      if (selectedConceptSlug !== 'ALL') {
-        const bookHasConcept = (book.knowledgeMeta?.crossCuttingConcepts || []).includes(
-          selectedConceptSlug
-        );
-        const epHasConcept = book.episodes.some((ep) =>
-          (ep.knowledgeMeta?.crossCuttingConcepts || []).includes(selectedConceptSlug)
-        );
-        if (!bookHasConcept && !epHasConcept) return false;
-      }
-      if (!normalizedQuery) return true;
-      return matchesBookKnowledgeQuery(book, normalizedQuery);
-    });
-  }, [books, audienceFilter, normalizedQuery, selectedHallSlug, selectedConceptSlug]);
+    return sortBooksAudioFirst(
+      books.filter((book) => {
+        if (!matchesLibraryLineFilter(book, lineFilter)) return false;
+        if (audioOnly && !bookHasPublishedAudio(book)) return false;
+        if (!matchesAudienceFilter(book, audienceFilter)) return false;
+        if (
+          selectedHallSlug !== 'ALL' &&
+          !resolveBookHalls(book).some((h) => h.slug === selectedHallSlug)
+        ) {
+          return false;
+        }
+        if (selectedConceptSlug !== 'ALL') {
+          const bookHasConcept = (book.knowledgeMeta?.crossCuttingConcepts || []).includes(
+            selectedConceptSlug
+          );
+          const epHasConcept = book.episodes.some((ep) =>
+            (ep.knowledgeMeta?.crossCuttingConcepts || []).includes(selectedConceptSlug)
+          );
+          if (!bookHasConcept && !epHasConcept) return false;
+        }
+        if (!normalizedQuery) return true;
+        return matchesBookKnowledgeQuery(book, normalizedQuery);
+      })
+    );
+  }, [audioOnly, audienceFilter, books, lineFilter, normalizedQuery, selectedConceptSlug, selectedHallSlug]);
 
   const matchedEpisodes = useMemo(() => {
     if (!normalizedQuery && selectedConceptSlug === 'ALL') return [];
@@ -335,7 +357,41 @@ export function SearchAndSavedSheet() {
                 )}
               </div>
 
-              {/* Audience Filter Pills */}
+              {/* 2-Line Switcher + Audio Filter (Parity with /books) */}
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                {LIBRARY_LINE_FILTER_PILLS.map((pill) => {
+                  const active = lineFilter === pill.key;
+                  const count =
+                    pill.key === 'ALL'
+                      ? books.length
+                      : pill.key === 'original'
+                        ? lineCounts.original
+                        : lineCounts.curated;
+                  return (
+                    <button
+                      key={pill.key}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => setLineFilter(pill.key)}
+                      style={{
+                        backgroundColor: active
+                          ? pill.key === 'curated'
+                            ? 'var(--accent-warm)'
+                            : 'var(--accent-primary)'
+                          : 'var(--bg-elevated)',
+                        color: active ? 'var(--accent-primary-fg)' : 'var(--text-primary)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="h-9 px-3 rounded-[8px] text-xs font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer"
+                    >
+                      <span>{pill.shortLabel}</span>
+                      <span className="text-[11px] opacity-85 tabular-nums">({count})</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Audience & Audio Filter Pills */}
               <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
                 {AUDIENCE_FILTER_PILLS.map((pill) => {
                   const active = audienceFilter === pill.key;
@@ -352,12 +408,27 @@ export function SearchAndSavedSheet() {
                           ? '1.5px solid var(--accent-primary)'
                           : '1px solid var(--border-hairline)'
                       }}
-                      className="h-8 px-3 rounded-full text-[11.5px] font-medium shrink-0"
+                      className="h-9 px-3 rounded-full text-xs font-medium shrink-0 cursor-pointer"
                     >
                       {pill.label}
                     </button>
                   );
                 })}
+                <button
+                  type="button"
+                  aria-pressed={audioOnly}
+                  onClick={() => setAudioOnly((v) => !v)}
+                  style={{
+                    backgroundColor: audioOnly ? 'var(--accent-warm)' : 'var(--bg-surface)',
+                    color: audioOnly ? 'var(--accent-primary-fg)' : 'var(--text-secondary)',
+                    border: audioOnly
+                      ? '1px solid var(--accent-warm)'
+                      : '1px solid var(--border-hairline)'
+                  }}
+                  className="h-9 px-3 rounded-full text-xs font-medium shrink-0 cursor-pointer"
+                >
+                  Đã có Audio
+                </button>
               </div>
 
               {/* Hall Filter Pills */}
@@ -544,37 +615,47 @@ export function SearchAndSavedSheet() {
                   </div>
                 ) : (
                   <div className="space-y-2.5">
-                    {filteredBooks.map((book) => (
-                      <Link
-                        key={book.id}
-                        href={`/books/${book.slug}`}
-                        onClick={closeUtilitySheet}
-                        style={{
-                          backgroundColor: 'var(--bg-elevated)',
-                          border: '1px solid var(--border-hairline)'
-                        }}
-                        className="rounded-[10px] p-2.5 flex items-center gap-3"
-                      >
-                        <div className="w-11 shrink-0">
-                          <BookCover
-                            src={book.coverUrl}
-                            alt={book.title}
-                            focalPoint={book.coverFocalPoint}
-                          />
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <h4 className="text-sm font-semibold font-editorial truncate">
-                            {book.title}
-                          </h4>
-                          <p
-                            className="text-xs truncate"
-                            style={{ color: 'var(--text-secondary)' }}
-                          >
-                            {formatBookDisplayGenre(book)} · {book.ageRange} · {book.episodes.length} tập
-                          </p>
-                        </div>
-                      </Link>
-                    ))}
+                    {filteredBooks.map((book) => {
+                      const completedCount = book.episodes.filter(
+                        (ep) => progressMap[ep.id]?.completed
+                      ).length;
+                      const status = formatCompactBookStatus(book, completedCount);
+                      return (
+                        <Link
+                          key={book.id}
+                          href={`/books/${book.slug}`}
+                          onClick={closeUtilitySheet}
+                          style={{
+                            backgroundColor: 'var(--bg-elevated)',
+                            border: '1px solid var(--border-hairline)'
+                          }}
+                          className="rounded-[10px] p-2.5 flex items-center gap-3"
+                        >
+                          <div className="w-11 shrink-0">
+                            <BookCover
+                              src={book.coverUrl}
+                              alt={book.title}
+                              focalPoint={book.coverFocalPoint}
+                            />
+                          </div>
+                          <div className="flex-1 min-w-0">
+                            <h4 className="text-sm font-semibold font-editorial truncate">
+                              {book.title}
+                            </h4>
+                            <p
+                              className="text-xs truncate tabular-nums"
+                              style={{
+                                color: status.isUpcoming
+                                  ? 'var(--text-upcoming)'
+                                  : 'var(--text-secondary)'
+                              }}
+                            >
+                              {formatBookDisplayGenre(book)} · {status.label}
+                            </p>
+                          </div>
+                        </Link>
+                      );
+                    })}
                   </div>
                 )}
               </section>

@@ -14,50 +14,16 @@ import {
   SunIcon
 } from '@/components/ui/Icons';
 import {
-  bookHasPublishedAudio,
+  formatCompactBookStatus,
   resolveBookHalls,
   sortBooksAudioFirst,
   THEMATIC_HALLS
 } from '@/lib/halls';
-import { HydratedBook } from '@/lib/types';
 import { vnFlow } from '@/lib/vietnameseTypography';
 
 type CabinetFilterKey = 'all' | 'available' | 'upcoming';
 
 const ROMAN_NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'] as const;
-
-function formatCompactBookStatus(
-  book: HydratedBook,
-  completedAudioCount: number
-): { label: string; isUpcoming: boolean } {
-  if (bookHasPublishedAudio(book)) {
-    const audioCount = book.episodes.filter(
-      (ep) => !ep.isTextOnly && ep.audioTracks && ep.audioTracks.length > 0
-    ).length;
-    if (completedAudioCount > 0) {
-      return {
-        label: `Đã nghe ${completedAudioCount}/${audioCount} tập`,
-        isUpcoming: false
-      };
-    }
-    return {
-      label: `${audioCount} tập nghe`,
-      isUpcoming: false
-    };
-  }
-
-  if (book.episodes.length > 0) {
-    return {
-      label: `${book.episodes.length} tập đọc`,
-      isUpcoming: false
-    };
-  }
-
-  return {
-    label: 'Đang biên tập',
-    isUpcoming: true
-  };
-}
 
 export default function LibraryCabinetsPage() {
   const {
@@ -156,12 +122,12 @@ export default function LibraryCabinetsPage() {
               type="button"
               onClick={() => openUtilitySheet('search')}
               aria-label="Tìm kiếm"
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center cursor-pointer"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center cursor-pointer"
             >
               <SearchIcon
-                size={19}
-                strokeWidth={2.25}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                size={18}
+                strokeWidth={1.7}
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
             </button>
             <button
@@ -174,13 +140,13 @@ export default function LibraryCabinetsPage() {
                     ? 'var(--masthead-icon-active)'
                     : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative cursor-pointer"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative cursor-pointer"
             >
               <BasketIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={tonightItems.length > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {tonightItems.length > 0 && (
                 <span
@@ -189,7 +155,7 @@ export default function LibraryCabinetsPage() {
                     backgroundColor: 'var(--masthead-active-bg)',
                     color: 'var(--masthead-active-fg)'
                   }}
-                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
                 >
                   {tonightItems.length}
                 </span>
@@ -203,13 +169,13 @@ export default function LibraryCabinetsPage() {
                 color:
                   totalSavedCount > 0 ? 'var(--masthead-icon-active)' : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative cursor-pointer"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative cursor-pointer"
             >
               <BookmarkIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={totalSavedCount > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {totalSavedCount > 0 && (
                 <span
@@ -218,7 +184,7 @@ export default function LibraryCabinetsPage() {
                     backgroundColor: 'var(--masthead-active-bg)',
                     color: 'var(--masthead-active-fg)'
                   }}
-                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
                 >
                   {totalSavedCount}
                 </span>
@@ -228,19 +194,19 @@ export default function LibraryCabinetsPage() {
               type="button"
               onClick={toggleNight}
               aria-label={isNight ? 'Giao diện ban ngày' : 'Giao diện ban đêm'}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0 cursor-pointer"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0 cursor-pointer"
             >
               {isNight ? (
                 <SunIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               ) : (
                 <MoonIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               )}
             </button>

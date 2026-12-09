@@ -544,6 +544,37 @@ export function formatBookAvailabilityLabel(
   return 'Dự kiến biên tập';
 }
 
+export function formatCompactBookStatus(
+  book: Pick<HydratedBook, 'episodes'>,
+  completedAudioCount = 0
+): { label: string; isUpcoming: boolean } {
+  if (bookHasPublishedAudio(book)) {
+    const audioCount = book.episodes.filter(
+      (ep) => !ep.isTextOnly && ep.audioTracks && ep.audioTracks.length > 0
+    ).length;
+    if (completedAudioCount > 0) {
+      return {
+        label: `Đã nghe ${completedAudioCount}/${audioCount} tập`,
+        isUpcoming: false
+      };
+    }
+    return {
+      label: `${audioCount} tập nghe`,
+      isUpcoming: false
+    };
+  }
+  if (book.episodes.length > 0) {
+    return {
+      label: `${book.episodes.length} tập đọc`,
+      isUpcoming: false
+    };
+  }
+  return {
+    label: 'Đang biên tập',
+    isUpcoming: true
+  };
+}
+
 export type LibraryLineFilterKey = 'ALL' | LibraryLineKind;
 
 export const LIBRARY_LINE_FILTER_PILLS: {

@@ -82,13 +82,13 @@ export default function SavedArchivePage() {
                     ? 'var(--masthead-icon-active)'
                     : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
             >
               <BasketIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={tonightItems.length > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {tonightItems.length > 0 && (
                 <span
@@ -97,7 +97,7 @@ export default function SavedArchivePage() {
                     backgroundColor: 'var(--masthead-active-bg)',
                     color: 'var(--masthead-active-fg)'
                   }}
-                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
                 >
                   {tonightItems.length}
                 </span>
@@ -107,19 +107,19 @@ export default function SavedArchivePage() {
               type="button"
               onClick={toggleNight}
               aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center shrink-0"
             >
               {isNight ? (
                 <SunIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               ) : (
                 <MoonIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               )}
             </button>
@@ -187,11 +187,11 @@ export default function SavedArchivePage() {
               Chưa có tập nào đang đọc hoặc nghe dở trên thiết bị này.
             </p>
             <Link
-              href="/books"
+              href="/cabinets"
               style={{ color: 'var(--accent-primary)' }}
               className="inline-block text-xs font-semibold underline"
             >
-              Khám phá Tủ sách gia đình
+              Khám phá Tủ sách Đồi Mơ
             </Link>
           </div>
         ) : (

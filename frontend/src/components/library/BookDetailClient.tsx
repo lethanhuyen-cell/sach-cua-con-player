@@ -365,12 +365,12 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       }
                     : undefined
                 }
-                className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+                className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
               >
                 <SearchIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               </button>
             )}
@@ -384,13 +384,13 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     ? 'var(--masthead-icon-active)'
                     : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
             >
               <BasketIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={tonightItems.length > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {tonightItems.length > 0 && (
                 <span
@@ -399,7 +399,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     backgroundColor: 'var(--masthead-active-bg)',
                     color: 'var(--masthead-active-fg)'
                   }}
-                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[9.5px] font-extrabold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
+                  className="min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center absolute -top-1 -right-1 tabular-nums"
                 >
                   {tonightItems.length}
                 </span>
@@ -415,13 +415,13 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     ? 'var(--masthead-icon-active)'
                     : 'var(--masthead-fg)'
               }}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center relative"
             >
               <BookmarkIcon
-                size={19}
-                strokeWidth={2.25}
+                size={18}
+                strokeWidth={1.7}
                 filled={favorites.length + savedBookIds.length > 0}
-                className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
               />
               {favorites.length + savedBookIds.length > 0 && (
                 <span
@@ -435,19 +435,19 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
               type="button"
               onClick={toggleNight}
               aria-label={isNight ? 'Giao diện sáng' : 'Giao diện đêm'}
-              className="masthead-icon-btn w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
+              className="masthead-icon-btn w-9 h-9 md:w-[38px] md:h-[38px] rounded-[8px] flex items-center justify-center"
             >
               {isNight ? (
                 <SunIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               ) : (
                 <MoonIcon
-                  size={19}
-                  strokeWidth={2.25}
-                  className="w-[17px] h-[17px] md:w-[19px] md:h-[19px]"
+                  size={18}
+                  strokeWidth={1.7}
+                  className="w-[17px] h-[17px] md:w-[18px] md:h-[18px]"
                 />
               )}
             </button>
@@ -1130,7 +1130,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                   style={{
                     backgroundColor: isEpActive ? washBg : 'transparent'
                   }}
-                  className="px-2.5 py-2 flex items-start gap-2 transition"
+                  className="px-3 py-2.5 flex items-start gap-2.5 transition"
                 >
                   {/* Episode Number */}
                   {book.showEpisodeNumbers && (
@@ -1139,7 +1139,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       style={{
                         color: isEpActive ? accentColor : 'var(--text-primary)'
                       }}
-                      className="w-4 pt-1 text-[11.5px] font-semibold tabular-nums shrink-0 text-left"
+                      className="w-4 pt-1 text-xs font-semibold tabular-nums shrink-0 text-left"
                     >
                       {ep.episodeCode}
                     </Link>
@@ -1153,7 +1153,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       border: '1px solid var(--border-hairline)',
                       backgroundColor: 'var(--bg-surface)'
                     }}
-                    className="w-[32px] h-[42px] mt-0.5 rounded-[4px] overflow-hidden shrink-0 block"
+                    className="w-[34px] h-[45px] mt-0.5 rounded-[4px] overflow-hidden shrink-0 block"
                   >
                     <img
                       src={ep.effectiveCoverUrl}
@@ -1170,14 +1170,14 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     <h3
                       style={{
                         color: isEpActive ? accentColor : 'var(--text-primary)',
-                        lineHeight: 1.44
+                        lineHeight: 1.46
                       }}
                       className="text-[13.5px] md:text-[14px] font-semibold font-editorial"
                     >
                       {vnFlow(ep.title)}
                     </h3>
                     <div
-                      className="text-[11px] tabular-nums flex flex-wrap items-center gap-x-1.5 gap-y-0.5 mt-0.5"
+                      className="text-[11.5px] tabular-nums flex flex-wrap items-center gap-x-1.5 gap-y-0.5 mt-0.5"
                       style={{ color: 'var(--text-secondary)' }}
                     >
                       <span>{durationText}</span>
@@ -1209,8 +1209,8 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     </div>
                   </Link>
 
-                  {/* Compact Tonight Basket + Bookmark + Circular Play Button */}
-                  <div className="flex items-center gap-0.5 shrink-0 pt-0.5">
+                  {/* Accessible 36×36px Tonight Basket + Bookmark + Play Buttons */}
+                  <div className="flex items-center gap-1 shrink-0 pt-0.5">
                     {!isEpisodeReadingOnly(ep) && (
                       <button
                         type="button"
@@ -1226,10 +1226,10 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                             ? 'var(--accent-warm-text)'
                             : 'var(--text-secondary)'
                         }}
-                        className="w-7 h-8 rounded-[7px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                        className="w-9 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition cursor-pointer"
                       >
                         <BasketIcon
-                          size={14}
+                          size={15}
                           filled={tonightEpisodeIds.includes(ep.id)}
                         />
                       </button>
@@ -1243,9 +1243,9 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       style={{
                         color: isSaved ? 'var(--accent-berry)' : 'var(--text-secondary)'
                       }}
-                      className="w-7 h-8 rounded-[7px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition"
+                      className="w-9 h-9 rounded-[8px] flex items-center justify-center hover:bg-[var(--bg-surface)] transition cursor-pointer"
                     >
-                      <BookmarkIcon size={14} filled={isSaved} />
+                      <BookmarkIcon size={15} filled={isSaved} />
                     </button>
 
                     {!isEpisodeReadingOnly(ep) && (
@@ -1262,9 +1262,9 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                           color: isEpPlaying ? accentTextOnSolid : accentColor,
                           border: '1px solid var(--border-hairline)'
                         }}
-                        className="w-8 h-8 ml-0.5 rounded-full flex items-center justify-center shrink-0"
+                        className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 cursor-pointer transition hover:opacity-90"
                       >
-                        {isEpPlaying ? <PauseIcon size={12} /> : <PlayIcon size={12} />}
+                        {isEpPlaying ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
                       </button>
                     )}
                   </div>
