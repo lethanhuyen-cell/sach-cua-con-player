@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T18:11:34.088Z",
+  "exportedAt": "2026-12-09T18:11:50.942Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9846,7 +9846,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:09.896Z",
       "createdAt": "2026-12-07T16:55:09.896Z",
-      "updatedAt": "2026-12-08T06:49:34.689Z",
+      "updatedAt": "2026-12-09T18:11:50.931Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -12258,18 +12258,6 @@
       "updatedAt": "2026-12-08T06:29:18.434Z"
     },
     {
-      "id": "d7b82042-8178-4c27-a777-cec9ad905bef",
-      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
-      "voiceProfileId": "vp-female-quynh-anh",
-      "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz_f355302e.mp3",
-      "durationSeconds": 712,
-      "fileSizeBytes": 6233582,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-08T06:49:34.689Z"
-    },
-    {
       "id": "8d1fea57-e309-417a-80a0-0694d980098d",
       "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12544,6 +12532,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T18:11:34.078Z"
+    },
+    {
+      "id": "789e67bf-7801-4149-879f-a77980faf258",
+      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 839,
+      "fileSizeBytes": 7593460,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T18:11:50.931Z"
     }
   ],
   "illustrations": [
@@ -14816,6 +14816,10 @@
     {
       "url": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz_64883f3b.mp3",
       "scheduledDeleteAfter": "2026-12-11T18:11:34.088Z"
+    },
+    {
+      "url": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz_f355302e.mp3",
+      "scheduledDeleteAfter": "2026-12-11T18:11:50.941Z"
     }
   ],
   "studioBindings": [
@@ -15131,7 +15135,7 @@
       "tokenHash": "41c929c3a27854f955281e44af253434760f20a8de3970a2437f6074943b1ee2",
       "tokenPreview": "dms_muoi-hai...5808",
       "createdAt": "2026-12-07T08:07:24.872Z",
-      "lastUsedAt": "2026-12-08T06:49:34.650Z"
+      "lastUsedAt": "2026-12-09T18:11:50.894Z"
     },
     {
       "id": "65974404-6be5-42d5-bed0-11078b0362e2",
@@ -15199,6 +15203,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "e399a891-3273-45ac-87b0-af54bd4b8e3e",
+      "timestamp": "2026-12-09T18:11:50.931Z",
+      "source": "cli",
+      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
+      "episodeCode": "01",
+      "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
+      "title": "Đường Hoàng Đạo Là Gì Trên Bầu Trời Thật? Hành Trình Mặt Trời Đi Qua Mười Hai Vùng Sao Trong Năm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "d94e6a80-306e-4615-a685-f90ce127c94e",
       "timestamp": "2026-12-09T18:11:34.078Z",
       "source": "cli",
@@ -15208,7 +15224,8 @@
       "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "869b289e-cde1-4976-9413-e5e690029fc2",
@@ -15826,18 +15843,6 @@
       "actionType": "updated",
       "warnings": [],
       "cloudSynced": true
-    },
-    {
-      "id": "51d4d059-78cb-4851-9d2f-3f876e6a9d04",
-      "timestamp": "2026-12-08T07:16:35.018Z",
-      "source": "cli",
-      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
-      "episodeCode": "COVER",
-      "episodeId": "b3447552-b900-5740-a3bd-b6a5e1d57919",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bản Đồ Văn Hóa Năm Châu",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     }
   ]
 }
