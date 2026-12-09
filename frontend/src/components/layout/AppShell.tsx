@@ -17,6 +17,7 @@ import {
   Forward15Icon,
   LockIcon,
   MicIcon,
+  MusicSparkIcon,
   PauseIcon,
   PlayIcon,
   Rewind15Icon,
@@ -43,6 +44,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     isFullPlayerOpen,
     isKidLocked,
     showInAppBrowserAudioHint,
+    jingleEnabled,
+    isPlayingJingle,
     favorites,
     tonightItems,
     basketNotice,
@@ -50,6 +53,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     openBasket,
     toggleFavorite,
     togglePlayPause,
+    toggleJingleEnabled,
+    skipJingle,
     seekTo,
     seekBy,
     switchVoice,
@@ -263,9 +268,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <div className="flex-1 min-w-0">
                   <div
                     className="vn-eyebrow truncate"
-                    style={{ color: 'var(--accent-primary)' }}
+                    style={{
+                      color: isPlayingJingle ? 'var(--accent-warm-text)' : 'var(--accent-primary)'
+                    }}
                   >
-                    {isBuffering ? 'Đang đệm âm thanh...' : activeBook.title}
+                    {isPlayingJingle
+                      ? 'Nhạc hiệu Đồi Mơ...'
+                      : isBuffering
+                        ? 'Đang đệm âm thanh...'
+                        : activeBook.title}
                   </div>
                   <div className="text-xs font-semibold truncate font-editorial">
                     {activeEpisode.title}
@@ -459,51 +470,89 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {activeBook.title} · Tập {activeEpisode.episodeCode}
             </p>
 
-            {activeEpisode.audioTracks.length > 1 ? (
-              <div className="mt-3" style={{ opacity: isKidLocked ? 0.35 : 1 }}>
-                <label className="sr-only" htmlFor="player-voice-select">
-                  Chọn giọng đọc
-                </label>
+            <div
+              className="mt-3 flex flex-wrap items-center justify-center gap-2"
+              style={{ opacity: isKidLocked ? 0.35 : 1 }}
+            >
+              {activeEpisode.audioTracks.length > 1 ? (
+                <div>
+                  <label className="sr-only" htmlFor="player-voice-select">
+                    Chọn giọng đọc
+                  </label>
+                  <div
+                    style={{
+                      backgroundColor: 'var(--bg-surface)',
+                      border: '1px solid var(--border-hairline)',
+                      color: 'var(--accent-primary)'
+                    }}
+                    className="input-shell inline-flex items-center gap-1.5 h-9 px-3 rounded-[8px] text-xs font-medium"
+                  >
+                    <MicIcon size={13} />
+                    <select
+                      id="player-voice-select"
+                      disabled={isKidLocked}
+                      value={activeTrack.voiceProfile.voiceKey}
+                      onChange={(e) => switchVoice(e.target.value)}
+                      className="bg-transparent outline-none font-medium pr-1 cursor-pointer"
+                    >
+                      {activeEpisode.audioTracks.map((trk) => (
+                        <option key={trk.id} value={trk.voiceProfile.voiceKey}>
+                          {formatReaderVoiceLabel(
+                            trk.voiceProfile,
+                            activeEpisode.audioTracks.map((x) => x.voiceProfile)
+                          )}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+              ) : (
                 <div
                   style={{
                     backgroundColor: 'var(--bg-surface)',
                     border: '1px solid var(--border-hairline)',
-                    color: 'var(--accent-primary)'
+                    color: 'var(--text-secondary)'
                   }}
-                  className="input-shell inline-flex items-center gap-1.5 h-10 px-3.5 rounded-[8px] text-xs font-medium"
+                  className="inline-flex items-center gap-1.5 h-9 px-3 rounded-[8px] text-xs"
                 >
-                  <MicIcon size={14} />
-                  <select
-                    id="player-voice-select"
-                    disabled={isKidLocked}
-                    value={activeTrack.voiceProfile.voiceKey}
-                    onChange={(e) => switchVoice(e.target.value)}
-                    className="bg-transparent outline-none font-medium pr-1 cursor-pointer"
-                  >
-                    {activeEpisode.audioTracks.map((trk) => (
-                      <option key={trk.id} value={trk.voiceProfile.voiceKey}>
-                        {formatReaderVoiceLabel(
-                          trk.voiceProfile,
-                          activeEpisode.audioTracks.map((x) => x.voiceProfile)
-                        )}
-                      </option>
-                    ))}
-                  </select>
+                  <MicIcon size={13} />
+                  <span>{formatReaderVoiceLabel(activeTrack.voiceProfile)}</span>
                 </div>
-              </div>
-            ) : (
-              <div
-                style={{
-                  backgroundColor: 'var(--bg-surface)',
-                  border: '1px solid var(--border-hairline)',
-                  color: 'var(--text-secondary)'
-                }}
-                className="mt-3 inline-flex items-center gap-1.5 h-9 px-3.5 rounded-[8px] text-xs"
-              >
-                <MicIcon size={13} />
-                <span>{formatReaderVoiceLabel(activeTrack.voiceProfile)}</span>
-              </div>
-            )}
+              )}
+
+              {isPlayingJingle ? (
+                <button
+                  type="button"
+                  disabled={isKidLocked}
+                  onClick={skipJingle}
+                  style={{
+                    backgroundColor: 'var(--bg-elevated)',
+                    border: '1px solid var(--accent-warm)',
+                    color: 'var(--accent-warm-text)'
+                  }}
+                  className="inline-flex items-center gap-1.5 h-9 px-3 rounded-[8px] text-xs font-medium transition"
+                >
+                  <MusicSparkIcon size={13} />
+                  <span>Nhạc hiệu · Bỏ qua</span>
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  disabled={isKidLocked}
+                  aria-pressed={jingleEnabled}
+                  onClick={toggleJingleEnabled}
+                  style={{
+                    backgroundColor: 'var(--bg-surface)',
+                    border: '1px solid var(--border-hairline)',
+                    color: jingleEnabled ? 'var(--accent-warm-text)' : 'var(--text-secondary)'
+                  }}
+                  className="inline-flex items-center gap-1.5 h-9 px-3 rounded-[8px] text-xs transition"
+                >
+                  <MusicSparkIcon size={13} />
+                  <span>{jingleEnabled ? 'Nhạc hiệu: Bật' : 'Nhạc hiệu: Tắt'}</span>
+                </button>
+              )}
+            </div>
 
             {showInAppBrowserAudioHint && !isKidLocked && (
               <div

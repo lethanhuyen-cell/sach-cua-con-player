@@ -1,26 +1,32 @@
 # NHẬT KÝ & SỔ TAY BÀN GIAO DỰ ÁN THƯ VIỆN ĐỒI MƠ (`PROJECT_JOURNAL.md`)
 
-**Cập nhật lần cuối:** `2026-12-06 22:30 (GMT+7)`  
+**Cập nhật lần cuối:** `2026-12-09 17:54 (GMT+7)`  
 **Định danh chính thức:** **Thư viện Đồi Mơ** (*Thư viện nghe và đọc trước giờ đi ngủ · 8–18 tuổi, trọng tâm 9–15 tuổi · Copyright © Nancy & Liti*)  
+**Quy mô danh mục hiện hành:** **8 Kệ Chủ Đề (+ Kệ Mới lên kệ) · 37 Bộ sách (`36` bộ *Sách Đồi Mơ* + `01` bộ *Đồi Mơ Giới thiệu*)**  
 **Ranh giới dự án:** Thư viện chỉ đảm nhận tuyển chọn, lưu trữ, trình diễn sách nói / sách đọc trước giờ đi ngủ và quản trị xuất bản qua `/admin` — **tách biệt hoàn toàn** với khâu sáng tác nội dung gốc hay vẽ tranh minh họa bên ngoài.
 
 ---
 
 ## 1. Tóm tắt Kiến trúc & Các Quyết định Cốt lõi Đã Khóa Cứng
 
-### A. Hành trình Không gian 6 Lớp (`Audio-First & Bedtime-First`), Định vị 5 Nấc & Truy cập Mở
+### A. Hành trình Không gian 6 Lớp (`Audio-First & Bedtime-First`), Kiến trúc 2 Tuyến, Định vị 5 Nấc & Truy cập Mở
 1. **Truy cập mở không rào cản đăng nhập:** Bạn đọc và phụ huynh bấm link là vào thẳng Thư viện; không mã mời, không ép trẻ em tạo tài khoản; gắn `noindex, nofollow, noarchive`; chỉ khóa đăng nhập riêng tại `/admin`.
-2. **Hành trình Không gian 6 Lớp chuẩn v3.0:**
+2. **Kiến trúc Danh mục `37` Bộ sách · 2 Tuyến Xuất bản:**
+   - **Tuyến 1 — `Sách Đồi Mơ` (`36` bộ nguyên bản):** Tác phẩm tri thức khai phóng, đồng thoại, đời sống thực hành và giải trí lành mạnh do Đồi Mơ biên soạn độc bản.
+   - **Tuyến 2 — `Đồi Mơ Giới thiệu` (`01` bộ khởi điểm, sẽ mở rộng theo `NV-14` & `NV-20`):** Tuyển chọn và dịch mới 100% từ nguyên tác kinh điển Việt Nam & Thế giới thuộc phạm vi công cộng (*Public Domain*).
+3. **Hành trình Không gian 6 Lớp & Bàn Tiện Ích Đêm chuẩn v3.2:**
    - *Lớp 1 — Cổng Đồi Mơ (mở theo yêu cầu qua nút `CỔNG` / `Ra Cổng`):* Vòm tranh Ngày/Đêm + đom đóm/đèn lồng nhẹ + nút `Mời vào!`.
-   - *Lớp 2 — Không gian chung (`/` vào thẳng ngay từ SSR):* **Thẻ Nghe Tối Nay 1 chạm** luôn mở sẵn ở màn hình đầu tiên + bộ lọc biên độ tuổi `Tất cả · Khởi mở (8–11) · Suy tưởng (12–18)` + Slide gạt ngang `Có thể bạn sẽ thích` (tối đa `5` tập **100% đã có Audio**) + Lưới **8 Kệ chủ đề cân đối (`2×4` Mobile / `4×2` Desktop) + Kệ `Mới lên kệ`** + Dải kệ gỗ sồi `Tủ sách Đồi Mơ` (ưu tiên xếp sách có Audio lên đầu).
-   - *Lớp 3 — Hệ thống 9 Kệ sách (`Mới lên kệ` + 8 Kệ Toàn Diện · 30 Dòng nội dung):* `Mới lên kệ`, `Thiên nhiên & Vũ trụ`, `Dòng chảy Nhân loại`, `Thế giới Hôm nay`, `Hiểu mình & Trưởng thành`, `Đời sống & Thực hành`, `Tư duy & Triết học`, `Văn chương & Nghệ thuật`, `Giải trí & Kỳ thú`.
+   - *Lớp 2 — Không gian chung (`/` vào thẳng ngay từ SSR):* Viên thuốc `Đang nghe` tinh gọn / **Thẻ Nghe Tối Nay 1 chạm** + bộ lọc biên độ tuổi đồng bộ theo phiên (`sessionStorage`: `Tất cả · Khởi mở (8–11) · Suy tưởng (12–18)`, mở web luôn mặc định ở `Tất cả`) + khu phân tách rõ **Sách Đồi Mơ** & **Đồi Mơ Giới thiệu** + Slide gạt ngang `Có thể bạn sẽ thích` (`5` tập 100% đã có Audio) + Lưới **8 Kệ chủ đề cân đối (`2×4` Mobile / `4×2` Desktop) + Kệ `Mới lên kệ`**.
+   - *Lớp 3 — Hệ thống 9 Kệ sách (`/halls/[slug]`) & Không gian `Tủ sách` (`/cabinets`) tách bạch với `Tất cả bộ sách` (`/books`):*
+     - **Trang `TỦ` (`/cabinets`):** Toàn cảnh 8 dải Kệ phẳng thoáng trên nền giấy cotton ngăn bằng kẻ chỉ `1px`, đầu trang tinh giản 1 dòng (`8 kệ · 37 bộ`) kèm 1 thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`), bày trọn bộ bìa `3:4` (`3 cột` Mobile / `5–6 cột` Desktop).
+     - **Trang `Tất cả bộ sách` (`/books`):** Danh mục tra cứu phẳng toàn bộ 37 bộ sách, tách rõ danh xưng với `Tủ sách`.
    - *Lớp 4 — Không gian Kệ gỗ sồi (`/halls/[slug]`):* Khung tranh Hero Stage 2/3 + Wash màu nước Preset + gờ kệ gỗ sồi nâng đỡ bìa `3:4` sạch (tự chuyển hướng tương thích ngược mọi slug kệ cũ).
-   - *Lớp 5 — Bàn mở sách & Mục lục (`/books/[slug]`):* Thanh định vị `Wayfinder`, `CHUNK_SIZE = 25`, hai vùng chạm Đọc chữ / Nghe audio, `defaultAutoNext: false` trên toàn bộ bộ sách.
-   - *Lớp 6 — Trang đọc văn học & Trình phát buổi tối (`/episodes/[id]` & `Sleep Player`):* Tuân thủ tuyệt đối Điều 1 `GEMINI.md`, vi điều khiển `[⏸]` `0px` trên thanh `Sticky 42px`, tự lưu vị trí cuộn đọc chữ, mặc định `Hết tập dừng êm` giảm âm lượng `8s` qua Web Audio `GainNode`.
-3. **Hệ thống Định vị Không gian 5 Nấc (`LibraryWayfinder`):**
-   - 5 nấc liên tục: `Cổng Đồi Mơ` ➔ `Sảnh sách` ➔ `Kệ sách` ➔ `Bộ sách` ➔ `Tập truyện`.
+   - *Lớp 5 — Bàn mở sách & Mục lục (`/books/[slug]`):* Thanh định vị `Wayfinder`, `CHUNK_SIZE = 25`, hai vùng chạm Đọc chữ / Nghe audio, nút lưu cấp Bộ sách & bỏ vào **Giỏ sách tối nay** (`TonightBasketSheet`, tối đa `5` tập phát liền mạch xuyên bộ sách, tự làm mới sau `05:30` sáng), `defaultAutoNext: false` trên toàn bộ bộ sách.
+   - *Lớp 6 — Trang đọc văn học, Kế thừa Ảnh Đầu Trang & Trình phát buổi tối (`/episodes/[id]` & `Sleep Player`):* Tuân thủ tuyệt đối Điều 1 `GEMINI.md`, tự động **kế thừa ảnh đầu trang** theo thứ tự (*bìa riêng tập → tranh đầu tiên → bìa phần → bìa mặc định bộ sách `book.coverUrl`*), phát mở màn **Nhạc hiệu Đồi Mơ** (`7.50 giây · 48kHz Stereo · -22.50 dBFS` thuần nhạc cụ êm dịu), vi điều khiển `[⏸]` `0px` trên thanh `Sticky 42px`, tự lưu vị trí cuộn đọc chữ, mặc định `Hết tập dừng êm` giảm âm lượng `8s` qua Web Audio `GainNode`.
+4. **Hệ thống Định vị Không gian 5 Nấc (`LibraryWayfinder`):**
+   - Điều hướng mượt qua `Cổng Đồi Mơ` ➔ `Sảnh` / `Tủ` ➔ `Kệ sách` ➔ `Bộ sách` ➔ `Tập truyện`, kèm icon **Giỏ sách tối nay** và **Đã lưu** trên Header.
    - Tích hợp đồng bộ ở thanh dính 42px và bên trong Trình phát ru ngủ toàn màn hình (`FullScreenPlayerDrawer`), hỗ trợ khay chuyển đổi không gian thông minh (`Wayfinder Tray`).
-4. **Kỷ luật Ngôn ngữ Không Khẩu Hiệu:** Chuẩn hóa thuật ngữ "Kệ sách", mộc mạc, tự nhiên, không đóng kịch hay hô khẩu hiệu.
+5. **Kỷ luật Ngôn ngữ Không Khẩu Hiệu:** Chuẩn hóa thuật ngữ "Kệ sách", "Tủ sách", mộc mạc, tự nhiên, không đóng kịch hay hô khẩu hiệu.
 
 ### B. Thẩm mỹ *Ấn Bản Giấy Cotton* & Công thái học Đêm
 - Hệ màu Phương án A: Ngày `#F8F5EE` (chữ `#222923`, nhấn `#354F3E`, viền/tiến độ `#9E7B43` & chữ Đồng Cổ chuẩn AA `--accent-warm-text: #7C5C2B`), Đêm `#111613` (chữ `#EFE9DC`, nhấn `#89A892` & `#D4AC6E`) — tự động kích hoạt chế độ Đêm trong khung **`19:30 – 05:30`**.
@@ -71,7 +77,9 @@
 5. [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) — **Bộ Quy trình Vận hành Chuẩn cuối**.
 6. [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) — **Cẩm nang Thiết kế & Vận hành Chuẩn cuối**.
 7. [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) — **Đấu nối Xưởng ngoài 1 chiều & Hạ tầng CDN Cloudflare R2**.
-8. [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) — **Nhật ký & Sổ tay Bàn giao Toàn diện**.
+8. [CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md](./CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md) — **Công Thức 6 Quy Luật Vàng Bìa Sách Quốc Tế (`The Folio–Đồi Mơ 6 Golden Laws` · `CD_005`)**.
+9. [CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md](./CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md) — **Cẩm nang Kiểm duyệt Xuất bản 6 Trụ cột & Cổng Gác Kép Phân Tầng (`CD_014`)**.
+10. [PROJECT_JOURNAL.md](./PROJECT_JOURNAL.md) — **Nhật ký & Sổ tay Bàn giao Toàn diện**.
 
 ### Đặc tả Sản phẩm & Kỹ thuật Nền tảng Thư viện (`docs/specs/`)
 - [PRD.md](../specs/PRD.md) — Hồ sơ Đặc tả Sản phẩm Release 2.0 (*Audio-First & Bedtime-First*).
@@ -95,14 +103,51 @@
 - **Tinh gọn `data/`, `scripts/` & Bộ Tự Nén Ảnh Web tại Cửa Kiểm Soát (`Gói 2`):** Đưa sao lưu tự động vào `data/backups/` (xoay vòng tối đa `5` bản), lưu trữ script/seed v1 vào `_archive/`, bổ sung `./xuatban audit` ([audit_library.py](../../scripts/audit_library.py)). Luật hóa và tự động hóa quy tắc: **tại thư mục gốc của các xưởng sách, ảnh giữ chuẩn in ấn (`300 DPI`, `≤ 25 MB`); chỉ khi đẩy qua cổng vào Thư viện, hệ thống mới tự sinh bản thu gọn chuẩn Web (`≤ 1200×1600px`, `JPEG quality 84`) mà không sửa tệp gốc của xưởng** ([web_image_optimizer.py](../../scripts/web_image_optimizer.py) & [imageOptimizer.ts](../../backend/src/lib/imageOptimizer.ts)).
 - **Tái cấu trúc Tài liệu 3 Ngăn & Sẵn sàng Hóa Cloudflare R2 CDN (`Gói 3 & Gói 5`):** Phân tách `docs/` thành `handbook/`, `specs/` (3 đặc tả sống), `plans/` (cất đặc tả/mockup Phase 1–2 cũ sang `_archive/`); hoàn thiện `r2MigrateCli.ts`, lệnh `./xuatban r2-status` & `./xuatban r2-migrate` và cẩm nang [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) để sẵn sàng rút `59` bản thu Audio (`412,79 MB`) lên R2 ngay khi điền khóa `R2_*`.
 
+### Giai đoạn 07/12 – Rạng sáng 08/12/2026 — Quy hoạch `v3.1`, Nghiệm thu `GU.`, Xuất bản Cuốn 1 *Lim và Vacci* (2 Giọng) & Lên Kệ Lô 01–02 (`NV-15` / `NV-16`)
+- **Mở rộng Danh mục `v3.1` & Nhà máy `SÁCH NÓI LITI`:** Hoàn thiện khung 8 Kệ · 30 Dòng nội dung, khung 3 Ngăn Kệ Văn chương & Nghệ thuật (*Những Đêm Đọc Sách Cùng Đồi Mơ*), dựng các xưởng sản xuất độc lập kèm `Studio Token` (`chmod 600`) và thiết lập quy hoạch đặt hàng ngang 3 vòng ([KE_HOACH_DAT_HANG_41_BO_SACH_VA_THU_PHI_V4.md](../specs/KE_HOACH_DAT_HANG_41_BO_SACH_VA_THU_PHI_V4.md)).
+- **Hoàn tất Cuốn 1 *Lim và Vacci* (`Tập 00`–`Tập 20` · `42/42` bản thu 2 giọng `48kHz`):** Thu mới và bù đủ 100% giọng nữ *Cô Mỹ Duyên* song hành cùng giọng nam *Chú Thiên Tâm Đức* trên toàn bộ `21` tập, nộp `./guibai` kèm bản gốc `print_master/` `2400×3200 px`.
+- **Vận hành Bàn Duyệt `BAN_DUYET_DOI_MO` (`NV-15`) & Xuất bản Lô 01–02 (`NV-16`):** Nghiệm thu `GU.` (`03` chương Pilot) và xuất bản tổng cộng **11 tập mới** (`GU-01, GU-07, GU-21, VM-02, TTD-01, CSG-01, TCD-01, HSB-01, TGT-01, CTD-01, NDB-01`) kèm Audio `48kHz` `VieNeu-TTS-v3-Turbo`; bàn giao đủ 11 bản `.docx` chốt gốc + chứng nhận `SHA-256` về ngăn `03_ban_duyet_chu_du_an/` của từng xưởng.
+
+### Giai đoạn Sáng – Trưa 08/12/2026 — Đạo diễn Phòng thu `48kHz`, Chuẩn hóa 30 Tập *Tiểu Hạt Dẻ*, Phủ kín 100% Tư liệu Showcase & Ban hành Bộ 3 Chốt Chặn `CD_005` · `CD_013` · `CD_014`
+- **Đạo diễn Phòng thu & Thẩm âm `48kHz` (`dao-dien-phong-thu-sach-noi`):** Đóng gói Skill toàn cục điều phối `VieNeu-TTS-v3-Turbo` ở tốc độ tự nhiên `1.0x` (0 kéo DSP), xử lý triệt để lỗi TTS đọc mã hóa ký hiệu ngăn đoạn `* * *`/icon, khóa chuẩn nhịp thở nội câu (`0.25–0.46s`) & khoảng nghỉ hết câu/đoạn ở `-52 dBFS`, và cập nhật lại toàn bộ các bản thu Lô 01–02 sạch lỗi lên kệ.
+- **Biên tập 30 Tập *Tiểu Hạt Dẻ* & Hệ Sinh Thái Làng Bếp:** Chuẩn hóa dàn nhân vật biệt danh dễ chuyển ngữ quốc tế, đổi đồng bộ sang **`Kẹp Nơ`** (`CHR-007`), gọt `30/30` tập (`THD-000`–`THD-029`, `2.414` câu `≤ 32` tiếng) qua 3 vòng điểm mù `CD_002`, vẽ bản đồ làng kiểu *Miền Dâu Dại* và tinh chỉnh 3 vòng bộ `6` bối cảnh nhà – bếp.
+- **Phủ kín `100%` Tư liệu Nguồn Cấp 1 Bộ 3 Tập Showcase & Checkpoint Hướng 1:** Hoàn tất hồ sơ nghiên cứu & đề cương gạn lọc 4 tầng kèm `glossary_phat_am.json` trên toàn nhà máy; xuất bản Cẩm nang Phòng Họp số `08`; chạy xong Tập `01` chuẩn 5 vòng cho *Khi Họ Trạc Tuổi Mười Hai*, *Thế Giới Bên Trong Mình*, *Câu Chuyện Của Đồng Tiền* và lưu checkpoint `resume-safe`.
+- **Ban hành Bộ 3 Hiến chương & Cổng Gác Chất Lượng (`CD_005` · `CD_013` · `CD_014`):**
+  1. **`CD_005` (*The Folio–Đồi Mơ 6 Golden Laws*):** Hiến định hóa 6 Quy Luật Vàng Bìa Quốc Tế vào [GEMINI.md](../../GEMINI.md) (Điều 3 & Điều 5), xuất bản [CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md](./CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md), đóng gói Skill `bia-sach-quoc-te-folio-doi-mo` và cổng chặn định lượng [folio_cover_gate.py](../../scripts/folio_cover_gate.py).
+  2. **`CD_013` (Tạo hình Thực chứng & 5 Vùng Cấm Thị Giác):** Đóng gói Plugin Rule toàn cục `chuan-tao-hinh-thuc-chung` (`always_on`) + `verify_visual_sources.py`; kiểm toán hồi tố và hiệu đính chuẩn bảo tàng Louvre cho `VM-02` (*Bia Hammurabi `Louvre Sb 8`* + *Quả cầu đất sét `bulla Louvre Sb 1927`*, hủy góc máy lỗi theo kỷ luật `Zero-"Gần Giống"`).
+  3. **`CD_014` (Kiểm duyệt Xuất bản Kép Phân Tầng — 6 Trụ cột NXB):** Xuất bản [CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md](./CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md) và đóng gói Skill `kiem-duyet-xuat-ban-doi-mo` kèm `audit_publisher_gate.py` (`< 15ms`, `0` LLM, phân luồng Cờ Đỏ `400` / Cờ Vàng Hàng đợi `/admin` + đối soát `.docx` `>= 98%`, ghi nhận `NV-19` `P0`).
+
+### Giai đoạn Chiều 08/12/2026 (`16:00 – 18:20`) — Gác lại Ý tưởng *Một Trí Tuệ Tự Do* & Hoàn tất 100% Chiến dịch Bìa Bộ Sách Chuẩn Quốc Tế Folio (`NV-18`)
+- **Rà soát trùng lặp & lưu kho ý tưởng *Một Trí Tuệ Tự Do*:** Đối chiếu chi tiết với *1001 Chuyện Để Nghĩ*, *Bẫy Tư Duy* và *Chiếc La Bàn*; đóng gói hồ sơ vào `y_tuong_gac_lai/MOT_TRI_TUE_TU_DO.md` để mở lại sau khi Mùa 1 của 3 bộ nền lên kệ.
+- **Khép kín `100%` Bìa Dọc `3:4` Chuẩn Quốc Tế Folio (`NV-18` Hoàn tất):** Vẽ mới, đối chứng 1-1 tư liệu gốc NXB Giáo dục / Bảo tàng / UNESCO cho toàn bộ nhóm bìa thực chứng `CD_013`, lưu bản in `1800×2400 px @ 300 DPI` tại từng xưởng và đẩy trực tuyến thành công lên Vercel Cloud (`origin` & `vercel-origin`), đạt độ phủ **`100%` bìa bộ sách** trên cả 8 Kệ (`0` bộ thiếu bìa, `0` liên kết lỗi).
+
+### Giai đoạn Tối 08/12/2026 (`20:00 – 22:25`) — Tinh gọn Danh mục `37` Bộ Sách & Kiến trúc 2 Tuyến, Tái thiết kế Trang `TỦ` (`/cabinets`), Kế thừa Ảnh Đầu Trang Tập & Nhạc Hiệu Đồi Mơ `48kHz`
+- **Tinh gọn từ `41` xuống `37` Bộ sách & Phân tách Kiến trúc 2 Tuyến (`commit 0ddb4d0`):**
+  - Gỡ bỏ hẳn 4 bộ/xưởng hư cấu dài hơi khó triển khai ngay (*Câu Lạc Bộ Thám Tử Đêm Khuya*, *Chuyến Tàu Đêm*, *Trạm Không Gian Số 9*, *Thị Trấn Ngoài Bản Đồ* — dọn sạch tệp audio/ảnh cũ và ghi `NV-20` để tuyển chọn Kinh điển Thế giới & Việt Nam *Public Domain* thay thế vào Kệ VII).
+  - Thiết lập rõ **Kiến trúc 2 Tuyến Xuất bản** trên dữ liệu và giao diện: **`36` bộ *Sách Đồi Mơ*** (tác phẩm nguyên bản Đồi Mơ) và **`01` bộ *Đồi Mơ Giới thiệu*** (*Tuyển Tập Truyện Ngắn Kinh Điển*).
+- **Đồng bộ Bộ lọc Độ tuổi Theo Phiên Đọc (`commit eb29528`):** Chuyển bộ lọc biên độ tuổi sang khóa phiên `litibook_session_audience_v2` (`sessionStorage`) đồng bộ xuyên suốt Sảnh (`/`), Kệ (`/halls/[slug]`), Tủ (`/cabinets`) và Tất cả bộ sách (`/books`), đồng thời tự xóa khóa `localStorage` cũ bị kẹt để mở web luôn mặc định ở **`Tất cả`** (`37` bộ).
+- **Ra mắt & Tái thiết kế Tinh giản Trang `TỦ` (`/cabinets`) Chuẩn Giấy Cotton (`commit e50ab8b` + bản gọt tối giản tối 08/12):**
+  - Đưa mục **`TỦ`** (`/cabinets`) lên thanh định vị không gian và đổi tên trang `/books` thành **`Tất cả bộ sách`** để không trùng danh xưng.
+  - Tinh gọn triệt để [cabinets/page.tsx](../../frontend/src/app/cabinets/page.tsx) từ `700` dòng xuống `240` dòng: gỡ bỏ hộp khung viền vàng `.gilded-bookcase-panel`, gỡ ảnh Kệ lặp lại với Sảnh, gỡ gờ gỗ giả 3D và đoạn dẫn sáo ngữ; chỉ giữ tiêu đề **Tủ sách** (`8 kệ · 37 bộ`), 1 thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`) và 8 dải Kệ thoáng ngăn bằng kẻ chỉ `1px` bày trọn bộ bìa `3:4` (`3 cột` Mobile / `5–6 cột` Desktop).
+- **Cơ chế Kế thừa Ảnh Đầu Trang Chi Tiết Tập (`/episodes/[id]`):** Nâng cấp [EpisodeReaderClient.tsx](../../frontend/src/components/library/EpisodeReaderClient.tsx) & [StorybookHeroStage.tsx](../../frontend/src/components/ui/StorybookHeroStage.tsx) để các tập chưa có ảnh bìa riêng tự động kế thừa ảnh đầu trang theo thứ tự ưu tiên: *bìa riêng tập → tranh minh họa đầu tiên của tập → bìa phần/quyển → bìa mặc định của bộ sách (`book.coverUrl`)*.
+- **Sáng tác & Tích hợp Nhạc Hiệu Đồi Mơ (`7.50 giây · 48kHz Stereo`):** Xây dựng [generate_nhac_hieu_doi_mo.py](../../scripts/generate_nhac_hieu_doi_mo.py), xuất bản master âm thanh tại `data/branding_audio/` & `public/audio/branding/nhac_hieu_doi_mo_48kHz.mp3` (hòa âm `Fmaj9` đàn hạc dây ruột + dương cầm búa nỉ + hộp nhạc gỗ sồi ở `-22.50 dBFS` RMS dịu hơn giọng đọc `-20.5 dBFS`, có khoảng thở tĩnh `0.40s`) và tích hợp phát mở màn thông minh trong [LibraryPlayerContext.tsx](../../frontend/src/context/LibraryPlayerContext.tsx) & [AppShell.tsx](../../frontend/src/components/layout/AppShell.tsx) (tạm giữ thuần nhạc cụ không lời, ghi `NV-21` để cân nhắc lời xướng thương hiệu về sau).
+
+### Giai đoạn Chiều 09/12/2026 — Đấu nối Hoàn chỉnh Cổng Kiểm Duyệt Xuất Bản Kép `CD_014` (`NV-19`) & Đồng bộ Vercel Cloud
+- **Đấu nối trọn vẹn 4 điểm chạm của Cổng Kiểm Duyệt Xuất Bản Kép Phân Tầng (`CD_014` · `< 15ms` · `0` gọi LLM):**
+  1. *Thượng nguồn Bàn Duyệt (`ban_duyet_doi_mo.py`):* Tự động quét 6 trụ cột NXB trước khi xuất `.docx` vào `01_CHO_DUYET/` (chặn cứng nếu dính Cờ Đỏ, tô nền hổ phách & liệt kê trích đoạn Cờ Vàng ngay trên bảng đầu trang A4 để Chủ dự án duyệt nhanh).
+  2. *Công cụ nộp bài `./guibai` ([publisher_gate.py](../../scripts/publisher_gate.py) & [gui_thanh_pham.py](../../scripts/gui_thanh_pham.py)):* Tự động khám phá tệp `.docx` đã duyệt tại `03_ban_duyet_chu_du_an/` hoặc `BAN_DUYET_DOI_MO/03_DA_DUYET_CHOT_GOC/` (lọc sạch các dòng khung phiếu A4 để đạt độ khớp `100.00%` trên bản văn giữ nguyên), chặn sớm Cờ Đỏ trước khi upload media nặng.
+  3. *Tầng Khử Trùng Thứ 7 tại Backend ([publisherGate.ts](../../backend/src/lib/publisherGate.ts), [submissions.ts](../../backend/src/routes/submissions.ts), [repository.ts](../../backend/src/lib/repository.ts)):* Đã vượt qua 100% 4 kịch bản E2E — `RED_BLOCK` trả `HTTP 400` không biến đổi trạng thái `StudioBinding`; `YELLOW_REVIEW` (từ khóa nhạy cảm ngữ cảnh hoặc khớp `< 98%` bản `.docx`) tự động ép sang `review_draft` (vào `draft` hoặc `pendingRevisions` trên `/admin`) kể cả khi Thư viện bật `Demo`; `CLEAN_PASS` lên kệ tự động mượt mà.
+- **Đồng bộ Trực tuyến lên GitHub & Vercel Cloud:** Đẩy trọn gói Cổng `CD_005` + `CD_014`, cơ chế kế thừa ảnh đầu trang tập `/episodes/[id]`, Nhạc hiệu Đồi Mơ `7.50s · 48kHz` và bộ Cẩm nang – Nhật ký `v3.2` lên `origin` & `vercel-origin`.
+
 ---
 
-## 4. Trạng thái Dự án Hiện tại & Bàn giao Đóng máy (Handover Status)
+## 4. Trạng thái Dự án Hiện tại & Lộ trình Tiếp Theo (Chiều 09/12/2026)
 
-- **Kiến trúc Hệ thống (`v3.0`):** Tách rời hoàn toàn 2 dịch vụ độc lập **`frontend/`** (cổng `3000`) và **`backend/`** (cổng `4000`), cả 2 đều vượt qua `tsc --noEmit`, `build` và `./xuatban audit` với `0` lỗi, `0` tệp mồ côi, `0` liên kết đứt.
-- **Cổng Tiếp Nhận, Tự Nén Ảnh Web & Cloudflare R2:** Hoàn thiện Cửa Kiểm Soát 1 chiều (`./guibai`, `_inbox/`, `/api/submissions`), `StudioBinding`, Buồng Khử Trùng 6 Tầng, tự động nén ảnh Web không chạm ảnh gốc in ấn của xưởng, và tích hợp sẵn đầu nối trực tiếp + công cụ di trú **Cloudflare R2 CDN** (`./xuatban r2-status`, `./xuatban r2-migrate`).
-- **Kho Sách & Giao Diện Hiện Hành (Đêm 06/12/2026):** Kho đang phục vụ **`13` bộ sách xuất bản, `9` kệ sách (`Mới lên kệ` + `8` kệ chủ đề cân đối · `30` dòng nội dung), `54` tập đã xuất bản và `59` bản thu `48kHz`**; toàn bộ 13 bộ sách đã khóa `defaultAutoNext: false` (`Hết tập dừng êm`) và mở sẵn *Thẻ Nghe Tối Nay 1 chạm* ngay màn hình đầu tiên của Sảnh.
-- **Trạng thái Đóng máy An toàn:** Toàn bộ tiến trình máy chủ dev/test cục bộ đều dừng sạch, sẵn sàng vận hành ổn định lâu dài.
+- **Kiến trúc Hệ thống (`v3.2`):** Tách rời hoàn toàn 2 dịch vụ độc lập **`frontend/`** (cổng `3000`) và **`backend/`** (cổng `4000`); Hiến pháp [GEMINI.md](../../GEMINI.md) được khóa bất biến mức hệ điều hành (`uchg`); Cửa Kiểm Soát đã kích hoạt đầy đủ cả 3 chốt chặn **`CD_005` (Bìa Folio) · `CD_013` (Thực chứng) · `CD_014` (Kiểm duyệt 6 Trụ cột)**.
+- **Kho Sách & Độ Phủ Mỹ Thuật – Âm Thanh Hiện Hành:**
+  - **Tổng danh mục chính thức:** **`37` bộ sách** trên **`9` kệ** (`Mới lên kệ` + `8` kệ chủ đề · `30` dòng nội dung), chia thành **`36` bộ *Sách Đồi Mơ*** và **`01` bộ *Đồi Mơ Giới thiệu***.
+  - **Độ phủ Bìa Quốc Tế Folio (`CD_005` + `CD_013`):** **`37/37` bộ sách (`100%`)** đã có bìa dọc `3:4` chuẩn quốc tế trực tuyến (`0` bộ thiếu bìa).
+  - **Độ phủ Tập & Bản thu `48kHz`:** **`14/37` bộ sách** đã có tập xuất bản công khai (tổng **`63` tập công khai**, **`76` bản thu Audio `48kHz`** trên `10` bộ sách; còn `23` bộ *"Đang biên tập"* cho Vòng 1 của `NV-16`); khay `BAN_DUYET_DOI_MO/01_CHO_DUYET/` đang trống (`0/12` file), **đã sẵn sàng 100% để mở Lô 03**.
 
 ---
 

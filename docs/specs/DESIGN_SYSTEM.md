@@ -3,6 +3,7 @@
 | Thuộc tính | Thông tin |
 | :--- | :--- |
 | **Tham chiếu sản phẩm** | [GEMINI.md](../../GEMINI.md) · [PRD.md](./PRD.md) (Release 2.0) · [ARCHITECTURE.md](./ARCHITECTURE.md) |
+| **Kho mẫu tham chiếu (`22` bức)** | [README_DANH_MUC_VA_CACH_GAN_LOC.md](../references/kho_mau_tranh_minh_hoa/README_DANH_MUC_VA_CACH_GAN_LOC.md) *(Moodboard nội bộ về ánh sáng ngày/đêm `#12- trong sáng`, nét bút sắt màu nước `#4, #7, #15`, chiều sâu 3 lớp `#21` cho thẩm định bìa `3:4` & tranh Kệ — không đưa vào `public/`)* |
 | **Cảm hứng mỹ thuật** | Minimalist Watercolor Storybook — tinh thần màu nước của *Miền Dâu Dại*, thanh nhã, ấm áp, chín chắn như ấn bản sách nghệ thuật |
 | **Phạm vi tái sử dụng** | Dùng chung cho toàn bộ các dự án sách trong thư viện trên khung mobile-first `390px` |
 | **Phương án đã phê duyệt** | **Phương án A — *Ấn Bản Giấy Cotton* (*Botanical Paper Edition*)** |

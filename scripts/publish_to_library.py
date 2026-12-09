@@ -721,14 +721,32 @@ def main() -> int:
         return 1
 
     local_warnings: List[str] = []
+    from folio_cover_gate import analyze_folio_image, evaluate_folio_metrics
+
+    folio_targets: List[Tuple[str, Path]] = []
+    if bundle["bookCoverFile"]:
+        folio_targets.append(("bookCoverFile", bundle["bookCoverFile"]))
     if bundle["coverFile"]:
         w = check_image_portrait(bundle["coverFile"])
         if w:
             local_warnings.append(w)
+        folio_targets.append(("coverFile", bundle["coverFile"]))
     for ill in bundle["illustrations"]:
         w = check_image_portrait(ill["path"])
         if w:
             local_warnings.append(w)
+        folio_targets.append(("illustration", ill["path"]))
+
+    folio_errs: List[str] = []
+    for r_lbl, img_p in folio_targets:
+        st_f = analyze_folio_image(img_p, is_print_master=False)
+        for fe in evaluate_folio_metrics(st_f, allow_warm=False):
+            folio_errs.append(f"[{r_lbl}: {img_p.name}] {fe}")
+    if folio_errs:
+        print("[CHẶN CỨNG CD_005 — VI PHẠM CHUẨN MỸ THUẬT QUỐC TẾ FOLIO–ĐỒI MƠ]:", file=sys.stderr)
+        for fe in folio_errs:
+            print(f"  - {fe}", file=sys.stderr)
+        return 1
 
     if args.dry_run:
         preview = {

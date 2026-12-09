@@ -69,9 +69,16 @@ function hydratePublished(db: LibraryDatabase): HydratedBook[] {
             .filter((ill) => ill.episodeId === ep.id)
             .sort((a, b) => a.sortOrder - b.sortOrder);
 
-          const partCover = ep.partId ? partMap.get(ep.partId)?.coverUrl : '';
+          const ownEpisodeCover = (ep.coverUrl || '').trim();
+          const firstIllustrationCover = (illustrations[0]?.imageUrl || '').trim();
+          const partCover = (ep.partId ? partMap.get(ep.partId)?.coverUrl || '' : '').trim();
+          const bookCover = (book.coverUrl || '').trim();
           const effectiveCoverUrl =
-            ep.coverUrl || partCover || book.coverUrl || '/images/books/lim-vacci-cover.jpg';
+            ownEpisodeCover ||
+            firstIllustrationCover ||
+            partCover ||
+            bookCover ||
+            '/images/books/lim-vacci-cover.jpg';
 
           return {
             ...ep,

@@ -42,6 +42,7 @@ export interface TonightBasketItem {
 }
 
 export const MAX_TONIGHT_BASKET = 5;
+export const DREAM_HILL_JINGLE_URL = '/audio/branding/nhac_hieu_doi_mo_48kHz.mp3';
 
 interface NewEpisodeItem {
   book: HydratedBook;
@@ -114,10 +115,14 @@ interface LibraryPlayerContextValue {
   isFullPlayerOpen: boolean;
   isKidLocked: boolean;
   showInAppBrowserAudioHint: boolean;
+  jingleEnabled: boolean;
+  isPlayingJingle: boolean;
 
   // Player actions
   playEpisode: (book: HydratedBook, episode: HydratedEpisode, voiceKey?: string) => void;
   togglePlayPause: () => void;
+  toggleJingleEnabled: () => void;
+  skipJingle: () => void;
   seekTo: (seconds: number) => void;
   seekBy: (deltaSeconds: number) => void;
   switchVoice: (voiceKey: string) => void;
@@ -148,7 +153,8 @@ const STORAGE_KEYS = {
   openedEpisodes: 'litibook_opened_episodes_v1',
   visitBaseline: 'litibook_visit_baseline_v1',
   gateSession: 'litibook_gate_session_v1',
-  inAppHintDismissed: 'litibook_inapp_hint_dismissed_v1'
+  inAppHintDismissed: 'litibook_inapp_hint_dismissed_v1',
+  jingleEnabled: 'litibook_jingle_enabled_v1'
 };
 
 const NEW_EPISODE_WINDOW_MS = 14 * 24 * 3600 * 1000; // 14 days
@@ -304,6 +310,8 @@ export function LibraryPlayerProvider({
   const [isInAppBrowser, setIsInAppBrowser] = useState(false);
   const [inAppHintDismissed, setInAppHintDismissed] = useState(false);
   const [saveDataMode, setSaveDataMode] = useState(false);
+  const [jingleEnabled, setJingleEnabled] = useState(true);
+  const [isPlayingJingle, setIsPlayingJingle] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const pendingSeekRef = useRef<PendingSeekSpec>(null);
@@ -329,6 +337,8 @@ export function LibraryPlayerProvider({
   const autoNextRef = useRef<boolean>(false);
   const sleepTimerModeRef = useRef<SleepTimerMode>('off');
   const playbackRateRef = useRef<PlaybackRateOption>(1.0);
+  const jingleEnabledRef = useRef<boolean>(true);
+  const isPlayingJingleRef = useRef<boolean>(false);
 
   const showBasketNotice = useCallback((msg: string) => {
     setBasketNotice(msg);
@@ -460,6 +470,12 @@ export function LibraryPlayerProvider({
 
       const savedOpened = localStorage.getItem(STORAGE_KEYS.openedEpisodes);
       if (savedOpened) setOpenedEpisodeIds(JSON.parse(savedOpened));
+
+      const rawJingle = localStorage.getItem(STORAGE_KEYS.jingleEnabled);
+      if (rawJingle === '0' || rawJingle === 'false') {
+        setJingleEnabled(false);
+        jingleEnabledRef.current = false;
+      }
 
       const rawBaseline = localStorage.getItem(STORAGE_KEYS.visitBaseline);
       const nowMs = Date.now();
@@ -880,6 +896,7 @@ export function LibraryPlayerProvider({
 
   const syncMediaSessionPosition = useCallback(() => {
     if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) return;
+    if (isPlayingJingleRef.current) return;
     const audio = audioRef.current;
     if (!audio) return;
     const dur = audio.duration;
@@ -936,6 +953,7 @@ export function LibraryPlayerProvider({
   );
 
   const flushActiveAudioProgress = useCallback(() => {
+    if (isPlayingJingleRef.current) return;
     const audio = audioRef.current;
     const book = activeBookRef.current;
     const ep = activeEpisodeRef.current;
@@ -996,6 +1014,8 @@ export function LibraryPlayerProvider({
       clearRetryTimer();
       retryCountRef.current = 0;
       prewarmedUrlRef.current = null;
+      isPlayingJingleRef.current = false;
+      setIsPlayingJingle(false);
       pendingSeekRef.current = seekSpec;
       if (seekSpec?.mode === 'seconds') {
         lastKnownTimeRef.current = seekSpec.seconds;
@@ -1035,6 +1055,54 @@ export function LibraryPlayerProvider({
     [clearRetryTimer, setPlaybackGain]
   );
 
+  /**
+   * Plays the soft 48kHz Dream Hill opening jingle on the same hardware-backed <audio> singleton
+   * (preserving iOS/Android lock-screen media privilege) while pre-warming the narrator track in parallel.
+   */
+  const startJingleBeforeTrack = useCallback(
+    (track: HydratedAudioTrack) => {
+      const audio = audioRef.current;
+      if (!audio) return;
+
+      clearRetryTimer();
+      retryCountRef.current = 0;
+      pendingSeekRef.current = null;
+      isPlayingJingleRef.current = true;
+      setIsPlayingJingle(true);
+      lastKnownTimeRef.current = 0;
+      setCurrentTime(0);
+      setDuration(track.durationSeconds || 0);
+
+      configureNativeAudioSession();
+      setPlaybackGain(1);
+
+      const saveData = isDataSaverEnabled();
+      setSaveDataMode(saveData);
+      if (!saveData && track.audioUrl && prewarmedUrlRef.current !== track.audioUrl) {
+        prewarmedUrlRef.current = track.audioUrl;
+        fetch(track.audioUrl, {
+          headers: { Range: 'bytes=0-524287' },
+          credentials: 'same-origin'
+        }).catch(() => {});
+      }
+
+      audio.preload = 'auto';
+      audio.src = DREAM_HILL_JINGLE_URL;
+      audio.defaultPlaybackRate = 1.0;
+      audio.playbackRate = 1.0;
+      wantedPlayRef.current = true;
+
+      const playPromise = audio.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch((err: unknown) => {
+          const errName = (err as { name?: string })?.name;
+          if (errName === 'AbortError') return;
+        });
+      }
+    },
+    [clearRetryTimer, setPlaybackGain]
+  );
+
   // Persist progress immediately when locking screen (hidden) & resync UI + library when returning (visible)
   useEffect(() => {
     const handleVisibility = () => {
@@ -1055,11 +1123,13 @@ export function LibraryPlayerProvider({
 
         const audio = audioRef.current;
         if (audio && activeTrackRef.current) {
-          if (Number.isFinite(audio.currentTime)) {
-            setCurrentTime(audio.currentTime);
-          }
-          if (audio.duration && Number.isFinite(audio.duration)) {
-            setDuration(audio.duration);
+          if (!isPlayingJingleRef.current) {
+            if (Number.isFinite(audio.currentTime)) {
+              setCurrentTime(audio.currentTime);
+            }
+            if (audio.duration && Number.isFinite(audio.duration)) {
+              setDuration(audio.duration);
+            }
           }
           setIsPlaying(!audio.paused);
         }
@@ -1221,19 +1291,65 @@ export function LibraryPlayerProvider({
         }
       }
 
-      startAudioSource(
-        track.audioUrl,
-        playbackRateRef.current,
-        {
-          mode: 'seconds',
-          seconds: startSec,
-          fallbackDuration: track.durationSeconds || 0
-        },
-        true
-      );
+      if (jingleEnabledRef.current && startSec === 0) {
+        startJingleBeforeTrack(track);
+      } else {
+        startAudioSource(
+          track.audioUrl,
+          playbackRateRef.current,
+          {
+            mode: 'seconds',
+            seconds: startSec,
+            fallbackDuration: track.durationSeconds || 0
+          },
+          true
+        );
+      }
     },
-    [markEpisodeOpened, progressMap, selectBestTrack, setPlaybackGain, startAudioSource]
+    [
+      markEpisodeOpened,
+      progressMap,
+      selectBestTrack,
+      setPlaybackGain,
+      startAudioSource,
+      startJingleBeforeTrack
+    ]
   );
+
+  const skipJingle = useCallback(() => {
+    if (!isPlayingJingleRef.current) return;
+    const trk = activeTrackRef.current;
+    if (!trk) {
+      isPlayingJingleRef.current = false;
+      setIsPlayingJingle(false);
+      return;
+    }
+    const shouldPlay = wantedPlayRef.current || Boolean(audioRef.current && !audioRef.current.paused);
+    startAudioSource(
+      trk.audioUrl,
+      playbackRateRef.current,
+      {
+        mode: 'seconds',
+        seconds: 0,
+        fallbackDuration: trk.durationSeconds || 0
+      },
+      shouldPlay
+    );
+  }, [startAudioSource]);
+
+  const toggleJingleEnabled = useCallback(() => {
+    setJingleEnabled((prev) => {
+      const next = !prev;
+      jingleEnabledRef.current = next;
+      try {
+        localStorage.setItem(STORAGE_KEYS.jingleEnabled, next ? '1' : '0');
+      } catch {}
+      if (!next && isPlayingJingleRef.current) {
+        setTimeout(() => skipJingle(), 0);
+      }
+      return next;
+    });
+  }, [skipJingle]);
 
   const playEpisode = useCallback(
     (book: HydratedBook, episode: HydratedEpisode, voiceKey?: string) => {
@@ -1295,6 +1411,22 @@ export function LibraryPlayerProvider({
     (seconds: number) => {
       const audio = audioRef.current;
       if (!audio) return;
+      if (isPlayingJingleRef.current && activeTrackRef.current) {
+        const trk = activeTrackRef.current;
+        const targetDur = trk.durationSeconds || duration || 0;
+        const clampedTarget = targetDur > 0 ? Math.max(0, Math.min(seconds, targetDur)) : Math.max(0, seconds);
+        startAudioSource(
+          trk.audioUrl,
+          playbackRateRef.current,
+          {
+            mode: 'seconds',
+            seconds: clampedTarget,
+            fallbackDuration: targetDur
+          },
+          wantedPlayRef.current || !audio.paused
+        );
+        return;
+      }
       const dur = audio.duration || duration || 0;
       const clamped = Math.max(0, Math.min(seconds, dur));
       audio.currentTime = clamped;
@@ -1305,14 +1437,15 @@ export function LibraryPlayerProvider({
       }
       syncMediaSessionPosition();
     },
-    [duration, setPlaybackGain, syncMediaSessionPosition]
+    [duration, setPlaybackGain, startAudioSource, syncMediaSessionPosition]
   );
 
   const seekBy = useCallback(
     (deltaSeconds: number) => {
       const audio = audioRef.current;
       if (!audio) return;
-      seekTo((audio.currentTime || 0) + deltaSeconds);
+      const baseTime = isPlayingJingleRef.current ? 0 : audio.currentTime || 0;
+      seekTo(baseTime + deltaSeconds);
     },
     [seekTo]
   );
@@ -1334,8 +1467,12 @@ export function LibraryPlayerProvider({
       if (!audio) return;
 
       const wasPlaying = !audio.paused || wantedPlayRef.current;
-      const oldDur = audio.duration || activeTrack?.durationSeconds || 1;
-      const ratio = Math.max(0, Math.min(1, (audio.currentTime || 0) / Math.max(1, oldDur)));
+      const oldDur = isPlayingJingleRef.current
+        ? activeTrack?.durationSeconds || 1
+        : audio.duration || activeTrack?.durationSeconds || 1;
+      const ratio = isPlayingJingleRef.current
+        ? 0
+        : Math.max(0, Math.min(1, (audio.currentTime || 0) / Math.max(1, oldDur)));
 
       activeTrackRef.current = newTrack;
       setActiveTrackId(newTrack.id);
@@ -1445,7 +1582,7 @@ export function LibraryPlayerProvider({
     setPlaybackRate((prev) => {
       const next = rates[(rates.indexOf(prev) + 1) % rates.length];
       playbackRateRef.current = next;
-      if (audioRef.current) {
+      if (audioRef.current && !isPlayingJingleRef.current) {
         audioRef.current.defaultPlaybackRate = next;
         audioRef.current.playbackRate = next;
       }
@@ -1620,6 +1757,23 @@ export function LibraryPlayerProvider({
     safeSetHandler('seekto', (details) => {
       if (typeof details.seekTime === 'number' && Number.isFinite(details.seekTime)) {
         const audio = audioRef.current;
+        if (isPlayingJingleRef.current && activeTrackRef.current) {
+          const trk = activeTrackRef.current;
+          const targetDur = trk.durationSeconds || 0;
+          const clampedTarget =
+            targetDur > 0 ? Math.max(0, Math.min(details.seekTime, targetDur)) : Math.max(0, details.seekTime);
+          startAudioSource(
+            trk.audioUrl,
+            playbackRateRef.current,
+            {
+              mode: 'seconds',
+              seconds: clampedTarget,
+              fallbackDuration: targetDur
+            },
+            wantedPlayRef.current || Boolean(audio && !audio.paused)
+          );
+          return;
+        }
         if (audio) {
           const dur = audio.duration || 0;
           const target = dur > 0 ? Math.max(0, Math.min(details.seekTime, dur)) : details.seekTime;
@@ -1645,6 +1799,7 @@ export function LibraryPlayerProvider({
     setPlaybackGain,
     skipNext,
     skipPrev,
+    startAudioSource,
     syncMediaSessionPosition
   ]);
 
@@ -1824,8 +1979,12 @@ export function LibraryPlayerProvider({
         isFullPlayerOpen,
         isKidLocked,
         showInAppBrowserAudioHint,
+        jingleEnabled,
+        isPlayingJingle,
         playEpisode,
         togglePlayPause,
+        toggleJingleEnabled,
+        skipJingle,
         seekTo,
         seekBy,
         switchVoice,
@@ -1849,6 +2008,15 @@ export function LibraryPlayerProvider({
         preload={activeTrack ? (saveDataMode ? 'metadata' : 'auto') : 'metadata'}
         onLoadedMetadata={(e) => {
           const el = e.currentTarget;
+          if (isPlayingJingleRef.current) {
+            el.defaultPlaybackRate = 1.0;
+            el.playbackRate = 1.0;
+            const epDur = activeTrackRef.current?.durationSeconds || 0;
+            if (epDur > 0) {
+              setDuration(epDur);
+            }
+            return;
+          }
           const pending = pendingSeekRef.current;
           pendingSeekRef.current = null;
 
@@ -1909,6 +2077,10 @@ export function LibraryPlayerProvider({
           syncMediaSessionPosition();
         }}
         onTimeUpdate={(e) => {
+          if (isPlayingJingleRef.current) {
+            evaluateSleepDeadline();
+            return;
+          }
           const el = e.currentTarget;
           const pos = el.currentTime;
           if (Number.isFinite(pos)) {
@@ -1989,6 +2161,19 @@ export function LibraryPlayerProvider({
         }}
         onError={() => {
           const trk = activeTrackRef.current;
+          if (isPlayingJingleRef.current && trk) {
+            startAudioSource(
+              trk.audioUrl,
+              playbackRateRef.current,
+              {
+                mode: 'seconds',
+                seconds: 0,
+                fallbackDuration: trk.durationSeconds || 0
+              },
+              wantedPlayRef.current
+            );
+            return;
+          }
           if (trk && wantedPlayRef.current && retryCountRef.current < 3) {
             retryCountRef.current += 1;
             const attempt = retryCountRef.current;
@@ -2025,6 +2210,32 @@ export function LibraryPlayerProvider({
           const book = activeBookRef.current;
           const ep = activeEpisodeRef.current;
           const trk = activeTrackRef.current;
+
+          if (isPlayingJingleRef.current) {
+            isPlayingJingleRef.current = false;
+            setIsPlayingJingle(false);
+            if (evaluateSleepDeadline()) {
+              setIsTonightMode(false);
+              isTonightModeRef.current = false;
+              setIsPlaying(false);
+              setMediaSessionPlaybackState('paused');
+              return;
+            }
+            if (trk) {
+              startAudioSource(
+                trk.audioUrl,
+                playbackRateRef.current,
+                {
+                  mode: 'seconds',
+                  seconds: 0,
+                  fallbackDuration: trk.durationSeconds || 0
+                },
+                true
+              );
+            }
+            return;
+          }
+
           if (book && ep && trk) {
             const dur =
               (audioRef.current?.duration && Number.isFinite(audioRef.current.duration)

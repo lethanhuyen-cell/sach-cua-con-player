@@ -19,8 +19,10 @@ import {
   getPublishSettings,
   ingestEpisodeBundle,
   updateIngestLogCloudSync,
+  updateStudioBookCover,
   verifyStudioBookOwnership
 } from '../lib/repository';
+import { evaluatePublisherComplianceGate } from '../lib/publisherGate';
 import { verifyConstitutionIntegrity, verifyMediaMagicBytes } from '../lib/sanitizer';
 
 export const submissionRoutes = new Hono();
@@ -75,8 +77,15 @@ submissionRoutes.get('/rules', async (c) => {
       'Hộp bài học / câu chào kết MC',
       'Chú thích ảnh (caption)',
       'Emoji hệ điều hành',
-      'Badge/sticker đè lên mặt tranh bìa'
+      'Badge/sticker đè lên mặt tranh bìa',
+      'Cờ Đỏ CD_014 (xâm phạm chủ quyền quốc gia, ngôn từ tục tĩu/khiêu dâm, xúi trẻ thử chất độc/tự hại, phản y học, TTS CC BY-NC, nguồn ảnh rác Pinterest/Freepik)'
     ],
+    publisherGate: {
+      directive: 'CD_014 (6 Trụ cột NXB — Deterministic < 15ms)',
+      redBlock: 'HTTP 400 Bad Request — chặn cứng ngay lập tức',
+      yellowReview: 'Tự động rẽ vào Hàng đợi /admin (draft / pendingRevisions) khi chạm từ nhạy cảm ngữ cảnh hoặc khớp < 98% bản duyệt .docx',
+      cleanPass: 'Theo chế độ hiện hành của Thư viện (Demo: auto_publish | Public: review_draft)'
+    },
     voiceKeys: [
       { key: 'female_my_duyen', label: 'Cô Mỹ Duyên' },
       { key: 'female_quynh_anh', label: 'Cô Quỳnh Anh' },
@@ -107,6 +116,7 @@ submissionRoutes.get('/rules', async (c) => {
       ],
       actions: [
         'Tạo mới / cập nhật trực tiếp tập thuộc bookSlug sở hữu',
+        'Cập nhật trực tiếp ảnh bìa bộ sách chuẩn Folio 6 Quy Luật Vàng (CD_005) qua POST /api/submissions (action="update_book_cover") hoặc ./guibai --book-slug "<slug>" --update-book-cover "<cover.jpg>"',
         'Đổi mã tập / gộp bản cũ sang bản mới không sinh bản trùng qua replacesEpisodeCode hoặc --replace-episode-code',
         'Xóa / gỡ bỏ tập trùng hoặc nháp cũ thuộc bookSlug sở hữu qua DELETE /api/submissions/episodes, POST /api/submissions (action="delete_episode"), hoặc ./guibai --book-slug "<slug>" --delete-episode "<episodeCode_hoặc_id>"'
       ]
@@ -429,6 +439,99 @@ submissionRoutes.post('/', async (c) => {
       return c.json(res.body, res.status);
     }
 
+    if (raw.action === 'update_book_cover') {
+      const ownership = await verifyStudioBookOwnership({
+        bookSlug,
+        studioToken,
+        autoClaimIfUnbound: false,
+        requireVerifiedToken: true
+      });
+      if (!ownership.allowed) {
+        return c.json({ ok: false, error: ownership.error }, 403);
+      }
+      const coverUrl = typeof raw.coverUrl === 'string' ? raw.coverUrl.trim() : '';
+      const updated = await updateStudioBookCover({
+        bookSlug,
+        coverUrl,
+        source: raw.source === 'inbox' ? 'inbox' : 'cli'
+      });
+      const settings = await getPublishSettings();
+      let cloudSync: Awaited<ReturnType<typeof syncLibraryToVercelGit>> | null = null;
+      if (settings.autoCloudSync && !raw.skipCloudSync) {
+        const extraSafe = Array.isArray(raw.uploadedRepoPaths)
+          ? raw.uploadedRepoPaths.map(String)
+          : [];
+        if (updated.archivedOldCoverPath) {
+          extraSafe.push(updated.archivedOldCoverPath);
+        }
+        cloudSync = await syncLibraryToVercelGit({
+          message: `art(${updated.book.slug}): update Folio international book cover (CD_005)`,
+          extraSafePaths: extraSafe
+        });
+        await updateIngestLogCloudSync(updated.logId, cloudSync.synced);
+      }
+      return c.json({
+        ok: true,
+        actionType: 'book_cover_updated',
+        bookSlug: updated.book.slug,
+        previousCoverUrl: updated.previousCoverUrl,
+        newCoverUrl: updated.newCoverUrl,
+        cloudSync
+      });
+    }
+
+    const preOwnership = await verifyStudioBookOwnership({
+      bookSlug,
+      studioToken,
+      autoClaimIfUnbound: false
+    });
+    if (!preOwnership.allowed) {
+      return c.json({ error: preOwnership.error }, 403);
+    }
+
+    // Tầng Khử Trùng Thứ 7 — Cổng Kiểm Duyệt Xuất Bản 6 Trụ Cột & Đối Soát Bản Duyệt .docx (CD_014)
+    const rawApprovalCheck =
+      raw.approvalCheck && typeof raw.approvalCheck === 'object'
+        ? (raw.approvalCheck as { approvedDocx?: string; similarity?: number; threshold?: number })
+        : null;
+    const rawMetadataStrings: string[] = [];
+    if (raw.bookMeta && typeof raw.bookMeta === 'object') {
+      rawMetadataStrings.push(JSON.stringify(raw.bookMeta));
+    }
+    if (Array.isArray(raw.audioTracks)) {
+      rawMetadataStrings.push(JSON.stringify(raw.audioTracks));
+    }
+    if (Array.isArray(raw.illustrations)) {
+      rawMetadataStrings.push(JSON.stringify(raw.illustrations));
+    }
+    if (typeof raw.studioMetadataRaw === 'string' && raw.studioMetadataRaw) {
+      rawMetadataStrings.push(raw.studioMetadataRaw);
+    }
+
+    const publisherGate = evaluatePublisherComplianceGate({
+      title: String(raw.title || ''),
+      summary: typeof raw.summary === 'string' ? raw.summary : undefined,
+      partTitle: typeof raw.partTitle === 'string' ? raw.partTitle : undefined,
+      categoryTag: typeof raw.categoryTag === 'string' ? raw.categoryTag : undefined,
+      contentMarkdown: typeof raw.contentMarkdown === 'string' ? raw.contentMarkdown : '',
+      rawMetadataStrings,
+      approvalCheck: rawApprovalCheck
+    });
+
+    if (publisherGate.verdict === 'RED_BLOCK') {
+      const firstReason =
+        publisherGate.redFlags[0]?.reason ||
+        'Vi phạm vùng cấm tuyệt đối của Cổng Kiểm Duyệt Xuất Bản 6 Trụ Cột (CD_014).';
+      return c.json(
+        {
+          ok: false,
+          error: `[CHẶN CỨNG CD_014 — CỜ ĐỎ] ${firstReason}`,
+          publisherGate
+        },
+        400
+      );
+    }
+
     const ownership = await verifyStudioBookOwnership({
       bookSlug,
       studioToken,
@@ -437,6 +540,8 @@ submissionRoutes.post('/', async (c) => {
     if (!ownership.allowed) {
       return c.json({ error: ownership.error }, 403);
     }
+
+    const forceReviewQueue = publisherGate.verdict === 'YELLOW_REVIEW';
 
     // Allowlist strictly submission payload fields
     const result = await ingestEpisodeBundle({
@@ -475,7 +580,9 @@ submissionRoutes.post('/', async (c) => {
           ? (raw.illustrationUrlMap as Record<string, string>)
           : undefined,
       source: raw.source === 'inbox' ? 'inbox' : 'cli',
-      strictExternalSubmission: true
+      strictExternalSubmission: true,
+      forceReviewQueue,
+      moderationWarnings: publisherGate.formattedWarnings
     });
 
     const settings = await getPublishSettings();
@@ -494,6 +601,7 @@ submissionRoutes.post('/', async (c) => {
     return c.json({
       ok: true,
       ...result,
+      publisherGate,
       ...(ownership.issuedToken ? { issuedStudioToken: ownership.issuedToken } : {}),
       cloudSync
     });

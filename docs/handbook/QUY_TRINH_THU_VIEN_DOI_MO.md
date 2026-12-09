@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Sản phẩm** | **Thư viện Đồi Mơ** (*Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti*) |
 | **Hiến pháp bất biến** | [GEMINI.md](../../GEMINI.md) (Điều 1–7) |
-| **Tài liệu song hành** | [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) |
+| **Tài liệu song hành** | [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_THU_VIEN_DOI_MO.md](./CAM_NANG_THU_VIEN_DOI_MO.md) · [CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md](./CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md) (`CD_005`) · [CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md](./CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md) (`CD_014`) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) |
 | **Mục đích** | Đóng gói trọn bộ 4 quy trình chuẩn mực, khép kín từ khâu tiếp nhận bản thảo, quản trị xuất bản `/admin`, điều hướng không gian 5 nấc đến quy chuẩn nâng cấp kỹ thuật cùng AI Agent. |
 
 ---
@@ -46,22 +46,24 @@ flowchart TD
    - Mặc định khi mở đường dẫn `/`, người đọc **vào thẳng Không gian chung (Lớp 2)** ngay từ SSR (0ms chờ trắng, đúng Điều 2.1 `GEMINI.md`), không bị chặn bởi cổng chờ hay tự đóng cổng sau 45 phút.
    - Tranh vòm Ngày/Đêm (`doi-mo-day.jpg` / `doi-mo-night.jpg`) vòm sồi sum suê, vầng trăng ngoài tán lá, cột biển gỗ có đèn lồng nhỏ, mẹ con nhà cáo ngủ bên sách mở.
    - Bất kỳ lúc nào ở bên trong, người đọc có thể chạm biểu tượng `CỔNG` / `Ra Cổng` trên Wayfinder để ngắm Cổng Đồi Mơ, rồi nhấn **`Mời vào!`** quay lại Sảnh sách (`480ms`).
-2. **Lớp 2 — Sảnh sách (`/` mặc định — `Audio-First & Bedtime-First`):**
-   - **Thẻ Nghe Tối Nay (1 chạm):** Luôn mở sẵn ngay màn hình đầu tiên — tự động khôi phục tập đang nghe/đọc dở hoặc chọn sẵn `01` tập có Audio phù hợp buổi tối cho khách mới vào lần đầu.
-   - **Bộ lọc biên độ tuổi:** `Tất cả · Khởi mở (8–11) · Suy tưởng (12–18)`.
+2. **Lớp 2 — Sảnh sách (`/` mặc định — `Audio-First & Bedtime-First` · `37` Bộ sách 2 Tuyến):**
+   - **Viên thuốc `Đang nghe` / Thẻ Nghe Tối Nay (1 chạm):** Luôn mở sẵn ngay màn hình đầu tiên — tự động khôi phục tập đang nghe/đọc dở hoặc chọn sẵn `01` tập có Audio phù hợp buổi tối cho khách mới vào lần đầu.
+   - **Bộ lọc biên độ tuổi đồng bộ theo phiên (`sessionStorage`):** `Tất cả · Khởi mở (8–11) · Suy tưởng (12–18)` (mở phiên mới luôn mặc định ở `Tất cả`, đồng bộ xuyên suốt `/`, `/cabinets`, `/halls/[slug]`, `/books`).
+   - **Kiến trúc 2 Tuyến Xuất bản:** Phân tách rõ **`36` bộ *Sách Đồi Mơ*** (tác phẩm nguyên bản Đồi Mơ) và **`01` bộ *Đồi Mơ Giới thiệu*** (kinh điển *Public Domain* dịch/tuyển chọn mới).
    - **Slide Gợi ý Buổi tối (*Có thể bạn sẽ thích*):** Tối đa `5` tập **100% đã có bản thu Audio**, đa dạng hóa xuyên các bộ sách.
-   - **Lưới Kệ sách (`Mới lên kệ` + 8 Kệ chủ đề cân đối `2×4` Mobile / `4×2` Desktop) & Dải Kệ gỗ `Tủ sách Đồi Mơ`:** Ưu tiên xếp các bộ đã có Audio lên đầu; các bộ chưa có bản thu chỉ hiển thị dòng chữ mảnh `Đang biên tập` bên dưới tên sách (không đè nhãn lên mặt bìa).
+   - **Lưới Kệ sách (`Mới lên kệ` + 8 Kệ chủ đề cân đối `2×4` Mobile / `4×2` Desktop), Trang `Tủ sách` (`/cabinets`) & Trang `Tất cả bộ sách` (`/books`):** Trang `Tủ sách` (`/cabinets`) bày 8 dải Kệ thoáng trên nền giấy cotton ngăn bằng kẻ chỉ `1px` kèm thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`), tách rõ danh xưng với danh mục phẳng `Tất cả bộ sách` (`/books`).
 3. **Lớp 3 & 4 — Kệ sách gỗ sồi (`/halls/[slug]`):**
    - Khung tranh `StorybookHeroStage` 2/3 màn hình đầu tiên đặc trưng cho từng Kệ.
    - Sắc màu nước Preset (`Moss`, `Ochre`, `Rosewood`, `Lavender`) phủ dịu dàng.
-   - Gờ kệ gỗ sồi nâng đỡ bìa sách `3:4` phẳng sạch, không tem mác cơ học.
-4. **Lớp 5 — Bàn mở sách & Mục lục (`/books/[slug]`):**
-   - Khung tranh bìa `3:4` lớn kèm thông tin tác giả, họa sĩ và bộ chọn giọng đọc.
+   - Gờ kệ gỗ sồi nâng đỡ bìa sách `3:4` phẳng sạch chuẩn Quốc tế Folio (`CD_005`), không tem mác cơ học.
+4. **Lớp 5 — Bàn mở sách, Mục lục & Giỏ sách tối nay (`/books/[slug]` & `TonightBasketSheet`):**
+   - Khung tranh bìa `3:4` lớn kèm thông tin tác giả, họa sĩ, bộ chọn giọng đọc, nút lưu Bộ sách và nút nhặt tập vào **Giỏ sách tối nay** (mở riêng từ icon Giỏ sách trên Header, tối đa `5` tập phát liền mạch xuyên bộ sách, tự làm mới ngầm sau `05:30` sáng).
    - Danh sách tập hiển thị mạch lạc: chạm tiêu đề để Đọc chữ, chạm nút tròn `▶` để Nghe ngay.
-5. **Lớp 6 — Trang đọc văn học & Trình phát ru ngủ (`/episodes/[id]` & `Sleep Player`):**
+5. **Lớp 6 — Trang đọc văn học, Kế thừa Ảnh Đầu Trang & Trình phát ru ngủ (`/episodes/[id]` & `Sleep Player`):**
+   - **Kế thừa ảnh đầu trang tự động:** Khi tập chưa có ảnh bìa riêng, đầu trang tự động lấy theo thứ tự: *bìa riêng tập → tranh minh họa đầu tiên → bìa phần/quyển → bìa mặc định của bộ sách (`book.coverUrl`)*.
    - **Thanh đỉnh dính `44px–50px`:** Tích hợp `LibraryWayfinder` chế độ `reader` (`← [Tên bộ sách] / Trang chủ / Tập XX`), bộ vi điều khiển audio `[⏸ / ▶]` `0px`, nút chỉnh cỡ chữ `A- / A+` tách khoảng cách an toàn khỏi nút đổi Sáng/Đêm.
    - **Mạch đọc chữ:** Tranh minh họa cuộn dọc giới hạn `max-h-[68dvh]` gọn trong khung nhìn, không chú thích vụn, không hộp bài học cuối tập.
-   - **Trình phát ru ngủ:** Tính năng *Hết tập dừng êm* hạ dần âm lượng trong `8 giây` cuối, thanh tua `.bedtime-range` cao `32px`, khóa chạm trẻ em (`Kid Lock` giữ 2s bằng cảm ứng hoặc phím `Space`/`Enter`), hỗ trợ đầy đủ `Escape` và giữ tiêu điểm trong hộp thoại.
+   - **Nhạc hiệu Đồi Mơ & Trình phát ru ngủ:** Mở màn phiên nghe bằng **Nhạc hiệu Đồi Mơ** (`7.50s · 48kHz Stereo · -22.50 dBFS` thuần nhạc cụ không lời); tính năng *Hết tập dừng êm* hạ dần âm lượng trong `8 giây` cuối, thanh tua `.bedtime-range` cao `32px`, khóa chạm trẻ em (`Kid Lock` giữ 2s bằng cảm ứng hoặc phím `Space`/`Enter`), hỗ trợ đầy đủ `Escape` và giữ tiêu điểm trong hộp thoại.
 
 ---
 
@@ -98,10 +100,11 @@ sequenceDiagram
 | 5 | **Tệp âm thanh** | Chuẩn MP3 48kHz, gán đúng Giọng đọc, không rè xước | [ ] |
 | 6 | **Tranh minh họa** | Tranh dọc 3:4 xen kẽ, không chèn chú thích caption dưới ảnh | [ ] |
 
-### 2.2. Đấu nối & Đồng bộ Cập nhật Tự động từ Xưởng Bên Ngoài (`./guibai` & `_inbox/`)
+### 2.2. Bàn Duyệt Bản Thảo `.docx` (`BAN_DUYET_DOI_MO`) & Đấu Nối Xưởng Ngoài (`./guibai` / `_inbox/`)
 
-- Thay cho thao tác dán tay từng tập trên `/admin`, các dự án bên ngoài có thể gửi mới hoặc cập nhật thành phẩm (sửa cách đọc Audio, thay tranh minh họa, sửa văn bản) qua **Cửa Kiểm Soát 1 chiều** bằng lệnh `./guibai --bundle "<thư_mục_tập>"` hoặc thả vào `_inbox/` (`./xuatban watch`).
-- Mỗi dự án chỉ được cấp quyền trên **đúng bộ sách của mình** qua `Studio Token`, toàn bộ thành phẩm tự động đi qua **Buồng Khử Trùng 6 Tầng** (chặn file giả, tẩy emoji, bóc hộp phụ & caption, chuẩn hóa `NFC`) trước khi tự xuất bản (chế độ Demo) hoặc vào **Hàng đợi Xét duyệt** trên `/admin` (chế độ Công khai). Chi tiết xem [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md).
+- **Cổng Duyệt Bản Thảo Gốc Trước Khi Thu Âm (`NV-15`):** Mọi bản thảo tại xưởng sau khi qua tối thiểu `03` vòng điểm mù (`CD_002`) và thẩm định 6 trụ cột NXB (`CD_014`) bắt buộc xuất ra `01` file `.docx` chuẩn A4 đẩy lên `Drive của tôi/BAN_DUYET_DOI_MO/01_CHO_DUYET/` (trần tối đa `12` file chờ). Chỉ sau khi Chủ dự án duyệt OK bản `.docx` và chuyển sang `03_DA_DUYET_CHOT_GOC/`, xưởng mới được khóa `SHA-256`, vẽ tranh minh họa tập và thu âm `48kHz` `VieNeu-TTS-v3-Turbo`.
+- **Cửa Kiểm Soát 1 Chiều (`./guibai` & `_inbox/`):** Xưởng gửi mới hoặc cập nhật thành phẩm bằng `./guibai --bundle "<thư_mục_tập>"` kèm `Studio Token` riêng của bộ sách mình.
+- **Buồng Khử Trùng Đa Tầng (`CD_005` + `CD_013` + `CD_014`):** Gói nộp tự động qua kiểm tra `Magic Bytes`, cổng chặn cứng bìa Quốc tế Folio `CD_005` ([folio_cover_gate.py](../../scripts/folio_cover_gate.py)), kiểm chứng nguồn ảnh gốc `CD_013`, tẩy 100% OS emoji, bóc hộp phụ & `caption`, chuẩn hóa `NFC`, và chốt chặn kiểm duyệt xuất bản `CD_014` (phân luồng Cờ Đỏ `400` / Cờ Vàng Hàng đợi `/admin` + đối soát `.docx` `>= 98%`). Chi tiết xem [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md).
 
 ---
 

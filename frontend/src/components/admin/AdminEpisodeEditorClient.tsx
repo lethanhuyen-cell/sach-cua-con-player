@@ -1788,6 +1788,19 @@ export function AdminEpisodeEditorClient({
             </div>
 
             <div className="flex-1 overflow-y-auto px-4 py-4 space-y-3">
+              {previewMode === 'story' && (coverUrl.trim() || selectedBook?.coverUrl?.trim()) && (
+                <div
+                  style={{ border: '1px solid var(--border-hairline)' }}
+                  className="w-full aspect-[3/4] rounded-[9px] overflow-hidden bg-[var(--bg-surface)]"
+                >
+                  <img
+                    src={coverUrl.trim() || selectedBook?.coverUrl?.trim() || ''}
+                    alt={title || 'Bìa tập'}
+                    className="w-full h-full object-cover block"
+                  />
+                </div>
+              )}
+
               <div className="flex items-center justify-between">
                 <span className="vn-eyebrow" style={{ color: 'var(--text-secondary)' }}>
                   Tập {episodeCode}

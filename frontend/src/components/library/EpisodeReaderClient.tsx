@@ -99,9 +99,11 @@ export function EpisodeReaderClient({
     activeEpisode,
     activeTrack,
     isPlaying,
+    isPlayingJingle,
     currentTime,
     duration,
     playEpisode,
+    skipJingle,
     switchVoice,
     setFullPlayerOpen
   } = useLibraryPlayer();
@@ -302,7 +304,31 @@ export function EpisodeReaderClient({
     hasAudio && !isAudioStripVisible && (isThisEpisodeActive || viewMode === 'story');
 
   const ownCoverUrl = (episode.coverUrl || '').trim();
-  const hasOwnEpisodeCover = Boolean(ownCoverUrl);
+  const ownFirstIllustrationUrl = useMemo(() => {
+    for (const block of blocks) {
+      if (block.type === 'image' && block.url.trim()) {
+        return block.url.trim();
+      }
+    }
+    for (const ill of episode.illustrations || []) {
+      if (ill.imageUrl && ill.imageUrl.trim()) {
+        return ill.imageUrl.trim();
+      }
+    }
+    return '';
+  }, [blocks, episode.illustrations]);
+  const partCoverUrl = useMemo(() => {
+    if (!episode.partId) return '';
+    return (book.parts.find((p) => p.id === episode.partId)?.coverUrl || '').trim();
+  }, [book.parts, episode.partId]);
+  const bookCoverUrl = (book.coverUrl || '').trim();
+  const heroCoverUrl =
+    ownCoverUrl ||
+    ownFirstIllustrationUrl ||
+    partCoverUrl ||
+    bookCoverUrl ||
+    (episode.effectiveCoverUrl || '').trim();
+  const hasEpisodeHeroCover = Boolean(heroCoverUrl);
   const preset = BOOK_PRESETS[book.themePreset] || BOOK_PRESETS.moss;
   const heroWashBg = isNight ? preset.nightWash : preset.dayWash;
 
@@ -372,19 +398,42 @@ export function EpisodeReaderClient({
           }}
           className="mt-2.5 h-[38px] px-2.5 rounded-[8px] flex items-center justify-between gap-2"
         >
-          <button
-            type="button"
-            onClick={handlePlayClick}
-            style={{ color: 'var(--accent-primary)' }}
-            className="h-8 px-1.5 inline-flex items-center gap-1.5 text-xs font-semibold tabular-nums shrink-0"
-          >
-            {isThisEpisodePlaying ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
-            <span>
-              {isThisEpisodeActive && duration > 0
-                ? `${formatClock(currentTime)} / ${formatClock(duration)}`
-                : `Nghe · ${formatDurationShort(defaultDuration)}`}
-            </span>
-          </button>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={handlePlayClick}
+              style={{
+                color:
+                  isThisEpisodeActive && isPlayingJingle
+                    ? 'var(--accent-warm-text)'
+                    : 'var(--accent-primary)'
+              }}
+              className="h-8 px-1.5 inline-flex items-center gap-1.5 text-xs font-semibold tabular-nums shrink-0"
+            >
+              {isThisEpisodePlaying ? <PauseIcon size={14} /> : <PlayIcon size={14} />}
+              <span>
+                {isThisEpisodeActive && isPlayingJingle
+                  ? 'Nhạc hiệu Đồi Mơ...'
+                  : isThisEpisodeActive && duration > 0
+                    ? `${formatClock(currentTime)} / ${formatClock(duration)}`
+                    : `Nghe · ${formatDurationShort(defaultDuration)}`}
+              </span>
+            </button>
+            {isThisEpisodeActive && isPlayingJingle && (
+              <button
+                type="button"
+                onClick={skipJingle}
+                style={{
+                  color: 'var(--text-secondary)',
+                  border: '1px solid var(--border-hairline)',
+                  backgroundColor: 'var(--bg-elevated)'
+                }}
+                className="h-6 px-2 rounded-[5px] text-[11px] font-medium transition"
+              >
+                Bỏ qua
+              </button>
+            )}
+          </div>
 
           <div className="flex items-center gap-1.5 min-w-0">
             {episode.audioTracks.length > 1 ? (
@@ -531,19 +580,22 @@ export function EpisodeReaderClient({
       {/* 2–5. Open-Book Spread on >= 768px (when cover + story mode) or Centered Editorial Column */}
       <div
         className={
-          hasOwnEpisodeCover && viewMode === 'story'
+          hasEpisodeHeroCover && viewMode === 'story'
             ? 'flex-1 md:grid md:grid-cols-[268px_1fr] lg:grid-cols-[296px_1fr] md:gap-7 md:px-6 md:pt-4 md:items-start'
             : `flex-1 flex flex-col w-full ${
                 viewMode === 'gallery' ? 'md:max-w-[820px]' : 'md:max-w-[650px]'
               } md:mx-auto`
         }
       >
-        {hasOwnEpisodeCover && viewMode === 'story' ? (
+        {hasEpisodeHeroCover && viewMode === 'story' ? (
           <div className="md:sticky md:top-[62px]">
             <StorybookHeroStage
-              src={ownCoverUrl}
+              src={heroCoverUrl}
+              fallbackSrc={bookCoverUrl}
               alt={episode.title}
               focalPoint={book.coverFocalPoint}
+              preset={book.themePreset}
+              codeLabel={book.knowledgeMeta?.primaryLine}
               washBg={heroWashBg}
               variant="bookplate-expanded"
               roundedClass="rounded-[9px]"
@@ -588,7 +640,7 @@ export function EpisodeReaderClient({
                   );
                 }
                 if (block.type === 'image') {
-                  if (hasOwnEpisodeCover && block.url.trim() === ownCoverUrl) {
+                  if (hasEpisodeHeroCover && block.url.trim() === heroCoverUrl) {
                     return null;
                   }
                   return (

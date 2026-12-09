@@ -10,6 +10,7 @@ export type HeroStageVariant = 'immersive' | 'bookplate' | 'bookplate-expanded' 
 
 interface StorybookHeroStageProps {
   src?: string | null;
+  fallbackSrc?: string | null;
   alt: string;
   focalPoint?: CoverFocalPoint;
   objectPositionClass?: string;
@@ -33,6 +34,7 @@ interface StorybookHeroStageProps {
  */
 export function StorybookHeroStage({
   src,
+  fallbackSrc,
   alt,
   focalPoint = 'center',
   objectPositionClass,
@@ -45,13 +47,17 @@ export function StorybookHeroStage({
   children
 }: StorybookHeroStageProps) {
   const [isZoomOpen, setIsZoomOpen] = useState(false);
-  const [imgError, setImgError] = useState(false);
+  const primarySrc = (src || '').trim();
+  const secondarySrc = (fallbackSrc || '').trim();
+  const [failedPrimary, setFailedPrimary] = useState(false);
+  const [failedSecondary, setFailedSecondary] = useState(false);
   const zoomCloseRef = useRef<HTMLButtonElement | null>(null);
   const zoomOpenerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
-    setImgError(false);
-  }, [src]);
+    setFailedPrimary(false);
+    setFailedSecondary(false);
+  }, [primarySrc, secondarySrc]);
 
   useEffect(() => {
     if (!isZoomOpen) return;
@@ -75,7 +81,24 @@ export function StorybookHeroStage({
     };
   }, [isZoomOpen]);
 
-  const hasValidImage = Boolean(src && !imgError);
+  const activeSrc =
+    primarySrc && !failedPrimary
+      ? primarySrc
+      : secondarySrc && !failedSecondary
+        ? secondarySrc
+        : '';
+  const hasValidImage = Boolean(activeSrc);
+
+  const handleImgError = () => {
+    if (primarySrc && !failedPrimary) {
+      setFailedPrimary(true);
+      if (!secondarySrc || secondarySrc === primarySrc) {
+        setFailedSecondary(true);
+      }
+    } else {
+      setFailedSecondary(true);
+    }
+  };
 
   return (
     <>
@@ -92,11 +115,11 @@ export function StorybookHeroStage({
                   className="block relative w-full h-[126px] sm:h-[144px] md:h-auto md:aspect-[3/4] overflow-hidden select-none md:rounded-[8px] md:border md:border-[var(--border-hairline)] transition active:scale-[0.99]"
                 >
                   <img
-                    src={src!}
+                    src={activeSrc}
                     alt={alt}
                     fetchPriority="high"
                     decoding="async"
-                    onError={() => setImgError(true)}
+                    onError={handleImgError}
                     className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                   <div
@@ -111,7 +134,7 @@ export function StorybookHeroStage({
               ) : (
                 <div className={`${paddingXClass} md:px-0 max-w-[140px] md:max-w-none`}>
                   <BookCover
-                    src={src || ''}
+                    src={activeSrc}
                     alt={alt}
                     focalPoint={focalPoint}
                     preset={preset}
@@ -155,17 +178,17 @@ export function StorybookHeroStage({
                 className={`block w-full aspect-[3/4] ${roundedClass} md:rounded-[8px] overflow-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] transition active:scale-[0.99]`}
               >
                 <img
-                  src={src!}
+                  src={activeSrc}
                   alt={alt}
                   fetchPriority="high"
                   decoding="async"
-                  onError={() => setImgError(true)}
+                  onError={handleImgError}
                   className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                 />
               </button>
             ) : (
               <BookCover
-                src={src || ''}
+                src={activeSrc}
                 alt={alt}
                 focalPoint={focalPoint}
                 preset={preset}
@@ -216,11 +239,11 @@ export function StorybookHeroStage({
                   className="block relative w-full aspect-[3/4] rounded-[8px] overflow-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] transition active:scale-[0.99]"
                 >
                   <img
-                    src={src!}
+                    src={activeSrc}
                     alt={alt}
                     fetchPriority="high"
                     decoding="async"
-                    onError={() => setImgError(true)}
+                    onError={handleImgError}
                     className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                   <span
@@ -241,7 +264,7 @@ export function StorybookHeroStage({
                   className="rounded-[8px]"
                 >
                   <BookCover
-                    src={src || ''}
+                    src={activeSrc}
                     alt={alt}
                     focalPoint={focalPoint}
                     preset={preset}
@@ -278,17 +301,17 @@ export function StorybookHeroStage({
                   className={`block w-full aspect-[3/4] ${roundedClass} md:rounded-[8px] overflow-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] transition active:scale-[0.99]`}
                 >
                   <img
-                    src={src!}
+                    src={activeSrc}
                     alt={alt}
                     fetchPriority="high"
                     decoding="async"
-                    onError={() => setImgError(true)}
+                    onError={handleImgError}
                     className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
                 </button>
               ) : (
                 <BookCover
-                  src={src || ''}
+                  src={activeSrc}
                   alt={alt}
                   focalPoint={focalPoint}
                   preset={preset}
@@ -333,7 +356,7 @@ export function StorybookHeroStage({
             onClick={(e) => e.stopPropagation()}
           >
             <img
-              src={src!}
+              src={activeSrc}
               alt={alt}
               onClick={() => setIsZoomOpen(false)}
               className="max-h-[84dvh] max-w-full object-contain rounded-[8px] cursor-zoom-out select-none"

@@ -25,6 +25,8 @@ export interface CloudSyncResult {
 
 const SAFE_REPO_PREFIXES = [
   'data/library_db.json',
+  'frontend/data/library_db.json',
+  'backend/data/library_db.json',
   'public/audio/',
   'public/images/'
 ];
@@ -57,14 +59,15 @@ async function runGit(repoRoot: string, args: string[]): Promise<string> {
     env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
     maxBuffer: 10 * 1024 * 1024
   });
-  return stdout.trim();
+  return stdout.replace(/[\r\n]+$/, '');
 }
 
 function parseGitStatusPaths(statusOutput: string): string[] {
   const paths: string[] = [];
   for (const rawLine of statusOutput.split('\n')) {
-    if (!rawLine || rawLine.length < 4) continue;
-    let filePart = rawLine.slice(3).trim();
+    if (!rawLine || rawLine.length < 3) continue;
+    const match = rawLine.match(/^[ MADRCU?!]{1,2}\s+(.+)$/);
+    let filePart = (match ? match[1] : rawLine.slice(3)).trim();
     if (filePart.includes(' -> ')) {
       filePart = filePart.split(' -> ').pop()?.trim() || filePart;
     }

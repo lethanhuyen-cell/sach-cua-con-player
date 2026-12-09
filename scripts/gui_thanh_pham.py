@@ -33,6 +33,20 @@ from publish_to_library import (  # noqa: E402
     find_node_bin,
     load_env_file,
 )
+from folio_cover_gate import analyze_folio_image, evaluate_folio_metrics  # noqa: E402
+from publisher_gate import discover_approved_docx, run_audit as run_publisher_gate_audit  # noqa: E402
+
+
+def enforce_folio_hard_gate(image_paths: List[Tuple[str, Path]]) -> List[str]:
+    errors: List[str] = []
+    for role_label, img_p in image_paths:
+        if not img_p or not img_p.is_file():
+            continue
+        st = analyze_folio_image(img_p, is_print_master=False)
+        errs = evaluate_folio_metrics(st, allow_warm=False)
+        for e in errs:
+            errors.append(f"[{role_label}: {img_p.name}] {e}")
+    return errors
 
 
 class SubmitOnlyClient:
@@ -345,6 +359,11 @@ def main() -> int:
         help="Xóa / gỡ bỏ tập trùng hoặc nháp cũ thuộc chính bookSlug sở hữu (nhập episodeCode hoặc episodeId)",
     )
     parser.add_argument(
+        "--update-book-cover",
+        default="",
+        help="Đường dẫn tệp ảnh bìa bộ sách 3:4 chuẩn Folio (CD_005) cần nộp/cập nhật cho đúng bookSlug sở hữu",
+    )
+    parser.add_argument(
         "--replace-audio",
         action="store_true",
         help="Thay thế toàn bộ danh sách audioTracks cũ của tập bằng audio mới trong gói",
@@ -354,6 +373,11 @@ def main() -> int:
     parser.add_argument("--backend-url", default=default_url)
     parser.add_argument("--submit-key", default=submit_key)
     parser.add_argument("--studio-token", default="", help="Thẻ định danh dự án theo bộ sách")
+    parser.add_argument(
+        "--approved-docx",
+        default="",
+        help="Đường dẫn tệp .docx đã duyệt tại 03_DA_DUYET_CHOT_GOC để đối soát độ khớp >= 98% (CD_014)",
+    )
     parser.add_argument("--no-cloud-push", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -422,6 +446,66 @@ def main() -> int:
         print(json.dumps(resp, ensure_ascii=False, indent=2))
         return 0 if status < 400 and resp.get("ok") else 1
 
+    # Studio-Scoped Self-Service: Update book-level Folio 3:4 cover (CD_005 Hard-Gate)
+    if args.update_book_cover.strip():
+        cover_path = Path(args.update_book_cover).expanduser().resolve()
+        if not cover_path.is_file():
+            print(f"[LỖI] Không tìm thấy tệp ảnh bìa bộ sách: {cover_path}", file=sys.stderr)
+            return 1
+        resolved_book_slug = args.book_slug.strip()
+        if not resolved_book_slug:
+            print(
+                "[LỖI] Thiếu --book-slug khi dùng --update-book-cover. Ví dụ: ./guibai --book-slug \"ten-bo-sach\" --update-book-cover \"cover_bo_sach_3x4.jpg\"",
+                file=sys.stderr,
+            )
+            return 1
+        folio_errs = enforce_folio_hard_gate([("bookCover", cover_path)])
+        if folio_errs:
+            print("[CHẶN CỨNG CD_005 — VI PHẠM CHUẨN BÌA SÁCH QUỐC TẾ FOLIO–ĐỒI MƠ]:", file=sys.stderr)
+            for fe in folio_errs:
+                print(f"  - {fe}", file=sys.stderr)
+            return 1
+        studio_token = discover_studio_token(cover_path.parent, resolved_book_slug, args.studio_token)
+        if args.dry_run:
+            print(
+                json.dumps(
+                    {
+                        "dryRun": True,
+                        "action": "update_book_cover",
+                        "bookSlug": resolved_book_slug,
+                        "coverFile": str(cover_path),
+                        "folioGate": "PASS",
+                        "hasStudioToken": bool(studio_token),
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
+            return 0
+        client = SubmitOnlyClient(args.backend_url, args.submit_key, studio_token=studio_token)
+        up_res = client.upload_media(
+            cover_path,
+            kind="image",
+            book_slug=resolved_book_slug,
+            episode_code="00",
+            role="book_cover",
+        )
+        uploaded_paths = [up_res["repoRelativePath"]] if up_res.get("repoRelativePath") else []
+        status, resp = client.request_json(
+            "POST",
+            "/api/submissions",
+            {
+                "action": "update_book_cover",
+                "bookSlug": resolved_book_slug,
+                "coverUrl": up_res["publicUrl"],
+                "uploadedRepoPaths": uploaded_paths,
+                "source": args.source,
+                "skipCloudSync": bool(args.no_cloud_push),
+            },
+        )
+        print(json.dumps(resp, ensure_ascii=False, indent=2))
+        return 0 if status < 400 and resp.get("ok") else 1
+
     if not args.bundle:
         print("[LỖI] Thiếu --bundle (hoặc --delete-episode). Chạy `./guibai --help` hoặc `./guibai rules` để xem hướng dẫn.", file=sys.stderr)
         return 1
@@ -452,14 +536,58 @@ def main() -> int:
     )
 
     local_warnings: List[str] = []
+    folio_check_items: List[Tuple[str, Path]] = []
+    if bundle["bookCoverFile"]:
+        folio_check_items.append(("bookCoverFile", bundle["bookCoverFile"]))
     if bundle["coverFile"]:
         w = check_image_portrait(bundle["coverFile"])
         if w:
             local_warnings.append(w)
+        folio_check_items.append(("coverFile", bundle["coverFile"]))
     for ill in bundle["illustrations"]:
         w = check_image_portrait(ill["path"])
         if w:
             local_warnings.append(w)
+        folio_check_items.append(("illustration", ill["path"]))
+
+    folio_errors = enforce_folio_hard_gate(folio_check_items)
+    if folio_errors:
+        print("[CHẶN CỨNG CD_005 — VI PHẠM CHUẨN BÌA & MINH HỌA QUỐC TẾ FOLIO–ĐỒI MƠ]:", file=sys.stderr)
+        for fe in folio_errors:
+            print(f"  - {fe}", file=sys.stderr)
+        return 1
+
+    # Chốt chặn Kiểm duyệt Xuất bản 6 Trụ cột & Đối soát Bản duyệt .docx (CD_014 Pre-flight)
+    resolved_approved_docx: Optional[Path] = (
+        Path(args.approved_docx).expanduser().resolve()
+        if args.approved_docx.strip()
+        else discover_approved_docx(
+            bundle_dir=bundle_dir,
+            book_slug=bundle["bookSlug"],
+            episode_code=bundle["episodeCode"],
+        )
+    )
+    publisher_gate_report = run_publisher_gate_audit(
+        target_path=None,
+        bundle_dir=bundle_dir,
+        approved_docx=resolved_approved_docx,
+    )
+    if publisher_gate_report["verdict"] == "RED_BLOCK":
+        print(
+            "[CHẶN CỨNG CD_014 — VI PHẠM CỜ ĐỎ CỔNG KIỂM DUYỆT XUẤT BẢN 6 TRỤ CỘT]:",
+            file=sys.stderr,
+        )
+        for rf in publisher_gate_report.get("redFlags", []):
+            loc = f"Dòng {rf['line']}" if rf.get("line") else "Metadata"
+            print(
+                f"  - [{rf['pillar']} · {loc}] Khớp '{rf['matched']}': {rf['reason']}",
+                file=sys.stderr,
+            )
+        return 2
+    if publisher_gate_report["verdict"] == "YELLOW_REVIEW":
+        local_warnings.append(
+            f"[CỜ VÀNG CD_014 ({publisher_gate_report['yellowCount']} điểm lưu ý)] Tập sẽ tự động rẽ vào Hàng đợi /admin để Chủ thư viện duyệt ngữ cảnh."
+        )
 
     studio_token = discover_studio_token(bundle_dir, bundle["bookSlug"], args.studio_token)
     client = SubmitOnlyClient(args.backend_url, args.submit_key, studio_token=studio_token)
@@ -477,6 +605,7 @@ def main() -> int:
                     "title": bundle["title"],
                     "audioTracksCount": len(bundle["audioTracks"]),
                     "illustrationsCount": len(bundle["illustrations"]),
+                    "publisherGate": publisher_gate_report,
                     "localWarnings": local_warnings,
                 },
                 ensure_ascii=False,
@@ -561,6 +690,12 @@ def main() -> int:
             }
         )
 
+    raw_meta_blobs: List[str] = []
+    for meta_rel in ("manifest.json", "scenes.json", "minh_hoa/scenes.json"):
+        mp = bundle_dir / meta_rel
+        if mp.is_file():
+            raw_meta_blobs.append(mp.read_text(encoding="utf-8", errors="replace"))
+
     payload: Dict[str, Any] = {
         "bookSlug": bundle["bookSlug"],
         "bookMeta": book_meta,
@@ -573,6 +708,8 @@ def main() -> int:
         "source": args.source,
         "skipCloudSync": bool(args.no_cloud_push),
         "uploadedRepoPaths": uploaded_repo_paths,
+        "studioMetadataRaw": "\n".join(raw_meta_blobs),
+        "approvalCheck": publisher_gate_report.get("approvalCheck"),
     }
     if replaces_episode_code:
         payload["replacesEpisodeCode"] = replaces_episode_code

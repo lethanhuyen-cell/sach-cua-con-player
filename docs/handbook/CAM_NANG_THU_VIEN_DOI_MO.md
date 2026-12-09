@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Định danh chính thức** | **Thư viện Đồi Mơ** — *Thư viện nghe và đọc trước giờ đi ngủ · Copyright © Nancy & Liti* |
 | **Định vị chiến lược** | **Audio-First & Bedtime-First** trên nền tảng **Giáo dục Khai phóng, Đời sống Thực hành & Giải trí Lành mạnh (`8–18 tuổi`, trọng tâm `9–15 tuổi`)** |
-| **Hệ mỹ thuật cốt lõi** | **Phương án A — Ấn Bản Giấy Cotton (*Botanical Paper Edition* · Dual-Track Art)** |
-| **Kiến trúc không gian** | **8 Kệ Toàn Diện (`2×4` / `4×2`) + Kệ Mới lên kệ · Định vị Không gian 5 Nấc (`LibraryWayfinder`)** |
-| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) |
+| **Hệ mỹ thuật cốt lõi** | **Phương án A — Ấn Bản Giấy Cotton (*Botanical Paper Edition* · Dual-Track Art · 6 Quy Luật Vàng Folio `CD_005` & Thực Chứng `CD_013`)** |
+| **Kiến trúc danh mục & không gian** | **8 Kệ Toàn Diện (`2×4` / `4×2`) + Kệ Mới lên kệ · `37` Bộ sách (`36` *Sách Đồi Mơ* + `01` *Đồi Mơ Giới thiệu*) · Tủ sách (`/cabinets`) · Giỏ sách tối nay · Định vị 5 Nấc (`LibraryWayfinder`)** |
+| **Tài liệu nền tảng** | [GEMINI.md](../../GEMINI.md) (Hiến pháp) · [KIEN_TRUC_TRI_THUC_DOI_MO.md](./KIEN_TRUC_TRI_THUC_DOI_MO.md) · [CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md](./CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md) (`CD_005`) · [CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md](./CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md) (`CD_014`) · [CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md](./CAM_NANG_PHAP_CHE_BAN_QUYEN_VA_PHAT_HANH.md) · [SO_NHAC_VIEC_DOI_MO.md](./SO_NHAC_VIEC_DOI_MO.md) · [QUY_TRINH_THU_VIEN_DOI_MO.md](./QUY_TRINH_THU_VIEN_DOI_MO.md) · [DAU_NOI_XUONG_SAN_XUAT.md](./DAU_NOI_XUONG_SAN_XUAT.md) · [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md) |
 
 ---
 
@@ -40,10 +40,11 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 - **Kệ Gỗ Sồi Nâng Đỡ Bìa Sách (`HallShelfClient.tsx`):**
   - Thanh gờ gỗ sồi cao `10px` bo nhẹ `4px`, chuyển sắc tinh tế: Ban ngày (`#E2D2BA → #CBB594`, gờ viền `#B79F7D`), Ban đêm (`#3A2F24 → #261E16`, gờ viền `#4E3E30`). Bìa sách `3:4` đứng phẳng trên gờ, không đổ bóng giả tạo.
 
-### 1.3. Khung Tranh 2/3 Màn Hình Đầu Tiên (`StorybookHeroStage`)
+### 1.3. Khung Tranh 2/3 Màn Hình Đầu Tiên (`StorybookHeroStage`) & Kế Thừa Ảnh Đầu Trang Tập
 
 - **Bố cục sân khấu tranh:** Chiếm khoảng `~60% – 66%` chiều cao màn hình đầu tiên (`max-h-[58vh]`), giữ trọn vẹn tỷ lệ dọc `3:4` phẳng sạch, bo góc mềm `14px`, viền chỉ mảnh `1px`.
-- **Phần 1/3 còn lại bên dưới:** Dành cho tiêu đề bộ sách/kệ sách, các nút tương tác chính (`Đọc truyện`, `Nghe audio`) và hé lộ một phần mạch cuộn bên dưới để mời gọi lướt tiếp tự nhiên.
+- **Cơ chế kế thừa ảnh đầu trang trên trang Chi tiết Tập (`/episodes/[id]`):** Không bao giờ để đầu trang chi tiết tập bị khuyết khung ảnh. Khi một tập chưa có `episode.coverUrl` riêng, hệ thống tự động kế thừa theo thứ tự ưu tiên: **ảnh bìa riêng của tập** → **tranh minh họa đầu tiên của tập (nếu có)** → **ảnh bìa phần/quyển** → **ảnh bìa mặc định của bộ sách (`book.coverUrl`)**.
+- **Phần 1/3 còn lại bên dưới:** Dành cho tiêu đề bộ sách/kệ sách/tập truyện, các nút tương tác chính (`Đọc truyện`, `Nghe audio`) và hé lộ một phần mạch cuộn bên dưới để mời gọi lướt tiếp tự nhiên.
 - **Tương tác Lightbox:** Chạm trực tiếp vào tranh mở ngay chế độ xem toàn màn hình (kèm nút thu nhỏ hoặc vuốt đóng), phục vụ trọn vẹn việc thưởng thức tranh mỹ thuật vẽ tay.
 
 ### 1.4. Chuẩn Typography Tiếng Việt Tuyệt Đối (`134/134` Ký Tự)
@@ -73,7 +74,12 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 
 ### 2.1. Cấu trúc và Vị trí Hiện diện
 
-- **Thanh đỉnh dính cố định (`Sticky 42px`):** Luôn nổi ở đầu trang khi cuộn bài dài ở màn hình đọc tập (`/episodes/[id]`), trang bộ sách (`/books/[slug]`), trang kệ sách (`/halls/[slug]`), trang tủ sách (`/books`), trang đã lưu (`/saved`) và sảnh chính (`/`).
+- **Thanh đỉnh dính cố định (`Sticky 42px`):** Luôn nổi ở đầu trang khi cuộn bài dài ở màn hình đọc tập (`/episodes/[id]`), trang bộ sách (`/books/[slug]`), trang kệ sách (`/halls/[slug]`), trang **Tủ sách** (`/cabinets`), trang **Tất cả bộ sách** (`/books`), trang đã lưu (`/saved`) và sảnh chính (`/`).
+- **Phân tách rạch ròi 2 không gian duyệt danh mục & 2 tiện ích cá nhân:**
+  - **Trang `Tủ sách` (`/cabinets`, nút `TỦ` trên Wayfinder):** Trưng bày toàn cảnh `8` dải Kệ phẳng thoáng trên nền giấy cotton ngăn bằng kẻ chỉ mảnh `1px` (`8 kệ · 37 bộ`), đầu trang tinh giản 1 dòng tiêu đề cùng 1 thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`), bày trọn bộ bìa `3:4` (`3 cột` Mobile / `5–6 cột` Desktop), không hộp viền vàng nặng nề, không lặp ảnh Kệ.
+  - **Trang `Tất cả bộ sách` (`/books`):** Danh sách phẳng tra cứu nhanh toàn bộ `37` bộ sách theo hai tuyến **Sách Đồi Mơ** (`36` bộ nguyên bản) và **Đồi Mơ Giới thiệu** (`01` bộ tuyển chọn/dịch mới *Public Domain*).
+  - **Ngăn `Giỏ sách tối nay` (`TonightBasketSheet.tsx`):** Mở riêng qua **icon Giỏ sách** trên Header (0 bày bừa lên Sảnh chính), cho phép xếp tối đa `5` tập nghe liền mạch xuyên bộ sách trong tối đó, hiển thị trọn vẹn tên tập + tên cuốn sách, nút đổi thứ tự `↑/↓` và tự làm mới ngầm sau `05:30` sáng.
+  - **Ngăn `Đã lưu` (`Bookmark`):** Lưu giữ lâu dài cả cấp **Bộ sách** (`litibook_saved_books_v1`) lẫn **Tập lẻ** (`litibook_favorites_v1`).
 - **Tích hợp bên trong Trình phát Ru ngủ (`AppShell.tsx`):** Khi kéo mở trình phát toàn màn hình (`FullScreenPlayerDrawer`), Wayfinder hiển thị gọn gàng ngay dưới thanh đóng kéo, cho phép người nghe vừa nghe audio vừa chuyển nhanh về Kệ, Bộ sách hoặc Sảnh mà không cần đóng trình phát (tự động khóa khi bật chế độ *Khóa trẻ em*).
 - **Nấc hiện hành & Lối thoát 1 chạm:**
   - Nấc đang đứng hiển thị màu rêu trầm `--accent-primary`, chữ đậm `font-semibold`.
@@ -130,13 +136,14 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 - **Nguyên tắc Bảo toàn Bản gốc In ấn tại Xưởng — Tự động Tối ưu Bản Web tại Thư viện:**
   - Tại thư mục gốc của từng xưởng sản xuất sách bên ngoài, tệp hình ảnh luôn giữ nguyên độ phân giải và chất lượng chuẩn sản xuất sách in (`300 DPI`, dung lượng nguồn chấp nhận `≤ 25 MB`/ảnh).
   - Chỉ khi đẩy qua Cửa Kiểm Soát vào Thư viện (`./guibai`, `./xuatban push`, `/api/submissions/upload`), hệ thống Thư viện ([web_image_optimizer.py](../../scripts/web_image_optimizer.py) & [imageOptimizer.ts](../../backend/src/lib/imageOptimizer.ts)) mới tự động sinh bản sao chuẩn Web (`≤ 1200 × 1600 px`, `JPEG quality 84`, `~280–450 KB`) mà **không làm thay đổi tệp gốc của xưởng**.
-- **Tranh Bìa & Minh Họa 2 Chế độ (`Dual-Track Studio Art`):**
-  - Tỷ lệ bắt buộc: Khổ dọc **`3:4`**, bìa phẳng sạch, không viền khung nhân tạo, không gắn tem/chữ/nút phát đè góc; hỗ trợ chọn điểm căn `top / center / bottom`.
-  - *Track A (Đồng thoại nhỏ tuổi):* `01` bìa + `6–8` tranh phong cách *Miền Dâu Dại* điểm nhìn nhân vật `30–50 cm`, bút sắt mảnh & màu nước thực vật không ám vàng.
-  - *Track B (Sách nghe Khai phóng, Đời sống, Văn chương & Giải trí `9–18 tuổi`):* Ưu tiên `Audio-First` — bắt buộc `01` tranh bìa `3:4` xuất sắc + tùy chọn `1–3` tranh khắc bút sắt nhân văn & màu nước trầm tĩnh ở tầm mắt con người/hiện vật/kiến trúc/bầu trời đêm (không ép vẽ `6–8` tranh thú rừng cơ học).
+- **Tranh Bìa & Minh Họa 2 Chế độ (`Dual-Track Studio Art` · `CD_005` & `CD_013`):**
+  - Tỷ lệ bắt buộc: Khổ dọc **`3:4`**, bìa phẳng sạch, không viền khung nhân tạo, không gắn tem/chữ/nút phát đè góc; hỗ trợ chọn điểm căn `top / center / bottom`. Toàn bộ `37/37` bìa bộ sách tuân thủ **Công thức 6 Quy Luật Vàng Bìa Quốc Tế (`The Folio–Đồi Mơ 6 Golden Laws` · `CD_005`)** và **Quy tắc Tạo hình Thực chứng & 5 Vùng Cấm Thị Giác (`CD_013`)** (chi tiết tại [CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md](./CAM_NANG_BIA_SACH_QUOC_TE_FOLIO_DOI_MO.md)).
+  - *Track A (Đồng thoại nhỏ tuổi):* `01` bìa + `6–8` tranh theo Khuôn mẫu B (*Chiếc Kén Hữu Cơ & Giao Cảm Cận Cảnh `25–50 cm`*), bút sắt mảnh `0.05mm` & màu nước thực vật không ám vàng.
+  - *Track B (Sách nghe Khai phóng, Đời sống, Văn chương & Giải trí `9–18 tuổi`):* Ưu tiên `Audio-First` — bắt buộc `01` tranh bìa `3:4` chuẩn ấn bản sưu tầm Folio (4 lớp `Repoussoir` + hòa sắc khoáng chất `85/15 Chiaroscuro` đọc rõ ở `105×140 px`) + tùy chọn `0–3` tranh chọn lọc cùng đẳng cấp (không ép vẽ `6–8` tranh cơ học).
   - Hiển thị trong mạch đọc: `max-h-[68dvh]`, `object-contain`, **0 hộp chú thích `caption`**, tự mở thanh chuyển `[Đọc truyện | Xem tranh]` khi tập có `≥ 2` tranh.
-- **Tệp Âm Thanh Chuẩn Studio (`Audio-First`):**
-  - Định dạng: `MP3` hoặc `M4A` chuẩn `48kHz`, bitrate `128kbps – 192kbps`, âm lượng êm `-16 LUFS` đến `-18 LUFS`, hạ âm mượt cuối bài, dung lượng `≤ 60 MB`/bản thu.
+- **Tệp Âm Thanh Chuẩn Studio (`Audio-First · VieNeu-TTS v3 Turbo 1.0x`) & Nhạc Hiệu Đồi Mơ:**
+  - Định dạng bản thu tập: `MP3` hoặc `M4A` chuẩn `48kHz` (`Apache-2.0`), tốc độ gốc tự nhiên `1.0x` (0 kéo DSP, điều phối nhịp nghỉ qua Skill `dao-dien-phong-thu-sach-noi`), bitrate `128kbps – 192kbps`, âm lượng êm, hạ âm mượt cuối bài, dung lượng `≤ 60 MB`/bản thu.
+  - **Nhạc hiệu Đồi Mơ (`public/audio/branding/nhac_hieu_doi_mo_48kHz.mp3`):** Đoạn nhạc hiệu thuần nhạc cụ không lời `7.50 giây · 48kHz Stereo` (`Fmaj9`: đàn hạc dây ruột + dương cầm búa nỉ + hộp nhạc gỗ sồi, độ lớn `-22.50 dBFS` RMS êm hơn giọng đọc `-20.5 dBFS`, khoảng thở tĩnh `0.40 giây` cuối) phát mở màn thông minh trước phiên nghe buổi tối.
   - Phân phối: Tương thích kép `public/audio/[slug]/` và **Cloudflare R2 CDN** (`0 USD` phí băng thông egress, hỗ trợ `HTTP 206 Partial Content` trên iOS Safari — xem [DAU_NOI_CLOUDFLARE_R2_CDN.md](./DAU_NOI_CLOUDFLARE_R2_CDN.md)).
 
 ---
@@ -148,10 +155,14 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 | Tên khóa | Phạm vi lưu | Mục đích sử dụng |
 | :--- | :--- | :--- |
 | `litibook_gate_session_v1` | `sessionStorage` | Ghi nhận trạng thái mở/đóng Cổng Đồi Mơ trong phiên (mặc định mở thẳng Sảnh SSR `hasPassedGate = true` theo Điều 2.1 `GEMINI.md`, chỉ ra Cổng khi người nghe chủ động bấm `CỔNG` / `Ra Cổng`). |
+| `litibook_session_audience_v2` | `sessionStorage` | Đồng bộ bộ lọc biên độ tuổi (`Tất cả · Khởi mở 8–11 · Suy tưởng 12–18`) xuyên suốt phiên đọc trên `/`, `/cabinets`, `/halls/[slug]`, `/books`; mở phiên mới luôn mặc định ở `Tất cả` (tự xóa khóa cũ `litibook_audience_filter_v1`). |
 | `litibook_theme_window_v3` | `localStorage` | Lưu trữ trạng thái Sáng/Đêm thủ công tương ứng với từng khung giờ sinh học. |
+| `litibook_tonight_basket_v1` | `localStorage` | Hàng đợi **Giỏ sách tối nay** (tối đa `5` tập nghe liền mạch xuyên bộ sách, tự làm mới ngầm sau `05:30` sáng). |
+| `litibook_saved_books_v1` | `localStorage` | Mảng ID các bộ sách được bạn đọc đánh dấu lưu lâu dài trong ngăn `Đã lưu`. |
+| `litibook_favorites_v1` | `localStorage` | Mảng chứa danh sách ID các tập truyện lẻ được đánh dấu yêu thích (Bookmark). |
+| `litibook_jingle_enabled_v1` | `localStorage` | Trạng thái bật/tắt phát **Nhạc hiệu Đồi Mơ** (`7.50s · 48kHz`) mở đầu phiên nghe. |
 | `litibook_progress_v1` | `localStorage` | Lưu trữ tiến độ nghe (số giây) theo từng tập và phiên bản tệp âm thanh (`trackUpdatedAt`). |
 | `litibook_reading_progress_v1` | `localStorage` | Lưu trữ tiến độ cuộn trang đọc chữ (tự động đánh dấu hoàn thành khi cuộn đạt `≥ 92%`). |
-| `litibook_favorites_v1` | `localStorage` | Mảng chứa danh sách ID các tập truyện được đánh dấu yêu thích (Bookmark). |
 | `litibook_preferred_voice_v1` | `localStorage` | Giọng đọc ưa thích được lựa chọn gần nhất (ví dụ `female_my_duyen`, `male_thien_tam_duc`). |
 | `litibook_opened_episodes_v1` | `localStorage` | Danh sách các tập đã được mở nhằm tự động gỡ bỏ nhãn `Mới` trên kệ. |
 | `litibook_reader_fontsize_v1` | `localStorage` | Cỡ chữ đọc được tùy chỉnh (`16px – 22px`, mặc định chuẩn là `18px`). |
@@ -182,14 +193,16 @@ Tuân thủ **Điều 5 [GEMINI.md](../../GEMINI.md)**, Thư viện vận hành 
 - **Cửa 1 chiều (`/api/submissions`):** Các dự án ngoài chỉ được gửi thành phẩm qua lệnh `./guibai` ([gui_thanh_pham.py](../../scripts/gui_thanh_pham.py)) hoặc thả vào `_inbox/` ([watch_inbox.py](../../scripts/watch_inbox.py)) kèm `SUBMIT_API_KEY`. Mọi yêu cầu mang khóa gửi bài gọi vào `/api/admin/*` đều bị chặn **`403 Forbidden`**.
 - **Thẻ Dự Án theo Bộ sách (`StudioBinding`):** Mỗi bộ sách gắn với một `Studio Token` riêng (`x-studio-token`), chỉ lưu mã băm `SHA-256` trong DB. Dự án A chỉ được cập nhật thành phẩm của bộ sách A (Audio, tranh minh họa, văn bản), bị chặn `403` nếu đụng sang bộ sách B và luôn bảo toàn 100% các thiết lập của Chủ thư viện (Kệ gợi ý, `genreTag`, `themePreset`, `sortOrder`).
 
-### 6.2. Buồng Khử Trùng 6 Tầng & Cơ chế Phá Cache CDN `SHA-8`
+### 6.2. Buồng Khử Trùng Đa Tầng, Cổng Mỹ Thuật Folio (`CD_005`), Thực Chứng (`CD_013`) & Kiểm Duyệt Xuất Bản Kép (`CD_014`)
 
 1. Kiểm tra toàn vẹn Hiến pháp `GEMINI.md` (`verifyConstitutionIntegrity`).
 2. Kiểm tra chữ ký nhị phân thật (`Magic Bytes`) của âm thanh và hình ảnh, từ chối tệp giả mạo.
-3. Khóa ngăn tệp (`Path Jail`): chỉ cho phép lưu vào `public/audio/<bookSlug>/` và `public/images/episodes/<bookSlug>/<episodeCode>/`, tự gắn hậu tố `SHA-8` khi nội dung nhị phân thay đổi để phá cache CDN trên web và không làm hỏng bản đang phát.
-4. Tẩy sạch **100% biểu tượng emoji hệ điều hành** ở tiêu đề, tóm tắt và văn bản.
-5. Bóc bỏ *"Kỷ vật trong túi da"*, ghi chú cuối tập, bài học rút ra, câu chào kết phát thanh viên và chú thích `caption` dưới ảnh.
-6. Chuẩn hóa Unicode `NFC` (`134/134` dấu tiếng Việt) và tự đan tranh `3:4` nếu bản chữ chưa chèn ảnh.
+3. **Cổng Chặn Cứng Mỹ Thuật Folio (`CD_005` — [folio_cover_gate.py](../../scripts/folio_cover_gate.py)) & Tạo Hình Thực Chứng (`CD_013`):** Kiểm định định lượng mật độ nét khắc `0.05mm`, tương phản `Chiaroscuro` ở `105×140 px`, chặn viền trắng lỗi / cầu vồng neon / ám vàng `sepia`; đối với tranh có hiện vật, cổ vật, di tích hay loài sinh vật thật, bắt buộc có ảnh tư liệu gốc chuẩn bảo tàng/SGK trong `minh_hoa/tu_lieu_goc/` và vượt qua 5 vùng cấm thị giác.
+4. Khóa ngăn tệp (`Path Jail`): chỉ cho phép lưu vào `public/audio/<bookSlug>/` và `public/images/episodes/<bookSlug>/<episodeCode>/`, tự gắn hậu tố `SHA-8` khi nội dung nhị phân thay đổi để phá cache CDN trên web và không làm hỏng bản đang phát.
+5. Tẩy sạch **100% biểu tượng emoji hệ điều hành** ở tiêu đề, tóm tắt và văn bản.
+6. Bóc bỏ *"Kỷ vật trong túi da"*, ghi chú cuối tập, bài học rút ra, câu chào kết phát thanh viên và chú thích `caption` dưới ảnh.
+7. Chuẩn hóa Unicode `NFC` (`134/134` dấu tiếng Việt) và tự đan tranh `3:4` nếu bản chữ chưa chèn ảnh.
+8. **Kiểm duyệt Xuất bản Kép Phân Tầng (`CD_014` — [CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md](./CAM_NANG_KIEM_DUYET_XUAT_BAN_VA_CONG_GAC_DOI_MO.md)):** Thẩm định 6 trụ cột NXB trên bản `.docx` tại `BAN_DUYET_DOI_MO` trước khi thu âm `48kHz`, kết hợp chốt chặn `< 15ms` phân luồng **Cờ Đỏ (`400 Hard-Block`)** / **Cờ Vàng (rẽ vào Hàng đợi `/admin`)** và đối soát độ khớp văn bản `.docx` `>= 98%`.
 
 ### 6.3. Hai Chế độ Vận hành `Demo ↔ Công khai` & Khóa Bất biến Hiến pháp
 

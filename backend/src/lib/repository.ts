@@ -246,9 +246,16 @@ function hydrateLibrary(
           .filter((ill) => ill.episodeId === ep.id)
           .sort((a, b) => a.sortOrder - b.sortOrder);
 
-        const partCover = ep.partId ? partMap.get(ep.partId)?.coverUrl : '';
+        const ownEpisodeCover = (ep.coverUrl || '').trim();
+        const firstIllustrationCover = (illustrations[0]?.imageUrl || '').trim();
+        const partCover = (ep.partId ? partMap.get(ep.partId)?.coverUrl || '' : '').trim();
+        const bookCover = (book.coverUrl || '').trim();
         const effectiveCoverUrl =
-          ep.coverUrl || partCover || book.coverUrl || '/images/books/lim-vacci-cover.jpg';
+          ownEpisodeCover ||
+          firstIllustrationCover ||
+          partCover ||
+          bookCover ||
+          '/images/books/lim-vacci-cover.jpg';
 
         return {
           ...ep,
@@ -1434,6 +1441,8 @@ export interface IngestEpisodeBundleInput {
   allowOverrideMode?: boolean;
   replaceAudioTracks?: boolean;
   strictExternalSubmission?: boolean;
+  forceReviewQueue?: boolean;
+  moderationWarnings?: string[];
 }
 
 export interface IngestEpisodeBundleResult {
@@ -1784,6 +1793,10 @@ export async function ingestEpisodeBundle(
     }
 
     const settings = await getPublishSettings();
+    const effectivePublishMode: IngestPublishMode = input.forceReviewQueue
+      ? 'review_draft'
+      : settings.ingestPublishMode;
+    const preModerationWarnings = (input.moderationWarnings || []).filter(Boolean);
     const source: 'api' | 'cli' | 'inbox' =
       input.source === 'cli' || input.source === 'inbox' ? input.source : 'api';
 
@@ -1916,7 +1929,7 @@ export async function ingestEpisodeBundle(
         autoInterleaveIllustrations: autoInterleave
       });
 
-      const warnings = [...cleanedFields.warnings, ...sanitized.warnings];
+      const warnings = [...preModerationWarnings, ...cleanedFields.warnings, ...sanitized.warnings];
       const cleanMarkdown = sanitized.markdown;
       const wordCount = countWords(cleanMarkdown);
       if (wordCount > 30000) {
@@ -2034,7 +2047,7 @@ export async function ingestEpisodeBundle(
       );
 
       const shouldStageRevision =
-        settings.ingestPublishMode === 'review_draft' &&
+        effectivePublishMode === 'review_draft' &&
         Boolean(existingEp && existingEp.status === 'published') &&
         !(effectiveAllowOverride && effectiveRequestedStatus === 'published');
 
@@ -2102,7 +2115,7 @@ export async function ingestEpisodeBundle(
       }
 
       const finalStatus = computeNextIngestStatus({
-        publishMode: settings.ingestPublishMode,
+        publishMode: effectivePublishMode,
         requestedStatus: effectiveRequestedStatus,
         allowOverrideMode: effectiveAllowOverride,
         title: cleanTitle,
@@ -2330,7 +2343,7 @@ export async function ingestEpisodeBundle(
       autoInterleaveIllustrations: autoInterleave
     });
 
-    const warnings = [...cleanedFields.warnings, ...sanitized.warnings];
+    const warnings = [...preModerationWarnings, ...cleanedFields.warnings, ...sanitized.warnings];
     const cleanMarkdown = sanitized.markdown;
     const wordCount = countWords(cleanMarkdown);
     if (wordCount > 30000) {
@@ -2434,7 +2447,7 @@ export async function ingestEpisodeBundle(
     );
 
     const shouldStageRevision =
-      settings.ingestPublishMode === 'review_draft' &&
+      effectivePublishMode === 'review_draft' &&
       Boolean(existingEp && existingEp.status === 'published') &&
       !(effectiveAllowOverride && effectiveRequestedStatus === 'published');
 
@@ -2518,7 +2531,7 @@ export async function ingestEpisodeBundle(
     }
 
     const finalStatus = computeNextIngestStatus({
-      publishMode: settings.ingestPublishMode,
+      publishMode: effectivePublishMode,
       requestedStatus: effectiveRequestedStatus,
       allowOverrideMode: effectiveAllowOverride,
       title: cleanTitle,
@@ -2893,6 +2906,123 @@ export async function deleteStudioEpisode(params: {
       removedAudioTrackCount,
       removedIllustrationCount,
       removedMediaPaths
+    };
+  });
+}
+
+export interface UpdateStudioBookCoverResult {
+  logId: string;
+  book: Book;
+  previousCoverUrl: string;
+  newCoverUrl: string;
+  archivedOldCoverPath: string | null;
+}
+
+export async function updateStudioBookCover(params: {
+  bookSlug: string;
+  coverUrl: string;
+  source?: 'api' | 'cli' | 'inbox';
+}): Promise<UpdateStudioBookCoverResult> {
+  return withWriteLock(async () => {
+    const cleanBookSlug = slugifyVietnamese(params.bookSlug || '');
+    if (!cleanBookSlug) {
+      throw new Error('Thiếu mã bộ sách (bookSlug) hợp lệ.');
+    }
+    const cleanCoverUrl = (params.coverUrl || '').trim();
+    if (!cleanCoverUrl || (!cleanCoverUrl.startsWith('/') && !cleanCoverUrl.startsWith('https://'))) {
+      throw new Error('Đường dẫn ảnh bìa mới (coverUrl) không hợp lệ.');
+    }
+    const source: 'api' | 'cli' | 'inbox' =
+      params.source === 'cli' || params.source === 'inbox' ? params.source : 'api';
+    const now = new Date().toISOString();
+
+    if (isSupabaseConfigured()) {
+      const sb = getSupabaseAdmin();
+      const db = await fetchDatabaseFromSupabase();
+      const book = db.books.find((b) => b.slug === cleanBookSlug && !b.deletedAt);
+      if (!book) {
+        throw new Error(`Không tìm thấy bộ sách '${cleanBookSlug}'.`);
+      }
+      const previousCoverUrl = book.coverUrl || '';
+      const { error } = await sb
+        .from('books')
+        .update({ cover_url: cleanCoverUrl, updated_at: now })
+        .eq('id', book.id);
+      if (error) {
+        throw new Error(`Không thể cập nhật ảnh bìa bộ sách trên Supabase: ${error.message}`);
+      }
+      book.coverUrl = cleanCoverUrl;
+      book.updatedAt = now;
+      return {
+        logId: crypto.randomUUID(),
+        book,
+        previousCoverUrl,
+        newCoverUrl: cleanCoverUrl,
+        archivedOldCoverPath: null
+      };
+    }
+
+    createAutoBackupIfNeeded();
+    const localDb = readLocalDb();
+    const book = localDb.books.find((b) => b.slug === cleanBookSlug && !b.deletedAt);
+    if (!book) {
+      throw new Error(`Không tìm thấy bộ sách '${cleanBookSlug}'.`);
+    }
+
+    const previousCoverUrl = book.coverUrl || '';
+    book.coverUrl = cleanCoverUrl;
+    book.updatedAt = now;
+
+    // Safely move replaced unreferenced local book cover into _archive/replaced-covers-folio-v32/ so public/ stays 0-orphan
+    let archivedOldCoverPath: string | null = null;
+    if (
+      previousCoverUrl &&
+      previousCoverUrl !== cleanCoverUrl &&
+      previousCoverUrl.startsWith('/images/books/') &&
+      !isMediaUrlStillReferenced(localDb, previousCoverUrl)
+    ) {
+      const repoRoot = path.resolve(path.dirname(getLocalDbPath()), '..');
+      const publicRoot = process.env.LOCAL_DB_PATH
+        ? path.join(path.dirname(getLocalDbPath()), '_test_public')
+        : path.join(repoRoot, 'public');
+      const oldAbs = path.resolve(publicRoot, previousCoverUrl.replace(/^\/+/, ''));
+      const booksDir = path.resolve(publicRoot, 'images', 'books') + path.sep;
+      if (oldAbs.startsWith(booksDir) && fs.existsSync(oldAbs) && fs.statSync(oldAbs).isFile()) {
+        try {
+          const archDir = path.join(repoRoot, '_archive', 'replaced-covers-folio-v32');
+          fs.mkdirSync(archDir, { recursive: true });
+          const destArch = path.join(archDir, path.basename(oldAbs));
+          fs.renameSync(oldAbs, destArch);
+          archivedOldCoverPath = path.posix.join('public', previousCoverUrl.replace(/^\/+/, ''));
+        } catch {
+          // Best-effort archive move
+        }
+      }
+    }
+
+    const logId = crypto.randomUUID();
+    const logEntry: IngestLogEntry = {
+      id: logId,
+      timestamp: now,
+      source,
+      bookSlug: book.slug,
+      episodeCode: 'COVER',
+      episodeId: book.id,
+      title: `Cập nhật bìa chuẩn Folio (CD_005): ${book.title}`,
+      finalStatus: book.status === 'published' ? 'published' : 'draft',
+      actionType: 'updated',
+      warnings: []
+    };
+    localDb.ingestLogs = [logEntry, ...(localDb.ingestLogs || [])].slice(0, 50);
+
+    writeLocalDb(localDb);
+
+    return {
+      logId,
+      book,
+      previousCoverUrl,
+      newCoverUrl: cleanCoverUrl,
+      archivedOldCoverPath
     };
   });
 }
