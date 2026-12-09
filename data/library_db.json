@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-08T11:04:29.285Z",
+  "exportedAt": "2026-12-09T12:04:16.577Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1442,7 +1442,7 @@
       "sortOrder": 33,
       "status": "published",
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-08T11:04:28.190Z",
+      "updatedAt": "2026-12-09T12:03:44.000Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -1455,7 +1455,8 @@
         "cognitiveDensity": "gentle",
         "narrativeForm": "van-chuong-huyen-thoai",
         "classicShelf": "curated",
-        "librarianNote": "Tuyển chọn những kiệt tác truyện ngắn Việt Nam và Thế giới thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ và đọc trọn vẹn trước giờ ngủ."
+        "librarianNote": "Tuyển chọn những kiệt tác truyện ngắn Việt Nam và Thế giới thuộc phạm vi công cộng — Đồi Mơ chuyển ngữ và đọc trọn vẹn trước giờ ngủ.",
+        "readingSeason": "Mùa I"
       }
     },
     {
@@ -1594,6 +1595,158 @@
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
         "narrativeForm": "lich-su-phat-kien"
+      }
+    },
+    {
+      "id": "0b859583-8cff-41a1-a587-6405bdaff285",
+      "slug": "la-co-theu-sau-chu-vang",
+      "title": "Lá Cờ Thêu Sáu Chữ Vàng",
+      "subtitle": "Ấn bản Đọc Đêm Toàn Văn · Nguyễn Huy Tưởng (1960)",
+      "description": "Kiệt tác văn chương lịch sử viết cho tuổi thiếu niên của nhà văn Nguyễn Huy Tưởng về người anh hùng trẻ tuổi Hoài Văn Hầu Trần Quốc Toản — từ quả cam vỡ nát bên bến Bình Than đến đội quân sáu trăm vương tử quân giữa mùa thu chống giặc giữ nước. Đồi Mơ đọc đêm toàn văn theo Nghi thức Người Thủ Thư.",
+      "author": "Nguyễn Huy Tưởng",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "9–16 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Dòng chảy Nhân loại · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/la-co-theu-sau-chu-vang-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 40,
+      "status": "published",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "updatedAt": "2026-12-09T12:04:10.618Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "II.3",
+          "IV.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "vietnam_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Kiệt tác văn chương lịch sử Việt Nam thuộc phạm vi công cộng (Nguyễn Huy Tưởng, 1912–1960) — Đồi Mơ trân trọng giới thiệu và đọc đêm toàn văn."
+      }
+    },
+    {
+      "id": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
+      "slug": "linh-nam-chich-quai",
+      "title": "Lĩnh Nam Chích Quái — Huyền Tích Đất Việt",
+      "subtitle": "Ấn bản Chuyển Ngữ Đọc Đêm · Trần Thế Pháp · Vũ Quỳnh & Kiều Phú (TK XIV–XV)",
+      "description": "Kho tàng huyền sử cổ xưa nhất của dân tộc Việt Nam do Trần Thế Pháp sưu tập và hai học giả Vũ Quỳnh – Kiều Phú hiệu đính vào thế kỷ XV: từ truyện Họ Hồng Bàng, Bánh Chưng Bánh Giầy, Dưa Hấu Mai An Tiêm đến Đầm Nhất Dạ và Rùa Vàng Cổ Loa — được Đồi Mơ chuyển ngữ văn chương trong sáng, trang nhã cho giờ nghe trước giấc ngủ.",
+      "author": "Trần Thế Pháp · Vũ Quỳnh & Kiều Phú",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "9–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Dòng chảy Nhân loại · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/linh-nam-chich-quai-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 41,
+      "status": "published",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "updatedAt": "2026-12-09T12:04:12.744Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.1",
+        "secondaryLines": [
+          "VII.2",
+          "II.3"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "vietnam_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Tác phẩm huyền sử nền tảng thế kỷ XIV–XV của văn học cổ Việt Nam — Đồi Mơ chuyển ngữ văn chương mới từ nguyên điển, lọc chọn những thiên nhân hậu, trong sáng nhất cho giờ nghe đêm."
+      }
+    },
+    {
+      "id": "37f0adfb-670c-4252-b121-c8a8b83185c7",
+      "slug": "hai-van-dam-duoi-day-bien",
+      "title": "Hai Vạn Dặm Dưới Đáy Biển",
+      "subtitle": "Ấn bản Đọc Đêm Chuyển Ngữ Mới · Jules Verne (1870)",
+      "description": "Kiệt tác viễn tưởng khoa học bất hủ của nhà văn Pháp Jules Verne — chuyến hải trình hai vạn dặm xuyên qua năm đại dương trên con tàu ngầm điện Nautilus cùng Giáo sư sinh vật biển Pierre Aronnax, anh cộng sự Conseil, chàng thợ săn cá voi Ned Land và vị Thuyền trưởng Nemo đầy bí ẩn. Đồi Mơ chuyển ngữ mới từ nguyên tác năm 1870.",
+      "author": "Jules Verne",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "9–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Thiên nhiên & Vũ trụ · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/hai-van-dam-duoi-day-bien-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 42,
+      "status": "published",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "updatedAt": "2026-12-09T12:04:14.842Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "I.2",
+          "I.3"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Kiệt tác viễn tưởng khoa học năm 1870 của Jules Verne (1828–1905) — Đồi Mơ chuyển ngữ mới từ nguyên tác tiếng Pháp, giữ trọn vẻ đẹp kỳ vĩ của sinh học đại dương và trí tưởng tượng khoa học."
+      }
+    },
+    {
+      "id": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
+      "slug": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "title": "Sherlock Holmes — Những Vụ Suy Luận Kinh Điển",
+      "subtitle": "Ấn bản Đọc Đêm Tuyển Chọn (Không Án Mạng Máu Me) · Arthur Conan Doyle (1892–1903)",
+      "description": "Tuyển chọn và chuyển ngữ mới toàn văn 6 kiệt tác suy luận trí tuệ thuần khiết, hóm hỉnh và hoàn toàn không có cảnh án mạng máu me trong kho tàng Sherlock Holmes của Arthur Conan Doyle (Hội Tóc Đỏ, Viên Ngọc Lam Xanh, Chiếc Vương Miện Đá Beryl, Ngựa Đua Silver Blaze, Bức Mật Thư Hình Người Nhảy Múa, Bản Hiệp Ước Hải Quân) — luyện đôi mắt quan sát tinh tường và tư duy logic điềm tĩnh trước giờ nghỉ.",
+      "author": "Arthur Conan Doyle",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "10–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Giải trí & Kỳ thú · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/sherlock-holmes-nhung-vu-suy-luan-kinh-dien-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 43,
+      "status": "published",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "updatedAt": "2026-12-09T12:04:16.569Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "VIII.2",
+          "VI.2"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Tuyển chọn 6 truyện nguyên tác toàn văn của Arthur Conan Doyle (1859–1930) đặt trọng tâm 100% vào nghệ thuật quan sát, mật mã và suy luận logic thuần khiết — 0 máu me kinh dị, an toàn tuyệt đối cho giờ nghe tối."
       }
     }
   ],
@@ -5842,7 +5995,7 @@
       "id": "den-khuya-doc-truyen-kinh-dien-part-01",
       "bookId": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
       "title": "Phần 1: Hương Hoàng Lan & Trang Văn Đêm Kinh Điển Việt Nam",
-      "description": "Thạch Lam, Thanh Tịnh, Nguyễn Khuyến và truyện văn chương nước nhà",
+      "description": "Thạch Lam, Nguyễn Dữ, Nguyễn Khuyến và trang văn kinh điển nước nhà",
       "coverUrl": "",
       "sortOrder": 1,
       "createdAt": "2026-12-07T04:30:00.000Z",
@@ -5859,8 +6012,8 @@
         },
         {
           "code": "03",
-          "title": "Tôi Đi Học (Thanh Tịnh) — Buổi Sớm Mùa Thu Mây Trắng Trên Con Đường Làng Ngày Khai Trường",
-          "summary": "Những rung động tinh khôi đầu đời ai đi qua tuổi học trò cũng thấy bóng mình trong đó"
+          "title": "Nhà Mẹ Lê (Thạch Lam) — Ngọn Lửa Bếp Nghèo Và Tình Thương Đùm Bọc Nơi Phố Chợ Đêm Đông",
+          "summary": "Kiệt tác đầy lòng trắc ẩn của Thạch Lam về tình mẫu tử và nghĩa xóm giềng bình dị"
         },
         {
           "code": "04",
@@ -6475,6 +6628,438 @@
           "code": "16",
           "title": "GU Sống — Khi Thẩm Mỹ Không Dừng Ở Áo Quần Mà Lan Sang Cuốn Sách, Góc Phòng Và Lời Ăn Tiếng Nói",
           "summary": "Khép lại hành trình nuôi dưỡng cái đẹp từ bên trong ra bên ngoài"
+        }
+      ]
+    },
+    {
+      "id": "la-co-theu-sau-chu-vang-part-01",
+      "bookId": "0b859583-8cff-41a1-a587-6405bdaff285",
+      "title": "Phần 1: Quả Cam Bến Bình Than & Nỗi Lòng Người Thiếu Niên",
+      "description": "Lời Mở Quyển của Người Thủ Thư và Mục 1–8 nguyên tác Nguyễn Huy Tưởng",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Lời Mở Quyển — Nguyễn Huy Tưởng Và Trang Văn Lịch Sử Viết Cho Tuổi Thiếu Niên Nước Việt",
+          "summary": "Hoàn cảnh ra đời tác phẩm năm 1960 và vẻ đẹp trong sáng của văn xuôi lịch sử Nguyễn Huy Tưởng"
+        },
+        {
+          "code": "01",
+          "title": "Đêm 01: Giấc Mơ Trên Núi & Bến Bình Than Sương Sớm — Khi Hoài Văn Hầu Chưa Đủ Tuổi Dự Bàn Việc Nước",
+          "summary": "Mục 1–2 nguyên tác: Nỗi bồn chồn của người thiếu niên mười sáu tuổi trước vận nước"
+        },
+        {
+          "code": "02",
+          "title": "Đêm 02: Quả Cam Vỡ Nát Trong Tay Người Thiếu Niên Bên Bến Sông Lục Đầu",
+          "summary": "Mục 3–4 nguyên tác: Khoảnh khắc quả cam vua ban vỡ nát mà chính chàng không hề hay biết"
+        },
+        {
+          "code": "03",
+          "title": "Đêm 03: Trở Về Phủ Đệ, Lời Khuyên Của Mẹ Và Tâm Sự Cùng Người Gia Tướng Già Thế Lộc",
+          "summary": "Mục 5–6 nguyên tác: Tình mẫu tử ấm áp và quyết tâm tự chiêu mộ nghĩa binh"
+        },
+        {
+          "code": "04",
+          "title": "Đêm 04: Sáu Trăm Vương Tử Quân & Ý Chí Dưới Chân Núi Đỏ",
+          "summary": "Mục 7–8 nguyên tác: Buổi tụ nghĩa trang nghiêm của đội quân tuổi trẻ đất Thăng Long"
+        }
+      ]
+    },
+    {
+      "id": "la-co-theu-sau-chu-vang-part-02",
+      "bookId": "0b859583-8cff-41a1-a587-6405bdaff285",
+      "title": "Phần 2: Đường Lên Cửa Ải & Bóng Ngựa Chiêu Văn",
+      "description": "Mục 9–15 nguyên tác: Rèn quân, giữ kỷ luật và hội quân nơi biên viễn",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "05",
+          "title": "Đêm 05: Lên Đường Giữa Mùa Gió Bắc & Cuộc Hội Ngộ Cảm Động Cùng Chiêu Thành Vương",
+          "summary": "Mục 9–10 nguyên tác: Nghĩa khí gia tộc nhà Trần xóa nhòa mọi khoảng cách thế hệ"
+        },
+        {
+          "code": "06",
+          "title": "Đêm 06: Tiếng Gươm Trên Đèo Cao & Kỷ Luật Của Đội Quân Tuổi Trẻ",
+          "summary": "Mục 11–12 nguyên tác: Bài học đầu tiên nơi chiến trường không chỉ cần lòng nhiệt huyết"
+        },
+        {
+          "code": "07",
+          "title": "Đêm 07: Bóng Ngựa Chiêu Văn Vương Trần Nhật Duật Và Tình Quân Dân Nơi Biên Viễn",
+          "summary": "Mục 13–14 nguyên tác: Vị tướng hiểu nhiều thứ tiếng và tấm lòng khoan hòa của bậc tiền bối"
+        },
+        {
+          "code": "08",
+          "title": "Đêm 08: Đêm Trăng Trước Giờ Xuất Trận — Khi Lòng Dũng Cảm Đi Cùng Sự Chín Chắn",
+          "summary": "Mục 15 nguyên tác: Khoảng lặng trưởng thành của Hoài Văn Hầu trước trận đánh lớn"
+        }
+      ]
+    },
+    {
+      "id": "la-co-theu-sau-chu-vang-part-03",
+      "bookId": "0b859583-8cff-41a1-a587-6405bdaff285",
+      "title": "Phần 3: Sóng Lớn Hàm Tử – Chương Dương & Khúc Dư Âm Lịch Sử",
+      "description": "Mục 16–18 nguyên tác: Khúc khải hoàn mùa hạ năm 1285",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "09",
+          "title": "Đêm 09: Trận Gió Lớn Trên Sông Hồng — Đội Quân Tuổi Trẻ Xung Trận",
+          "summary": "Mục 16 nguyên tác: Sáu trăm vương tử quân sát cánh cùng đại quân nhà Trần tại Hàm Tử"
+        },
+        {
+          "code": "10",
+          "title": "Đêm 10: Bến Chương Dương Rợp Bóng Thuyền Đại Việt",
+          "summary": "Mục 17 (Đêm A) nguyên tác: Khí thế tiến quân giải phóng kinh thành Thăng Long"
+        },
+        {
+          "code": "11",
+          "title": "Đêm 11: Cuộc Truy Kích Giữa Rừng Sương & Tấm Lòng Của Hưng Đạo Đại Vương",
+          "summary": "Mục 17 (Đêm B) nguyên tác: Ánh mắt trân trọng của vị Quốc công Tiết chế dành cho người tướng trẻ"
+        },
+        {
+          "code": "12",
+          "title": "Đêm 12 (Kết quyển): Hình Bóng Hoài Văn Hầu Còn Sáng Mãi Giữa Trời Thu Đại Việt",
+          "summary": "Mục 18 nguyên tác: Khép lại trọn vẹn bản hùng ca tuổi thiếu niên Việt Nam"
+        }
+      ]
+    },
+    {
+      "id": "linh-nam-chich-quai-part-01",
+      "bookId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
+      "title": "Phần 1: Khởi Nguồn Non Nước & Lửa Ấm Văn Lang",
+      "description": "Lời Mở Quyển và các thiên huyền tích dựng nước thời Hùng Vương",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Lời Mở Quyển — Vũ Quỳnh, Kiều Phú Và Cuốn Sách Giữ Hồn Huyền Sử Ngàn Năm Của Người Việt",
+          "summary": "Vì sao năm 1492–1493 các bậc trí giả thế kỷ XV chép lại Lĩnh Nam chích quái để giữ căn cước văn hóa dân tộc"
+        },
+        {
+          "code": "01",
+          "title": "Đêm 01: Truyện Họ Hồng Bàng — Dòng Giống Rồng Tiên Và Buổi Bình Minh Dựng Nước Văn Lang",
+          "summary": "Bản dịch văn chương nguyên điển mở đầu bộ sách về Kinh Dương Vương, Lạc Long Quân và Âu Cơ"
+        },
+        {
+          "code": "02",
+          "title": "Đêm 02: Truyện Bánh Chưng Bánh Giầy — Hương Nếp Mới, Đất Vuông Trời Tròn Và Tấm Lòng Chàng Lang Liêu",
+          "summary": "Triết lý nông nghiệp lúa nước và lòng hiếu thảo gửi trong hai thức bánh bình dị"
+        },
+        {
+          "code": "03",
+          "title": "Đêm 03: Truyện Dưa Hấu — Đảo Cát Hoang Ngoài Biển Khơi, Đàn Chim Phương Nam Và Hạt Giống Của Mai An Tiêm",
+          "summary": "Tinh thần tự lực khai mở đất hoang không đầu hàng nghịch cảnh"
+        },
+        {
+          "code": "04",
+          "title": "Đêm 04: Truyện Cây Cau — Tình Anh Em, Nghĩa Vợ Chồng Hóa Đá Vôi Trầu Xanh Thắm",
+          "summary": "Nguồn gốc phong tục miếng trầu mở đầu câu chuyện trong nếp sống người Việt"
+        },
+        {
+          "code": "05",
+          "title": "Đêm 05: Truyện Núi Tản Viên — Sơn Tinh, Thủy Tinh Và Ký Ức Trị Thủy Bên Sông Đà – Sông Hồng",
+          "summary": "Sức mạnh đoàn kết đắp đê chống lũ của cư dân đồng bằng châu thổ"
+        }
+      ]
+    },
+    {
+      "id": "linh-nam-chich-quai-part-02",
+      "bookId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
+      "title": "Phần 2: Những Kỳ Tích Khai Hoang, Giếng Cổ & Thành Ốc Cổ Loa",
+      "description": "Từ bãi lau Chử Đồng Tử tới vòng thành xoáy ốc thời Âu Lạc",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "06",
+          "title": "Đêm 06: Truyện Đầm Nhất Dạ — Chử Đồng Tử, Tiên Dung Và Phố Thị Nổi Lên Giữa Bãi Lau Sông Hồng",
+          "summary": "Câu chuyện tuyệt đẹp về lòng hiếu thảo, sự bình đẳng và tài giao thương mở cõi"
+        },
+        {
+          "code": "07",
+          "title": "Đêm 07: Truyện Bạch Trĩ & Truyện Giếng Việt — Chim Trĩ Trắng Phương Nam Và Mạch Nước Trong Nơi Cố Thổ",
+          "summary": "Đối đáp thông tuệ của sứ giả Việt Thường giữ trọn phẩm giá quê hương"
+        },
+        {
+          "code": "08",
+          "title": "Đêm 08: Truyện Ngư Tinh & Mộc Tinh — Bản Lĩnh Tổ Tiên Thuần Hóa Ghềnh Đá Biển Khơi Và Rừng Già Phong Châu",
+          "summary": "Ký ức văn hóa về quá trình biến vùng sông biển hiểm trở thành xóm làng yên ổn"
+        },
+        {
+          "code": "09",
+          "title": "Đêm 09: Truyện Rùa Vàng (Đêm A) — Vòng Thành Xoáy Ốc Cổ Loa Và Chiếc Vuốt Thần Kim Quy",
+          "summary": "Khát vọng xây dựng thành lũy bảo vệ bờ cõi Âu Lạc của An Dương Vương"
+        },
+        {
+          "code": "10",
+          "title": "Đêm 10: Truyện Rùa Vàng (Đêm B) — Mặt Nước Giếng Ngọc Cổ Loa Và Bài Học Cảnh Giác Giữ Nước",
+          "summary": "Bi kịch Mỵ Châu – Trọng Thủy nhìn từ lòng nhân ái và nỗi đau mất cảnh giác"
+        }
+      ]
+    },
+    {
+      "id": "linh-nam-chich-quai-part-03",
+      "bookId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
+      "title": "Phần 3: Nghĩa Khí Non Sông & Tiếng Chuông Núi Cũ",
+      "description": "Những thiên truyện nối huyền thoại cổ đại sang kỷ nguyên tự chủ Lý – Trần",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "11",
+          "title": "Đêm 11: Truyện Hai Bà Trưng & Truyện Man Nương — Hào Khí Mê Linh Và Bóng Cây Dâu Cổ Thụ Vùng Luy Lâu",
+          "summary": "Hình tượng người phụ nữ Việt Nam vừa kiên cường trước giặc vừa hiền hậu che chở dân lành"
+        },
+        {
+          "code": "12",
+          "title": "Đêm 12: Truyện núi Sài Sơn — Tiếng Chuông Chùa Thầy Giữa Màn Sương Khói Xứ Đoài",
+          "summary": "Không gian thiền vị và nghệ thuật dân gian vùng núi Sài Sơn thời Lý"
+        },
+        {
+          "code": "13",
+          "title": "Đêm 13: Truyện Không Lộ & Nguyễn Minh Không — Nghệ Thuật Đúc Đồng Và Tinh Thần Tự Chủ Đại Việt",
+          "summary": "Từ tứ đại khí thời Lý tới tay nghề kiệt xuất của bậc quốc sư danh y"
+        },
+        {
+          "code": "14",
+          "title": "Đêm 14 (Kết quyển): Dư Âm Lĩnh Nam — Khi Huyền Thoại Hóa Thành Cội Rễ Tâm Hồn Dân Tộc",
+          "summary": "Khép lại toàn bộ hành trình huyền sử Lĩnh Nam trong nhịp đêm tĩnh tại"
+        }
+      ]
+    },
+    {
+      "id": "hai-van-dam-duoi-day-bien-part-01",
+      "bookId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
+      "title": "Phần 1: Bí Ẩn Ngoài Khơi Xa & Cánh Cửa Tàu Ngầm Nautilus",
+      "description": "Lời Mở Quyển và chặng khởi đầu từ Thái Bình Dương vào con tàu bí ẩn",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Lời Mở Quyển — Jules Verne Năm 1870 Và Giấc Mơ Tiên Tri Về Con Tàu Đi Dưới Năm Đại Dương",
+          "summary": "Làm sao Jules Verne mô tả chính xác tàu ngầm chạy điện trước cả khi ngành hàng hải hiện đại ra đời"
+        },
+        {
+          "code": "01",
+          "title": "Đêm 01: Tảng Đá Ngầm Biết Bơi — Chấn Động Hàng Hải Năm 1866 Và Bức Thư Gửi Giáo Sư Aronnax",
+          "summary": "Hiện tượng vật thể phát sáng nhanh hơn mọi tàu hơi nước trên thế giới"
+        },
+        {
+          "code": "02",
+          "title": "Đêm 02: Khu Trục Hạm Abraham Lincoln Nhổ Neo & Chàng Thợ Săn Cá Voi Điềm Tĩnh Ned Land",
+          "summary": "Ba người bạn đồng hành trái ngược tính cách trên boong tàu đêm Thái Bình Dương"
+        },
+        {
+          "code": "03",
+          "title": "Đêm 03: Đêm Rượt Đuổi Giữa Biển Đen & Cú Rơi Xuống Làn Nước Lạnh",
+          "summary": "Khoảnh khắc ba người chạm tay vào lớp vỏ thép đinh tán nổi giữa sóng khuya"
+        },
+        {
+          "code": "04",
+          "title": "Đêm 04: Bước Vào Lòng Con Tàu Sắt — Cuộc Gặp Gỡ Đầu Tiên Với Thuyền Trưởng Nemo",
+          "summary": "Phương châm Mobilis in Mobili — Chuyển động giữa lòng chuyển động"
+        },
+        {
+          "code": "05",
+          "title": "Đêm 05: Thư Viện Mười Hai Nghìn Cuốn Sách, Phòng Bảo Tàng Biển & Nguồn Điện Từ Muối Biển",
+          "summary": "Khám phá cấu trúc kỹ thuật kỳ diệu bên trong tàu ngầm Nautilus"
+        },
+        {
+          "code": "06",
+          "title": "Đêm 06: Ô Cửa Kính Mở Ra Đáy Biển — Lần Đầu Ngắm Muôn Loài Sinh Vật Phát Quang",
+          "summary": "Bức tranh sinh học biển rực rỡ hiện ra khi hai cánh cửa thép khẽ trượt mở"
+        }
+      ]
+    },
+    {
+      "id": "hai-van-dam-duoi-day-bien-part-02",
+      "bookId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
+      "title": "Phần 2: Rừng Ngầm Đảo Crespo, San Hô Đỏ & Thành Cổ Atlantis",
+      "description": "Xuyên Ấn Độ Dương, đường hầm Biển Đỏ và đáy sâu Đại Tây Dương",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "07",
+          "title": "Đêm 07: Đi Bộ Dưới Đáy Biển Trong Bộ Đồ Lặn Khí Nén Giữa Rừng Tảo Khổng Lồ Đảo Crespo",
+          "summary": "Cảm giác bước chân trên thảm cát trắng dưới tán rừng biển vươn thẳng lên mặt nước"
+        },
+        {
+          "code": "08",
+          "title": "Đêm 08: Eo Biển Torres, Vườn San Hô Vạn Sắc & Những Đầm Ngọc Trai Ấn Độ Dương",
+          "summary": "Thế giới sinh vật nhiệt đới và lòng quả cảm cứu người thợ lặn ngọc trai nghèo"
+        },
+        {
+          "code": "09",
+          "title": "Đêm 09: Đường Hầm Ngầm Bí Mật Của Tự Nhiên Nối Biển Đỏ Sang Địa Trung Hải",
+          "summary": "Giả thuyết hải dương học táo bạo của Thuyền trưởng Nemo qua eo đất Suez"
+        },
+        {
+          "code": "10",
+          "title": "Đêm 10: Vịnh Vigo Trong Bóng Đêm — Kho Báu Dưới Những Xác Tàu Cổ Tây Ban Nha",
+          "summary": "Nguồn tài chính bí mật giúp Nemo âm thầm nâng đỡ những vùng đất khó khăn trên cạn"
+        },
+        {
+          "code": "11",
+          "title": "Đêm 11: Đi Giữa Những Cột Đá Thành Atlantis Chìm Sâu Dưới Ánh Lửa Núi Ngầm Đại Tây Dương",
+          "summary": "Một trong những cảnh tượng trầm mặc, hùng vĩ nhất của văn học thế giới"
+        },
+        {
+          "code": "12",
+          "title": "Đêm 12: Biển Tảo Sargasso Bất Tận & Sợi Dây Cáp Điện Báo Nằm Yên Dưới Đáy Đại Dương",
+          "summary": "Dấu vết trí tuệ con người nối hai bờ châu Âu – châu Mỹ ở độ sâu bốn nghìn mét"
+        }
+      ]
+    },
+    {
+      "id": "hai-van-dam-duoi-day-bien-part-03",
+      "bookId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
+      "title": "Phần 3: Băng Tuyết Nam Cực, Hải Lưu Ấm & Tiếng Đàn Của Nemo",
+      "description": "Chinh phục bức tường băng Nam Cực và khúc vĩ thanh nơi bờ biển Bắc Âu",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "13",
+          "title": "Đêm 13: Lặn Sâu Dưới Tảng Băng Trôi Khổng Lồ Để Chạm Tới Vùng Biển Mở Nam Cực",
+          "summary": "Ngày 21 tháng 3 điểm phân mùa xuân nơi tận cùng phương Nam của Trái Đất"
+        },
+        {
+          "code": "14",
+          "title": "Đêm 14: Mắc Kẹt Giữa Đường Hầm Băng Đá & Tinh Thần Đồng Đội Trong Giờ Phút Sinh Tử",
+          "summary": "Cách cả thủy thủ đoàn cùng Aronnax và Ned Land dùng nước sôi phá băng mở lối"
+        },
+        {
+          "code": "15",
+          "title": "Đêm 15: Đàn Mực Khổng Lồ Vùng Biển Antilles & Sự Cứu Nguy Trên Boong Tàu Nautilus",
+          "summary": "Đối đầu với sinh vật vực thẳm từng chỉ tồn tại trong truyền thuyết thủy thủ"
+        },
+        {
+          "code": "16",
+          "title": "Đêm 16: Theo Dòng Hải Lưu Ấm Gulf Stream Ngược Lên Phía Bắc Trong Đêm Mưa Bão",
+          "summary": "Bài học kỳ thú về dòng sông nước ấm chảy giữa lòng Đại Tây Dương"
+        },
+        {
+          "code": "17",
+          "title": "Đêm 17: Tiếng Đàn Đại Phong Cầm Của Thuyền Trưởng Nemo Trong Đêm Cuối Trên Tàu Nautilus",
+          "summary": "Góc khuất nội tâm đầy trắc ẩn của người thuyền trưởng cô độc giữa biển khơi"
+        },
+        {
+          "code": "18",
+          "title": "Đêm 18 (Kết quyển): Xoáy Nước Maelstrom Bờ Biển Na Uy & Bí Mật Còn Ở Lại Cùng Đại Dương",
+          "summary": "Ba người bạn trở về đất liền bình an, khép lại hai vạn dặm hải trình kỳ diệu"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien-part-01",
+      "bookId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
+      "title": "Phần 1: Nghệ Thuật Quan Sát Tại Căn Phòng 221B Phố Baker",
+      "description": "Lời Mở Quyển, Hội Tóc Đỏ (1891) và Viên Ngọc Lam Xanh (1892) bản toàn văn",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Lời Mở Quyển — Arthur Conan Doyle, Bác Sĩ Joseph Bell Và Nghệ Thuật Nhìn Thấy Điều Người Khác Chỉ Lướt Qua",
+          "summary": "Vì sao những vụ án hấp dẫn nhất của Sherlock Holmes không cần đến máu me mà chỉ cần một vết bùn nhỏ trên gấu quần"
+        },
+        {
+          "code": "01",
+          "title": "Đêm 01 — Hội Tóc Đỏ (Đêm A): Tờ Quảng Cáo Kỳ Lạ Và Công Việc Chép Bách Khoa Toàn Thư Của Ông Jabez Wilson",
+          "summary": "Bản dịch toàn văn nửa đầu The Red-Headed League: câu đố hài hước nhất phố Baker"
+        },
+        {
+          "code": "02",
+          "title": "Đêm 02 — Hội Tóc Đỏ (Đêm B): Tiếng Gõ Ba-Toong Trên Vỉa Hè Phố Saxe-Coburg & Căn Hầm Ngân Hàng Đêm Thứ Bảy",
+          "summary": "Bản dịch toàn văn nửa cuối: chuỗi suy luận sắc như dao giải mã toàn bộ màn kịch chép sách"
+        },
+        {
+          "code": "03",
+          "title": "Đêm 03 — Viên Ngọc Lam Xanh (Đêm A): Chiếc Mũ Phớt Cũ Đầy Bụi Và Con Ngỗng Giáng Sinh Đánh Rơi Trên Phố",
+          "summary": "Bản dịch toàn văn nửa đầu The Blue Carbuncle: bài học kinh điển dựng chân dung chủ nhân chỉ từ một chiếc mũ cũ"
+        },
+        {
+          "code": "04",
+          "title": "Đêm 04 — Viên Ngọc Lam Xanh (Đêm B): Lần Theo Chợ Ngỗng Covent Garden & Quyết Định Bao Dung Đêm Đông London",
+          "summary": "Bản dịch toàn văn nửa cuối: cái kết ấm áp hiếm có giữa mùa Giáng sinh sương giá"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien-part-02",
+      "bookId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
+      "title": "Phần 2: Những Manh Mối Nhỏ Bé Không Biết Nói Dối",
+      "description": "Chiếc Vương Miện Đá Beryl (1892) và Ngựa Đua Silver Blaze (1892) bản toàn văn",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "05",
+          "title": "Đêm 05 — Chiếc Vương Miện Đá Beryl (Đêm A): Báu Vật Trong Ngăn Tủ Gỗ Và Nỗi Oan Giữa Đêm Tuyết Trắng",
+          "summary": "Bản dịch toàn văn nửa đầu The Beryl Coronet: khi bằng chứng trước mắt dễ đánh lừa người nóng vội"
+        },
+        {
+          "code": "06",
+          "title": "Đêm 06 — Chiếc Vương Miện Đá Beryl (Đêm B): Những Dấu Chân Trên Tuyết Nói Thật Hơn Mọi Lời Khai",
+          "summary": "Bản dịch toàn văn nửa cuối: câu châm ngôn bất hủ khi đã loại trừ mọi điều bất khả thi"
+        },
+        {
+          "code": "07",
+          "title": "Đêm 07 — Ngựa Đua Silver Blaze (Đêm A): Chuyến Tàu Đi Xứ Đồi Dartmoor Và Sự Biến Mất Trước Ngày Đua Lớn",
+          "summary": "Bản dịch toàn văn nửa đầu Silver Blaze: Holmes và bác sĩ Watson trên thảo nguyên sương mù nước Anh"
+        },
+        {
+          "code": "08",
+          "title": "Đêm 08 — Ngựa Đua Silver Blaze (Đêm B): Sự Kiện Kỳ Lạ Của Chú Chó Giữ Chuồng Trong Đêm",
+          "summary": "Bản dịch toàn văn nửa cuối: suy luận từ một điều đã không xảy ra"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien-part-03",
+      "bookId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
+      "title": "Phần 3: Bản Mật Thư Toán Học & Tài Trí Giữa Sương Mù",
+      "description": "Bức Mật Thư Hình Người Nhảy Múa (1903) và Bản Hiệp Ước Hải Quân (1893)",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "09",
+          "title": "Đêm 09 — Mật Thư Hình Người Nhảy Múa (Đêm A): Những Nét Phấn Bí Ẩn Trên Bệ Cửa Sổ Trang Trại Norfolk",
+          "summary": "Bản dịch toàn văn nửa đầu The Dancing Men: khi những hình vẽ trẻ con ẩn giấu một hệ thống ký hiệu chặt chẽ"
+        },
+        {
+          "code": "10",
+          "title": "Đêm 10 — Mật Thư Hình Người Nhảy Múa (Đêm B): Phá Khóa Mật Mã Thay Thế Bằng Quy Luật Tần Suất Chữ Cái",
+          "summary": "Bản dịch toàn văn nửa cuối: vẻ đẹp của xác suất và ngôn ngữ học trong phá giải mật thư"
+        },
+        {
+          "code": "11",
+          "title": "Đêm 11 — Bản Hiệp Ước Hải Quân (Đêm A): Hồi Chuông Vang Lên Trong Căn Phòng Văn Thư Phố Whitehall",
+          "summary": "Bản dịch toàn văn nửa đầu The Naval Treaty: văn kiện quốc gia biến mất chỉ trong vài phút vắng mặt"
+        },
+        {
+          "code": "12",
+          "title": "Đêm 12 — Bản Hiệp Ước Hải Quân (Đêm B — Kết Mùa I): Món Quà Bất Ngờ Dưới Chiếc Đĩa Nắp Bạc Tại 221B Baker Street",
+          "summary": "Bản dịch toàn văn nửa cuối và đoạn suy ngẫm êm đềm của Holmes bên đóa hoa hồng rêu"
         }
       ]
     }
@@ -12704,9 +13289,93 @@
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
       "lastUsedAt": "2026-12-08T09:16:53.927Z"
+    },
+    {
+      "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
+      "studioName": "Dự án la-co-theu-sau-chu-vang",
+      "bookSlug": "la-co-theu-sau-chu-vang",
+      "tokenHash": "0eab92a99ebc1c0b15927e874927fc6cd1a32b1a5250481ea90f272870be3e84",
+      "tokenPreview": "dms_la-co-th...beb7",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "lastUsedAt": "2026-12-09T12:04:10.575Z"
+    },
+    {
+      "id": "befa8ea2-7cd2-453a-b958-e6e1aa71d013",
+      "studioName": "Dự án linh-nam-chich-quai",
+      "bookSlug": "linh-nam-chich-quai",
+      "tokenHash": "49fa14028b55205a320008f76ab09a3c875fe8e155c8eb2c5cfbbea5b35569b1",
+      "tokenPreview": "dms_linh-nam...65aa",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "lastUsedAt": "2026-12-09T12:04:12.712Z"
+    },
+    {
+      "id": "3b800002-10a5-4c38-b230-e476119a2db6",
+      "studioName": "Dự án hai-van-dam-duoi-day-bien",
+      "bookSlug": "hai-van-dam-duoi-day-bien",
+      "tokenHash": "cb0c697efd4d525583e98a31e74576c6b35ae8380ab55644de3126773476c3c4",
+      "tokenPreview": "dms_hai-van-...eb80",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "lastUsedAt": "2026-12-09T12:04:14.791Z"
+    },
+    {
+      "id": "bd2b2466-6e50-448c-9941-08e330a25260",
+      "studioName": "Dự án sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "bookSlug": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "tokenHash": "9f82294b468e7f55c88f8cc225a07b905cad5c41edeef3f8c74bcb6287d2e34c",
+      "tokenPreview": "dms_sherlock...7994",
+      "createdAt": "2026-12-09T12:03:44.000Z",
+      "lastUsedAt": "2026-12-09T12:04:16.543Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "c75b4859-77ef-4fc3-9aab-e89cbff01303",
+      "timestamp": "2026-12-09T12:04:16.569Z",
+      "source": "cli",
+      "bookSlug": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "episodeCode": "COVER",
+      "episodeId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Sherlock Holmes — Những Vụ Suy Luận Kinh Điển",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "83703ae3-73b3-466f-8eaa-dbb6e008db82",
+      "timestamp": "2026-12-09T12:04:14.842Z",
+      "source": "cli",
+      "bookSlug": "hai-van-dam-duoi-day-bien",
+      "episodeCode": "COVER",
+      "episodeId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Hai Vạn Dặm Dưới Đáy Biển",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "42b6a14c-f42e-4153-97ec-4e4d53313125",
+      "timestamp": "2026-12-09T12:04:12.744Z",
+      "source": "cli",
+      "bookSlug": "linh-nam-chich-quai",
+      "episodeCode": "COVER",
+      "episodeId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Lĩnh Nam Chích Quái — Huyền Tích Đất Việt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "00b70bfd-a3d2-41f5-89d0-193c213cad19",
+      "timestamp": "2026-12-09T12:04:10.618Z",
+      "source": "cli",
+      "bookSlug": "la-co-theu-sau-chu-vang",
+      "episodeCode": "COVER",
+      "episodeId": "0b859583-8cff-41a1-a587-6405bdaff285",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Lá Cờ Thêu Sáu Chữ Vàng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "85c61f16-6548-4c64-b66c-5e20a250d77b",
       "timestamp": "2026-12-08T11:04:29.276Z",

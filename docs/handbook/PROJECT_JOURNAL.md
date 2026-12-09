@@ -1,8 +1,8 @@
 # NHẬT KÝ & SỔ TAY BÀN GIAO DỰ ÁN THƯ VIỆN ĐỒI MƠ (`PROJECT_JOURNAL.md`)
 
-**Cập nhật lần cuối:** `2026-12-09 17:54 (GMT+7)`  
+**Cập nhật lần cuối:** `2026-12-09 19:06 (GMT+7)`  
 **Định danh chính thức:** **Thư viện Đồi Mơ** (*Thư viện nghe và đọc trước giờ đi ngủ · 8–18 tuổi, trọng tâm 9–15 tuổi · Copyright © Nancy & Liti*)  
-**Quy mô danh mục hiện hành:** **8 Kệ Chủ Đề (+ Kệ Mới lên kệ) · 37 Bộ sách (`36` bộ *Sách Đồi Mơ* + `01` bộ *Đồi Mơ Giới thiệu*)**  
+**Quy mô danh mục hiện hành:** **8 Kệ Chủ Đề (+ Kệ Mới lên kệ) · 41 Bộ sách (`36` bộ *Sách Đồi Mơ* + `05` bộ *Đồi Mơ Giới thiệu*)**  
 **Ranh giới dự án:** Thư viện chỉ đảm nhận tuyển chọn, lưu trữ, trình diễn sách nói / sách đọc trước giờ đi ngủ và quản trị xuất bản qua `/admin` — **tách biệt hoàn toàn** với khâu sáng tác nội dung gốc hay vẽ tranh minh họa bên ngoài.
 
 ---
