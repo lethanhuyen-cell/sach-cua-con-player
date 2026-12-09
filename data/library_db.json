@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T17:27:03.790Z",
+  "exportedAt": "2026-12-09T17:27:07.194Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10756,6 +10756,536 @@
           "en"
         ]
       }
+    },
+    {
+      "id": "c156608a-2673-4605-86d9-a6e310a31188",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "partId": "ba-ga-cung-thuyen-part-01",
+      "episodeCode": "02",
+      "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+      "titleEn": "Chapter I (Night B) — An Unusual Prescription and the Motion to Go Up the River",
+      "summary": "Toa thuốc có một không hai: ăn uống đàng hoàng, đi ngủ lúc mười một giờ và đừng nhồi vào đầu những thứ mình chẳng hiểu",
+      "categoryTag": "Quyển 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng\n\n*Đêm trước, chúng ta đã tạm chia tay ba chàng trai London vừa dùng xong bữa tối bít tết ngon lành mà vẫn đinh ninh hệ thần kinh của mình đang suy kiệt vì lao lực. Đêm nay, cuộc tranh luận bắt đầu nóng lên quanh câu hỏi đi đâu: về một xóm quê hẻo lánh, dong buồm ra biển khơi dập dềnh, hay xuôi mái chèo theo dòng sông Thames yên ả.*\n\n* * *\n\nTôi tán thành ý kiến của George và rủ cả nhóm tìm tới một miền quê cổ kính tách biệt đám đông xô bồ. Ở đó, chúng tôi sẽ mơ màng trôi qua một tuần đầy nắng giữa những con ngõ nhỏ lim dim ngái ngủ. Đó sẽ là một xó xỉnh êm đềm tưởng chừng đã bị lãng quên, được các nàng tiên giấu kín khỏi thế gian ồn ã. Một tổ chim cheo leo trên vách đá Thời Gian, nơi sóng gió xô bồ của thế kỷ mười chín vọng tới chỉ còn xa xăm và mờ nhạt.\n\nHarris gạt phắt đi, bảo chốn ấy nghe đã thấy buồn thối ruột. Cậu ấy bảo mình lạ gì cái kiểu xó quê mà tôi vừa vẽ ra. Ở nơi đó cả làng kéo nhau đi ngủ từ tám giờ tối, đem vàng ra đổi cũng chẳng kiếm nổi tờ báo Chủ nhật Referee, còn muốn mua gói thuốc sợi thì phải cuốc bộ rạc cẳng mười dặm đường.\n\n\"Không được đâu,\" Harris quả quyết, \"nếu muốn vừa nghỉ ngơi vừa đổi gió thì chẳng gì qua mặt nổi một chuyến đi biển.\"\n\nTôi phản đối chuyện đi biển kịch liệt. Một chuyến hải hành tất nhiên rất tuyệt nếu bạn có hẳn đôi ba tháng lênh đênh, chứ đi biển chỉ vỏn vẹn một tuần lễ thì đúng là cực hình.\n\nBạn bước xuống tàu vào sáng thứ Hai với niềm hăm hở phơi phới trong lồng ngực rằng mình sắp có một kỳ nghỉ ra trò. Bạn tiêu sái vẫy chào đám bạn trên bến rồi châm chiếc tẩu lớn nhất. Đoạn bạn ưỡn ngực sải bước dọc boong tàu oai vệ như thể Thuyền trưởng Cook, Đô đốc Francis Drake và Cô-lôm-bô cùng nhập làm một. Sang tới thứ Ba, bạn bắt đầu ước giá như mình đừng bước chân lên tàu. Suốt ba ngày thứ Tư, thứ Năm rồi thứ Sáu, bạn chỉ ước sao mình khuất núi quách đi cho nhẹ nợ. Tới thứ Bảy, bạn mới thều thào nuốt trôi đôi thìa nước cốt thịt bò và gượng ngồi dậy trên boong. Lúc ấy bạn mới đủ sức nở nụ cười nhợt nhạt hiền lành đáp lại mỗi khi có ai tốt bụng hỏi thăm xem hôm nay đỡ chưa. Chủ nhật, bạn mới lững chững tập đi lại và nhai được chút đồ ăn đặc. Để rồi sáng thứ Hai đầu tuần, đúng lúc tay xách túi tay cầm ô đứng sát mạn tàu chờ bước lên bờ, bạn mới bắt đầu thấy thích biển thật sự.\n\nTôi còn nhớ ông anh rể tôi có dạo cũng làm một chuyến đi biển ngắn ngày để bồi bổ sức khỏe. Anh ấy mua vé giường nằm khứ hồi đi tàu thủy từ London tới cảng Liverpool. Thế mà vừa đặt chân lên bến Liverpool, nỗi bận tâm duy nhất trong đầu anh ấy là làm sao tống khứ được tấm vé chiều về cho khuất mắt.\n\nNghe đâu tấm vé ấy được rao bán khắp thành phố với mức hạ giá sập sàn. Rốt cuộc nó được nhượng lại với giá mười tám xu cho một cậu thanh niên mặt mũi xanh xao vừa được các thầy thuốc khuyên nên ra biển hít thở và tập thể dục.\n\n\"Ra biển ấy à!\" ông anh rể tôi vừa trìu mến dúi tấm vé vào lòng bàn tay cậu trai trẻ vừa bảo. \"Cậu sẽ được hưởng gió biển đủ dùng cho cả một đời người luôn. Còn nói về tập thể dục thì cậu chỉ việc ngồi im một chỗ trên con tàu đó thôi cũng được vận động nhiều hơn nhào lộn trên đất liền rồi!\"\n\nCòn bản thân ông anh rể tôi thì mua vé tàu hỏa đi về. Anh ấy tuyên bố tuyến đường sắt Tây Bắc đã là quá đủ lành mạnh cho sức khỏe của anh rồi.\n\n* * *\n\nMột anh bạn khác của tôi cũng từng mua vé đi tàu thủy vòng quanh bờ biển một tuần lễ. Trước giờ nhổ neo, tay tiếp viên trưởng trên tàu tìm tới hỏi xem anh ấy muốn ăn bữa nào trả tiền bữa nấy hay đóng tiền trọn gói trước cho cả chuyến đi.\n\nTay tiếp viên hết lời khuyên nên chọn gói trả trước vì tính ra rẻ hơn nhiều. Ông ta bảo nhà tàu chỉ tính trọn gói cả tuần có hai bảng năm si-linh thôi. Bữa sáng sẽ có cá tươi rồi tới món nướng. Bữa trưa dọn lúc một giờ gồm bốn món đàng hoàng. Bữa tối lúc sáu giờ chiều thì đủ cả súp, cá, món khai vị, thịt tảng quay, gà vịt, rau trộn, bánh ngọt, phô mai và hoa quả tráng miệng. Đêm mười giờ lại có thêm một bữa ăn khuya nhẹ bằng thịt nguội.\n\nAnh bạn tôi vốn có tâm hồn ăn uống khỏe khoắn nên nhẩm tính thấy món hời hai bảng năm si-linh này quá ổn, bèn gật đầu chốt ngay lập tức.\n\nBữa trưa đầu tiên được dọn ra đúng lúc con tàu vừa lướt qua mũi biển Sheerness. Chẳng hiểu sao anh ấy thấy bụng dạ không đói như mình tưởng, đành ăn cầm chừng một miếng thịt bò luộc kèm ít dâu tây trộn kem tươi. Suốt buổi chiều hôm ấy, anh ngồi trầm tư suy ngẫm rất lung. Có lúc anh cảm thấy hình như suốt mấy tuần ròng mình chẳng ăn gì ngoài thịt bò luộc; lúc khác lại thấy dường như mình đã phải sống bằng dâu tây trộn kem ròng rã mấy năm trời rồi.\n\nCả thịt bò luộc lẫn dâu tây trộn kem xem chừng cũng chẳng vui vẻ gì — cứ lục đục bất mãn thế nào ấy.\n\nĐúng sáu giờ chiều, người ta lên báo bữa tối đã dọn sẵn sàng. Lời thông báo ấy chẳng khơi dậy chút hào hứng nào trong lòng anh bạn tôi. Nhưng nghĩ tới món tiền hai bảng năm si-linh trót đóng vẫn chưa gỡ lại được bao nhiêu, anh bèn nghiến răng vịn dây thừng cùng tay vịn cầu thang lần mò đi xuống. Vừa đặt chân tới chân thang dưới hầm tàu, một luồng mùi nồng nặc của hành tây và giăm bông nóng quyện lẫn cá rán mỡ cùng rau cải luộc đã ập thẳng vào mũi anh. Ngay lúc ấy, tay tiếp viên trưởng nở nụ cười bóng bẩy bước tới đon đả hỏi:\n\n\"Thưa quý ngài, tôi có thể lấy món gì phục vụ ngài ạ?\"\n\n\"Lấy giùm cái thân tôi ra khỏi chỗ này ngay,\" anh bạn tôi thều thào đáp.\n\nThế là người ta vội vàng dìu anh chạy vọt lên boong, đặt anh ngồi dựa vào mạn tàu khuất gió rồi để mặc anh ở đó.\n\nSuốt bốn ngày ròng rã tiếp theo, anh bạn tôi sống một cuộc đời thanh đạm không tì vết chỉ với bánh quy mỏng loại đi biển cùng nước sô-đa lạt. Dĩ nhiên ý tôi là miếng bánh quy mỏng dính chứ không phải ông thuyền trưởng mỏng dính đâu nhé. Mãi tới chiều thứ Bảy anh mới lấy lại được chút khí phách để nhấp trà loãng với bánh mì nướng khô, và sang thứ Hai thì chén tì tì từng bát nước súp gà. Sáng thứ Ba anh rời tàu lên bến, đứng trên cầu cảng nhìn theo làn khói con tàu xa dần bằng ánh mắt tiếc nuối khôn nguôi.\n\n\"Kìa, nó đi mất rồi,\" anh ngậm ngùi than thở. \"Con tàu mang theo ngót nghét hai bảng Anh tiền đồ ăn thuộc quyền sở hữu của tôi mà tôi chưa kịp đụng đũa đã chạy mất rồi.\"\n\nAnh ấy quả quyết rằng giá nhà tàu cho anh thêm đúng một ngày nữa thôi thì anh đã có thể ăn gỡ hòa vốn ngon lành.\n\n* * *\n\nBởi vậy, tôi kiên quyết lắc đầu trước ý định đi biển. Tất nhiên, như tôi đã giải thích rõ với hai bạn, tôi phản đối chẳng phải vì lo cho bản thân mình. Tôi thì đời nào biết say sóng là gì. Nhưng tôi lo là lo cho George kia. George liền đáp rằng cậu ấy đi biển khỏe re, thậm chí còn khoái là đằng khác, chỉ khuyên Harris và tôi đừng dại mà mơ tưởng tới biển khơi kẻo cả hai đứa chắc chắn sẽ nằm bẹp cho mà xem. Đến lượt Harris thì cậu ấy tuyên bố rằng chuyện thiên hạ xoay xở thế nào mà say sóng được trên biển mãi mãi là một bí ẩn không lời giải. Cậu ấy nghi người ta cố tình giả vờ say sóng để làm điệu thôi, chứ chính cậu nhiều phen cũng ước được thử cảm giác say sóng một lần cho biết mà chẳng tài nào say nổi.\n\nRồi cậu ấy hào hứng kể một tràng giai thoại hồi đi tàu vượt eo biển Manche giữa cơn bão lớn đến mức hành khách phải lấy dây chằng chặt người vào giường tầng. Ấy thế mà trên suốt con tàu hôm ấy chỉ còn đúng hai sinh linh không hề hấn gì là cậu ấy với ông thuyền trưởng. Có chuyến khác thì chỉ có cậu ấy với ông phó tàu trụ vững; tóm lại lần nào cũng chỉ có cậu ấy và đúng một người nữa không say. Còn nếu không phải cậu ấy cùng một người nữa, thì tức là chỉ có một mình cậu ấy tỉnh táo trên cả con tàu.\n\nNghĩ cũng lạ thật, ở trên đất liền tuyệt nhiên chẳng bao giờ có ai bị say sóng cả. Ra ngoài khơi thì bạn gặp người say sóng la liệt khắp nơi, say nguyên cả thuyền này sang thuyền khác. Ấy thế mà khi đứng trên mặt đất vững chãi, từ bé tới giờ tôi chưa từng gặp một người nào thừa nhận mình từng biết mùi say sóng là gì. Hàng vạn vị hành khách mật xanh mật vàng trên các chuyến tàu thủy kia đã trốn đi đằng nào ngay khi bước lên đất liền vẫn luôn là một bí ẩn lớn.\n\nNếu phần đông cánh đàn ông đều giống một vị khách mà tôi từng bắt gặp trên chuyến tàu đi cảng Yarmouth dạo nọ, thì câu đố hóc búa ấy giải thích dễ ợt thôi. Tôi nhớ hôm ấy tàu mới vừa rời cầu cảng Southend chưa bao lâu, tôi đã thấy anh chàng nhoài hẳn nửa người ra ngoài ô cửa sổ tròn bên mạn tàu ở một tư thế hết sức chênh vênh nguy hiểm. Tôi vội vã chạy tới định cứu anh ta.\n\n\"Này anh ơi! Lùi vào trong đi chứ,\" tôi vừa lay vai anh ta vừa gọi lớn. \"Chồm thế có ngày rơi tọt xuống biển bây giờ!\"\n\n\"Trời đất ơi, tôi cũng chỉ mong rơi quách xuống dưới ấy cho xong!\" — đó là câu trả lời duy nhất tôi nhận lại được, nên tôi đành lặng lẽ rút lui để anh ta yên.\n\nBa tuần lễ sau, tôi tình cờ gặp lại đúng anh chàng ấy trong phòng điểm tâm của một khách sạn ở thị trấn nghỉ dưỡng Bath. Anh ta đang say sưa kể chuyện hải hành và hào hứng giảng giải cho mọi người xung quanh nghe tình yêu nồng cháy của mình dành cho biển cả.\n\n\"Chịu sóng giỏi ấy à!\" anh ta hãnh diện đáp lời câu hỏi đầy ngưỡng mộ của một cậu trai trẻ hiền lành ngồi đối diện; \"thú thật cả đời tôi cũng từng thấy hơi nôn nao *đúng một lần*. Hôm ấy tàu đang vòng qua mũi Sừng Nam Mỹ giữa bão tố. Sáng hôm sau thì con tàu vỡ tan tành luôn.\"\n\nTôi bèn góp chuyện:\n\n\"Thế chẳng phải hôm nọ đi ngang cầu tàu Southend anh cũng hơi chao đảo và chỉ mong được ném quách xuống biển hay sao?\"\n\n\"Cầu tàu Southend nào cơ?\" anh ta nhíu mày đáp bằng vẻ mặt ngơ ngác hết cỡ.\n\n\"Thì chuyến tàu xuôi về Yarmouth chiều thứ Sáu cách đây ba tuần ấy.\"\n\n\"À, ồ — phải rồi!\" mặt anh ta bỗng bừng sáng hẳn lên; \"tôi nhớ ra rồi. Đúng là chiều hôm ấy tôi có bị nhức đầu thật. Toàn tại mấy lọ dưa chuột muối cả đấy, anh tính xem. Đời thuở nhà ai một con tàu tử tế mà lại đem đãi khách thứ dưa muối tệ hại mất mặt đến thế cơ chứ. Hôm ấy *anh* có trót ăn miếng nào không?\"\n\nRiêng về phần mình, tôi đã tự phát minh ra một tuyệt chiêu phòng chống say sóng cực kỳ hiệu nghiệm nhờ nghệ thuật giữ thăng bằng cơ thể. Bạn cứ đứng thẳng ngay chính giữa boong tàu; mỗi khi con tàu nhồi lên hay chúi xuống, bạn chủ động nghiêng người ngược lại sao cho thân mình lúc nào cũng giữ thẳng đứng với mặt đất. Khi mũi tàu hếch vọt lên cao, bạn rướn người đổ gập về phía trước tới sát mức mặt sàn gỗ suýt chạm chóp mũi; còn khi đuôi tàu chổng ngược lên, bạn lại ngả rạp lưng ra đằng sau. Bí quyết này áp dụng trong một hai tiếng đồng hồ đầu tiên thì tuyệt diệu vô cùng; chỉ có điều bạn chẳng thể đứng uốn dẻo giữ thăng bằng như thế suốt cả một tuần lễ được.\n\n* * *\n\nĐúng lúc ấy, George lên tiếng:\n\n\"Hay là tụi mình chèo thuyền ngược dòng sông Thames đi.\"\n\nCậu ấy phân tích rằng lên sông chúng tôi sẽ có trọn không khí trong lành, vận động vừa sức và không gian tĩnh lặng. Cảnh sắc đôi bờ đổi mới liên tục sẽ giúp đầu óc cả bọn khuây khỏa — kể cả chút ít đầu óc hiện có của Harris. Còn việc chèo thuyền chăm chỉ sẽ giúp chúng tôi ăn ngon và ngủ thật say.\n\nHarris lập tức châm chọc rằng George đừng nên dính vào bất cứ hoạt động nào làm cậu ấy buồn ngủ thêm kẻo nguy hiểm tới tính mạng chứ chẳng chơi. Harris không tài nào hiểu nổi George định ngủ thêm bằng cách nào khi một ngày dù đông hay hạ cũng chỉ có đúng hai mươi tư tiếng đồng hồ. Còn nếu quả thực George vẫn *ngủ thêm* được nữa, thì chi bằng cậu ấy quy tiên luôn cho đỡ tốn tiền cơm trọ hằng tháng.\n\nTuy vậy, Harris vẫn gật gù công nhận rằng chuyến đi sông này hợp với cậu ấy đúng đến từng chữ \"Tê\". Cái chữ cái ấy trong tiếng Anh đọc lên nghe chẳng khác nào bữa trà chiều sáu xu có bánh mì phết bơ với bánh ngọt ăn thỏa thích — một món quá hời nếu buổi trưa bạn chưa kịp ăn gì. Chẳng rõ cái chữ \"Tê\" ấy mặt mũi tròn méo ra sao mà xem chừng nó làm vừa lòng tất thảy thiên hạ, kể cũng đáng khen cho nó thật.\n\nChuyến đi sông ấy cũng hợp với tôi đến từng chữ \"Tê\" như thế. Cả Harris lẫn tôi đều đồng thanh khen sáng kiến của George thật tuyệt vời, lại còn khen bằng cái giọng ngầm kinh ngạc vì không ngờ có ngày George thốt ra được một ý tưởng khôn ngoan đến vậy.\n\nNhân vật duy nhất trong phòng không mảy may rung động trước đề xuất ấy là chú chó Montmorency. Xưa nay Montmorency vốn chẳng ưa gì chuyện sông nước cả.\n\nÁnh mắt lườm ngang của cậu chàng như muốn nói thẳng vào mặt chúng tôi: \"Mấy cái trò ấy hợp với các anh thôi; các anh khoái chứ *tôi* thì chịu. Lên thuyền tôi có việc gì để làm đâu. Ngắm cảnh đẹp không phải sở trường của tôi, mà hút tẩu tôi cũng chẳng màng. Nhỡ tôi đánh hơi thấy con chuột cống trên bờ thì đời nào các anh chịu dừng thuyền. Còn hễ tôi vừa khoanh tròn thiu thiu ngủ là các anh lại lắc lư đùa nghịch rồi hất tọt tôi xuống lòng sông. Nếu hỏi ý kiến tôi, thì cả cái kế hoạch này chỉ là một trò ngớ ngẩn hết chỗ nói.\"\n\nThế nhưng biểu quyết trong phòng đã ngã ngũ với tỷ số ba phiếu thuận thắng một phiếu chống, và bản kiến nghị lên đường ra sông chính thức được thông qua.",
+      "wordCount": 2852,
+      "isBilingual": true,
+      "contentMarkdownEn": "# Chapter I (Night B) — An Unusual Prescription and the Motion to Go Up the River\n\n*Last evening we left our three overworked Londoners just after supper, solemnly convinced that only a complete change of air could save their shattered nerves. Tonight, they must decide where on earth to go—whether to a sleepy country village, out onto the rolling sea, or up the quiet reaches of the River Thames.*\n\n* * *\n\nI agreed with George, and suggested that we should seek out some retired and old-world spot, far from the madding crowd, and dream away a sunny week among its drowsy lanes—some half-forgotten nook, hidden away by the fairies, out of reach of the noisy world—some quaint-perched eyrie on the cliffs of Time, from whence the surging waves of the nineteenth century would sound far-off and faint.\n\nHarris said he thought it would be humpy. He said he knew the sort of place I meant; where everybody went to bed at eight o'clock, and you couldn't get a *Referee* for love or money, and had to walk ten miles to get your baccy.\n\n\"No,\" said Harris, \"if you want rest and change, you can't beat a sea trip.\"\n\nI objected to the sea trip strongly. A sea trip does you good when you are going to have a couple of months of it, but, for a week, it is wicked.\n\nYou start on Monday with the idea implanted in your bosom that you are going to enjoy yourself. You wave an airy adieu to the boys on shore, light your biggest pipe, and swagger about the deck as if you were Captain Cook, Sir Francis Drake, and Christopher Columbus all rolled into one. On Tuesday, you wish you hadn't come. On Wednesday, Thursday, and Friday, you wish you were dead. On Saturday, you are able to swallow a little beef tea, and to sit up on deck, and answer with a wan, sweet smile when kind-hearted people ask you how you feel now. On Sunday, you begin to walk about again, and take solid food. And on Monday morning, as, with your bag and umbrella in your hand, you stand by the gunwale, waiting to step ashore, you begin to thoroughly like it.\n\nI remember my brother-in-law going for a short sea trip once, for the benefit of his health. He took a return berth from London to Liverpool; and when he got to Liverpool, the only thing he was anxious about was to sell that return ticket.\n\nIt was offered round the town at a tremendous reduction, so I am told; and was eventually sold for eighteenpence to a bilious-looking youth who had just been advised by his medical men to go to the sea-side, and take exercise.\n\n\"Sea-side!\" said my brother-in-law, pressing the ticket affectionately into his hand; \"why, you'll have enough to last you a lifetime; and as for exercise! why, you'll get more exercise, sitting down on that ship, than you would turning somersaults on dry land.\"\n\nHe himself—my brother-in-law—came back by train. He said the North-Western Railway was healthy enough for him.\n\n* * *\n\nAnother fellow I knew went for a week's voyage round the coast, and, before they started, the steward came to him to ask whether he would pay for each meal as he had it, or arrange beforehand for the whole series.\n\nThe steward recommended the latter course, as it would come so much cheaper. He said they would do him for the whole week at two pounds five. He said for breakfast there would be fish, followed by a grill. Lunch was at one, and consisted of four courses. Dinner at six—soup, fish, entree, joint, poultry, salad, sweets, cheese, and dessert. And a light meat supper at ten.\n\nMy friend thought he would close on the two-pound-five job (he is a hearty eater), and did so.\n\nLunch came just as they were off Sheerness. He didn't feel so hungry as he thought he should, and so contented himself with a bit of boiled beef, and some strawberries and cream. He pondered a good deal during the afternoon, and at one time it seemed to him that he had been eating nothing but boiled beef for weeks, and at other times it seemed that he must have been living on strawberries and cream for years.\n\nNeither the beef nor the strawberries and cream seemed happy, either—seemed discontented like.\n\nAt six, they came and told him dinner was ready. The announcement aroused no enthusiasm within him, but he felt that there was some of that two-pound-five to be worked off, and he held on to ropes and things and went down. A pleasant odour of onions and hot ham, mingled with fried fish and greens, greeted him at the bottom of the ladder; and then the steward came up with an oily smile, and said:\n\n\"What can I get you, sir?\"\n\n\"Get me out of this,\" was the feeble reply.\n\nAnd they ran him up quick, and propped him up, over to leeward, and left him.\n\nFor the next four days he lived a simple and blameless life on thin captain's biscuits (I mean that the biscuits were thin, not the captain) and soda-water; but, towards Saturday, he got uppish, and went in for weak tea and dry toast, and on Monday he was gorging himself on chicken broth. He left the ship on Tuesday, and as it steamed away from the landing-stage he gazed after it regretfully.\n\n\"There she goes,\" he said, \"there she goes, with two pounds' worth of food on board that belongs to me, and that I haven't had.\"\n\nHe said that if they had given him another day he thought he could have put it straight.\n\n* * *\n\nSo I set my face against the sea trip. Not, as I explained, upon my own account. I was never queer. But I was afraid for George. George said he should be all right, and would rather like it, but he would advise Harris and me not to think of it, as he felt sure we should both be ill. Harris said that, to himself, it was always a mystery how people managed to get sick at sea—said he thought people must do it on purpose, from affectation—said he had often wished to be, but had never been able.\n\nThen he told us anecdotes of how he had gone across the Channel when it was so rough that the passengers had to be tied into their berths, and he and the captain were the only two living souls on board who were not ill. Sometimes it was he and the second mate who were not ill; but it was generally he and one other man. If not he and another man, then it was he by himself.\n\nIt is a curious fact, but nobody ever is sea-sick—on land. At sea, you come across plenty of people very bad indeed, whole boat-loads of them; but I never met a man yet, on land, who had ever known at all what it was to be sea-sick. Where the thousands upon thousands of bad sailors that swarm in every ship hide themselves when they are on land is a mystery.\n\nIf most men were like a fellow I saw on the Yarmouth boat one day, I could account for the seeming enigma easily enough. It was just off Southend Pier, I recollect, and he was leaning out through one of the port-holes in a very dangerous position. I went up to him to try and save him.\n\n\"Hi! come further in,\" I said, shaking him by the shoulder. \"You'll be overboard.\"\n\n\"Oh my! I wish I was,\" was the only answer I could get; and there I had to leave him.\n\nThree weeks afterwards, I met him in the coffee-room of a Bath hotel, talking about his voyages, and explaining, with enthusiasm, how he loved the sea.\n\n\"Good sailor!\" he replied in answer to a mild young man's envious query; \"well, I did feel a little queer *once*, I confess. It was off Cape Horn. The vessel was wrecked the next morning.\"\n\nI said:\n\n\"Weren't you a little shaky by Southend Pier one day, and wanted to be thrown overboard?\"\n\n\"Southend Pier!\" he replied, with a puzzled expression.\n\n\"Yes; going down to Yarmouth, last Friday three weeks.\"\n\n\"Oh, ah—yes,\" he answered, brightening up; \"I remember now. I did have a headache that afternoon. It was the pickles, you know. They were the most disgraceful pickles I ever tasted in a respectable boat. Did *you* have any?\"\n\nFor myself, I have discovered an excellent preventive against sea-sickness, in balancing myself. You stand in the centre of the deck, and, as the ship heaves and pitches, you move your body about, so as to keep it always straight. When the front of the ship rises, you lean forward, till the deck almost touches your nose; and when its back end gets up, you lean backwards. This is all very well for an hour or two; but you can't balance yourself for a week.\n\n* * *\n\nGeorge said:\n\n\"Let's go up the river.\"\n\nHe said we should have fresh air, exercise and quiet; the constant change of scene would occupy our minds (including what there was of Harris's); and the hard work would give us a good appetite, and make us sleep well.\n\nHarris said he didn't think George ought to do anything that would have a tendency to make him sleepier than he always was, as it might be dangerous. He said he didn't very well understand how George was going to sleep any more than he did now, seeing that there were only twenty-four hours in each day, summer and winter alike; but thought that if he *did* sleep any more, he might just as well be dead, and so save his board and lodging.\n\nHarris said, however, that the river would suit him to a \"T.\" I don't know what a \"T\" is (except a sixpenny one, which includes bread-and-butter and cake *ad lib.*, and is cheap at the price, if you haven't had any dinner). It seems to suit everybody, however, which is greatly to its credit.\n\nIt suited me to a \"T\" too, and Harris and I both said it was a good idea of George's; and we said it in a tone that seemed to somehow imply that we were surprised that George should have come out so sensible.\n\nThe only one who was not struck with the suggestion was Montmorency. He never did care for the river, did Montmorency.\n\n\"It's all very well for you fellows,\" he says; \"you like it, but *I* don't. There's nothing for me to do. Scenery is not in my line, and I don't smoke. If I see a rat, you won't stop; and if I go to sleep, you get fooling about with the boat, and slop me overboard. If you ask me, I call the whole thing bally foolishness.\"\n\nWe were three to one, however, and the motion was carried.",
+      "wordCountEn": 1853,
+      "bilingualPayload": {
+        "book_slug": "ba-ga-cung-thuyen",
+        "episode_code": "02",
+        "title_vi": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+        "title_en": "Chapter I (Night B) — An Unusual Prescription and the Motion to Go Up the River",
+        "words_vi": 2839,
+        "words_en": 1906,
+        "paragraph_count": 45,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*Last evening we left our three overworked Londoners just after supper, solemnly convinced that only a complete change of air could save their shattered nerves. Tonight, they must decide where on earth to go—whether to a sleepy country village, out onto the rolling sea, or up the quiet reaches of the River Thames.*",
+            "vi": "*Đêm trước, chúng ta đã tạm chia tay ba chàng trai London vừa dùng xong bữa tối bít tết ngon lành mà vẫn đinh ninh hệ thần kinh của mình đang suy kiệt vì lao lực. Đêm nay, cuộc tranh luận bắt đầu nóng lên quanh câu hỏi đi đâu: về một xóm quê hẻo lánh, dong buồm ra biển khơi dập dềnh, hay xuôi mái chèo theo dòng sông Thames yên ả.*",
+            "words_en": 54,
+            "words_vi": 73
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "I agreed with George, and suggested that we should seek out some retired and old-world spot, far from the madding crowd, and dream away a sunny week among its drowsy lanes—some half-forgotten nook, hidden away by the fairies, out of reach of the noisy world—some quaint-perched eyrie on the cliffs of Time, from whence the surging waves of the nineteenth century would sound far-off and faint.",
+            "vi": "Tôi tán thành ý kiến của George và rủ cả nhóm tìm tới một miền quê cổ kính tách biệt đám đông xô bồ. Ở đó, chúng tôi sẽ mơ màng trôi qua một tuần đầy nắng giữa những con ngõ nhỏ lim dim ngái ngủ. Đó sẽ là một xó xỉnh êm đềm tưởng chừng đã bị lãng quên, được các nàng tiên giấu kín khỏi thế gian ồn ã. Một tổ chim cheo leo trên vách đá Thời Gian, nơi sóng gió xô bồ của thế kỷ mười chín vọng tới chỉ còn xa xăm và mờ nhạt.",
+            "words_en": 72,
+            "words_vi": 100
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "Harris said he thought it would be humpy. He said he knew the sort of place I meant; where everybody went to bed at eight o'clock, and you couldn't get a *Referee* for love or money, and had to walk ten miles to get your baccy.",
+            "vi": "Harris gạt phắt đi, bảo chốn ấy nghe đã thấy buồn thối ruột. Cậu ấy bảo mình lạ gì cái kiểu xó quê mà tôi vừa vẽ ra. Ở nơi đó cả làng kéo nhau đi ngủ từ tám giờ tối, đem vàng ra đổi cũng chẳng kiếm nổi tờ báo Chủ nhật Referee, còn muốn mua gói thuốc sợi thì phải cuốc bộ rạc cẳng mười dặm đường.",
+            "words_en": 48,
+            "words_vi": 69
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "\"No,\" said Harris, \"if you want rest and change, you can't beat a sea trip.\"",
+            "vi": "\"Không được đâu,\" Harris quả quyết, \"nếu muốn vừa nghỉ ngơi vừa đổi gió thì chẳng gì qua mặt nổi một chuyến đi biển.\"",
+            "words_en": 16,
+            "words_vi": 24
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "I objected to the sea trip strongly. A sea trip does you good when you are going to have a couple of months of it, but, for a week, it is wicked.",
+            "vi": "Tôi phản đối chuyện đi biển kịch liệt. Một chuyến hải hành tất nhiên rất tuyệt nếu bạn có hẳn đôi ba tháng lênh đênh, chứ đi biển chỉ vỏn vẹn một tuần lễ thì đúng là cực hình.",
+            "words_en": 32,
+            "words_vi": 39
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "You start on Monday with the idea implanted in your bosom that you are going to enjoy yourself. You wave an airy adieu to the boys on shore, light your biggest pipe, and swagger about the deck as if you were Captain Cook, Sir Francis Drake, and Christopher Columbus all rolled into one. On Tuesday, you wish you hadn't come. On Wednesday, Thursday, and Friday, you wish you were dead. On Saturday, you are able to swallow a little beef tea, and to sit up on deck, and answer with a wan, sweet smile when kind-hearted people ask you how you feel now. On Sunday, you begin to walk about again, and take solid food. And on Monday morning, as, with your bag and umbrella in your hand, you stand by the gunwale, waiting to step ashore, you begin to thoroughly like it.",
+            "vi": "Bạn bước xuống tàu vào sáng thứ Hai với niềm hăm hở phơi phới trong lồng ngực rằng mình sắp có một kỳ nghỉ ra trò. Bạn tiêu sái vẫy chào đám bạn trên bến rồi châm chiếc tẩu lớn nhất. Đoạn bạn ưỡn ngực sải bước dọc boong tàu oai vệ như thể Thuyền trưởng Cook, Đô đốc Francis Drake và Cô-lôm-bô cùng nhập làm một. Sang tới thứ Ba, bạn bắt đầu ước giá như mình đừng bước chân lên tàu. Suốt ba ngày thứ Tư, thứ Năm rồi thứ Sáu, bạn chỉ ước sao mình khuất núi quách đi cho nhẹ nợ. Tới thứ Bảy, bạn mới thều thào nuốt trôi đôi thìa nước cốt thịt bò và gượng ngồi dậy trên boong. Lúc ấy bạn mới đủ sức nở nụ cười nhợt nhạt hiền lành đáp lại mỗi khi có ai tốt bụng hỏi thăm xem hôm nay đỡ chưa. Chủ nhật, bạn mới lững chững tập đi lại và nhai được chút đồ ăn đặc. Để rồi sáng thứ Hai đầu tuần, đúng lúc tay xách túi tay cầm ô đứng sát mạn tàu chờ bước lên bờ, bạn mới bắt đầu thấy thích biển thật sự.",
+            "words_en": 145,
+            "words_vi": 204
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "I remember my brother-in-law going for a short sea trip once, for the benefit of his health. He took a return berth from London to Liverpool; and when he got to Liverpool, the only thing he was anxious about was to sell that return ticket.",
+            "vi": "Tôi còn nhớ ông anh rể tôi có dạo cũng làm một chuyến đi biển ngắn ngày để bồi bổ sức khỏe. Anh ấy mua vé giường nằm khứ hồi đi tàu thủy từ London tới cảng Liverpool. Thế mà vừa đặt chân lên bến Liverpool, nỗi bận tâm duy nhất trong đầu anh ấy là làm sao tống khứ được tấm vé chiều về cho khuất mắt.",
+            "words_en": 47,
+            "words_vi": 68
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "It was offered round the town at a tremendous reduction, so I am told; and was eventually sold for eighteenpence to a bilious-looking youth who had just been advised by his medical men to go to the sea-side, and take exercise.",
+            "vi": "Nghe đâu tấm vé ấy được rao bán khắp thành phố với mức hạ giá sập sàn. Rốt cuộc nó được nhượng lại với giá mười tám xu cho một cậu thanh niên mặt mũi xanh xao vừa được các thầy thuốc khuyên nên ra biển hít thở và tập thể dục.",
+            "words_en": 43,
+            "words_vi": 52
+          },
+          {
+            "type": "paragraph",
+            "index": 9,
+            "code_en": "P09",
+            "code_vi": "Đ09",
+            "en": "\"Sea-side!\" said my brother-in-law, pressing the ticket affectionately into his hand; \"why, you'll have enough to last you a lifetime; and as for exercise! why, you'll get more exercise, sitting down on that ship, than you would turning somersaults on dry land.\"",
+            "vi": "\"Ra biển ấy à!\" ông anh rể tôi vừa trìu mến dúi tấm vé vào lòng bàn tay cậu trai trẻ vừa bảo. \"Cậu sẽ được hưởng gió biển đủ dùng cho cả một đời người luôn. Còn nói về tập thể dục thì cậu chỉ việc ngồi im một chỗ trên con tàu đó thôi cũng được vận động nhiều hơn nhào lộn trên đất liền rồi!\"",
+            "words_en": 47,
+            "words_vi": 68
+          },
+          {
+            "type": "paragraph",
+            "index": 10,
+            "code_en": "P10",
+            "code_vi": "Đ10",
+            "en": "He himself—my brother-in-law—came back by train. He said the North-Western Railway was healthy enough for him.",
+            "vi": "Còn bản thân ông anh rể tôi thì mua vé tàu hỏa đi về. Anh ấy tuyên bố tuyến đường sắt Tây Bắc đã là quá đủ lành mạnh cho sức khỏe của anh rồi.",
+            "words_en": 21,
+            "words_vi": 35
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 11,
+            "code_en": "P11",
+            "code_vi": "Đ11",
+            "en": "Another fellow I knew went for a week's voyage round the coast, and, before they started, the steward came to him to ask whether he would pay for each meal as he had it, or arrange beforehand for the whole series.",
+            "vi": "Một anh bạn khác của tôi cũng từng mua vé đi tàu thủy vòng quanh bờ biển một tuần lễ. Trước giờ nhổ neo, tay tiếp viên trưởng trên tàu tìm tới hỏi xem anh ấy muốn ăn bữa nào trả tiền bữa nấy hay đóng tiền trọn gói trước cho cả chuyến đi.",
+            "words_en": 42,
+            "words_vi": 54
+          },
+          {
+            "type": "paragraph",
+            "index": 12,
+            "code_en": "P12",
+            "code_vi": "Đ12",
+            "en": "The steward recommended the latter course, as it would come so much cheaper. He said they would do him for the whole week at two pounds five. He said for breakfast there would be fish, followed by a grill. Lunch was at one, and consisted of four courses. Dinner at six—soup, fish, entree, joint, poultry, salad, sweets, cheese, and dessert. And a light meat supper at ten.",
+            "vi": "Tay tiếp viên hết lời khuyên nên chọn gói trả trước vì tính ra rẻ hơn nhiều. Ông ta bảo nhà tàu chỉ tính trọn gói cả tuần có hai bảng năm si-linh thôi. Bữa sáng sẽ có cá tươi rồi tới món nướng. Bữa trưa dọn lúc một giờ gồm bốn món đàng hoàng. Bữa tối lúc sáu giờ chiều thì đủ cả súp, cá, món khai vị, thịt tảng quay, gà vịt, rau trộn, bánh ngọt, phô mai và hoa quả tráng miệng. Đêm mười giờ lại có thêm một bữa ăn khuya nhẹ bằng thịt nguội.",
+            "words_en": 68,
+            "words_vi": 100
+          },
+          {
+            "type": "paragraph",
+            "index": 13,
+            "code_en": "P13",
+            "code_vi": "Đ13",
+            "en": "My friend thought he would close on the two-pound-five job (he is a hearty eater), and did so.",
+            "vi": "Anh bạn tôi vốn có tâm hồn ăn uống khỏe khoắn nên nhẩm tính thấy món hời hai bảng năm si-linh này quá ổn, bèn gật đầu chốt ngay lập tức.",
+            "words_en": 20,
+            "words_vi": 32
+          },
+          {
+            "type": "paragraph",
+            "index": 14,
+            "code_en": "P14",
+            "code_vi": "Đ14",
+            "en": "Lunch came just as they were off Sheerness. He didn't feel so hungry as he thought he should, and so contented himself with a bit of boiled beef, and some strawberries and cream. He pondered a good deal during the afternoon, and at one time it seemed to him that he had been eating nothing but boiled beef for weeks, and at other times it seemed that he must have been living on strawberries and cream for years.",
+            "vi": "Bữa trưa đầu tiên được dọn ra đúng lúc con tàu vừa lướt qua mũi biển Sheerness. Chẳng hiểu sao anh ấy thấy bụng dạ không đói như mình tưởng, đành ăn cầm chừng một miếng thịt bò luộc kèm ít dâu tây trộn kem tươi. Suốt buổi chiều hôm ấy, anh ngồi trầm tư suy ngẫm rất lung. Có lúc anh cảm thấy hình như suốt mấy tuần ròng mình chẳng ăn gì ngoài thịt bò luộc; lúc khác lại thấy dường như mình đã phải sống bằng dâu tây trộn kem ròng rã mấy năm trời rồi.",
+            "words_en": 79,
+            "words_vi": 99
+          },
+          {
+            "type": "paragraph",
+            "index": 15,
+            "code_en": "P15",
+            "code_vi": "Đ15",
+            "en": "Neither the beef nor the strawberries and cream seemed happy, either—seemed discontented like.",
+            "vi": "Cả thịt bò luộc lẫn dâu tây trộn kem xem chừng cũng chẳng vui vẻ gì — cứ lục đục bất mãn thế nào ấy.",
+            "words_en": 14,
+            "words_vi": 24
+          },
+          {
+            "type": "paragraph",
+            "index": 16,
+            "code_en": "P16",
+            "code_vi": "Đ16",
+            "en": "At six, they came and told him dinner was ready. The announcement aroused no enthusiasm within him, but he felt that there was some of that two-pound-five to be worked off, and he held on to ropes and things and went down. A pleasant odour of onions and hot ham, mingled with fried fish and greens, greeted him at the bottom of the ladder; and then the steward came up with an oily smile, and said:",
+            "vi": "Đúng sáu giờ chiều, người ta lên báo bữa tối đã dọn sẵn sàng. Lời thông báo ấy chẳng khơi dậy chút hào hứng nào trong lòng anh bạn tôi. Nhưng nghĩ tới món tiền hai bảng năm si-linh trót đóng vẫn chưa gỡ lại được bao nhiêu, anh bèn nghiến răng vịn dây thừng cùng tay vịn cầu thang lần mò đi xuống. Vừa đặt chân tới chân thang dưới hầm tàu, một luồng mùi nồng nặc của hành tây và giăm bông nóng quyện lẫn cá rán mỡ cùng rau cải luộc đã ập thẳng vào mũi anh. Ngay lúc ấy, tay tiếp viên trưởng nở nụ cười bóng bẩy bước tới đon đả hỏi:",
+            "words_en": 78,
+            "words_vi": 118
+          },
+          {
+            "type": "paragraph",
+            "index": 17,
+            "code_en": "P17",
+            "code_vi": "Đ17",
+            "en": "\"What can I get you, sir?\"",
+            "vi": "\"Thưa quý ngài, tôi có thể lấy món gì phục vụ ngài ạ?\"",
+            "words_en": 6,
+            "words_vi": 13
+          },
+          {
+            "type": "paragraph",
+            "index": 18,
+            "code_en": "P18",
+            "code_vi": "Đ18",
+            "en": "\"Get me out of this,\" was the feeble reply.",
+            "vi": "\"Lấy giùm cái thân tôi ra khỏi chỗ này ngay,\" anh bạn tôi thều thào đáp.",
+            "words_en": 9,
+            "words_vi": 16
+          },
+          {
+            "type": "paragraph",
+            "index": 19,
+            "code_en": "P19",
+            "code_vi": "Đ19",
+            "en": "And they ran him up quick, and propped him up, over to leeward, and left him.",
+            "vi": "Thế là người ta vội vàng dìu anh chạy vọt lên boong, đặt anh ngồi dựa vào mạn tàu khuất gió rồi để mặc anh ở đó.",
+            "words_en": 16,
+            "words_vi": 27
+          },
+          {
+            "type": "paragraph",
+            "index": 20,
+            "code_en": "P20",
+            "code_vi": "Đ20",
+            "en": "For the next four days he lived a simple and blameless life on thin captain's biscuits (I mean that the biscuits were thin, not the captain) and soda-water; but, towards Saturday, he got uppish, and went in for weak tea and dry toast, and on Monday he was gorging himself on chicken broth. He left the ship on Tuesday, and as it steamed away from the landing-stage he gazed after it regretfully.",
+            "vi": "Suốt bốn ngày ròng rã tiếp theo, anh bạn tôi sống một cuộc đời thanh đạm không tì vết chỉ với bánh quy mỏng loại đi biển cùng nước sô-đa lạt. Dĩ nhiên ý tôi là miếng bánh quy mỏng dính chứ không phải ông thuyền trưởng mỏng dính đâu nhé. Mãi tới chiều thứ Bảy anh mới lấy lại được chút khí phách để nhấp trà loãng với bánh mì nướng khô, và sang thứ Hai thì chén tì tì từng bát nước súp gà. Sáng thứ Ba anh rời tàu lên bến, đứng trên cầu cảng nhìn theo làn khói con tàu xa dần bằng ánh mắt tiếc nuối khôn nguôi.",
+            "words_en": 75,
+            "words_vi": 114
+          },
+          {
+            "type": "paragraph",
+            "index": 21,
+            "code_en": "P21",
+            "code_vi": "Đ21",
+            "en": "\"There she goes,\" he said, \"there she goes, with two pounds' worth of food on board that belongs to me, and that I haven't had.\"",
+            "vi": "\"Kìa, nó đi mất rồi,\" anh ngậm ngùi than thở. \"Con tàu mang theo ngót nghét hai bảng Anh tiền đồ ăn thuộc quyền sở hữu của tôi mà tôi chưa kịp đụng đũa đã chạy mất rồi.\"",
+            "words_en": 26,
+            "words_vi": 38
+          },
+          {
+            "type": "paragraph",
+            "index": 22,
+            "code_en": "P22",
+            "code_vi": "Đ22",
+            "en": "He said that if they had given him another day he thought he could have put it straight.",
+            "vi": "Anh ấy quả quyết rằng giá nhà tàu cho anh thêm đúng một ngày nữa thôi thì anh đã có thể ăn gỡ hòa vốn ngon lành.",
+            "words_en": 18,
+            "words_vi": 27
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 23,
+            "code_en": "P23",
+            "code_vi": "Đ23",
+            "en": "So I set my face against the sea trip. Not, as I explained, upon my own account. I was never queer. But I was afraid for George. George said he should be all right, and would rather like it, but he would advise Harris and me not to think of it, as he felt sure we should both be ill. Harris said that, to himself, it was always a mystery how people managed to get sick at sea—said he thought people must do it on purpose, from affectation—said he had often wished to be, but had never been able.",
+            "vi": "Bởi vậy, tôi kiên quyết lắc đầu trước ý định đi biển. Tất nhiên, như tôi đã giải thích rõ với hai bạn, tôi phản đối chẳng phải vì lo cho bản thân mình. Tôi thì đời nào biết say sóng là gì. Nhưng tôi lo là lo cho George kia. George liền đáp rằng cậu ấy đi biển khỏe re, thậm chí còn khoái là đằng khác, chỉ khuyên Harris và tôi đừng dại mà mơ tưởng tới biển khơi kẻo cả hai đứa chắc chắn sẽ nằm bẹp cho mà xem. Đến lượt Harris thì cậu ấy tuyên bố rằng chuyện thiên hạ xoay xở thế nào mà say sóng được trên biển mãi mãi là một bí ẩn không lời giải. Cậu ấy nghi người ta cố tình giả vờ say sóng để làm điệu thôi, chứ chính cậu nhiều phen cũng ước được thử cảm giác say sóng một lần cho biết mà chẳng tài nào say nổi.",
+            "words_en": 101,
+            "words_vi": 162
+          },
+          {
+            "type": "paragraph",
+            "index": 24,
+            "code_en": "P24",
+            "code_vi": "Đ24",
+            "en": "Then he told us anecdotes of how he had gone across the Channel when it was so rough that the passengers had to be tied into their berths, and he and the captain were the only two living souls on board who were not ill. Sometimes it was he and the second mate who were not ill; but it was generally he and one other man. If not he and another man, then it was he by himself.",
+            "vi": "Rồi cậu ấy hào hứng kể một tràng giai thoại hồi đi tàu vượt eo biển Manche giữa cơn bão lớn đến mức hành khách phải lấy dây chằng chặt người vào giường tầng. Ấy thế mà trên suốt con tàu hôm ấy chỉ còn đúng hai sinh linh không hề hấn gì là cậu ấy với ông thuyền trưởng. Có chuyến khác thì chỉ có cậu ấy với ông phó tàu trụ vững; tóm lại lần nào cũng chỉ có cậu ấy và đúng một người nữa không say. Còn nếu không phải cậu ấy cùng một người nữa, thì tức là chỉ có một mình cậu ấy tỉnh táo trên cả con tàu.",
+            "words_en": 78,
+            "words_vi": 115
+          },
+          {
+            "type": "paragraph",
+            "index": 25,
+            "code_en": "P25",
+            "code_vi": "Đ25",
+            "en": "It is a curious fact, but nobody ever is sea-sick—on land. At sea, you come across plenty of people very bad indeed, whole boat-loads of them; but I never met a man yet, on land, who had ever known at all what it was to be sea-sick. Where the thousands upon thousands of bad sailors that swarm in every ship hide themselves when they are on land is a mystery.",
+            "vi": "Nghĩ cũng lạ thật, ở trên đất liền tuyệt nhiên chẳng bao giờ có ai bị say sóng cả. Ra ngoài khơi thì bạn gặp người say sóng la liệt khắp nơi, say nguyên cả thuyền này sang thuyền khác. Ấy thế mà khi đứng trên mặt đất vững chãi, từ bé tới giờ tôi chưa từng gặp một người nào thừa nhận mình từng biết mùi say sóng là gì. Hàng vạn vị hành khách mật xanh mật vàng trên các chuyến tàu thủy kia đã trốn đi đằng nào ngay khi bước lên đất liền vẫn luôn là một bí ẩn lớn.",
+            "words_en": 74,
+            "words_vi": 104
+          },
+          {
+            "type": "paragraph",
+            "index": 26,
+            "code_en": "P26",
+            "code_vi": "Đ26",
+            "en": "If most men were like a fellow I saw on the Yarmouth boat one day, I could account for the seeming enigma easily enough. It was just off Southend Pier, I recollect, and he was leaning out through one of the port-holes in a very dangerous position. I went up to him to try and save him.",
+            "vi": "Nếu phần đông cánh đàn ông đều giống một vị khách mà tôi từng bắt gặp trên chuyến tàu đi cảng Yarmouth dạo nọ, thì câu đố hóc búa ấy giải thích dễ ợt thôi. Tôi nhớ hôm ấy tàu mới vừa rời cầu cảng Southend chưa bao lâu, tôi đã thấy anh chàng nhoài hẳn nửa người ra ngoài ô cửa sổ tròn bên mạn tàu ở một tư thế hết sức chênh vênh nguy hiểm. Tôi vội vã chạy tới định cứu anh ta.",
+            "words_en": 58,
+            "words_vi": 86
+          },
+          {
+            "type": "paragraph",
+            "index": 27,
+            "code_en": "P27",
+            "code_vi": "Đ27",
+            "en": "\"Hi! come further in,\" I said, shaking him by the shoulder. \"You'll be overboard.\"",
+            "vi": "\"Này anh ơi! Lùi vào trong đi chứ,\" tôi vừa lay vai anh ta vừa gọi lớn. \"Chồm thế có ngày rơi tọt xuống biển bây giờ!\"",
+            "words_en": 15,
+            "words_vi": 27
+          },
+          {
+            "type": "paragraph",
+            "index": 28,
+            "code_en": "P28",
+            "code_vi": "Đ28",
+            "en": "\"Oh my! I wish I was,\" was the only answer I could get; and there I had to leave him.",
+            "vi": "\"Trời đất ơi, tôi cũng chỉ mong rơi quách xuống dưới ấy cho xong!\" — đó là câu trả lời duy nhất tôi nhận lại được, nên tôi đành lặng lẽ rút lui để anh ta yên.",
+            "words_en": 20,
+            "words_vi": 36
+          },
+          {
+            "type": "paragraph",
+            "index": 29,
+            "code_en": "P29",
+            "code_vi": "Đ29",
+            "en": "Three weeks afterwards, I met him in the coffee-room of a Bath hotel, talking about his voyages, and explaining, with enthusiasm, how he loved the sea.",
+            "vi": "Ba tuần lễ sau, tôi tình cờ gặp lại đúng anh chàng ấy trong phòng điểm tâm của một khách sạn ở thị trấn nghỉ dưỡng Bath. Anh ta đang say sưa kể chuyện hải hành và hào hứng giảng giải cho mọi người xung quanh nghe tình yêu nồng cháy của mình dành cho biển cả.",
+            "words_en": 27,
+            "words_vi": 57
+          },
+          {
+            "type": "paragraph",
+            "index": 30,
+            "code_en": "P30",
+            "code_vi": "Đ30",
+            "en": "\"Good sailor!\" he replied in answer to a mild young man's envious query; \"well, I did feel a little queer *once*, I confess. It was off Cape Horn. The vessel was wrecked the next morning.\"",
+            "vi": "\"Chịu sóng giỏi ấy à!\" anh ta hãnh diện đáp lời câu hỏi đầy ngưỡng mộ của một cậu trai trẻ hiền lành ngồi đối diện; \"thú thật cả đời tôi cũng từng thấy hơi nôn nao *đúng một lần*. Hôm ấy tàu đang vòng qua mũi Sừng Nam Mỹ giữa bão tố. Sáng hôm sau thì con tàu vỡ tan tành luôn.\"",
+            "words_en": 36,
+            "words_vi": 63
+          },
+          {
+            "type": "paragraph",
+            "index": 31,
+            "code_en": "P31",
+            "code_vi": "Đ31",
+            "en": "I said:",
+            "vi": "Tôi bèn góp chuyện:",
+            "words_en": 2,
+            "words_vi": 4
+          },
+          {
+            "type": "paragraph",
+            "index": 32,
+            "code_en": "P32",
+            "code_vi": "Đ32",
+            "en": "\"Weren't you a little shaky by Southend Pier one day, and wanted to be thrown overboard?\"",
+            "vi": "\"Thế chẳng phải hôm nọ đi ngang cầu tàu Southend anh cũng hơi chao đảo và chỉ mong được ném quách xuống biển hay sao?\"",
+            "words_en": 17,
+            "words_vi": 25
+          },
+          {
+            "type": "paragraph",
+            "index": 33,
+            "code_en": "P33",
+            "code_vi": "Đ33",
+            "en": "\"Southend Pier!\" he replied, with a puzzled expression.",
+            "vi": "\"Cầu tàu Southend nào cơ?\" anh ta nhíu mày đáp bằng vẻ mặt ngơ ngác hết cỡ.",
+            "words_en": 8,
+            "words_vi": 17
+          },
+          {
+            "type": "paragraph",
+            "index": 34,
+            "code_en": "P34",
+            "code_vi": "Đ34",
+            "en": "\"Yes; going down to Yarmouth, last Friday three weeks.\"",
+            "vi": "\"Thì chuyến tàu xuôi về Yarmouth chiều thứ Sáu cách đây ba tuần ấy.\"",
+            "words_en": 9,
+            "words_vi": 14
+          },
+          {
+            "type": "paragraph",
+            "index": 35,
+            "code_en": "P35",
+            "code_vi": "Đ35",
+            "en": "\"Oh, ah—yes,\" he answered, brightening up; \"I remember now. I did have a headache that afternoon. It was the pickles, you know. They were the most disgraceful pickles I ever tasted in a respectable boat. Did *you* have any?\"",
+            "vi": "\"À, ồ — phải rồi!\" mặt anh ta bỗng bừng sáng hẳn lên; \"tôi nhớ ra rồi. Đúng là chiều hôm ấy tôi có bị nhức đầu thật. Toàn tại mấy lọ dưa chuột muối cả đấy, anh tính xem. Đời thuở nhà ai một con tàu tử tế mà lại đem đãi khách thứ dưa muối tệ hại mất mặt đến thế cơ chứ. Hôm ấy *anh* có trót ăn miếng nào không?\"",
+            "words_en": 40,
+            "words_vi": 73
+          },
+          {
+            "type": "paragraph",
+            "index": 36,
+            "code_en": "P36",
+            "code_vi": "Đ36",
+            "en": "For myself, I have discovered an excellent preventive against sea-sickness, in balancing myself. You stand in the centre of the deck, and, as the ship heaves and pitches, you move your body about, so as to keep it always straight. When the front of the ship rises, you lean forward, till the deck almost touches your nose; and when its back end gets up, you lean backwards. This is all very well for an hour or two; but you can't balance yourself for a week.",
+            "vi": "Riêng về phần mình, tôi đã tự phát minh ra một tuyệt chiêu phòng chống say sóng cực kỳ hiệu nghiệm nhờ nghệ thuật giữ thăng bằng cơ thể. Bạn cứ đứng thẳng ngay chính giữa boong tàu; mỗi khi con tàu nhồi lên hay chúi xuống, bạn chủ động nghiêng người ngược lại sao cho thân mình lúc nào cũng giữ thẳng đứng với mặt đất. Khi mũi tàu hếch vọt lên cao, bạn rướn người đổ gập về phía trước tới sát mức mặt sàn gỗ suýt chạm chóp mũi; còn khi đuôi tàu chổng ngược lên, bạn lại ngả rạp lưng ra đằng sau. Bí quyết này áp dụng trong một hai tiếng đồng hồ đầu tiên thì tuyệt diệu vô cùng; chỉ có điều bạn chẳng thể đứng uốn dẻo giữ thăng bằng như thế suốt cả một tuần lễ được.",
+            "words_en": 87,
+            "words_vi": 145
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 37,
+            "code_en": "P37",
+            "code_vi": "Đ37",
+            "en": "George said:",
+            "vi": "Đúng lúc ấy, George lên tiếng:",
+            "words_en": 2,
+            "words_vi": 6
+          },
+          {
+            "type": "paragraph",
+            "index": 38,
+            "code_en": "P38",
+            "code_vi": "Đ38",
+            "en": "\"Let's go up the river.\"",
+            "vi": "\"Hay là tụi mình chèo thuyền ngược dòng sông Thames đi.\"",
+            "words_en": 6,
+            "words_vi": 11
+          },
+          {
+            "type": "paragraph",
+            "index": 39,
+            "code_en": "P39",
+            "code_vi": "Đ39",
+            "en": "He said we should have fresh air, exercise and quiet; the constant change of scene would occupy our minds (including what there was of Harris's); and the hard work would give us a good appetite, and make us sleep well.",
+            "vi": "Cậu ấy phân tích rằng lên sông chúng tôi sẽ có trọn không khí trong lành, vận động vừa sức và không gian tĩnh lặng. Cảnh sắc đôi bờ đổi mới liên tục sẽ giúp đầu óc cả bọn khuây khỏa — kể cả chút ít đầu óc hiện có của Harris. Còn việc chèo thuyền chăm chỉ sẽ giúp chúng tôi ăn ngon và ngủ thật say.",
+            "words_en": 41,
+            "words_vi": 67
+          },
+          {
+            "type": "paragraph",
+            "index": 40,
+            "code_en": "P40",
+            "code_vi": "Đ40",
+            "en": "Harris said he didn't think George ought to do anything that would have a tendency to make him sleepier than he always was, as it might be dangerous. He said he didn't very well understand how George was going to sleep any more than he did now, seeing that there were only twenty-four hours in each day, summer and winter alike; but thought that if he *did* sleep any more, he might just as well be dead, and so save his board and lodging.",
+            "vi": "Harris lập tức châm chọc rằng George đừng nên dính vào bất cứ hoạt động nào làm cậu ấy buồn ngủ thêm kẻo nguy hiểm tới tính mạng chứ chẳng chơi. Harris không tài nào hiểu nổi George định ngủ thêm bằng cách nào khi một ngày dù đông hay hạ cũng chỉ có đúng hai mươi tư tiếng đồng hồ. Còn nếu quả thực George vẫn *ngủ thêm* được nữa, thì chi bằng cậu ấy quy tiên luôn cho đỡ tốn tiền cơm trọ hằng tháng.",
+            "words_en": 87,
+            "words_vi": 87
+          },
+          {
+            "type": "paragraph",
+            "index": 41,
+            "code_en": "P41",
+            "code_vi": "Đ41",
+            "en": "Harris said, however, that the river would suit him to a \"T.\" I don't know what a \"T\" is (except a sixpenny one, which includes bread-and-butter and cake *ad lib.*, and is cheap at the price, if you haven't had any dinner). It seems to suit everybody, however, which is greatly to its credit.",
+            "vi": "Tuy vậy, Harris vẫn gật gù công nhận rằng chuyến đi sông này hợp với cậu ấy đúng đến từng chữ \"Tê\". Cái chữ cái ấy trong tiếng Anh đọc lên nghe chẳng khác nào bữa trà chiều sáu xu có bánh mì phết bơ với bánh ngọt ăn thỏa thích — một món quá hời nếu buổi trưa bạn chưa kịp ăn gì. Chẳng rõ cái chữ \"Tê\" ấy mặt mũi tròn méo ra sao mà xem chừng nó làm vừa lòng tất thảy thiên hạ, kể cũng đáng khen cho nó thật.",
+            "words_en": 58,
+            "words_vi": 93
+          },
+          {
+            "type": "paragraph",
+            "index": 42,
+            "code_en": "P42",
+            "code_vi": "Đ42",
+            "en": "It suited me to a \"T\" too, and Harris and I both said it was a good idea of George's; and we said it in a tone that seemed to somehow imply that we were surprised that George should have come out so sensible.",
+            "vi": "Chuyến đi sông ấy cũng hợp với tôi đến từng chữ \"Tê\" như thế. Cả Harris lẫn tôi đều đồng thanh khen sáng kiến của George thật tuyệt vời, lại còn khen bằng cái giọng ngầm kinh ngạc vì không ngờ có ngày George thốt ra được một ý tưởng khôn ngoan đến vậy.",
+            "words_en": 45,
+            "words_vi": 54
+          },
+          {
+            "type": "paragraph",
+            "index": 43,
+            "code_en": "P43",
+            "code_vi": "Đ43",
+            "en": "The only one who was not struck with the suggestion was Montmorency. He never did care for the river, did Montmorency.",
+            "vi": "Nhân vật duy nhất trong phòng không mảy may rung động trước đề xuất ấy là chú chó Montmorency. Xưa nay Montmorency vốn chẳng ưa gì chuyện sông nước cả.",
+            "words_en": 21,
+            "words_vi": 30
+          },
+          {
+            "type": "paragraph",
+            "index": 44,
+            "code_en": "P44",
+            "code_vi": "Đ44",
+            "en": "\"It's all very well for you fellows,\" he says; \"you like it, but *I* don't. There's nothing for me to do. Scenery is not in my line, and I don't smoke. If I see a rat, you won't stop; and if I go to sleep, you get fooling about with the boat, and slop me overboard. If you ask me, I call the whole thing bally foolishness.\"",
+            "vi": "Ánh mắt lườm ngang của cậu chàng như muốn nói thẳng vào mặt chúng tôi: \"Mấy cái trò ấy hợp với các anh thôi; các anh khoái chứ *tôi* thì chịu. Lên thuyền tôi có việc gì để làm đâu. Ngắm cảnh đẹp không phải sở trường của tôi, mà hút tẩu tôi cũng chẳng màng. Nhỡ tôi đánh hơi thấy con chuột cống trên bờ thì đời nào các anh chịu dừng thuyền. Còn hễ tôi vừa khoanh tròn thiu thiu ngủ là các anh lại lắc lư đùa nghịch rồi hất tọt tôi xuống lòng sông. Nếu hỏi ý kiến tôi, thì cả cái kế hoạch này chỉ là một trò ngớ ngẩn hết chỗ nói.\"",
+            "words_en": 72,
+            "words_vi": 118
+          },
+          {
+            "type": "paragraph",
+            "index": 45,
+            "code_en": "P45",
+            "code_vi": "Đ45",
+            "en": "We were three to one, however, and the motion was carried.",
+            "vi": "Thế nhưng biểu quyết trong phòng đã ngã ngũ với tỷ số ba phiếu thuận thắng một phiếu chống, và bản kiến nghị lên đường ra sông chính thức được thông qua.",
+            "words_en": 11,
+            "words_vi": 32
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 2,
+      "status": "published",
+      "publishedAt": "2026-12-09T17:27:07.176Z",
+      "createdAt": "2026-12-09T17:27:07.176Z",
+      "updatedAt": "2026-12-09T17:27:07.176Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "VIII.1"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
     }
   ],
   "audioTracks": [
@@ -11778,6 +12308,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-09T17:27:03.776Z"
+    },
+    {
+      "id": "09fc29fb-688b-40be-874c-d14665e1aff1",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 955,
+      "fileSizeBytes": 8035867,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T17:27:07.176Z"
+    },
+    {
+      "id": "ed015599-030e-41c7-a52d-66d80d503a2f",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-en-british-george",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_George_48kHz.mp3",
+      "durationSeconds": 714,
+      "fileSizeBytes": 5715528,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T17:27:07.176Z"
     }
   ],
   "illustrations": [
@@ -14443,10 +14997,22 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-09T17:27:03.694Z"
+      "lastUsedAt": "2026-12-09T17:27:07.094Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "0f218f2c-6585-466f-9c6c-ced5151be51b",
+      "timestamp": "2026-12-09T17:27:07.176Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "02",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
     {
       "id": "48d8eda4-5873-4ebc-87bd-7acf4f4c01e2",
       "timestamp": "2026-12-09T17:27:03.776Z",
@@ -14457,7 +15023,8 @@
       "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "d209c626-c0f3-42d4-a8ad-e53c0c081306",
@@ -15068,21 +15635,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "307aaa76-f471-4d10-a552-4f57b80c2863",
-      "timestamp": "2026-12-08T01:49:08.561Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [
-        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
