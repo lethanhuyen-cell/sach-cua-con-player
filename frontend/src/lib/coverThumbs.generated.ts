@@ -134,6 +134,9 @@ export const COVER_THUMB_MAP: Record<string, string> = {
 
 export function resolveThumbUrl(src?: string | null): string {
   if (!src) return '';
-  const clean = src.split('?')[0];
-  return COVER_THUMB_MAP[clean] || src;
+  const qIdx = src.indexOf('?');
+  const clean = qIdx >= 0 ? src.slice(0, qIdx) : src;
+  const query = qIdx >= 0 ? src.slice(qIdx) : '';
+  const mapped = COVER_THUMB_MAP[clean];
+  return mapped ? `${mapped}${query}` : src;
 }
