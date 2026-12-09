@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T20:23:27.731Z",
+  "exportedAt": "2026-12-09T20:23:28.977Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -15429,7 +15429,8 @@
       "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "c492c629-62b4-4573-b010-b8eddad782a5",
