@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T18:11:27.126Z",
+  "exportedAt": "2026-12-09T18:11:34.088Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9938,7 +9938,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:11.120Z",
       "createdAt": "2026-12-07T16:55:11.120Z",
-      "updatedAt": "2026-12-08T06:59:42.740Z",
+      "updatedAt": "2026-12-09T18:11:34.078Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -12270,18 +12270,6 @@
       "updatedAt": "2026-12-08T06:49:34.689Z"
     },
     {
-      "id": "dc082fd8-e411-4af9-b0dd-d3d0a0d52c09",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "voiceProfileId": "voice-thien-minh",
-      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz_64883f3b.mp3",
-      "durationSeconds": 659,
-      "fileSizeBytes": 6657992,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-08T06:59:42.740Z"
-    },
-    {
       "id": "8d1fea57-e309-417a-80a0-0694d980098d",
       "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12544,6 +12532,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T18:11:27.117Z"
+    },
+    {
+      "id": "cf890231-3138-4105-900a-e2b664929d24",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 849,
+      "fileSizeBytes": 7133090,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T18:11:34.078Z"
     }
   ],
   "illustrations": [
@@ -14812,6 +14812,10 @@
     {
       "url": "/audio/nhung-khuc-quanh-lich-su/LS-01_Thien_Minh_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-11T18:11:23.847Z"
+    },
+    {
+      "url": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Minh_48kHz_64883f3b.mp3",
+      "scheduledDeleteAfter": "2026-12-11T18:11:34.088Z"
     }
   ],
   "studioBindings": [
@@ -15136,7 +15140,7 @@
       "tokenHash": "0daf242e008cfc074b8c35086669cb976b313d92fb718b16b504f7cd53b0640e",
       "tokenPreview": "dms_the-gioi...f3b0",
       "createdAt": "2026-12-07T08:07:25.055Z",
-      "lastUsedAt": "2026-12-08T09:50:00.440Z"
+      "lastUsedAt": "2026-12-09T18:11:34.041Z"
     },
     {
       "id": "24dab5d7-11d8-4410-9973-f90f1df9a740",
@@ -15195,6 +15199,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "d94e6a80-306e-4615-a685-f90ce127c94e",
+      "timestamp": "2026-12-09T18:11:34.078Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-that-ky-quac",
+      "episodeCode": "01",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "869b289e-cde1-4976-9413-e5e690029fc2",
       "timestamp": "2026-12-09T18:11:27.117Z",
       "source": "cli",
@@ -15219,7 +15235,8 @@
       "warnings": [
         "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": false
     },
     {
       "id": "f411ce80-703d-4784-87b9-9ba8cd7815e9",
@@ -15821,19 +15838,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
-    },
-    {
-      "id": "2b7b76ee-7d1c-4571-8282-ff894d099646",
-      "timestamp": "2026-12-08T07:12:57.521Z",
-      "source": "cli",
-      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
-      "episodeCode": "01",
-      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
-      "title": "Cỗ Máy Antikythera Dưới Xác Tàu Đắm Hy Lạp — Máy Tính Cơ Khí Bánh Răng Hai Nghìn Năm Tuổi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
     }
   ]
 }
