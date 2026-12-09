@@ -8,6 +8,7 @@ import { formatClock, formatReaderVoiceLabel } from '@/lib/presets';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
 import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
+import { BackToTopButton, useTrackLibraryRoute } from '@/components/ui/EditorialPageNav';
 import {
   BasketIcon,
   BookmarkIcon,
@@ -30,6 +31,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || '/';
   const router = useRouter();
   const {
+    books,
     activeBook,
     activeEpisode,
     activeTrack,
@@ -67,6 +69,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     dismissInAppBrowserAudioHint,
     retryPlayback
   } = useLibraryPlayer();
+
+  useTrackLibraryRoute(books);
 
   // Genuine 2-second press-and-hold Kid Lock unlock
   const [unlockProgress, setUnlockProgress] = useState(0);
@@ -199,7 +203,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       >
         <div className="flex-1 flex flex-col">{children}</div>
         {!isAdminRoute && !isEpisodeReaderRoute && !isAtClosedGate && (
-          <footer className="px-4 pt-3 pb-4 text-center">
+          <footer className="px-4 md:px-6 pt-4 pb-5 flex flex-col items-center gap-2.5 text-center">
+            <BackToTopButton />
             <p className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
               Copyright &copy; Nancy &amp; Liti
             </p>

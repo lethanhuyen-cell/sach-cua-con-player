@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { BookCover } from '@/components/ui/BookCover';
+import { SmartBackBar } from '@/components/ui/EditorialPageNav';
 import {
   BasketIcon,
   BookmarkIcon,
@@ -214,7 +215,8 @@ export default function LibraryCabinetsPage() {
         }
       />
 
-      <div className="px-4 md:px-6 pt-5 md:pt-7">
+      <div className="px-4 md:px-6 pt-3 md:pt-4">
+        <SmartBackBar fallbackHref="/" fallbackLabel="Về Sảnh" className="mb-1.5" />
         {/* Đầu trang tối giản: Tiêu đề 1 dòng + 1 thanh lọc mảnh duy nhất */}
         <header
           style={{ borderBottom: '1px solid var(--border-hairline)' }}

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ContinueSuggestion, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
@@ -11,7 +11,6 @@ import {
   BookmarkIcon,
   BookOpenIcon,
   ChevronDownIcon,
-  ChevronLeftIcon,
   ChevronRightIcon,
   CloseIcon,
   MoonIcon,
@@ -21,23 +20,15 @@ import {
   SunIcon
 } from '@/components/ui/Icons';
 import {
-  bookHasPublishedAudio,
-  formatBookAvailabilityLabel,
   formatCompactBookStatus,
   FOYER_HERO_ART,
   isBookPurelyPlanned,
   isCuratedLibraryBook,
-  LIBRARY_HALLS,
-  LibraryHallSlug,
   NEW_ARRIVALS_HALL_SLUG,
-  resolveBookHalls,
   sortBooksAudioFirst,
   THEMATIC_HALLS
 } from '@/lib/halls';
-import {
-  buildLibraryRecommendations,
-  buildNewArrivalsShelfData
-} from '@/lib/recommendations';
+import { buildLibraryRecommendations } from '@/lib/recommendations';
 import {
   BOOK_PRESETS,
   formatClock,
@@ -92,15 +83,8 @@ export default function HomeLibraryPage() {
   const [isHeroZoomOpen, setIsHeroZoomOpen] = useState(false);
   const [expandedHallSlugs, setExpandedHallSlugs] = useState<Record<string, boolean>>({});
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
-  const [activeRecIdx, setActiveRecIdx] = useState(0);
-  const [recScrollState, setRecScrollState] = useState({ canPrev: false, canNext: false });
-  const [originalScrollState, setOriginalScrollState] = useState({ canPrev: false, canNext: false });
-  const [curatedScrollState, setCuratedScrollState] = useState({ canPrev: false, canNext: false });
   const heroZoomCloseRef = useRef<HTMLButtonElement | null>(null);
   const heroZoomOpenerRef = useRef<HTMLElement | null>(null);
-  const recSlideRef = useRef<HTMLDivElement | null>(null);
-  const originalStripRef = useRef<HTMLDivElement | null>(null);
-  const curatedStripRef = useRef<HTMLDivElement | null>(null);
 
   const totalOriginalCount = useMemo(
     () => books.filter((b) => !isCuratedLibraryBook(b)).length,
@@ -168,12 +152,14 @@ export default function HomeLibraryPage() {
 
   const originalShowcaseBooks = useMemo(() => {
     const nonPlanned = originalBooks.filter((b) => !isBookPurelyPlanned(b));
-    return nonPlanned.length > 0 ? nonPlanned : originalBooks.slice(0, 14);
+    const pool = nonPlanned.length > 0 ? nonPlanned : originalBooks;
+    return pool.slice(0, 6);
   }, [originalBooks]);
 
   const curatedShowcaseBooks = useMemo(() => {
     const nonPlanned = curatedBooks.filter((b) => !isBookPurelyPlanned(b));
-    return nonPlanned.length > 0 ? nonPlanned : curatedBooks.slice(0, 14);
+    const pool = nonPlanned.length > 0 ? nonPlanned : curatedBooks;
+    return pool.slice(0, 6);
   }, [curatedBooks]);
 
   const activeResumes = useMemo(() => continueItems.slice(0, 2), [continueItems]);
@@ -202,24 +188,6 @@ export default function HomeLibraryPage() {
     [activeResumes, primaryAudioResume]
   );
 
-  // Group visible published books into the 8 thematic Halls
-  const booksByHall = useMemo(() => {
-    const map = new Map<LibraryHallSlug, typeof books>();
-    for (const h of LIBRARY_HALLS) {
-      map.set(h.slug, []);
-    }
-    for (const b of visibleBooks) {
-      for (const hall of resolveBookHalls(b)) {
-        const list = map.get(hall.slug) || [];
-        if (!list.some((existing) => existing.id === b.id)) {
-          list.push(b);
-          map.set(hall.slug, list);
-        }
-      }
-    }
-    return map;
-  }, [visibleBooks]);
-
   const curatedShelfData = useMemo(
     () =>
       buildLibraryRecommendations({
@@ -243,103 +211,9 @@ export default function HomeLibraryPage() {
   );
 
   const recommendedEpisodes = useMemo(
-    () => curatedShelfData.episodes.slice(0, 5),
+    () => curatedShelfData.episodes.slice(0, 4),
     [curatedShelfData.episodes]
   );
-
-  const newArrivalsShelfData = useMemo(
-    () =>
-      buildNewArrivalsShelfData({
-        books,
-        audienceFilter,
-        openedEpisodeIds,
-        progressMap,
-        readingProgressMap
-      }),
-    [books, audienceFilter, openedEpisodeIds, progressMap, readingProgressMap]
-  );
-
-  const syncRecScroll = useCallback(() => {
-    const el = recSlideRef.current;
-    if (!el) return;
-    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
-    setRecScrollState({
-      canPrev: el.scrollLeft > 8,
-      canNext: el.scrollLeft < maxScroll - 8
-    });
-
-    const firstCard = el.firstElementChild as HTMLElement | null;
-    if (firstCard && recommendedEpisodes.length > 0) {
-      const cardStep = firstCard.offsetWidth + 12;
-      const idx = Math.round(el.scrollLeft / Math.max(1, cardStep));
-      setActiveRecIdx(Math.min(recommendedEpisodes.length - 1, Math.max(0, idx)));
-    }
-  }, [recommendedEpisodes.length]);
-
-  const syncOriginalScroll = useCallback(() => {
-    const el = originalStripRef.current;
-    if (!el) return;
-    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
-    setOriginalScrollState({
-      canPrev: el.scrollLeft > 8,
-      canNext: el.scrollLeft < maxScroll - 8
-    });
-  }, []);
-
-  const syncCuratedScroll = useCallback(() => {
-    const el = curatedStripRef.current;
-    if (!el) return;
-    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
-    setCuratedScrollState({
-      canPrev: el.scrollLeft > 8,
-      canNext: el.scrollLeft < maxScroll - 8
-    });
-  }, []);
-
-  useEffect(() => {
-    if (!hasPassedGate) return;
-    const rafId = window.requestAnimationFrame(() => {
-      syncRecScroll();
-      syncOriginalScroll();
-      syncCuratedScroll();
-    });
-    const onResize = () => {
-      syncRecScroll();
-      syncOriginalScroll();
-      syncCuratedScroll();
-    };
-    window.addEventListener('resize', onResize);
-    return () => {
-      window.cancelAnimationFrame(rafId);
-      window.removeEventListener('resize', onResize);
-    };
-  }, [
-    hasPassedGate,
-    recommendedEpisodes.length,
-    originalBooks.length,
-    curatedBooks.length,
-    syncRecScroll,
-    syncOriginalScroll,
-    syncCuratedScroll
-  ]);
-
-  const scrollTrackBy = (
-    ref: React.RefObject<HTMLDivElement | null>,
-    direction: -1 | 1
-  ) => {
-    const el = ref.current;
-    if (!el) return;
-    const step = Math.max(240, Math.round(el.clientWidth * 0.72));
-    el.scrollBy({ left: direction * step, behavior: 'smooth' });
-  };
-
-  const scrollRecToIndex = (idx: number) => {
-    const el = recSlideRef.current;
-    if (!el) return;
-    const target = el.children[idx] as HTMLElement | undefined;
-    if (!target) return;
-    el.scrollTo({ left: Math.max(0, target.offsetLeft - 14), behavior: 'smooth' });
-  };
 
   const handleOpenGate = () => {
     if (isOpeningGate) return;
@@ -964,17 +838,17 @@ export default function HomeLibraryPage() {
           </div>
         </section>
 
-        {/* TẦNG 2: CÓ THỂ BẠN SẼ THÍCH (Đặt dưới Các kệ sách & trên khối 2 dòng Sách Đồi Mơ / Đồi Mơ Giới thiệu) */}
+        {/* TẦNG 2: CÓ THỂ BẠN SẼ THÍCH — Lưới phẳng 4 tập gợi ý (0 trượt ngang) */}
         {recommendedEpisodes.length > 0 && (
-          <section aria-label="Có thể bạn sẽ thích" className="min-w-0">
-            <div className="flex items-end justify-between gap-2 mb-2.5">
+          <section aria-label="Có thể bạn sẽ thích" className="min-w-0 space-y-3">
+            <div className="flex items-end justify-between gap-2">
               <div className="min-w-0">
-                <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
+                <h2 className="text-[17px] md:text-[18px] font-bold font-editorial">
                   Có thể bạn sẽ thích
                 </h2>
                 <p
                   suppressHydrationWarning
-                  className="text-[11.5px]"
+                  className="text-xs"
                   style={{ color: 'var(--text-secondary)' }}
                 >
                   {isHydrated && curatedShelfData.hasUserActivity
@@ -983,54 +857,17 @@ export default function HomeLibraryPage() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-1 shrink-0">
-                <span
-                  suppressHydrationWarning
-                  className="text-[11.5px] font-semibold tabular-nums"
-                  style={{ color: 'var(--accent-warm-text)' }}
-                >
-                  {recommendedEpisodes.length} gợi ý
-                </span>
-                {recommendedEpisodes.length > 1 && (
-                  <div className="hidden md:inline-flex items-center gap-1 ml-1">
-                    <button
-                      type="button"
-                      aria-label="Trượt về gợi ý trước"
-                      disabled={!recScrollState.canPrev}
-                      onClick={() => scrollTrackBy(recSlideRef, -1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronLeftIcon size={15} />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label="Trượt tới gợi ý tiếp theo"
-                      disabled={!recScrollState.canNext}
-                      onClick={() => scrollTrackBy(recSlideRef, 1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronRightIcon size={15} />
-                    </button>
-                  </div>
-                )}
-              </div>
+              <Link
+                href={`/halls/${NEW_ARRIVALS_HALL_SLUG}`}
+                style={{ color: 'var(--accent-warm-text)' }}
+                className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-0.5"
+              >
+                <span>Xem tập mới</span>
+                <ChevronRightIcon size={13} />
+              </Link>
             </div>
 
-            <div
-              ref={recSlideRef}
-              onScroll={syncRecScroll}
-              className="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-1 -mx-3.5 px-3.5 md:mx-0 md:px-0"
-            >
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 md:gap-3">
               {recommendedEpisodes.map(({ book, episode, reason }) => {
                 const isItemPlaying = activeEpisode?.id === episode.id && isPlaying;
                 const durLabel = getEpisodeDurationLabel(episode, { prefixTextOnly: true });
@@ -1043,11 +880,11 @@ export default function HomeLibraryPage() {
                       backgroundColor: 'var(--bg-elevated)',
                       border: '1px solid var(--border-hairline)'
                     }}
-                    className="w-[85%] max-w-[336px] sm:w-[58%] sm:max-w-[360px] md:w-[calc(44%-8px)] lg:w-[calc(42%-8px)] shrink-0 snap-start rounded-[11px] p-2.5 md:p-3 flex items-center gap-3 shadow-sm transition hover:shadow-md"
+                    className="rounded-[11px] p-2.5 md:p-3 flex items-center gap-3 shadow-sm transition hover:shadow-md"
                   >
                     <Link
                       href={`/episodes/${episode.id}`}
-                      className="w-[66px] sm:w-[72px] shrink-0 block transition active:scale-[0.98]"
+                      className="w-[54px] sm:w-[60px] shrink-0 block transition active:scale-[0.98]"
                     >
                       <BookCover
                         src={episode.effectiveCoverUrl}
@@ -1062,7 +899,7 @@ export default function HomeLibraryPage() {
                     >
                       <p
                         suppressHydrationWarning
-                        className="text-[10.5px] font-semibold truncate"
+                        className="text-[11px] font-semibold truncate"
                         style={{ color: 'var(--accent-warm-text)' }}
                       >
                         {reason}
@@ -1071,7 +908,7 @@ export default function HomeLibraryPage() {
                         {vnFlow(`Tập ${episode.episodeCode}: ${episode.title}`)}
                       </h3>
                       <p
-                        className="text-[11px] truncate tabular-nums"
+                        className="text-[11.5px] truncate tabular-nums"
                         style={{ color: 'var(--text-secondary)' }}
                       >
                         {book.title} · {durLabel}
@@ -1116,273 +953,146 @@ export default function HomeLibraryPage() {
                 );
               })}
             </div>
-
-            {recommendedEpisodes.length > 1 && (
-              <div
-                aria-label="Vị trí slide gợi ý"
-                className="flex md:hidden items-center justify-center gap-1.5 mt-2"
-              >
-                {recommendedEpisodes.map(({ episode }, idx) => {
-                  const active = idx === activeRecIdx;
-                  return (
-                    <button
-                      key={`rec-dot-${episode.id}`}
-                      type="button"
-                      aria-label={`Xem gợi ý ${idx + 1}`}
-                      aria-current={active ? 'true' : undefined}
-                      onClick={() => scrollRecToIndex(idx)}
-                      style={{
-                        backgroundColor: active ? 'var(--accent-warm)' : 'var(--border-hairline)'
-                      }}
-                      className={`h-1.5 rounded-full cursor-pointer transition-all ${
-                        active ? 'w-4' : 'w-1.5'
-                      }`}
-                    />
-                  );
-                })}
-              </div>
-            )}
           </section>
         )}
 
-        {/* TẦNG 3: DÒNG I · SÁCH ĐỒI MƠ */}
+        {/* TẦNG 3: DÒNG I · SÁCH ĐỒI MƠ — Lưới phẳng 6 cuốn tiêu biểu + nút rộng Xem tiếp */}
         {originalBooks.length > 0 && (
-          <section aria-label="Sách Đồi Mơ" className="min-w-0">
-            <div className="mb-3 space-y-0.5">
+          <section
+            aria-label="Sách Đồi Mơ"
+            style={{ borderTop: '1px solid var(--border-hairline)' }}
+            className="pt-5 min-w-0 space-y-4"
+          >
+            <div className="space-y-0.5">
               <p
-                className="text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
+                className="text-[11px] font-bold uppercase tracking-[0.04em]"
                 style={{ color: 'var(--accent-warm-text)' }}
               >
                 Dòng I · Sáng tác &amp; Khảo cứu Nguyên bản
               </p>
 
-              <div className="flex items-end justify-between gap-2">
-                <div className="min-w-0">
-                  <h2 className="text-[16.5px] md:text-[18px] font-bold font-editorial leading-[1.42]">
-                    Sách Đồi Mơ
-                  </h2>
-                  <p className="text-[11.5px]" style={{ color: 'var(--text-secondary)' }}>
-                    Các bộ sách do đội ngũ Đồi Mơ trực tiếp biên soạn, kể mới và sản xuất
-                  </p>
-                </div>
-
-                <div className="flex items-center gap-1 shrink-0">
-                  <div className="hidden md:inline-flex items-center gap-1 mr-1">
-                    <button
-                      type="button"
-                      aria-label="Trượt tủ Sách Đồi Mơ sang trái"
-                      disabled={!originalScrollState.canPrev}
-                      onClick={() => scrollTrackBy(originalStripRef, -1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronLeftIcon size={15} />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label="Trượt tủ Sách Đồi Mơ sang phải"
-                      disabled={!originalScrollState.canNext}
-                      onClick={() => scrollTrackBy(originalStripRef, 1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronRightIcon size={15} />
-                    </button>
-                  </div>
-
-                  <Link
-                    href="/books?line=original"
-                    style={{ color: 'var(--accent-warm-text)' }}
-                    className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
-                  >
-                    <span>
-                      {audienceFilter === 'ALL'
-                        ? `Tất cả (${totalOriginalCount})`
-                        : `Tất cả (${originalBooks.length}/${totalOriginalCount})`}
-                    </span>
-                    <ChevronRightIcon size={13} />
-                  </Link>
-                </div>
+              <div className="flex items-baseline justify-between gap-2">
+                <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42]">
+                  Sách Đồi Mơ
+                </h2>
+                <span
+                  className="text-xs tabular-nums shrink-0"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
+                  {audienceFilter === 'ALL'
+                    ? `${totalOriginalCount} bộ`
+                    : `${originalBooks.length}/${totalOriginalCount} bộ`}
+                </span>
               </div>
+              <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
+                Các bộ sách do đội ngũ Đồi Mơ trực tiếp biên soạn, kể mới và sản xuất
+              </p>
             </div>
 
-            <div
-              ref={originalStripRef}
-              onScroll={syncOriginalScroll}
-              className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-1"
-            >
-              <div className="flex items-start gap-3.5 md:gap-4">
-                {originalShowcaseBooks.map((book) => {
-                  const completedCount = book.episodes.filter(
-                    (ep) => progressMap[ep.id]?.completed
-                  ).length;
-                  const status = formatCompactBookStatus(book, completedCount);
-                  return (
-                    <Link
-                      key={`orig-card-${book.id}`}
-                      href={`/books/${book.slug}`}
-                      className="group w-[104px] sm:w-[114px] md:w-[126px] shrink-0 snap-start block min-w-0 space-y-2"
-                    >
-                      <div className="transition-transform duration-200 ease-out group-hover:-translate-y-0.5 active:scale-[0.98]">
-                        <BookCover
-                          src={book.coverUrl}
-                          alt={book.title}
-                          focalPoint={book.coverFocalPoint}
-                          preset={book.themePreset}
-                          codeLabel={book.knowledgeMeta?.primaryLine}
-                        />
-                      </div>
-                      <div className="space-y-0.5">
-                        <h3
-                          className="text-[13px] md:text-[13.5px] font-semibold font-editorial group-hover:underline decoration-[var(--border-hairline)] underline-offset-4"
-                          style={{ color: 'var(--text-primary)', lineHeight: 1.46 }}
-                        >
-                          {vnFlow(book.title, 'compact')}
-                        </h3>
-                        <p
-                          className="text-[11px] tabular-nums truncate"
-                          style={{
-                            color: status.isUpcoming
-                              ? 'var(--text-upcoming)'
-                              : 'var(--text-secondary)'
-                          }}
-                        >
-                          {status.label}
-                        </p>
-                      </div>
-                    </Link>
-                  );
-                })}
-                {originalBooks.length > originalShowcaseBooks.length && (
+            <div className="grid grid-cols-3 md:grid-cols-6 gap-x-3.5 gap-y-5 md:gap-x-4">
+              {originalShowcaseBooks.map((book) => {
+                const completedCount = book.episodes.filter(
+                  (ep) => progressMap[ep.id]?.completed
+                ).length;
+                const status = formatCompactBookStatus(book, completedCount);
+                return (
                   <Link
-                    href="/books?line=original"
-                    className="group w-[104px] sm:w-[114px] md:w-[126px] shrink-0 snap-start block min-w-0 space-y-2"
+                    key={`orig-card-${book.id}`}
+                    href={`/books/${book.slug}`}
+                    className="group block min-w-0 space-y-2"
                   >
-                    <div
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="aspect-[3/4] w-full rounded-[7px] p-2.5 flex flex-col items-center justify-center text-center gap-1.5 transition group-hover:-translate-y-0.5 active:scale-[0.98]"
-                    >
-                      <span
-                        className="w-8 h-8 rounded-full flex items-center justify-center"
+                    <div className="transition-transform duration-200 ease-out group-hover:-translate-y-0.5 active:scale-[0.98]">
+                      <BookCover
+                        src={book.coverUrl}
+                        alt={book.title}
+                        focalPoint={book.coverFocalPoint}
+                        preset={book.themePreset}
+                        codeLabel={book.knowledgeMeta?.primaryLine}
+                      />
+                    </div>
+                    <div className="space-y-0.5">
+                      <h3
+                        className="text-[13px] md:text-[13.5px] font-semibold font-editorial group-hover:underline decoration-[var(--border-hairline)] underline-offset-4"
+                        style={{ color: 'var(--text-primary)', lineHeight: 1.46 }}
+                      >
+                        {vnFlow(book.title, 'compact')}
+                      </h3>
+                      <p
+                        className="text-[11px] tabular-nums truncate"
                         style={{
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--accent-warm-text)',
-                          border: '1px solid var(--border-hairline)'
+                          color: status.isUpcoming
+                            ? 'var(--text-upcoming)'
+                            : 'var(--text-secondary)'
                         }}
                       >
-                        <ChevronRightIcon size={14} />
-                      </span>
-                      <span className="text-xs font-editorial font-semibold leading-snug">
-                        Xem trọn {originalBooks.length} bộ
-                      </span>
+                        {status.label}
+                      </p>
                     </div>
-                    <h3
-                      className="text-[13px] md:text-[13.5px] font-semibold font-editorial"
-                      style={{ color: 'var(--accent-warm-text)', lineHeight: 1.46 }}
-                    >
-                      Xem tất cả
-                    </h3>
                   </Link>
-                )}
-              </div>
+                );
+              })}
+            </div>
+
+            <div>
+              <Link
+                href="/books?line=original"
+                style={{
+                  backgroundColor: 'var(--bg-elevated)',
+                  border: '1px solid var(--border-hairline)',
+                  color: 'var(--text-primary)'
+                }}
+                className="group w-full sm:w-auto min-h-[42px] px-4 rounded-[9px] inline-flex items-center justify-center gap-1.5 text-xs font-semibold transition hover:bg-[var(--bg-surface)] active:scale-[0.99]"
+              >
+                <span>
+                  Xem tiếp toàn bộ Sách Đồi Mơ (
+                  {audienceFilter === 'ALL' ? totalOriginalCount : originalBooks.length} bộ)
+                </span>
+                <ChevronRightIcon
+                  size={14}
+                  strokeWidth={1.75}
+                  className="shrink-0 transition-transform group-hover:translate-x-0.5"
+                />
+              </Link>
             </div>
           </section>
         )}
 
-        {/* TẦNG 4: DÒNG II · ĐỒI MƠ GIỚI THIỆU */}
+        {/* TẦNG 4: DÒNG II · ĐỒI MƠ GIỚI THIỆU — Lưới phẳng tối đa 6 cuốn + nút rộng Xem tiếp */}
         <section
           aria-label="Đồi Mơ Giới thiệu"
           style={{ borderTop: '1px solid var(--border-hairline)' }}
-          className="pt-5 min-w-0"
+          className="pt-5 min-w-0 space-y-4"
         >
-          <div className="mb-3 space-y-0.5">
+          <div className="space-y-0.5">
             <p
-              className="text-[11px] font-bold uppercase tracking-[0.04em] whitespace-nowrap overflow-hidden text-ellipsis"
+              className="text-[11px] font-bold uppercase tracking-[0.04em]"
               style={{ color: 'var(--accent-warm-text)' }}
             >
               Dòng II · Tinh hoa Việt Nam &amp; Thế giới
             </p>
 
-            <div className="flex items-end justify-between gap-2">
-              <div className="min-w-0">
-                <h2 className="text-[17px] md:text-[18px] font-bold font-editorial leading-[1.42]">
-                  Đồi Mơ Giới thiệu
-                </h2>
-                <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
-                  Tác phẩm kinh điển &amp; sách hay sẵn có được Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm
-                </p>
-              </div>
-
-              <div className="flex items-center gap-1 shrink-0">
-                {curatedShowcaseBooks.length > 2 && (
-                  <div className="hidden md:inline-flex items-center gap-1 mr-1">
-                    <button
-                      type="button"
-                      aria-label="Trượt tủ Đồi Mơ Giới thiệu sang trái"
-                      disabled={!curatedScrollState.canPrev}
-                      onClick={() => scrollTrackBy(curatedStripRef, -1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronLeftIcon size={15} />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label="Trượt tủ Đồi Mơ Giới thiệu sang phải"
-                      disabled={!curatedScrollState.canNext}
-                      onClick={() => scrollTrackBy(curatedStripRef, 1)}
-                      style={{
-                        backgroundColor: 'var(--bg-elevated)',
-                        border: '1px solid var(--border-hairline)',
-                        color: 'var(--text-primary)'
-                      }}
-                      className="w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition hover:opacity-85 disabled:opacity-35"
-                    >
-                      <ChevronRightIcon size={15} />
-                    </button>
-                  </div>
-                )}
-
-                <Link
-                  href="/books?line=curated"
-                  style={{ color: 'var(--accent-warm-text)' }}
-                  className="text-xs font-semibold inline-flex items-center gap-0.5 shrink-0 hover:underline py-1"
+            <div className="flex items-baseline justify-between gap-2">
+              <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42]">
+                Đồi Mơ Giới thiệu
+              </h2>
+              {totalCuratedCount > 0 && (
+                <span
+                  className="text-xs tabular-nums shrink-0"
+                  style={{ color: 'var(--text-secondary)' }}
                 >
-                  <span>
-                    {totalCuratedCount > 0
-                      ? audienceFilter === 'ALL'
-                        ? `Tất cả (${totalCuratedCount})`
-                        : `Tất cả (${curatedBooks.length}/${totalCuratedCount})`
-                      : 'Mở tủ sách'}
-                  </span>
-                  <ChevronRightIcon size={13} />
-                </Link>
-              </div>
+                  {audienceFilter === 'ALL'
+                    ? `${totalCuratedCount} bộ`
+                    : `${curatedBooks.length}/${totalCuratedCount} bộ`}
+                </span>
+              )}
             </div>
+            <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
+              Tác phẩm kinh điển &amp; sách hay sẵn có được Đồi Mơ tuyển chọn, chuyển ngữ đọc đêm
+            </p>
           </div>
 
-          <div
-            ref={curatedStripRef}
-            onScroll={syncCuratedScroll}
-            className="overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth pb-1"
-          >
-            <div className="flex items-start gap-3.5 md:gap-4">
+          {curatedShowcaseBooks.length > 0 && (
+            <div className="grid grid-cols-3 md:grid-cols-6 gap-x-3.5 gap-y-5 md:gap-x-4">
               {curatedShowcaseBooks.map((book) => {
                 const completedCount = book.episodes.filter(
                   (ep) => progressMap[ep.id]?.completed
@@ -1392,7 +1102,7 @@ export default function HomeLibraryPage() {
                   <Link
                     key={`curated-card-${book.id}`}
                     href={`/books/${book.slug}`}
-                    className="group w-[104px] sm:w-[114px] md:w-[126px] shrink-0 snap-start block min-w-0 space-y-2"
+                    className="group block min-w-0 space-y-2"
                   >
                     <div className="transition-transform duration-200 ease-out group-hover:-translate-y-0.5 active:scale-[0.98]">
                       <BookCover
@@ -1432,50 +1142,36 @@ export default function HomeLibraryPage() {
                   </Link>
                 );
               })}
-
-              {curatedShowcaseBooks.length < 6 && (
-                <Link
-                  href="/halls/van-chuong-nghe-thuat#ngan-doi-mo-gioi-thieu"
-                  className="group w-[200px] sm:w-[228px] md:w-[248px] shrink-0 snap-start block min-w-0 space-y-2"
-                >
-                  <div
-                    style={{
-                      backgroundColor: 'var(--bg-elevated)',
-                      border: '1px solid var(--border-hairline)',
-                      color: 'var(--text-primary)'
-                    }}
-                    className="h-[138.6px] sm:h-[152px] md:h-[168px] w-full rounded-[7px] p-3.5 flex flex-col justify-between text-left transition group-hover:-translate-y-0.5 active:scale-[0.99]"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span
-                        className="text-[11px] font-semibold uppercase tracking-wider"
-                        style={{ color: 'var(--accent-warm-text)' }}
-                      >
-                        Mùa đọc I · Đang mở kệ
-                      </span>
-                      <BookOpenIcon size={15} strokeWidth={1.5} />
-                    </div>
-                    <div className="space-y-1">
-                      <p className="text-[13px] sm:text-[13.5px] font-editorial font-semibold leading-[1.44]">
-                        {vnFlow('Văn học Kinh điển Việt Nam & Thế giới')}
-                      </p>
-                      <p
-                        className="text-[11.5px] leading-snug line-clamp-2"
-                        style={{ color: 'var(--text-secondary)' }}
-                      >
-                        Đồi Mơ đang tuyển chọn các tác phẩm kinh điển giàu chiều sâu nhân văn để đọc đêm toàn văn.
-                      </p>
-                    </div>
-                  </div>
-                  <p
-                    className="text-xs font-editorial italic"
-                    style={{ color: 'var(--text-secondary)', lineHeight: 1.46 }}
-                  >
-                    Tuyển chọn bởi Người Thủ Thư Đồi Mơ
-                  </p>
-                </Link>
-              )}
             </div>
+          )}
+
+          <div>
+            <Link
+              href={
+                totalCuratedCount > 0
+                  ? '/books?line=curated'
+                  : '/halls/van-chuong-nghe-thuat#ngan-doi-mo-gioi-thieu'
+              }
+              style={{
+                backgroundColor: 'var(--bg-elevated)',
+                border: '1px solid var(--border-hairline)',
+                color: 'var(--text-primary)'
+              }}
+              className="group w-full sm:w-auto min-h-[42px] px-4 rounded-[9px] inline-flex items-center justify-center gap-1.5 text-xs font-semibold transition hover:bg-[var(--bg-surface)] active:scale-[0.99]"
+            >
+              <span>
+                {totalCuratedCount > 0
+                  ? `Xem tiếp toàn bộ Đồi Mơ Giới thiệu (${
+                      audienceFilter === 'ALL' ? totalCuratedCount : curatedBooks.length
+                    } bộ)`
+                  : 'Khám phá Ngăn Đồi Mơ Giới thiệu'}
+              </span>
+              <ChevronRightIcon
+                size={14}
+                strokeWidth={1.75}
+                className="shrink-0 transition-transform group-hover:translate-x-0.5"
+              />
+            </Link>
           </div>
         </section>
       </div>

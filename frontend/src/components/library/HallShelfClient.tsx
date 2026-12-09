@@ -16,7 +16,8 @@ import {
   LibraryLineFilterKey,
   matchesLibraryLineFilter,
   resolveBookLibraryLine,
-  sortBooksAudioFirst
+  sortBooksAudioFirst,
+  THEMATIC_HALLS
 } from '@/lib/halls';
 import {
   BOOK_PRESETS,
@@ -33,6 +34,7 @@ import {
 import { buildNewArrivalsShelfData } from '@/lib/recommendations';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { SiblingNavItem, SiblingPager, SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { SemanticTitle, vnFlow } from '@/lib/vietnameseTypography';
@@ -180,6 +182,57 @@ export function HallShelfClient({
     () => LIBRARY_HALLS.filter((h) => h.slug !== hall.slug && litHallSlugs.includes(h.slug)),
     [hall.slug, litHallSlugs]
   );
+
+  const { prevHallNav, nextHallNav } = useMemo<{
+    prevHallNav: SiblingNavItem;
+    nextHallNav: SiblingNavItem;
+  }>(() => {
+    const romans = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+    if (isNewArrivalsHall) {
+      const firstHall = THEMATIC_HALLS[0];
+      return {
+        prevHallNav: {
+          eyebrow: 'Toàn cảnh 8 kệ',
+          title: 'Tủ sách Đồi Mơ',
+          href: '/cabinets'
+        },
+        nextHallNav: {
+          eyebrow: 'Kệ tiếp theo · Kệ I',
+          title: firstHall.shortTitle,
+          href: `/halls/${firstHall.slug}`
+        }
+      };
+    }
+
+    const idx = THEMATIC_HALLS.findIndex((h) => h.slug === hall.slug);
+    const prevItem: SiblingNavItem =
+      idx > 0
+        ? {
+            eyebrow: `Kệ trước · Kệ ${romans[idx - 1] || idx}`,
+            title: THEMATIC_HALLS[idx - 1].shortTitle,
+            href: `/halls/${THEMATIC_HALLS[idx - 1].slug}`
+          }
+        : {
+            eyebrow: 'Quay về',
+            title: 'Tủ sách (8 kệ)',
+            href: '/cabinets'
+          };
+
+    const nextItem: SiblingNavItem =
+      idx >= 0 && idx < THEMATIC_HALLS.length - 1
+        ? {
+            eyebrow: `Kệ tiếp theo · Kệ ${romans[idx + 1] || idx + 2}`,
+            title: THEMATIC_HALLS[idx + 1].shortTitle,
+            href: `/halls/${THEMATIC_HALLS[idx + 1].slug}`
+          }
+        : {
+            eyebrow: 'Trọn vẹn 8 kệ',
+            title: 'Về Tủ sách Đồi Mơ',
+            href: '/cabinets'
+          };
+
+    return { prevHallNav: prevItem, nextHallNav: nextItem };
+  }, [hall.slug, isNewArrivalsHall]);
 
   const renderBookGridCard = (book: HydratedBook) => {
     const curatedTag = getCuratedCompactLabel(book);
@@ -332,7 +385,11 @@ export function HallShelfClient({
         }
       />
 
-      <div className="md:grid md:grid-cols-[224px_1fr] lg:grid-cols-[248px_1fr] md:gap-7 md:px-6 md:pt-5 md:items-start">
+      <div className="px-4 md:px-6 pt-2.5 md:pt-3.5">
+        <SmartBackBar fallbackHref="/cabinets" fallbackLabel="Về Tủ sách" />
+      </div>
+
+      <div className="md:grid md:grid-cols-[224px_1fr] lg:grid-cols-[248px_1fr] md:gap-7 md:px-6 md:pt-2 md:items-start">
         <div className="md:sticky md:top-[72px]">
           <StorybookHeroStage
             src={isNight ? hall.nightHeroUrl : hall.dayHeroUrl}
@@ -739,6 +796,17 @@ export function HallShelfClient({
               )}
             </div>
           )}
+
+          <div
+            style={{ borderTop: '1px solid var(--border-hairline)' }}
+            className="pt-5"
+          >
+            <SiblingPager
+              prev={prevHallNav}
+              next={nextHallNav}
+              ariaLabel="Chuyển kệ trước hoặc kệ tiếp theo"
+            />
+          </div>
         </section>
       </div>
     </div>

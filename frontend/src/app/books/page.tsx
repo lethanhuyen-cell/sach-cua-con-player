@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { vnFlow } from '@/lib/vietnameseTypography';
@@ -244,7 +245,11 @@ export default function BooksShelfPage() {
         }
       />
 
-      <div className="md:grid md:grid-cols-[212px_1fr] lg:grid-cols-[232px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start">
+      <div className="px-3.5 md:px-6 pt-2.5 md:pt-3.5">
+        <SmartBackBar fallbackHref="/cabinets" fallbackLabel="Về Tủ sách" />
+      </div>
+
+      <div className="md:grid md:grid-cols-[212px_1fr] lg:grid-cols-[232px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">
         <div className="md:sticky md:top-[68px]">
           <StorybookHeroStage
             src={isNight ? FOYER_HERO_ART.night : FOYER_HERO_ART.day}

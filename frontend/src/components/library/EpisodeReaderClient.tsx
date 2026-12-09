@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { HydratedBook, HydratedEpisode } from '@/lib/types';
+import { BackToTopButton, SiblingPager } from '@/components/ui/EditorialPageNav';
 import { resolveBookHall } from '@/lib/halls';
 import { collectEpisodeIllustrations, parseStoryMarkdown } from '@/lib/markdown';
 import {
@@ -703,57 +703,52 @@ export function EpisodeReaderClient({
             </section>
           )}
 
-          {/* 5. Quiet Bottom Exit & Next/Prev Episode Navigation */}
+          {/* 5. Quiet Bottom Exit, Full-Title Prev/Next Episode Pager & Static Back-to-Top */}
           <footer
             style={{ borderTop: '1px solid var(--border-hairline)' }}
-            className="px-4 md:px-2 py-5 space-y-3 text-xs"
+            className="px-4 md:px-2 py-6 space-y-4 text-xs"
           >
-            <div className="flex items-center justify-between gap-2">
-              {prevEpisode ? (
-                <Link
-                  href={`/episodes/${prevEpisode.id}`}
-                  style={{ color: 'var(--text-secondary)' }}
-                  className="h-10 inline-flex items-center gap-1 font-medium"
-                >
-                  <span>&larr; Tập {prevEpisode.episodeCode}</span>
-                </Link>
-              ) : (
-                <Link
-                  href={`/books/${book.slug}`}
-                  style={{ color: 'var(--text-secondary)' }}
-                  className="h-10 inline-flex items-center gap-1 font-medium"
-                >
-                  <span>&larr; Mục lục sách</span>
-                </Link>
-              )}
-
-              {nextEpisode ? (
-                <Link
-                  href={`/episodes/${nextEpisode.id}`}
-                  onClick={() => {
-                    if (!isPreview) saveReadingProgress(book.id, episode.id, 100);
-                  }}
-                  style={{ color: 'var(--accent-primary)' }}
-                  className="h-10 inline-flex items-center gap-1 font-semibold"
-                >
-                  <span>Tập {nextEpisode.episodeCode} &rarr;</span>
-                </Link>
-              ) : (
-                <Link
-                  href={`/books/${book.slug}`}
-                  onClick={() => {
-                    if (!isPreview) saveReadingProgress(book.id, episode.id, 100);
-                  }}
-                  style={{ color: 'var(--accent-primary)' }}
-                  className="h-10 inline-flex items-center gap-1 font-semibold"
-                >
-                  <span>Hoàn thành &rarr;</span>
-                </Link>
-              )}
+            <SiblingPager
+              ariaLabel="Chuyển tập trước hoặc tập tiếp theo"
+              prev={
+                prevEpisode
+                  ? {
+                      eyebrow: 'Tập trước',
+                      title: `Tập ${prevEpisode.episodeCode}: ${prevEpisode.title}`,
+                      href: `/episodes/${prevEpisode.id}`
+                    }
+                  : {
+                      eyebrow: 'Quay về mục lục',
+                      title: book.title,
+                      href: `/books/${book.slug}`
+                    }
+              }
+              next={
+                nextEpisode
+                  ? {
+                      eyebrow: 'Tập tiếp theo',
+                      title: `Tập ${nextEpisode.episodeCode}: ${nextEpisode.title}`,
+                      href: `/episodes/${nextEpisode.id}`,
+                      onClick: () => {
+                        if (!isPreview) saveReadingProgress(book.id, episode.id, 100);
+                      }
+                    }
+                  : {
+                      eyebrow: 'Hoàn thành',
+                      title: `Về mục lục · ${book.title}`,
+                      href: `/books/${book.slug}`,
+                      onClick: () => {
+                        if (!isPreview) saveReadingProgress(book.id, episode.id, 100);
+                      }
+                    }
+              }
+            />
+            <div className="pt-1 flex flex-col items-center gap-2.5">
+              <BackToTopButton />
+              <p className="text-center text-[11px]" style={{ color: 'var(--text-secondary)' }}>
+                Copyright &copy; Nancy &amp; Liti
+              </p>
             </div>
-            <p className="text-center text-[11px]" style={{ color: 'var(--text-secondary)' }}>
-              Copyright &copy; Nancy &amp; Liti
-            </p>
           </footer>
         </div>
       </div>

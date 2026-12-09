@@ -4,6 +4,7 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { vnFlow } from '@/lib/vietnameseTypography';
 import {
@@ -127,7 +128,8 @@ export default function SavedArchivePage() {
         }
       />
 
-      <div className="px-4 md:px-6 pt-3.5 md:pt-4 space-y-4 max-w-[700px] mx-auto w-full">
+      <div className="px-4 md:px-6 pt-2.5 md:pt-3.5 space-y-3.5 max-w-[700px] mx-auto w-full">
+        <SmartBackBar fallbackHref="/" fallbackLabel="Về Sảnh" className="-mb-1.5" />
         <div>
           <h1 className="text-[18px] font-bold font-editorial">Lưu trữ</h1>
           <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>

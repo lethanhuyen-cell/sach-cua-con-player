@@ -3,7 +3,13 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { HydratedBook, HydratedEpisode, VoiceProfile } from '@/lib/types';
-import { formatBookDisplayGenre, getClassicEditionBadge, resolveBookHall } from '@/lib/halls';
+import {
+  formatBookDisplayGenre,
+  getClassicEditionBadge,
+  resolveBookHall,
+  resolveBookHalls,
+  sortBooksAudioFirst
+} from '@/lib/halls';
 import {
   BOOK_PRESETS,
   focalPointClass,
@@ -18,6 +24,7 @@ import {
 } from '@/lib/knowledge';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { SiblingNavItem, SiblingPager, SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { BookPlannedOutline, hasPlannedOutline } from '@/components/library/BookPlannedOutline';
@@ -331,6 +338,44 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
   }, [book.episodes, books]);
 
   const hasAudioBook = Boolean(primaryAudioTarget);
+
+  const { prevBookNav, nextBookNav } = useMemo<{
+    prevBookNav: SiblingNavItem;
+    nextBookNav: SiblingNavItem;
+  }>(() => {
+    const sameHallBooks = sortBooksAudioFirst(
+      books.filter((b) => resolveBookHalls(b).some((h) => h.slug === hall.slug))
+    );
+    const curIdx = sameHallBooks.findIndex((b) => b.id === book.id);
+
+    const prevItem: SiblingNavItem =
+      curIdx > 0
+        ? {
+            eyebrow: 'Bộ trước cùng kệ',
+            title: sameHallBooks[curIdx - 1].title,
+            href: `/books/${sameHallBooks[curIdx - 1].slug}`
+          }
+        : {
+            eyebrow: 'Quay về kệ',
+            title: hall.title,
+            href: `/halls/${hall.slug}`
+          };
+
+    const nextItem: SiblingNavItem =
+      curIdx >= 0 && curIdx < sameHallBooks.length - 1
+        ? {
+            eyebrow: 'Bộ tiếp cùng kệ',
+            title: sameHallBooks[curIdx + 1].title,
+            href: `/books/${sameHallBooks[curIdx + 1].slug}`
+          }
+        : {
+            eyebrow: 'Xem trọn kệ',
+            title: hall.title,
+            href: `/halls/${hall.slug}`
+          };
+
+    return { prevBookNav: prevItem, nextBookNav: nextItem };
+  }, [book.id, books, hall.slug, hall.title]);
   const summaryStats =
     book.episodes.length === 0
       ? 'Sắp lên kệ tập đầu tiên'
@@ -455,7 +500,11 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
         }
       />
 
-      <div className="md:grid md:grid-cols-[244px_1fr] lg:grid-cols-[264px_1fr] md:gap-6 md:px-6 md:pt-4 md:items-start">
+      <div className="px-3.5 md:px-6 pt-2.5 md:pt-3.5">
+        <SmartBackBar fallbackHref={`/halls/${hall.slug}`} fallbackLabel={`Về ${hall.title}`} />
+      </div>
+
+      <div className="md:grid md:grid-cols-[244px_1fr] lg:grid-cols-[264px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">
         {/* Editorial Book Showcase Stage (Centered Cover Hero on Mobile, Left Page on >= 768px) */}
         <div className="md:sticky md:top-[68px]">
           <StorybookHeroStage
@@ -1353,6 +1402,17 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             </div>
           </div>
         )}
+
+        <div
+          style={{ borderTop: '1px solid var(--border-hairline)' }}
+          className="pt-4"
+        >
+          <SiblingPager
+            prev={prevBookNav}
+            next={nextBookNav}
+            ariaLabel="Chuyển bộ sách cùng kệ"
+          />
+        </div>
         </section>
       </div>
     </div>
