@@ -18,10 +18,20 @@ import {
   ChevronDownIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
+  FeatherIcon,
+  HomeIcon,
+  LibraryIcon,
   SearchIcon
 } from '@/components/ui/Icons';
 
-export type WayfinderStep = 'gate' | 'foyer' | 'cabinet' | 'shelf' | 'book' | 'episode';
+export type WayfinderStep =
+  | 'gate'
+  | 'foyer'
+  | 'cabinet'
+  | 'about'
+  | 'shelf'
+  | 'book'
+  | 'episode';
 export type ShelfSubBranch = 'hall' | 'all_books' | 'saved';
 
 export interface LibraryWayfinderProps {
@@ -130,6 +140,12 @@ export function LibraryWayfinder({
           label: 'Tủ sách',
           href: '/cabinets',
           isCurrent: false
+        },
+        {
+          id: 'about',
+          label: 'Về Đồi Mơ',
+          href: '/gioi-thieu',
+          isCurrent: false
         }
       ];
     }
@@ -146,6 +162,35 @@ export function LibraryWayfinder({
           id: 'cabinet',
           label: 'Tủ sách',
           href: '/cabinets',
+          isCurrent: true
+        },
+        {
+          id: 'about',
+          label: 'Về Đồi Mơ',
+          href: '/gioi-thieu',
+          isCurrent: false
+        }
+      ];
+    }
+
+    if (currentStep === 'about') {
+      return [
+        {
+          id: 'foyer',
+          label: 'Sảnh',
+          action: goFoyer,
+          isCurrent: false
+        },
+        {
+          id: 'cabinet',
+          label: 'Tủ sách',
+          href: '/cabinets',
+          isCurrent: false
+        },
+        {
+          id: 'about',
+          label: 'Về Đồi Mơ',
+          href: '/gioi-thieu',
           isCurrent: true
         }
       ];
@@ -565,6 +610,88 @@ export function LibraryWayfinder({
                     </button>
                     <button
                       type="button"
+                      onClick={() => navigateToHref('/gioi-thieu')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <FeatherIcon size={13} />
+                      <span>Về Đồi Mơ</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setIsOpen(false);
+                        onBeforeNavigate?.();
+                        navigateToGate();
+                      }}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--accent-warm-text)'
+                      }}
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <ArchDoorIcon size={13} />
+                      <span>Ra Cổng Đồi Mơ</span>
+                    </button>
+                  </div>
+                </>
+              )}
+
+              {currentStep === 'about' && (
+                <>
+                  <p
+                    className="text-[11px] font-semibold uppercase tracking-wider"
+                    style={{ color: 'var(--text-secondary)' }}
+                  >
+                    Lối tắt Thư viện
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    <button
+                      type="button"
+                      onClick={goFoyer}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <HomeIcon size={13} />
+                      <span>Không gian chung</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigateToHref('/cabinets')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <LibraryIcon size={13} />
+                      <span>Tủ sách 8 Kệ</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigateToHref('/books')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        border: '1px solid var(--border-hairline)',
+                        color: 'var(--text-primary)'
+                      }}
+                      className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <BookOpenIcon size={13} />
+                      <span>Tất cả bộ sách ({books.length})</span>
+                    </button>
+                    <button
+                      type="button"
                       onClick={() => {
                         setIsOpen(false);
                         onBeforeNavigate?.();
@@ -660,6 +787,19 @@ export function LibraryWayfinder({
                     >
                       <BookmarkIcon size={13} />
                       <span>Lưu trữ</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigateToHref('/gioi-thieu')}
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        color: 'var(--text-secondary)',
+                        border: '1px solid var(--border-hairline)'
+                      }}
+                      className="h-8 px-2.5 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <FeatherIcon size={13} />
+                      <span>Về Đồi Mơ</span>
                     </button>
                   </div>
                 </>

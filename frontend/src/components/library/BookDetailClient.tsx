@@ -736,7 +736,7 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             </div>
           )}
 
-          {showIntro && (book.description || librarianNote) && (
+          {showIntro && (book.description || librarianNote) && book.slug !== 'lim-va-me-vacci' && (
             <div
               style={{ borderTop: '1px solid var(--border-hairline)' }}
               className="mt-3.5 pt-3 text-left text-xs leading-relaxed space-y-1.5"
@@ -793,6 +793,71 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
 
         {/* Progressive Disclosure Table of Contents (Right Page on >= 768px) */}
         <section aria-label="Mục lục tập truyện" className="px-3.5 md:px-0 pt-3 md:pt-0 space-y-2.5 min-w-0">
+        {showIntro && (book.description || librarianNote) && book.slug === 'lim-va-me-vacci' && (
+          <article
+            aria-label="Giới thiệu bộ truyện Lim và Vacci"
+            style={{
+              backgroundColor: '#FCF9F2',
+              color: '#222923',
+              border: isNight ? '1.5px solid rgba(196, 159, 94, 0.58)' : '1.5px solid #C6AD7E',
+              boxShadow: isNight
+                ? '0 14px 36px rgba(0, 0, 0, 0.48)'
+                : '0 8px 24px rgba(46, 35, 18, 0.08)',
+              filter: isNight ? 'brightness(0.93)' : 'none'
+            }}
+            className="rounded-[11px] overflow-hidden relative transition-all duration-300"
+          >
+            <img
+              src="/images/books/lim-vacci-frame/left.webp"
+              alt=""
+              aria-hidden="true"
+              decoding="async"
+              className="absolute left-0 top-[14%] bottom-[14%] w-[26px] sm:w-[42px] h-[72%] object-fill pointer-events-none select-none opacity-95"
+            />
+            <img
+              src="/images/books/lim-vacci-frame/right.webp"
+              alt=""
+              aria-hidden="true"
+              decoding="async"
+              className="absolute right-0 top-[14%] bottom-[14%] w-[20px] sm:w-[34px] h-[72%] object-fill pointer-events-none select-none opacity-95"
+            />
+            <img
+              src="/images/books/lim-vacci-frame/top.webp"
+              alt="Lim và Mẹ Vacci bên nhành dâu dại"
+              decoding="async"
+              className="w-full h-auto block relative z-10 pointer-events-none select-none"
+            />
+            <div className="relative z-10 px-7 sm:px-12 -mt-1 pb-1 text-left text-[13.5px] sm:text-[14.5px] leading-[1.78] space-y-2.5">
+              <p
+                style={{ color: '#6E5023' }}
+                className="text-[11px] uppercase tracking-[0.16em] font-semibold text-center"
+              >
+                Giới thiệu bộ truyện
+              </p>
+              {librarianNote && (
+                <p className="font-editorial italic" style={{ color: '#6E5023' }}>
+                  {vnFlow(`“${librarianNote}”`)}
+                </p>
+              )}
+              {book.description && (
+                <p className="story-prose" style={{ color: '#222923' }}>
+                  {vnFlow(book.description)}
+                </p>
+              )}
+              {book.author && (
+                <p className="text-xs pt-1" style={{ color: '#4B554D' }}>
+                  Tác giả: {book.author} · Độ tuổi: {book.ageRange}
+                </p>
+              )}
+            </div>
+            <img
+              src="/images/books/lim-vacci-frame/bottom.webp"
+              alt="Thảm rêu miền dâu dại, cuốn sổ thực vật và bạn Sóc Nâu"
+              decoding="async"
+              className="w-full h-auto block -mt-1 relative z-10 pointer-events-none select-none"
+            />
+          </article>
+        )}
         {/* 1. Search Bar (collapsible when <= 15 episodes) + New / Saved quick filters */}
         {(isSearchOpen || unreadNewCount > 0 || savedInBookCount > 0 || quickFilter !== 'none') && (
           <div className="flex items-center gap-1.5">

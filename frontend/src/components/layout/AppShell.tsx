@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { BedtimeSleepChoice, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { resolveBookHall } from '@/lib/halls';
@@ -213,8 +214,25 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {!isAdminRoute && !isEpisodeReaderRoute && !isAtClosedGate && (
           <footer className="px-4 md:px-6 pt-4 pb-5 flex flex-col items-center gap-2.5 text-center">
             <BackToTopButton />
-            <p className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
-              Copyright &copy; Nancy &amp; Liti
+            <p
+              className="text-[11px] inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1"
+              style={{ color: 'var(--text-secondary)' }}
+            >
+              {pathname !== '/gioi-thieu' && (
+                <>
+                  <Link
+                    href="/gioi-thieu"
+                    style={{ color: 'var(--accent-warm-text)' }}
+                    className="font-medium hover:underline underline-offset-4"
+                  >
+                    Về Thư viện Đồi Mơ
+                  </Link>
+                  <span aria-hidden="true" style={{ color: 'var(--border-hairline)' }}>
+                    ·
+                  </span>
+                </>
+              )}
+              <span>Copyright &copy; Nancy &amp; Liti</span>
             </p>
           </footer>
         )}
