@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T18:31:10.808Z",
+  "exportedAt": "2026-12-09T20:02:00.789Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10201,7 +10201,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T16:14:11.613Z",
       "createdAt": "2026-12-09T16:14:11.613Z",
-      "updatedAt": "2026-12-09T17:27:01.029Z",
+      "updatedAt": "2026-12-09T19:46:14.171Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -10745,7 +10745,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:27:03.776Z",
       "createdAt": "2026-12-09T17:27:03.776Z",
-      "updatedAt": "2026-12-09T17:27:03.776Z",
+      "updatedAt": "2026-12-09T19:50:00.139Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -11275,7 +11275,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:27:07.176Z",
       "createdAt": "2026-12-09T17:27:07.176Z",
-      "updatedAt": "2026-12-09T17:27:07.176Z",
+      "updatedAt": "2026-12-09T19:53:36.671Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -11443,6 +11443,37 @@
         ],
         "audienceBand": "core_9_15",
         "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
+    },
+    {
+      "id": "a5952788-7c3f-4020-8748-89d081a12197",
+      "bookId": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
+      "partId": "thanh-am-sac-mau-va-nghe-thuat-song-part-01",
+      "episodeCode": "01",
+      "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
+      "summary": "Cách nhà soạn nhạc cảm nhận rung động gỗ đàn khi thính giác đã khép lại",
+      "categoryTag": "Phần 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng\n\nTối mùng 7 tháng 5 năm 1824, ánh nến thắp sáng rực khán phòng Nhà hát Kärntnertor ở thành Vienna nước Áo. Trên sân khấu gỗ, dàn nhạc giao hưởng và đội hợp xướng vừa dứt hợp âm cuối cùng của một tác phẩm đồ sộ. Hơn một nghìn khán giả lập tức đứng bật dậy khỏi những dãy ghế nhung đỏ. Tiếng vỗ tay dội vào vòm trần rền vang như sóng vỗ, hòa cùng hàng trăm chiếc khăn tay trắng tung bay giữa không trung.\n\nThế nhưng ở giữa bục gỗ, người đàn ông năm mươi ba tuổi có mái tóc bạc rối vẫn đứng quay lưng lại khán phòng. Ông cúi nhìn bản tổng phổ, những ngón tay vẫn khẽ điểm nốt vài phách nghỉ cuối trong tâm tưởng. Thực tế, dàn nhạc đã dừng từ vài giây trước theo hiệu lệnh điều phối của nhạc trưởng Michael Umlauf đứng ngay bên cạnh. Giữa cơn bão âm thanh rung chuyển cả rạp hát, Ludwig van Beethoven không nghe thấy bất kỳ tiếng động nào.\n\nNhận ra khoảng lặng quanh người nhạc sĩ tóc bạc, nữ ca sĩ giọng trầm Caroline Unger liền bước lên phía trước. Cô chạm nhẹ bàn tay vào ống tay áo của Beethoven rồi dìu ông xoay người hướng thẳng ra khán giả. Khoảnh khắc nhìn thấy biển người đang vẫy khăn và vỗ tay liên hồi, ông mới biết bản nhạc vừa vang lên trọn vẹn. Beethoven cúi đầu thật thấp đáp lễ. Khán phòng lại vỗ tay vang dội tới năm lượt liên tiếp, vượt cả nghi thức ba lượt vốn chỉ dành cho hoàng gia đương thời. Người nhạc sĩ lặng lẽ đón nhận lòng tri ân nồng nhiệt đang dâng trào quanh ông.\n\nBuổi tối tháng năm cách nay hơn hai thế kỷ ấy để lại một câu hỏi khiến người yêu nhạc luôn trăn trở. Khi cánh cửa thính giác đã khép lại, làm sao một người có thể viết nên khúc hợp xướng lộng lẫy đến nhường ấy? Thậm chí hơn hai mươi năm trước đó, khi thính lực bắt đầu suy giảm, ông còn viết khúc nhạc đêm mà đời sau quen gọi là bản Ánh Trăng. Câu trả lời không đến từ phép lạ, mà nằm ngay trong độ rung của thớ gỗ, khung xương sọ và trí nhớ âm thanh của bộ não.\n\nTrong một buổi tối yên ắng, có lẽ bạn từng đặt lòng bàn tay lên mặt thùng đàn ghi-ta khi người bạn bên cạnh gảy nhẹ sợi dây trầm nhất. Trước cả khi tiếng đàn bay qua không khí tới tai, đầu ngón tay bạn đã thấy một luồng rung tê tê chạy dọc thớ gỗ mỏng. Hoặc khi chiếc loa nhỏ trên bàn gỗ khẽ ngân một nốt trầm, chỉ cần đặt khuỷu tay xuống mặt bàn, ta đã cảm nhận được làn rung âm ỉ truyền qua da thịt. Suốt những năm gian khó, âm nhạc đã chạm vào Beethoven qua những rung động vật chất mộc mạc của đời thường.\n\n***\n\nĐể hiểu chặng đường đi vào tĩnh lặng ấy, ta lùi về thành Vienna năm 1801, khi Beethoven đang ở tuổi ba mươi. Lúc bấy giờ ông là nghệ sĩ dương cầm sáng giá bậc nhất kinh đô âm nhạc châu Âu. Thế nhưng từ khoảng năm 1798, một chứng bệnh lạ đã âm thầm xuất hiện trong đôi tai ông. Trong lá thư cuối tháng 6 năm 1801 gửi người bạn thuở nhỏ làm thầy thuốc ở Bonn, ông thú nhận đôi tai cứ ù rít và gầm rền suốt ngày đêm.\n\nThính lực của Beethoven không tắt phụt trong chớp mắt mà rút cạn dần từng dải tần số. Những âm thanh rời bỏ ông đầu tiên là các nốt cao mảnh mai, như tiếng sáo vút xa hay tiếng trò chuyện khẽ cách vài bước chân. Muốn nghe rõ lời diễn viên trên sân khấu kịch, ông phải chọn chỗ ngồi sát ngay hàng đàn của dàn nhạc. Nỗi day dứt lớn nhất của ông khi ấy là sợ đồng nghiệp phát hiện một nhạc sĩ lại không nghe trọn những âm thanh quanh mình.\n\nMùa hè năm 1801, Beethoven hoàn thành tác phẩm dương cầm mang mã số Opus 27 số 2. Nhiều người vẫn quen gọi đây là Bản giao hưởng Ánh Trăng. Thực ra, tác phẩm không viết cho dàn nhạc giao hưởng, mà là Bản Sonata số 14 dành riêng cho một cây dương cầm độc tấu. Chính Beethoven cũng chưa từng ghi hai chữ Ánh Trăng lên trang bìa.\n\nĐầu năm 1802 khi bản nhạc in ra, ông chỉ đề dòng chữ Ý mang nghĩa Bản Sonata tựa một khúc phóng tấu. Khác với thông lệ cổ điển thường mở màn bằng một chương nhanh rộn rã, ông mở đầu ngay bằng chương chậm ở giọng Đô thăng thứ trầm lắng. Mãi năm 1832, năm năm sau ngày ông mất, nhà phê bình Ludwig Rellstab mới ví chương đầu như ánh trăng soi mặt hồ Lucerne ở Thụy Sĩ. Từ câu ví von ấy, tên gọi Ánh Trăng ra đời và đi khắp thế giới.\n\nDưới góc nhìn âm học, chương mở đầu ấy ẩn chứa một chi tiết đáng suy ngẫm. Khi các nốt cao nhòe dần vì tiếng ù rít, Beethoven đặt trọng tâm khúc nhạc xuống quãng trầm và trung của bàn phím, nơi đôi tai ông còn nghe rõ và ấm nhất. Ông còn ghi chỉ dẫn nhấc hệ thống chặn âm bọc da mềm khỏi dây đàn suốt chương đầu, tương đương thao tác giữ bàn đạp ngân vang ngày nay. Nhờ thế các dây đàn tự do cộng hưởng, biến thùng gỗ vân sam thành một buồng vang mờ sương dịu nhẹ.\n\nSang mùa xuân năm 1802, theo lời khuyên của bác sĩ, Beethoven dọn về dưỡng bệnh tại ngôi làng nhỏ Heiligenstadt ở ngoại ô Vienna. Trong một buổi dạo cánh đồng cùng học trò Ferdinand Ries, cậu học trò bỗng dừng lại lắng nghe tiếng sáo mục đồng vang lên bên bìa rừng. Beethoven đứng lặng giữa gió đồng, căng tai tìm kiếm nhưng quanh ông chỉ có sự im ắng đặc quánh. Đầu tháng 10 năm 1802, biết căn bệnh không thể chữa khỏi, ông viết một bức thư dài gửi hai em trai trước ngày trở lại thành phố. Lá thư được lịch sử gọi là Bức chúc thư Heiligenstadt ấy nằm kín trong ngăn kéo suốt phần đời còn lại của ông.\n\nTrên trang giấy dày nét mực, ông bộc bạch nỗi cô đơn khi phải lánh xa đám đông vì không nỡ thú nhận mình đang điếc. Đã có lúc tuyệt vọng đẩy ông tới ý định buông xuôi. Nhưng rồi chính nghệ thuật đã giữ ông ở lại, bởi ông chưa thể rời đi khi bao giai điệu còn cuộn chảy trong lồng ngực. Từ mùa thu ấy, Beethoven bền bỉ học cách lắng nghe bằng những quy luật vật lý của âm thanh.\n\n***\n\nBình thường khi ta nghe tiếng đàn, sóng âm đi theo đường không khí qua vành tai để gõ vào màng nhĩ. Dao động ấy truyền tiếp qua chuỗi ba xương con ở tai giữa rồi chạm tới ốc tai chứa dịch lỏng ở tai trong. Khi con đường qua không khí suy yếu, cơ thể vẫn còn lối đi thứ hai gọi là cơ chế dẫn truyền âm thanh qua xương. Sóng rung từ vật rắn truyền thẳng qua xương hàm và hộp sọ vào dịch ốc tai mà không cần đi qua màng nhĩ.\n\nBạn có thể nhận ra cơ chế này mỗi khi nghe lại giọng mình qua đoạn thu âm trên điện thoại. Giọng phát ra từ loa nghe thanh và lạ hơn hẳn giọng ta tự nghe lúc trò chuyện hằng ngày. Khi ta cất tiếng nói, dây thanh quản làm rung trực tiếp xương hàm và hộp sọ trước khi truyền vào ốc tai. Chất xương đặc dẫn truyền dải tần số trầm rất tốt, nên giọng nói ta tự nghe trong đầu luôn trầm và dày hơn âm thanh truyền qua không khí.\n\nQuanh chuyện Beethoven bắt lấy rung động âm thanh, hậu thế từng lưu truyền không ít giai thoại. Người ta kể rằng ông cầm cưa cắt cụt bốn chân dương cầm để đặt bệt thùng đàn xuống sàn, hoặc ngậm que gỗ tì vào mặt đàn lúc viết nhạc. Tuy nhiên, giới sử học đã đối chiếu các hiện vật gốc tại Bảo tàng Nhà Beethoven ở Bonn. Họ còn đọc lại một trăm ba mươi chín cuốn sổ hội thoại viết chì giai đoạn 1818 đến 1827. Qua kho tư liệu ấy, ranh giới giữa huyền thoại và sự thật dần hiện ra sáng rõ.\n\nNhững người bạn thân cận như Stephan von Breuning, thư ký Anton Schindler hay gia đình làm đàn Streicher chưa từng ghi nhận cảnh ông cầm cưa cắt chân đàn. Hình ảnh vài cây đàn không chân nằm sát sàn gỗ thực chất bắt nguồn từ hồi ức năm 1810 của nữ văn sĩ Bettina Brentano khi ghé căn hộ bề bộn của ông. Thời ấy chân đàn vốn được chế tạo tháo rời để thợ khuân vác dễ chuyển qua các cầu thang hẹp mỗi lần Beethoven đổi nhà ở Vienna. Khi đàn đặt tạm trên sàn chưa lắp chân, mặt ván gỗ vô tình trở thành tấm cộng hưởng truyền độ rung rõ hơn lên bàn chân và đầu ngón tay.\n\nChuyện ngậm que gỗ tì vào đàn cũng là giai thoại đời sau dùng để minh họa nguyên lý dẫn truyền xương sọ, chứ chưa có bút tích đương thời xác nhận. Hiện vật xác thực đang lưu tại bảo tàng ở Bonn là bốn chiếc ống trợ thính đồng thau do nhà cơ khí Johann Nepomuk Mälzel chế tác riêng từ khoảng năm 1813. Tới năm 1818, Beethoven nhận được cây đại dương cầm khung gỗ sáu quãng tám do hãng Broadwood gửi tặng từ Luân Đôn, cho độ rung bàn phím rất mạnh. Đầu năm 1826, nghệ nhân Conrad Graf ở Vienna còn cho ông mượn một cây dương cầm đặc biệt. Phần lớn các phím từ quãng trung lên quãng cao đều được mắc tới bốn sợi dây, kèm vòm gỗ gom sóng âm hướng thẳng về phía phím đàn.\n\n***\n\nDẫu vậy, dẫn truyền qua xương sọ cũng chỉ giúp ích chừng nào tế bào cảm thụ trong ốc tai còn khả năng đáp ứng. Sang đầu thập niên 1820, khi Beethoven ngoài năm mươi tuổi, ngay cả dải âm trầm cuối cùng cũng tắt hẳn. Khách đến thăm phải viết câu hỏi bằng bút chì vào sổ hội thoại để ông đọc bằng mắt. Thế giới vật lý quanh ông lúc này đã lùi hẳn vào khoảng lặng mênh mông.\n\nVậy âm nhạc của ông biến đổi ra sao khi cả đường không khí lẫn đường dẫn xương đều khép lại? Năm 2011, một nghiên cứu trên tập san y học Anh Quốc đã thống kê các nốt cao trong tứ tấu dây qua ba thời kỳ sáng tác của ông. Ở giai đoạn giữa, khi mới mất âm cao và còn dựa vào rung động trầm, tỷ lệ các nốt cao giảm sút rõ rệt. Nhưng tới giai đoạn cuối khi đã điếc hoàn toàn, tỷ lệ nốt cao trong trẻo bỗng bật tăng trở lại, tự do vượt khỏi giới hạn của đôi tai trần.\n\nNghịch lý ấy đến từ một năng lực có thật của não bộ mang tên là thính giác nội tâm. Nó giống hệt lúc bạn ngồi trong phòng yên tĩnh và đọc thầm bằng mắt một khổ thơ quen thuộc. Dù cổ họng không phát ra tiếng và màng nhĩ đứng yên, bên trong đầu bạn vẫn vang lên rõ ràng ngữ điệu trầm bổng của từng chữ. Suốt bốn thập kỷ từ thuở thiếu thời ở Bonn, Beethoven đã bền bỉ rèn luyện hòa âm trên từng nhạc cụ. Nhờ thế, vùng vỏ não thính giác của ông lưu giữ trọn vẹn âm sắc của vĩ cầm, kèn gỗ và trống định âm mà chẳng cần một tiếng động nào từ bên ngoài.\n\nKhông còn bị quấy nhiễu bởi tiếng ù rít méo mó của đôi tai tổn thương, phòng hòa nhạc trong tâm trí ông lại trở nên trong vắt lạ thường. Từ năm 1822 đến đầu năm 1824, ông dựng nên Bản giao hưởng số 9 cung Rê thứ mang mã số Opus 125. Tác phẩm mở ra từ những quãng âm mờ sương rồi cuộn trào qua những đợt sóng dữ dội của dàn dây. Sang chương ba, mạch nhạc chợt dịu xuống chậm rãi như lời tự tình bao dung sau giông bão.\n\nĐến chương bốn, ông phá vỡ khuôn mẫu thuần khí nhạc của giao hưởng cổ điển để đưa bốn giọng lĩnh xướng và dàn hợp xướng vào khúc kết. Từ bè dây trầm, một giai điệu mộc mạc gói gọn trong năm nốt liền bậc khẽ nhú lên như mầm cây vươn khỏi đất tối. Khúc nhạc ấy lan khắp dàn nhạc rồi bừng nở thành đại hợp xướng Khúc Ca Niềm Vui. Đó là bài thơ của thi hào Friedrich Schiller mà ông đã ấp ủ suốt ba mươi năm. Giữa căn phòng lặng ngắt của riêng mình, ông đã viết nên bản nhạc ấm áp nhất về tình thân ái giữa muôn người. Và trong đêm mùng 7 tháng 5 năm 1824, khi Caroline Unger dìu ông xoay người lại, ông đã thấy niềm vui ấy phản chiếu qua hàng nghìn cánh tay vẫy gọi dưới ánh nến vàng.\n\n***\n\nĐêm nay, khi tiếng xe ngoài ngõ đã thưa sau cánh cửa khép, căn phòng của bạn cũng bước vào khoảng lặng dịu nhất trong ngày. Mặt bàn học bằng gỗ đã nguội sau giờ đèn sáng, còn chiếc quạt xoay khẽ một nhịp gió đều. Nếu đặt phẳng lòng bàn tay lên giữa xương ức rồi khép môi ngân khẽ một âm trầm trong cổ họng, bạn sẽ thấy một làn rung ấm lan nhẹ dưới đầu ngón tay.\n\nLàn rung mộc mạc ấy là sợi dây vật lý nối cơ thể chúng ta với thùng đàn gỗ vân sam ở thành Vienna hai thế kỷ trước. Khúc Sonata Ánh Trăng từng ngân dài khi những thanh chặn âm nhấc khỏi hàng dây, còn Khúc Ca Niềm Vui từng thành hình trọn vẹn trong trí nhớ không lời. Dù đi qua đầu ngón tay hay vang lên trong tâm tưởng, âm nhạc vẫn bền bỉ tìm được đường chạm tới con người ngay cả khi thế giới xung quanh đã lặng im.\n\nKhoảng tĩnh lặng cuối ngày vì thế không phải là sự trống trải hay cô độc. Khi tiếng ồn bên ngoài lùi xa nhường chỗ cho bóng tối hiền hòa của căn phòng, tâm trí mỗi người cũng được trở về vẻ trong trẻo nguyên sơ. Dưới tấm chăn mềm, nhịp thở chậm rãi và tiếng tim đập trầm ổn vẫn đang gõ những phách nhạc êm đềm, đưa bạn lắng dần vào giấc ngủ bình yên.",
+      "wordCount": 2566,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-09T20:02:00.768Z",
+      "createdAt": "2026-12-09T20:02:00.768Z",
+      "updatedAt": "2026-12-09T20:02:00.768Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.5",
+        "secondaryLines": [
+          "I.4",
+          "II.1"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
         "cognitiveDensity": "balanced",
         "narrativeForm": "giai-ma-doi-thuong"
       }
@@ -12350,78 +12381,6 @@
       "updatedAt": "2026-12-09T17:08:14.573Z"
     },
     {
-      "id": "c025b47a-a720-48a6-85b5-fc1489a81616",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 248,
-      "fileSizeBytes": 2109743,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:27:01.029Z"
-    },
-    {
-      "id": "c71d029e-e910-4cb7-8581-c71f5be7bbcc",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-en-british-george",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_George_48kHz.mp3",
-      "durationSeconds": 211,
-      "fileSizeBytes": 1741992,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T17:27:01.029Z"
-    },
-    {
-      "id": "50fd6ed2-5f09-4a2e-addc-db18449d5425",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 895,
-      "fileSizeBytes": 7453133,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:27:03.776Z"
-    },
-    {
-      "id": "8002f16a-dc66-4063-86f7-067040ff81bf",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-en-british-george",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_George_48kHz.mp3",
-      "durationSeconds": 708,
-      "fileSizeBytes": 5653176,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T17:27:03.776Z"
-    },
-    {
-      "id": "09fc29fb-688b-40be-874c-d14665e1aff1",
-      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 955,
-      "fileSizeBytes": 8035867,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:27:07.176Z"
-    },
-    {
-      "id": "ed015599-030e-41c7-a52d-66d80d503a2f",
-      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
-      "voiceProfileId": "vp-en-british-george",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_George_48kHz.mp3",
-      "durationSeconds": 714,
-      "fileSizeBytes": 5715528,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T17:27:07.176Z"
-    },
-    {
       "id": "654f5fbe-7308-48ae-90a0-f2319d183788",
       "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
       "voiceProfileId": "vp-female-my-duyen",
@@ -12564,6 +12523,90 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-09T18:31:10.779Z"
+    },
+    {
+      "id": "13b7c6f1-7a15-4a83-9569-5d13db19f1f6",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2109743,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T19:46:14.171Z"
+    },
+    {
+      "id": "f2eff006-a78c-4264-a499-1d8db6046195",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 179,
+      "fileSizeBytes": 1667448,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T19:46:14.171Z"
+    },
+    {
+      "id": "c7eeb2dd-e038-4b22-b5d8-8a6b9b50c252",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7453133,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T19:50:00.139Z"
+    },
+    {
+      "id": "02d1b3ab-4e84-4bbe-ab76-9a950b2f7990",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 600,
+      "fileSizeBytes": 5413632,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T19:50:00.139Z"
+    },
+    {
+      "id": "eb66f625-5398-467b-9b43-263ee11068b9",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 955,
+      "fileSizeBytes": 8035867,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T19:53:36.671Z"
+    },
+    {
+      "id": "989689f4-3f30-4e9d-bc72-2e635849bff6",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 605,
+      "fileSizeBytes": 5434680,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T19:53:36.671Z"
+    },
+    {
+      "id": "e049ade0-e96b-4219-88ea-66275024ea72",
+      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/thanh-am-sac-mau-va-nghe-thuat-song/01_TASM_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 906,
+      "fileSizeBytes": 8354515,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T20:02:00.768Z"
     }
   ],
   "illustrations": [
@@ -14844,6 +14887,18 @@
     {
       "url": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Quynh_Anh_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-11T18:31:10.807Z"
+    },
+    {
+      "url": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_George_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-11T19:46:14.189Z"
+    },
+    {
+      "url": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_George_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-11T19:50:00.151Z"
+    },
+    {
+      "url": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_George_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-11T19:53:36.681Z"
     }
   ],
   "studioBindings": [
@@ -14890,7 +14945,7 @@
       "tokenHash": "48c453bc46bb76cca5af2115443d5996900a9e90bbe336f7e7513a3fd72489d7",
       "tokenPreview": "dms_thanh-am...086a",
       "createdAt": "2026-12-04T11:05:12.094Z",
-      "lastUsedAt": "2026-12-08T11:04:25.912Z"
+      "lastUsedAt": "2026-12-09T20:02:00.718Z"
     },
     {
       "id": "bfa91558-6d13-4e6f-b567-1734d00207dc",
@@ -15223,10 +15278,62 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-09T17:27:07.094Z"
+      "lastUsedAt": "2026-12-09T19:53:36.629Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "857061b5-63ab-483e-b7c9-8d802d23a5d3",
+      "timestamp": "2026-12-09T20:02:00.768Z",
+      "source": "cli",
+      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "episodeCode": "01",
+      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
+      "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "02813039-b4bc-4eec-b6bb-42c02850b60b",
+      "timestamp": "2026-12-09T19:53:36.671Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "02",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "6ac13dac-2548-4462-99a7-50d2bd19b137",
+      "timestamp": "2026-12-09T19:50:00.139Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "01",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "2d98af48-d2c7-4ca6-9135-3af733c00d67",
+      "timestamp": "2026-12-09T19:46:14.171Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "00",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
+      ]
+    },
     {
       "id": "26eb46f3-9c23-4ca7-aa83-cfbee6263177",
       "timestamp": "2026-12-09T18:31:10.779Z",
@@ -15239,7 +15346,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": false
     },
     {
       "id": "c1ea26f0-5b02-4a7d-9bd3-0e68916cf8fa",
@@ -15822,56 +15930,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
-    },
-    {
-      "id": "d7c8e256-ac93-4f4c-8265-8557c32afe05",
-      "timestamp": "2026-12-08T08:49:26.495Z",
-      "source": "cli",
-      "bookSlug": "mot-ngay-trong-the-gioi-nghe-nghiep",
-      "episodeCode": "COVER",
-      "episodeId": "3cf9b185-8f89-5053-b77e-0dfc5a0e650b",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Một Ngày Trong Thế Giới Nghề Nghiệp",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "acaa559b-47c9-4db7-83fb-7827a5f376c9",
-      "timestamp": "2026-12-08T08:49:24.619Z",
-      "source": "cli",
-      "bookSlug": "luat-choi-cua-xa-hoi-van-minh",
-      "episodeCode": "COVER",
-      "episodeId": "ed43b2fe-da29-5bc4-932a-6a332f675b70",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Luật Chơi Của Xã Hội Văn Minh",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "c6c56b6d-1a95-4df2-acae-793fff94eb3f",
-      "timestamp": "2026-12-08T08:49:22.707Z",
-      "source": "cli",
-      "bookSlug": "tu-chiec-vi-nho-ra-the-gioi-lon",
-      "episodeCode": "COVER",
-      "episodeId": "a0aae9d8-606b-57bb-b467-4c93c89a3ef6",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Câu Chuyện Của Đồng Tiền",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "fa683216-c5c1-4b48-b6ec-0eca8761f0e2",
-      "timestamp": "2026-12-08T07:55:06.795Z",
-      "source": "cli",
-      "bookSlug": "nhung-ngon-den-ben-kia-bau-troi",
-      "episodeCode": "01",
-      "episodeId": "34090360-6cc7-4938-9444-70d17a7d20d8",
-      "title": "Mặt Trăng — Người bạn lặng lẽ giữ nhịp thủy triều cho biển cả",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
     }
   ]
 }
