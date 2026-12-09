@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T20:15:08.921Z",
+  "exportedAt": "2026-12-09T20:19:39.646Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7362,6 +7362,15 @@
       "coverUrl": "",
       "sortOrder": 8,
       "createdAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "cad5339d-6522-4bb7-bb7b-73835c8da373",
+      "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
+      "title": "Phần 2: COLOR LAB – Phòng thí nghiệm màu sắc",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 9,
+      "createdAt": "2026-12-09T20:19:39.636Z"
     }
   ],
   "episodes": [
@@ -9766,20 +9775,20 @@
     {
       "id": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
-      "partId": "gu-thoi-trang-va-phong-cach-part-02",
+      "partId": "cad5339d-6522-4bb7-bb7b-73835c8da373",
       "episodeCode": "07",
       "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
       "summary": "Phân biệt màu ấm – màu lạnh ngay tại nhà và tránh cái bẫy đèn vàng ấm trong tiệm quần áo khiến bạn mua nhầm sắc độ.",
-      "categoryTag": "Phần 2",
-      "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/cover.jpg",
-      "contentMarkdown": "# Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt\n\nChiều thứ Bảy, bạn ghé một tiệm quần áo, trên người mặc sẵn chiếc quần màu be quen thuộc. Trong phòng thử đồ, ba bóng đèn rọi vàng chiếu từ trần xuống. Chiếc sơ mi màu kem bơ vừa khoác lên đã hợp với chiếc quần như may chung một súc vải. Làn da trong gương cũng hồng hào hơn thường ngày. Bạn mua chiếc áo, trong đầu đã tính sẵn bộ đồ cho sáng thứ Hai.\n\nSáng thứ Hai, bạn mặc đúng bộ ấy bước ra sân trường. Nắng chiếu xuống, và bạn khựng lại. Chiếc áo kem bơ giờ trắng hơn hẳn, lại hơi ánh xanh lạnh. Chiếc quần be thì ngả về vàng xỉn. Hai món hôm qua còn như một nhà, hôm nay đứng cạnh nhau đã lệch tông thấy rõ.\n\nCửa tiệm không tráo áo, mắt bạn cũng không kém. Ở chương đầu, mình đã ví đèn phòng thử như một lớp bộ lọc màu. Giờ mình soi thẳng vào chiếc bóng đèn để hiểu vì sao hai món đồ hợp nhau dưới đèn lại tách nhau ngoài nắng.\n\n![Bảng nhiệt độ màu dưới ánh nắng tự nhiên](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01.jpg)\n\n## Hai con số in trên vỏ hộp bóng đèn\n\nCon số thứ nhất là nhiệt độ màu, đo bằng đơn vị kenvin. Thử hình dung một thanh sắt trong lò rèn. Nung càng nóng, nó càng đỏ rực, rồi chuyển sang cam, sang vàng, cuối cùng sáng trắng. Các nhà vật lý mượn đúng chiếc thang ấy để gọi tên màu của ánh sáng.\n\nThế nên có một chuyện nghe hơi ngược: thứ ánh sáng mình gọi là ấm lại mang con số thấp. Đèn vàng trong tiệm thường quanh 2.700 kenvin, gần màu bóng đèn sợi đốt kiểu cũ. Nắng trưa trời quang vào khoảng 5.500 kenvin. Còn ánh sáng ban ngày trung bình, gồm cả nắng lẫn ánh trời xanh, được Ủy ban Chiếu sáng Quốc tế chọn làm chuẩn ở khoảng 6.500 kenvin.\n\nÁnh vàng chiếu lên chiếc áo nào cũng pha thêm vào đó một lớp vàng. Mắt người có cơ chế tự cân bằng, giống chế độ cân bằng trắng của máy ảnh, nên tờ giấy trắng dưới đèn vàng trông vẫn gần như trắng. Nhưng mắt chỉ bù được một phần, nhất là khi đèn vàng lại hơi tối. Thế là bạn không nhận ra mình đang đứng trong ánh vàng. Bạn chỉ thấy chiếc áo đẹp.\n\n![Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg)\n\nCon số thứ hai là chỉ số hoàn màu, trên vỏ hộp in là CRI hoặc Ra, tối đa 100. Nó cho biết ánh đèn có đủ dải màu để hiện đúng sắc vải hay không. Bóng sợi đốt cũ đạt gần 100. Nhiều bóng LED giá rẻ chỉ quanh 80, làm màu đỏ đậm dễ xỉn và bệt. Bóng tốt thường từ 90 trở lên. Có điều, chỉ số này chỉ so đèn với nguồn chuẩn cùng độ ấm chứ không so với nắng, nên bóng đèn vàng điểm cao vẫn đánh lừa mắt như thường.\n\nCòn cặp áo quần lệch nhau thì sao? Hai tấm vải dùng hai thuốc nhuộm khác nhau có thể giống hệt dưới một ánh đèn, nhưng sang nguồn sáng khác lại hắt màu khác nhau. Ngành dệt nhuộm luôn phải soi vải trong hộp đèn đổi nhiều nguồn sáng để bắt lỗi lệch cặp này trước khi xuất xưởng.\n\n***\n\n## Công thức áp dụng ngay\n\nKhông cần máy đo, bạn vẫn kiểm được màu bằng ba mẹo dưới đây, ở cửa tiệm hay trước tủ đồ nhà mình.\n\n![Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg)\n\n**Mẹo thứ nhất: luôn soi màu theo cặp.** Họa sĩ Josef Albers dạy màu sắc nhiều năm ở Mỹ. Trong cuốn sách Tương tác của màu sắc, ông cho thấy cùng một mảnh giấy màu, đặt trên hai nền khác nhau, có thể trông như hai màu khác hẳn. Mắt người nhớ một màu đứng lẻ rất kém, nhưng so hai màu cạnh nhau thì rất nhạy. Muốn biết chiếc áo là trắng kem hơi ấm hay trắng tinh ánh lam, bạn đặt nó cạnh một tờ giấy trắng. Áo đỏ để cạnh một món đỏ cam sẽ lộ ngay nó ngả cam hay ngả tím mận. Xanh lá cũng vậy: xanh rêu pha vàng nằm ở phía ấm, xanh khói pha lam nằm ở phía lạnh.\n\nJohannes Itten, người từng dạy Albers ở trường Bauhaus bên Đức, xếp các màu lên một vòng tròn và chỉ ra hai cực nóng lạnh. Đỏ cam là màu ấm nhất, xanh lam ngả lục là màu lạnh nhất. Các màu nằm giữa thì ấm hay lạnh còn tùy màu đứng cạnh. Đỏ mận trông lạnh khi đặt cạnh đỏ cam, nhưng lại ấm lên khi nằm cạnh xanh dương. Vì thế, câu hỏi đúng không phải là màu này ấm hay lạnh, mà là nó ấm hơn hay lạnh hơn món đồ sẽ mặc cùng. Cũng nhờ cảm giác nóng lạnh ấy mà trưa ba mươi sáu độ, áo xanh khói trông dịu mắt hơn áo cam chói, còn tuần gió mùa, một chiếc khăn cam đất làm cả khuôn mặt ấm lên.\n\n**Mẹo thứ hai: mang cả cặp ra chỗ sáng.** Khi định mua một món để mặc cùng đồ có sẵn, bạn mặc luôn món ở nhà đi, hoặc mang theo. Thử xong, cầm chiếc áo ra gần cửa kính mặt tiền, đứng chừng mười giây ở chỗ ánh trời hắt vào. Nhìn cả cặp cùng lúc, chứ không chỉ nhìn chiếc áo. Cửa kính dán phim màu thì kém tin cậy hơn, vì lớp phim cũng nhuộm ánh sáng. Ở khu mua sắm kín không có cửa sổ, ánh đèn trắng ở quầy thu ngân vẫn tốt hơn góc thử đồ vàng ấm, dù chưa bằng ánh ngày. Về nhà, bạn soi lại cạnh cửa sổ rồi mới cắt nhãn, phòng khi tiệm cho đổi.\n\n**Mẹo thứ ba: chọn đúng đèn cho góc gương ở nhà.** Nếu nhà sắp thay bóng cho chỗ soi gương, bạn xem vỏ hộp và chọn ánh trắng trung tính, khoảng 4.000 đến 5.000 kenvin, chỉ số hoàn màu từ 90 trở lên. Đèn vàng ấm cứ để dành cho phòng ngủ buổi tối, nơi nó làm đúng việc của mình: giúp căn phòng dịu lại trước giờ đi ngủ.\n\n## Thử ngay 3 phút hôm nay\n\nChọn lúc trời đã sáng hẳn, từ giữa buổi sáng trở đi. Nắng lúc mặt trời vừa mọc vàng cam chẳng kém đèn tiệm, còn vệt nắng gắt chiếu thẳng lại làm màu bạc đi. Chỗ tốt nhất là cạnh cửa sổ, nơi ánh trời hắt vào.\n\n![Ba bước thử màu vải cạnh cửa sổ buổi sáng](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04.jpg)\n\n**Bước một: gom ba chiếc áo.** Lấy một chiếc áo trắng, một chiếc màu xanh và một chiếc màu ấm mà bạn hay mặc nhất, thêm một tờ giấy trắng làm mốc.\n\n**Bước hai: đứng cách cửa sổ một sải tay.** Đặt lần lượt từng tay áo sát cổ tay mình, ngay cạnh tờ giấy. Xem sắc vải ngả về vàng ấm hay xanh mát, và màu nào làm làn da trên cổ tay trông tươi tắn nhất.\n\n**Bước ba: so lại dưới đèn ngủ vàng.** Mang đúng ba chiếc áo và tờ giấy vào phòng, bật đèn vàng lên rồi nhìn lại một lượt. Rất có thể chiếc áo trắng và tờ giấy giờ trông gần như cùng một màu kem, còn chiếc áo xanh thì sẫm và xỉn hẳn đi. Tận mắt thấy chiếc áo đổi tính một lần, bạn sẽ nhớ lâu hơn mọi lời giải thích.\n\nCòn chiếc sơ mi kem bơ hôm thứ Bảy thì sao? Nó chẳng có lỗi gì cả. Dưới ánh ngày, nó là một chiếc áo trắng hơi ánh lạnh, chỉ là chưa hợp với chiếc quần be. Đặt nó cạnh chiếc quần xanh đậm hay xám nhạt sẵn trong tủ, bộ đồ lại sáng sủa ngay, đúng với màu thật của nó.",
+      "categoryTag": "COLOR LAB",
+      "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/cover_9d65d89b.jpg",
+      "contentMarkdown": "# Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt\n\nChiều thứ Bảy, bạn ghé một tiệm quần áo, trên người mặc sẵn chiếc quần màu be quen thuộc. Trong phòng thử đồ, ba bóng đèn rọi vàng chiếu từ trần xuống. Chiếc sơ mi màu kem bơ vừa khoác lên đã hợp với chiếc quần như may chung một súc vải. Làn da trong gương cũng hồng hào hơn thường ngày. Bạn mua chiếc áo, trong đầu đã tính sẵn bộ đồ cho sáng thứ Hai.\n\nSáng thứ Hai, bạn mặc đúng bộ ấy bước ra sân trường. Nắng chiếu xuống, và bạn khựng lại. Chiếc áo kem bơ giờ trắng hơn hẳn, lại hơi ánh xanh lạnh. Chiếc quần be thì ngả về vàng xỉn. Hai món hôm qua còn như một nhà, hôm nay đứng cạnh nhau đã lệch tông thấy rõ.\n\nCửa tiệm không tráo áo, mắt bạn cũng không kém. Ở chương đầu, mình đã ví đèn phòng thử như một lớp bộ lọc màu. Giờ mình soi thẳng vào chiếc bóng đèn để hiểu vì sao hai món đồ hợp nhau dưới đèn lại tách nhau ngoài nắng.\n\n![Bảng nhiệt độ màu dưới ánh nắng tự nhiên](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg)\n\n## Hai con số in trên vỏ hộp bóng đèn\n\nCon số thứ nhất là nhiệt độ màu, đo bằng đơn vị kenvin. Thử hình dung một thanh sắt trong lò rèn. Nung càng nóng, nó càng đỏ rực, rồi chuyển sang cam, sang vàng, cuối cùng sáng trắng. Các nhà vật lý mượn đúng chiếc thang ấy để gọi tên màu của ánh sáng.\n\nThế nên có một chuyện nghe hơi ngược: thứ ánh sáng mình gọi là ấm lại mang con số thấp. Đèn vàng trong tiệm thường quanh 2.700 kenvin, gần màu bóng đèn sợi đốt kiểu cũ. Nắng trưa trời quang vào khoảng 5.500 kenvin. Còn ánh sáng ban ngày trung bình, gồm cả nắng lẫn ánh trời xanh, được Ủy ban Chiếu sáng Quốc tế chọn làm chuẩn ở khoảng 6.500 kenvin.\n\nÁnh vàng chiếu lên chiếc áo nào cũng pha thêm vào đó một lớp vàng. Mắt người có cơ chế tự cân bằng, giống chế độ cân bằng trắng của máy ảnh, nên tờ giấy trắng dưới đèn vàng trông vẫn gần như trắng. Nhưng mắt chỉ bù được một phần, nhất là khi đèn vàng lại hơi tối. Thế là bạn không nhận ra mình đang đứng trong ánh vàng. Bạn chỉ thấy chiếc áo đẹp.\n\n![Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg)\n\nCon số thứ hai là chỉ số hoàn màu, trên vỏ hộp in là CRI hoặc Ra, tối đa 100. Nó cho biết ánh đèn có đủ dải màu để hiện đúng sắc vải hay không. Bóng sợi đốt cũ đạt gần 100. Nhiều bóng LED giá rẻ chỉ quanh 80, làm màu đỏ đậm dễ xỉn và bệt. Bóng tốt thường từ 90 trở lên. Có điều, chỉ số này chỉ so đèn với nguồn chuẩn cùng độ ấm chứ không so với nắng, nên bóng đèn vàng điểm cao vẫn đánh lừa mắt như thường.\n\nCòn cặp áo quần lệch nhau thì sao? Hai tấm vải dùng hai thuốc nhuộm khác nhau có thể giống hệt dưới một ánh đèn, nhưng sang nguồn sáng khác lại hắt màu khác nhau. Ngành dệt nhuộm luôn phải soi vải trong hộp đèn đổi nhiều nguồn sáng để bắt lỗi lệch cặp này trước khi xuất xưởng.\n\n***\n\n## Công thức áp dụng ngay\n\nKhông cần máy đo, bạn vẫn kiểm được màu bằng ba mẹo dưới đây, ở cửa tiệm hay trước tủ đồ nhà mình.\n\n![Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg)\n\n**Mẹo thứ nhất: luôn soi màu theo cặp.** Họa sĩ Josef Albers dạy màu sắc nhiều năm ở Mỹ. Trong cuốn sách Tương tác của màu sắc, ông cho thấy cùng một mảnh giấy màu, đặt trên hai nền khác nhau, có thể trông như hai màu khác hẳn. Mắt người nhớ một màu đứng lẻ rất kém, nhưng so hai màu cạnh nhau thì rất nhạy. Muốn biết chiếc áo là trắng kem hơi ấm hay trắng tinh ánh lam, bạn đặt nó cạnh một tờ giấy trắng. Áo đỏ để cạnh một món đỏ cam sẽ lộ ngay nó ngả cam hay ngả tím mận. Xanh lá cũng vậy: xanh rêu pha vàng nằm ở phía ấm, xanh khói pha lam nằm ở phía lạnh.\n\nJohannes Itten, người từng dạy Albers ở trường Bauhaus bên Đức, xếp các màu lên một vòng tròn và chỉ ra hai cực nóng lạnh. Đỏ cam là màu ấm nhất, xanh lam ngả lục là màu lạnh nhất. Các màu nằm giữa thì ấm hay lạnh còn tùy màu đứng cạnh. Đỏ mận trông lạnh khi đặt cạnh đỏ cam, nhưng lại ấm lên khi nằm cạnh xanh dương. Vì thế, câu hỏi đúng không phải là màu này ấm hay lạnh, mà là nó ấm hơn hay lạnh hơn món đồ sẽ mặc cùng. Cũng nhờ cảm giác nóng lạnh ấy mà trưa ba mươi sáu độ, áo xanh khói trông dịu mắt hơn áo cam chói, còn tuần gió mùa, một chiếc khăn cam đất làm cả khuôn mặt ấm lên.\n\n**Mẹo thứ hai: mang cả cặp ra chỗ sáng.** Khi định mua một món để mặc cùng đồ có sẵn, bạn mặc luôn món ở nhà đi, hoặc mang theo. Thử xong, cầm chiếc áo ra gần cửa kính mặt tiền, đứng chừng mười giây ở chỗ ánh trời hắt vào. Nhìn cả cặp cùng lúc, chứ không chỉ nhìn chiếc áo. Cửa kính dán phim màu thì kém tin cậy hơn, vì lớp phim cũng nhuộm ánh sáng. Ở khu mua sắm kín không có cửa sổ, ánh đèn trắng ở quầy thu ngân vẫn tốt hơn góc thử đồ vàng ấm, dù chưa bằng ánh ngày. Về nhà, bạn soi lại cạnh cửa sổ rồi mới cắt nhãn, phòng khi tiệm cho đổi.\n\n**Mẹo thứ ba: chọn đúng đèn cho góc gương ở nhà.** Nếu nhà sắp thay bóng cho chỗ soi gương, bạn xem vỏ hộp và chọn ánh trắng trung tính, khoảng 4.000 đến 5.000 kenvin, chỉ số hoàn màu từ 90 trở lên. Đèn vàng ấm cứ để dành cho phòng ngủ buổi tối, nơi nó làm đúng việc của mình: giúp căn phòng dịu lại trước giờ đi ngủ.\n\n## Thử ngay 3 phút hôm nay\n\nChọn lúc trời đã sáng hẳn, từ giữa buổi sáng trở đi. Nắng lúc mặt trời vừa mọc vàng cam chẳng kém đèn tiệm, còn vệt nắng gắt chiếu thẳng lại làm màu bạc đi. Chỗ tốt nhất là cạnh cửa sổ, nơi ánh trời hắt vào.\n\n![Ba bước thử màu vải cạnh cửa sổ buổi sáng](/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg)\n\n**Bước một: gom ba chiếc áo.** Lấy một chiếc áo trắng, một chiếc màu xanh và một chiếc màu ấm mà bạn hay mặc nhất, thêm một tờ giấy trắng làm mốc.\n\n**Bước hai: đứng cách cửa sổ một sải tay.** Đặt lần lượt từng tay áo sát cổ tay mình, ngay cạnh tờ giấy. Xem sắc vải ngả về vàng ấm hay xanh mát, và màu nào làm làn da trên cổ tay trông tươi tắn nhất.\n\n**Bước ba: so lại dưới đèn ngủ vàng.** Mang đúng ba chiếc áo và tờ giấy vào phòng, bật đèn vàng lên rồi nhìn lại một lượt. Rất có thể chiếc áo trắng và tờ giấy giờ trông gần như cùng một màu kem, còn chiếc áo xanh thì sẫm và xỉn hẳn đi. Tận mắt thấy chiếc áo đổi tính một lần, bạn sẽ nhớ lâu hơn mọi lời giải thích.\n\nCòn chiếc sơ mi kem bơ hôm thứ Bảy thì sao? Nó chẳng có lỗi gì cả. Dưới ánh ngày, nó là một chiếc áo trắng hơi ánh lạnh, chỉ là chưa hợp với chiếc quần be. Đặt nó cạnh chiếc quần xanh đậm hay xám nhạt sẵn trong tủ, bộ đồ lại sáng sủa ngay, đúng với màu thật của nó.",
       "wordCount": 1321,
-      "isTextOnly": true,
+      "isTextOnly": false,
       "sortOrder": 7,
       "status": "published",
       "publishedAt": "2026-12-07T16:39:05.692Z",
       "createdAt": "2026-12-07T16:39:05.692Z",
-      "updatedAt": "2026-12-07T20:32:42.444Z",
+      "updatedAt": "2026-12-09T20:19:39.636Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -12670,6 +12679,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "dc26565b-b3aa-430b-9773-f0be95839f96",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_My_Duyen_48kHz.mp3",
+      "durationSeconds": 467,
+      "fileSizeBytes": 4193111,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T20:19:39.636Z"
     }
   ],
   "illustrations": [
@@ -13994,38 +14015,6 @@
       "createdAt": "2026-12-07T19:57:41.675Z"
     },
     {
-      "id": "cadfed00-2249-4aab-9282-d39a1717e27d",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01.jpg",
-      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
-      "sortOrder": 0,
-      "createdAt": "2026-12-07T20:32:42.444Z"
-    },
-    {
-      "id": "295368e7-8f4d-4b3c-8b4e-10f76f0bea65",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
-      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T20:32:42.444Z"
-    },
-    {
-      "id": "6fc93fb4-9fd2-4810-8865-53661a2e79d7",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
-      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T20:32:42.444Z"
-    },
-    {
-      "id": "e0ecde02-9296-400f-8914-285e9dbd9b97",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04.jpg",
-      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T20:32:42.444Z"
-    },
-    {
       "id": "e8c097d6-0a0e-48da-bc22-6e2e3d8a5e15",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
@@ -14144,6 +14133,38 @@
       "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
       "sortOrder": 3,
       "createdAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "d61035ef-a102-47d7-8604-c35c3f07571b",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg",
+      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
+      "sortOrder": 0,
+      "createdAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "25c23ef2-95f7-4fe1-b9fc-917f8973048b",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
+      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "6584ed24-8c25-46fd-a5e9-8ea267727119",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
+      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "f17321cf-85f9-4b60-b3fd-01efd0fd821a",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg",
+      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T20:19:39.636Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -14978,6 +14999,14 @@
     {
       "url": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04.jpg",
       "scheduledDeleteAfter": "2026-12-11T20:15:08.921Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:19:39.646Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:19:39.646Z"
     }
   ],
   "studioBindings": [
@@ -15312,7 +15341,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-09T20:15:08.847Z"
+      "lastUsedAt": "2026-12-09T20:19:39.591Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -15362,6 +15391,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "c492c629-62b4-4573-b010-b8eddad782a5",
+      "timestamp": "2026-12-09T20:19:39.636Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "07",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "1487c45d-b570-4750-ae47-23bcfe318caa",
       "timestamp": "2026-12-09T20:15:08.897Z",
       "source": "cli",
@@ -15371,7 +15412,8 @@
       "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "ea995f37-1cc9-4fc6-a4ca-2a4374bea4b5",
@@ -15995,18 +16037,6 @@
       "episodeCode": "COVER",
       "episodeId": "f551f7c4-ee48-5361-a530-87711d01bea1",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Nghệ Thuật Tự Học & Tập Trung",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "ab523c17-0f09-4e42-aa97-aa82c408d50e",
-      "timestamp": "2026-12-08T09:01:05.927Z",
-      "source": "cli",
-      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
-      "episodeCode": "COVER",
-      "episodeId": "bfc47b99-2532-5b07-b8c5-cc1083b40d3a",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Giữa Mình Với Mọi Người",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
