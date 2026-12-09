@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T15:13:35.192Z",
+  "exportedAt": "2026-12-09T16:38:31.146Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -34,6 +34,22 @@
       "narratorName": "Thiện Minh",
       "notes": "Giọng chính Giáo sư Cú — Thiện Minh trầm ấm, già dặn nhẹ lúc 21:00",
       "createdAt": "2026-12-03T20:22:02+07:00"
+    },
+    {
+      "id": "vp-en-british-george",
+      "voiceKey": "en_british_george",
+      "displayName": "English · British Classic (George)",
+      "narratorName": "George (British English)",
+      "notes": "Giọng đọc Nam Anh–Anh bản xứ kinh điển chuẩn 48kHz (Kokoro-82M Apache-2.0 / CC0)",
+      "createdAt": "2026-12-09T15:35:00.000Z"
+    },
+    {
+      "id": "vp-en-american-bella",
+      "voiceKey": "en_american_bella",
+      "displayName": "English · American Warm (Bella)",
+      "narratorName": "Bella (American English)",
+      "notes": "Giọng đọc Nữ Anh–Mỹ ấm áp chuẩn 48kHz (Kokoro-82M Apache-2.0 / CC0)",
+      "createdAt": "2026-12-09T15:35:00.000Z"
     }
   ],
   "books": [
@@ -1747,6 +1763,48 @@
         "classicShelf": "world_classic",
         "readingSeason": "Mùa I",
         "librarianNote": "Tuyển chọn 6 truyện nguyên tác toàn văn của Arthur Conan Doyle (1859–1930) đặt trọng tâm 100% vào nghệ thuật quan sát, mật mã và suy luận logic thuần khiết — 0 máu me kinh dị, an toàn tuyệt đối cho giờ nghe tối."
+      }
+    },
+    {
+      "id": "ba-ga-cung-thuyen-1889-bilingual",
+      "slug": "ba-ga-cung-thuyen",
+      "title": "Ba Gã Cùng Thuyền (Chưa Kể Con Chó)",
+      "subtitle": "Ấn bản Sách Kể Song Ngữ Anh – Việt Toàn Văn · Jerome K. Jerome (1889)",
+      "description": "Kiệt tác hài hước bất hủ của văn học Anh thế kỷ XIX — chuyến chèo thuyền dã ngoại hai tuần ngược dòng sông Thames từ Kingston tới Oxford của ba chàng thị dân London tưởng mình mắc bá bệnh (J., George, William Samuel Harris) cùng chú chó sục nhỏ Montmorency đầy hoài nghi. Ấn bản sách kể song ngữ Anh – Việt đối chiếu từng đoạn 1–1 từ nguyên tác năm 1889.",
+      "author": "Jerome K. Jerome",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "9–18 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật + Giải trí & Kỳ thú · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "/images/books/ba-ga-cung-thuyen-cover.jpg",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 44,
+      "status": "published",
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "updatedAt": "2026-12-09T15:45:43.171Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "VIII.1"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Kiệt tác văn học hài hước nước Anh năm 1889 của Jerome K. Jerome (1859–1927, Public Domain 100%) — ấn bản sách kể song ngữ Anh – Việt đối chiếu 1–1 và thu âm kép 48kHz an toàn cho giờ nghe tối.",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
       }
     }
   ],
@@ -7062,6 +7120,231 @@
           "summary": "Bản dịch toàn văn nửa cuối và đoạn suy ngẫm êm đềm của Holmes bên đóa hoa hồng rêu"
         }
       ]
+    },
+    {
+      "id": "ba-ga-cung-thuyen-part-00",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Quyển 0: Lời Mở Quyển",
+      "description": "Hoàn cảnh ra đời kiệt tác hài hước nước Anh năm 1889 và lời tựa hóm hỉnh từ ấn bản đầu tiên",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "00",
+          "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+          "summary": "Hoàn cảnh ra đời cuốn sách hài hước kinh điển nước Anh của Jerome K. Jerome và lời tựa hóm hỉnh từ ấn bản đầu tiên"
+        }
+      ]
+    },
+    {
+      "id": "ba-ga-cung-thuyen-part-01",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Quyển 1: Khăn Gói Rời Phố Thị London (Chương I–V)",
+      "description": "Từ căn bệnh tưởng tượng trong Bảo tàng Anh, giai thoại bác Podger treo tranh đến buổi sáng chất núi hành lý ở ga Waterloo",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "01",
+          "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+          "summary": "Đọc sách y học một buổi chiều mà thấy mình mắc đủ mọi chứng bệnh trên đời trừ đúng bệnh tràn dịch đầu gối"
+        },
+        {
+          "code": "02",
+          "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+          "summary": "Toa thuốc có một không hai: ăn uống đàng hoàng, đi ngủ lúc mười một giờ và đừng nhồi vào đầu những thứ mình chẳng hiểu"
+        },
+        {
+          "code": "03",
+          "title": "Chương II — Cắm Trại Đêm Mưa Và Lá Phiếu Phản Đối Của Chú Chó Montmorency",
+          "summary": "Viễn cảnh thơ mộng của việc ngủ lều khi trời tạnh và thảm cảnh dựng bạt dưới mưa cùng chân dung chú chó sục tưởng hiền như thiên thần"
+        },
+        {
+          "code": "04",
+          "title": "Chương III — Khi Bác Podger Treo Một Bức Tranh Mà Náo Loạn Cả Ngôi Nhà",
+          "summary": "Tài chỉ đạo người khác làm việc của Harris và giai thoại kinh điển về bác Podger đóng một chiếc đinh mất trọn nửa đêm"
+        },
+        {
+          "code": "05",
+          "title": "Chương IV (Đêm A) — Nỗi Ám Ảnh Dầu Hỏa Và Chuyến Tàu Của Hai Miếng Phô Mai Nặng Mùi",
+          "summary": "Vì sao không nên mang bếp dầu hỏa lên thuyền và câu chuyện người bạn nhờ cầm hộ hai tảng phô mai làm cả toa tàu phải bỏ chạy"
+        },
+        {
+          "code": "06",
+          "title": "Chương IV (Đêm B) — Đêm Xếp Đồ Hỗn Loạn: Chiếc Bàn Chải Đánh Răng Và Miếng Bơ Dính Đế Dép",
+          "summary": "Màn đóng gói hành lý tới gần một giờ sáng: cứ khóa va li xong mới nhớ ra quên đồ, còn George giẫm nguyên chân vào đĩa bơ"
+        },
+        {
+          "code": "07",
+          "title": "Chương V (Đêm A) — Bản Dự Báo Thời Tiết Tréo Ngoe Và Buổi Sáng Đánh Thức George",
+          "summary": "Khi báo dự báo mưa thì trời nắng chang chang, báo dự báo nắng đẹp thì mưa xối xả suốt ngày"
+        },
+        {
+          "code": "08",
+          "title": "Chương V (Đêm B) — Núi Hành Lý Trước Cửa Nhà Và Chuyến Tàu Hỏa Không Ai Biết Đi Đâu",
+          "summary": "Đám nhóc đầu phố xúm lại bình phẩm đống đồ đạc khổng lồ và màn thương lượng tìm đúng đoàn tàu ở ga Waterloo"
+        }
+      ]
+    },
+    {
+      "id": "ba-ga-cung-thuyen-part-02",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Quyển 2: Hạ Thủy Thượng Nguồn Sông Thames (Chương VI–IX)",
+      "description": "Hạ thủy tại bến Kingston, lạc giữa mê cung Hampton Court, chiếc áo sặc sỡ của George và sợi dây kéo thuyền tinh quái",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "09",
+          "title": "Chương VI (Đêm A) — Hạ Thủy Tại Bến Kingston Và Cơn Mê Đồ Gỗ Sồi Chạm Khắc Cổ",
+          "summary": "Con thuyền lướt sóng rời bến Kingston, chuyện vua chúa Saxon xưa và cậu học trò tội nghiệp chỉ vì một mảnh gốm cổ"
+        },
+        {
+          "code": "10",
+          "title": "Chương VI (Đêm B) — Lạc Giữa Mê Cung Hàng Rào Xanh Cung Điện Hampton Court",
+          "summary": "Harris tự tin dẫn cả đoàn khách vào mê cung với lời hứa chỉ dạo mười phút rồi kéo hai chục con người đi vòng tròn suốt buổi"
+        },
+        {
+          "code": "11",
+          "title": "Chương VII (Đêm A) — Thời Trang Chủ Nhật Trên Sông Và Chiếc Áo Rực Rỡ Quá Đáng Của George",
+          "summary": "Nghệ thuật ăn diện của dân chèo thuyền và bộ đồ sặc sỡ mà George lén mua về khiến hai người bạn nhức mắt"
+        },
+        {
+          "code": "12",
+          "title": "Chương VII (Đêm B) — Khi Người Lái Thuyền Mải Ngắm Mũ Phụ Nữ Và Điệu Nhảy Ở Âu Tàu Moulsey",
+          "summary": "Một khoảnh khắc lơ đễnh trên sông Thames cùng khung cảnh rộn ràng sắc màu trong buồng âu tàu ngày cuối tuần"
+        },
+        {
+          "code": "13",
+          "title": "Chương VIII (Đêm A) — Những Tấm Biển Cấm Đậu Thuyền Và Khúc Ca Hài Hước Đêm Tiệc",
+          "summary": "Cơn bực mình trước những tấm biển cấm vô lý ven sông và màn biểu diễn bản ca tiếng Đức khiến cả khán phòng nín thở nhịn cười"
+        },
+        {
+          "code": "14",
+          "title": "Chương VIII (Đêm B) — Nghỉ Trưa Kênh Kempton Và Chuyện Đảo Đại Hiến Chương Magna Charta",
+          "summary": "Bữa trưa dã ngoại bị quấy rầy và bức tranh sống động tưởng tượng lại buổi sáng năm 1215 bên bờ sông lịch sử"
+        },
+        {
+          "code": "15",
+          "title": "Chương IX (Đêm A) — George Bắt Đầu Cầm Mái Chèo Và Bản Tính Quái Ác Của Sợi Dây Kéo Thuyền",
+          "summary": "Sợi dây kéo thuyền dài loằng ngoằng dường như có trí khôn riêng chỉ chờ người ta sơ ý là tự thắt thành hàng chục nút rối"
+        },
+        {
+          "code": "16",
+          "title": "Chương IX (Đêm B) — Những Cú Kéo Nhầm Thuyền Người Lạ Dọc Đường Tới Lâu Đài Windsor",
+          "summary": "Đôi bạn mải tán chuyện trên bờ cỏ mà cột nhầm dây kéo thuyền của người khác đi mất một quãng dài"
+        }
+      ]
+    },
+    {
+      "id": "ba-ga-cung-thuyen-part-03",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Quyển 3: Lều Vải, Hộp Dứa & Món Hầm Làng Sonning (Chương X–XIV)",
+      "description": "Đêm đầu tiên căng bạt ngủ thuyền, trận chiến mở hộp dứa sắt không đồ khui và nồi hầm thập cẩm làng hoa hồng Sonning",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "17",
+          "title": "Chương X (Đêm A) — Đêm Đầu Tiên Căng Bạt Ngủ Thuyền Và Tính Bướng Bỉnh Của Ấm Đun Nước",
+          "summary": "Cuộc vật lộn với những thanh khung sắt căng bạt dưới gió chiều và quy luật kỳ lạ: hễ bạn nhìn chằm chằm thì ấm nước nhất định không sôi"
+        },
+        {
+          "code": "18",
+          "title": "Chương X (Đêm B) — Bữa Tối Đầm Ấm Trong Khoang Bạt Và Giấc Ngủ Đêm Giữa Lòng Sông",
+          "summary": "Khi cơn đói được xoa dịu, mọi hờn giận tan biến hết và câu chuyện chiếc gối kỳ quặc trong đêm quán trọ xưa"
+        },
+        {
+          "code": "19",
+          "title": "Chương XI (Đêm A) — Đêm Kỳ Lạ George Dậy Lúc Ba Giờ Sáng Vì Chiếc Đồng Hồ Chết",
+          "summary": "Một buổi tối mùa đông đồng hồ ngừng chạy lúc tám giờ mười lăm khiến George hấp tấp mặc đồ ra phố giữa ba giờ khuya vắng lặng"
+        },
+        {
+          "code": "20",
+          "title": "Chương XI (Đêm B) — Cú Nhảy Tắm Sông Sớm Lạnh Buốt Và Chiếc Áo Sơ Mi Rơi Xuống Nước",
+          "summary": "Hào hứng hẹn nhau dậy sớm bơi sông nhưng khi gió lạnh thổi qua thì ai cũng nhường bạn nhảy trước, rồi lỡ tay làm rơi chiếc áo của George"
+        },
+        {
+          "code": "21",
+          "title": "Chương XII (Đêm A) — Đêm Tìm Quán Trọ Ở Datchet Hết Sạch Giường Ngủ",
+          "summary": "Từ chối phòng trọ đầu tiên vì chê mái thấp để rồi cuốc bộ khắp làng trong đêm tối đến rã rời đôi chân"
+        },
+        {
+          "code": "22",
+          "title": "Chương XII (Đêm B) — Trận Chiến Mở Hộp Dứa Sắt Khi Quên Mang Đồ Khui Đồ Hộp",
+          "summary": "Ba chàng trai dùng đủ dao nhíp, kéo, cọc sắt và cột buồm đập đến bẹp dúm mà hộp dứa vẫn trơ trơ giữa lòng thuyền"
+        },
+        {
+          "code": "23",
+          "title": "Chương XIII (Đêm A) — Thị Trấn Marlow Và Cuộc Chạm Trán Giữa Chó Montmorency Với Lão Mèo Mun",
+          "summary": "Chú chó sục dũng mãnh lao tới định dọa một lão mèo to lù lù ngoài ngõ nhưng chỉ một ánh mắt điềm tĩnh của lão mèo đã làm cậu cụp đuôi rút lui"
+        },
+        {
+          "code": "24",
+          "title": "Chương XIII (Đêm B) — Buổi Đi Chợ Mua Thức Ăn Và Đoàn Trẻ Nhỏ Nối Đuôi Theo Sau",
+          "summary": "Mỗi cửa hàng mua một món lặt vặt rồi ôm lỉnh kỉnh đi dọc phố, đến nỗi đám trẻ thị trấn tưởng đoàn xiếc vừa ghé qua"
+        },
+        {
+          "code": "25",
+          "title": "Chương XIV (Đêm A) — Làng Hoa Hồng Sonning Và Nồi Hầm Thập Cẩm Có Gì Bỏ Nấy",
+          "summary": "Mọi thứ đồ thừa trong giỏ thức ăn từ thịt nguội, khoai tây, bắp cải đến đậu Hà Lan đều được trút chung vào một nồi hầm độc nhất vô nhị"
+        },
+        {
+          "code": "26",
+          "title": "Chương XIV (Đêm B) — Montmorency Tuyên Chiến Với Ấm Nước Sôi Và Đêm Tập Đàn Banjo",
+          "summary": "Chú chó tò mò thò mõm vào vòi ấm nước đang phun khói, và buổi tối George tập gảy đàn banjo khiến cả chó lẫn bạn đều thở dài"
+        }
+      ]
+    },
+    {
+      "id": "ba-ga-cung-thuyen-part-04",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Quyển 4: Ngược Dòng Tới Oxford & Cơn Mưa Ngày Trở Về (Chương XV–XIX)",
+      "description": "Chảo trứng chiên của Harris, con cá hồi thạch cao trong quán trọ, chạm ngõ thành cổ Oxford và bữa tối ấm áp ngày mưa trở về",
+      "coverUrl": "",
+      "sortOrder": 4,
+      "createdAt": "2026-12-09T15:35:00.000Z",
+      "plannedEpisodes": [
+        {
+          "code": "27",
+          "title": "Chương XV (Đêm A) — Nghệ Thuật Tranh Phần Việc Nhẹ Và Những Tay Chèo Thuyền Lão Luyện Trên Miệng",
+          "summary": "Ai cũng thấy mình làm hết mọi việc nặng nhọc trên thuyền, cùng màn bóc mẽ hóm hỉnh các kiểu chèo thuyền làm dáng trên sông"
+        },
+        {
+          "code": "28",
+          "title": "Chương XV (Đêm B) — Chảo Trứng Chiên Bỏng Tay Của Harris Và Đêm Chèo Thuyền Mù Mịt",
+          "summary": "Harris trổ tài tráng trứng nhưng kết quả chỉ còn một nhúm cháy khét giữa chảo cùng chuyến chèo xuồng nhớ đời của ngày mới tập"
+        },
+        {
+          "code": "29",
+          "title": "Chương XVI — Ngang Qua Reading Và Thói Quen Kỳ Lạ Của Thuyền Nhỏ Trước Mũi Tàu Hơi Nước",
+          "summary": "Được bạn quen kéo thuyền bằng ca nô hơi nước và nỗi khổ kéo còi khản cổ vì những chiếc thuyền con cứ lững thững chắn ngang dòng"
+        },
+        {
+          "code": "30",
+          "title": "Chương XVII — Ngày Giặt Đồ Trên Sông Và Con Cá Hồi Khổng Lồ Trong Tủ Kính Quán Trọ",
+          "summary": "Tự giặt quần áo dưới nước sông Thames bùn đất rồi mang lên cho bà thợ giặt cười ngất, và bí mật hài hước về con cá hồi thạch cao năm vị khách cùng khoe tự tay câu được"
+        },
+        {
+          "code": "31",
+          "title": "Chương XVIII — Chụp Ảnh Ở Âu Tàu Wallingford Và Hành Trình Chạm Ngõ Thành Cổ Oxford",
+          "summary": "Đang mải chỉnh mái tóc thì thợ ảnh bấm máy đúng lúc mũi thuyền chúi xuống làm hai chàng chỉ còn hai đôi chân giơ lên trời trong tấm ảnh"
+        },
+        {
+          "code": "32",
+          "title": "Chương XIX (Đêm A) — Hai Ngày Ở Oxford Và Chiếc Thuyền Thuê Mang Tên Niềm Kiêu Hãnh Sông Thames",
+          "summary": "Những ngày nắng đẹp ở kinh đô đại học cổ kính cùng chiếc thuyền gỗ cũ kỹ nặng như khúc cây trôi"
+        },
+        {
+          "code": "33",
+          "title": "Chương XIX (Đêm B) — Cơn Mưa Tầm Tã Đường Về, Bỏ Thuyền Lên Tàu Hỏa Và Bữa Tối Ấm Áp Cuối Hành Trình",
+          "summary": "Mưa dầm lạnh buốt hai ngày liền khiến ba nhà thám hiểm lặng lẽ gửi thuyền ở Pangbourne, bắt tàu về London ngồi nhà hàng ấm cúng nâng ly chúc mừng"
+        }
+      ]
     }
   ],
   "episodes": [
@@ -9790,6 +10073,175 @@
         "cognitiveDensity": "gentle",
         "narrativeForm": "doi-thoai-suy-tuong"
       }
+    },
+    {
+      "id": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "partId": "ba-ga-cung-thuyen-part-00",
+      "episodeCode": "00",
+      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "titleEn": "Prologue — Three Londoners, a Fox-Terrier, and the River Thames in 1889",
+      "summary": "Hoàn cảnh ra đời cuốn sách hài hước kinh điển nước Anh của Jerome K. Jerome và lời tựa hóm hỉnh từ ấn bản đầu tiên",
+      "categoryTag": "Quyển 0",
+      "coverUrl": "",
+      "contentMarkdown": "# Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889\n\n*Cuối mùa hạ năm 1889 tại London, cây bút trẻ ba mươi tuổi Jerome Klapka Jerome ngồi vào bàn viết với một dự định hết sức nghiêm túc. Ông muốn soạn một cuốn cẩm nang du khảo giới thiệu phong cảnh và lịch sử cổ kính dọc đôi bờ sông Thames.*\n\n*Thế nhưng vừa chấm ngòi bút sắt vào lọ mực, những kỷ niệm dở khóc dở cười từ các chuyến chèo thuyền có thật cùng hai người bạn thân cứ thế ùa về. Chàng nhân viên ngân hàng mê ngủ George cùng anh bạn thực tế William Samuel Harris đã nhanh chóng lấn át hết những trang sử liệu trang nghiêm. Ngay cả chú chó sục lông xù Montmorency cũng bước vào trang giấy để làm người giám sát bất đắc dĩ cho ba chàng độc thân vụng về. Cậu chàng mang gương mặt hiền lành như thiên thần nhỏ, nhưng bên trong lại ẩn giấu khí phách kiêu hãnh của một tay hảo hán đường phố.*\n\n*Khi vị chủ bút tinh ý gạt bớt những đoạn thuyết minh địa lý khô khan, thứ còn lại chính là \"Ba Gã Cùng Thuyền, Chưa Kể Con Chó\". Cuốn sách hài hước ấy chưa từng ngừng in suốt hơn một thế kỷ qua. Phía sau chiếc mũ rơm phẳng, áo khoác sọc và ngọn đèn dầu của nước Anh thế kỷ mười chín, bạn sẽ bắt gặp hình bóng quen thuộc đến bật cười của con người ở mọi thời đại. Đó là những người mới đọc vài trang sách y học đã tin chắc mình mắc đủ một trăm lẻ bảy chứng bệnh hiểm nghèo. Đó cũng là những người thức tới quá nửa đêm xếp va li rồi vẫn quên bàn chải đánh răng, và lúc nào cũng đinh ninh một mình mình đang gánh hết việc nặng trên thuyền.*\n\n*Trong ấn bản sách kể song ngữ Anh – Việt của Thư viện Đồi Mơ dành cho giờ nghỉ tối, chín mươi chín phần trăm nguyên tác năm 1889 được chuyển ngữ trọn vẹn từng đoạn. Ấn bản chỉ lược nhẹ hai đoạn rẽ nhánh u buồn kiểu Victoria ở Chương Mười Sáu và Chương Mười Tám, để mỗi đêm trôi theo nhịp mái chèo đều khép lại trong tiếng cười hiền hòa, êm dịu. Bây giờ, mời bạn lật trang giấy đầu tiên để nghe chính tác giả Jerome K. Jerome viết lời tự giới thiệu đầy phớt tỉnh cho cuốn sách của ông vào tháng Tám năm 1889.*\n\n* * *\n\n*Vẻ đẹp lớn nhất của cuốn sách này không nằm ở văn phong trau chuốt, cũng chẳng nằm ở lượng kiến thức đồ sộ hay bổ ích mà nó mang lại, mà nằm ở sự chân thật đến mộc mạc của nó. Từng trang sách ở đây chỉ ghi chép lại những sự việc đã thực sự diễn ra. Toàn bộ công việc mà người viết làm chỉ là tô thêm chút màu sắc cho câu chuyện. Riêng khoản tô màu ấy, người đọc hoàn toàn không bị tính thêm một đồng phí phụ thu nào cả.*\n\n*George, Harris và chú chó Montmorency không phải là những hình mẫu lý tưởng bước ra từ thi ca, mà là những sinh thể bằng xương bằng thịt mười mươi — nhất là George, người nặng tròm trèm bảy mươi sáu cân. Nhiều tác phẩm khác có thể vượt xa cuốn sách này về chiều sâu tư tưởng và sự thấu hiểu bản tính nhân loại. Những pho sách khác cũng có thể sánh hơn về sự độc đáo lẫn độ dày. Nhưng xét về căn bệnh nói thật đến mức vô phương cứu chữa, thì từ cổ chí kim chưa từng có cuốn sách nào vượt qua nổi nó.*\n\n*Người viết tin rằng chính phẩm chất ấy, hơn bất cứ nét quyến rũ nào khác, sẽ khiến tập sách nhỏ này trở nên vô giá trong mắt những độc giả nghiêm túc. Nó cũng sẽ tiếp thêm sức nặng cho bài học sâu xa mà câu chuyện sắp sửa mang tới.*\n\n*London, tháng Tám năm 1889.*",
+      "wordCount": 707,
+      "isBilingual": true,
+      "contentMarkdownEn": "# Prologue — Three Londoners, a Fox-Terrier, and the River Thames in 1889\n\n*In the late summer of 1889, a thirty-year-old London writer named Jerome Klapka Jerome sat down to write what he earnestly intended to be a serious historical and scenic guide to the River Thames, titled \"The Story of the Thames.\"*\n\n*Yet as soon as he dipped his pen into the inkwell, memories of real boating trips with his two close friends—George Wingrave, a quiet bank clerk, and Carl Hentschel, immortalized in these pages as William Samuel Harris—began crowding out the solemn history lessons. Even Montmorency, the scrappy little wire-haired fox-terrier with the innocent face of an angel and the secret ambition of a street fighter, was invented to keep the three bachelor friends grounded in common sense.*\n\n*When the publisher prudently trimmed away most of the heavy tourist-guide passages, what remained was \"Three Men in a Boat (To Say Nothing of the Dog)\"—a book that has never gone out of print for a single day in over a century. Beneath the Victorian waistcoats, straw boaters, and oil lanterns of nineteenth-century England, you will recognize people remarkably like ourselves: friends who diagnose themselves with a hundred imaginary illnesses after five minutes of reading medical articles, pack their bags until past midnight only to forget where they put their toothbrush, and argue passionately over who is doing all the hard work.*\n\n*In this unabridged bilingual edition curated by Dream Hill Library for peaceful evening listening, ninety-nine percent of Jerome's original 1889 text is preserved word for word, with only two brief late-Victorian sombre digressions in Chapters Sixteen and Eighteen gently omitted so every night along the river ends in warmth and quiet laughter. And now, let us open the first page with the author's own tongue-in-cheek Preface from August 1889.*\n\n* * *\n\n*The chief beauty of this book lies not so much in its literary style, or in the extent and usefulness of the information it conveys, as in its simple truthfulness. Its pages form the record of events that really happened. All that has been done is to colour them; and, for this, no extra charge has been made.*\n\n*George and Harris and Montmorency are not poetic ideals, but things of flesh and blood—especially George, who weighs about twelve stone. Other works may excel this in depth of thought and knowledge of human nature: other books may rival it in originality and size; but, for hopeless and incurable veracity, nothing yet discovered can surpass it.*\n\n*This, more than all its other charms, will, it is felt, make the volume precious in the eye of the earnest reader; and will lend additional weight to the lesson that the story teaches.*\n\n*London, August, 1889.*",
+      "wordCountEn": 455,
+      "bilingualPayload": {
+        "book_slug": "ba-ga-cung-thuyen",
+        "episode_code": "00",
+        "title_vi": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+        "title_en": "Prologue — Three Londoners, a Fox-Terrier, and the River Thames in 1889",
+        "words_vi": 700,
+        "words_en": 467,
+        "paragraph_count": 8,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*In the late summer of 1889, a thirty-year-old London writer named Jerome Klapka Jerome sat down to write what he earnestly intended to be a serious historical and scenic guide to the River Thames, titled \"The Story of the Thames.\"*",
+            "vi": "*Cuối mùa hạ năm 1889 tại London, cây bút trẻ ba mươi tuổi Jerome Klapka Jerome ngồi vào bàn viết với một dự định hết sức nghiêm túc. Ông muốn soạn một cuốn cẩm nang du khảo giới thiệu phong cảnh và lịch sử cổ kính dọc đôi bờ sông Thames.*",
+            "words_en": 42,
+            "words_vi": 51
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "*Yet as soon as he dipped his pen into the inkwell, memories of real boating trips with his two close friends—George Wingrave, a quiet bank clerk, and Carl Hentschel, immortalized in these pages as William Samuel Harris—began crowding out the solemn history lessons. Even Montmorency, the scrappy little wire-haired fox-terrier with the innocent face of an angel and the secret ambition of a street fighter, was invented to keep the three bachelor friends grounded in common sense.*",
+            "vi": "*Thế nhưng vừa chấm ngòi bút sắt vào lọ mực, những kỷ niệm dở khóc dở cười từ các chuyến chèo thuyền có thật cùng hai người bạn thân cứ thế ùa về. Chàng nhân viên ngân hàng mê ngủ George cùng anh bạn thực tế William Samuel Harris đã nhanh chóng lấn át hết những trang sử liệu trang nghiêm. Ngay cả chú chó sục lông xù Montmorency cũng bước vào trang giấy để làm người giám sát bất đắc dĩ cho ba chàng độc thân vụng về. Cậu chàng mang gương mặt hiền lành như thiên thần nhỏ, nhưng bên trong lại ẩn giấu khí phách kiêu hãnh của một tay hảo hán đường phố.*",
+            "words_en": 81,
+            "words_vi": 117
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "*When the publisher prudently trimmed away most of the heavy tourist-guide passages, what remained was \"Three Men in a Boat (To Say Nothing of the Dog)\"—a book that has never gone out of print for a single day in over a century. Beneath the Victorian waistcoats, straw boaters, and oil lanterns of nineteenth-century England, you will recognize people remarkably like ourselves: friends who diagnose themselves with a hundred imaginary illnesses after five minutes of reading medical articles, pack their bags until past midnight only to forget where they put their toothbrush, and argue passionately over who is doing all the hard work.*",
+            "vi": "*Khi vị chủ bút tinh ý gạt bớt những đoạn thuyết minh địa lý khô khan, thứ còn lại chính là \"Ba Gã Cùng Thuyền, Chưa Kể Con Chó\". Cuốn sách hài hước ấy chưa từng ngừng in suốt hơn một thế kỷ qua. Phía sau chiếc mũ rơm phẳng, áo khoác sọc và ngọn đèn dầu của nước Anh thế kỷ mười chín, bạn sẽ bắt gặp hình bóng quen thuộc đến bật cười của con người ở mọi thời đại. Đó là những người mới đọc vài trang sách y học đã tin chắc mình mắc đủ một trăm lẻ bảy chứng bệnh hiểm nghèo. Đó cũng là những người thức tới quá nửa đêm xếp va li rồi vẫn quên bàn chải đánh răng, và lúc nào cũng đinh ninh một mình mình đang gánh hết việc nặng trên thuyền.*",
+            "words_en": 105,
+            "words_vi": 143
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "*In this unabridged bilingual edition curated by Dream Hill Library for peaceful evening listening, ninety-nine percent of Jerome's original 1889 text is preserved word for word, with only two brief late-Victorian sombre digressions in Chapters Sixteen and Eighteen gently omitted so every night along the river ends in warmth and quiet laughter. And now, let us open the first page with the author's own tongue-in-cheek Preface from August 1889.*",
+            "vi": "*Trong ấn bản sách kể song ngữ Anh – Việt của Thư viện Đồi Mơ dành cho giờ nghỉ tối, chín mươi chín phần trăm nguyên tác năm 1889 được chuyển ngữ trọn vẹn từng đoạn. Ấn bản chỉ lược nhẹ hai đoạn rẽ nhánh u buồn kiểu Victoria ở Chương Mười Sáu và Chương Mười Tám, để mỗi đêm trôi theo nhịp mái chèo đều khép lại trong tiếng cười hiền hòa, êm dịu. Bây giờ, mời bạn lật trang giấy đầu tiên để nghe chính tác giả Jerome K. Jerome viết lời tự giới thiệu đầy phớt tỉnh cho cuốn sách của ông vào tháng Tám năm 1889.*",
+            "words_en": 75,
+            "words_vi": 109
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "*The chief beauty of this book lies not so much in its literary style, or in the extent and usefulness of the information it conveys, as in its simple truthfulness. Its pages form the record of events that really happened. All that has been done is to colour them; and, for this, no extra charge has been made.*",
+            "vi": "*Vẻ đẹp lớn nhất của cuốn sách này không nằm ở văn phong trau chuốt, cũng chẳng nằm ở lượng kiến thức đồ sộ hay bổ ích mà nó mang lại, mà nằm ở sự chân thật đến mộc mạc của nó. Từng trang sách ở đây chỉ ghi chép lại những sự việc đã thực sự diễn ra. Toàn bộ công việc mà người viết làm chỉ là tô thêm chút màu sắc cho câu chuyện. Riêng khoản tô màu ấy, người đọc hoàn toàn không bị tính thêm một đồng phí phụ thu nào cả.*",
+            "words_en": 58,
+            "words_vi": 97
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "*George and Harris and Montmorency are not poetic ideals, but things of flesh and blood—especially George, who weighs about twelve stone. Other works may excel this in depth of thought and knowledge of human nature: other books may rival it in originality and size; but, for hopeless and incurable veracity, nothing yet discovered can surpass it.*",
+            "vi": "*George, Harris và chú chó Montmorency không phải là những hình mẫu lý tưởng bước ra từ thi ca, mà là những sinh thể bằng xương bằng thịt mười mươi — nhất là George, người nặng tròm trèm bảy mươi sáu cân. Nhiều tác phẩm khác có thể vượt xa cuốn sách này về chiều sâu tư tưởng và sự thấu hiểu bản tính nhân loại. Những pho sách khác cũng có thể sánh hơn về sự độc đáo lẫn độ dày. Nhưng xét về căn bệnh nói thật đến mức vô phương cứu chữa, thì từ cổ chí kim chưa từng có cuốn sách nào vượt qua nổi nó.*",
+            "words_en": 57,
+            "words_vi": 109
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "*This, more than all its other charms, will, it is felt, make the volume precious in the eye of the earnest reader; and will lend additional weight to the lesson that the story teaches.*",
+            "vi": "*Người viết tin rằng chính phẩm chất ấy, hơn bất cứ nét quyến rũ nào khác, sẽ khiến tập sách nhỏ này trở nên vô giá trong mắt những độc giả nghiêm túc. Nó cũng sẽ tiếp thêm sức nặng cho bài học sâu xa mà câu chuyện sắp sửa mang tới.*",
+            "words_en": 34,
+            "words_vi": 52
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "*London, August, 1889.*",
+            "vi": "*London, tháng Tám năm 1889.*",
+            "words_en": 3,
+            "words_vi": 5
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 0,
+      "status": "published",
+      "publishedAt": "2026-12-09T16:14:11.613Z",
+      "createdAt": "2026-12-09T16:14:11.613Z",
+      "updatedAt": "2026-12-09T16:14:11.613Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "VIII.1"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
+    },
+    {
+      "id": "37e21de5-5171-4ce9-a4eb-c62bf6929580",
+      "bookId": "a0aae9d8-606b-57bb-b467-4c93c89a3ef6",
+      "partId": "tu-chiec-vi-nho-ra-the-gioi-lon-part-01",
+      "episodeCode": "01",
+      "title": "Trước Khi Có Tiền — Nỗi Khổ Của Bác Đánh Cá Muốn Đổi Lấy Đôi Giày Mới",
+      "summary": "Sự bất trùng hợp nhu cầu trong trao đổi hiện vật và sự ra đời của vật ngang giá chung",
+      "categoryTag": "Phần 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Trước Khi Có Tiền — Nỗi Khổ Của Bác Đánh Cá Muốn Đổi Lấy Đôi Giày Mới\n\nSương muối ngoài bến cửa sông chưa tan hết, bác đánh cá đã xách giỏ cá thu tươi rói bước tập tễnh vào phố thợ thủ công. Quai chiếc giày da cũ vừa đứt phăng lúc kéo thuyền gỗ lên bãi cát. Mỗi bước chân trên đá cuội lạnh buốt cứ quệt sột soạt bên mép đường. Trong giỏ tre đan dày, mẻ cá thu gỡ lưới ngoài khơi lúc rạng đông vẫn đẫm nước mặn và thoảng mùi gió biển.\n\nBên trong sạp đóng giày đầu phố, mùi vỏ cây chát nồng dùng để thuộc da quyện với mùi sáp ong hơ lửa lan ấm gian nhà nhỏ. Tiếng búa gõ đinh gỗ cộc, cộc vang đều trên chiếc đe sắt đặt ngang đầu gối bác thợ giày. Thấy khách dừng trước hiên, bác đặt búa xuống bàn gỗ, nhìn mẻ cá thu vảy bạc béo tròn rồi lắc đầu ái ngại.\n\nTối qua, người quen dưới thuyền vừa biếu nhà bác một xâu cá lớn, kho đầy nồi đất vẫn còn trên bếp trấu. Nếu nhận thêm giỏ cá tươi sáng nay mà thiếu đá lạnh ướp mát, tới xế chiều cá sẽ ươn hỏng. Thứ bếp nhà bác thợ giày đang thiếu lúc này lại là nửa thúng gạo nếp và một bó củi dẻ khô.\n\nBác đánh cá tần ngần nhìn đôi giày da khâu chỉ gai trên vách gỗ, rồi cúi nhìn chiếc quai đứt dưới chân. Muốn có giày mới trước con nước chiều, bác đành xách giỏ cá sang dãy hàng lương thực tìm gạo nếp.\n\nThế nhưng cô hàng gạo vừa nghe ngỏ ý đổi cá lấy nếp đã xua tay từ chối bên thúng gạo thơm mùi cám mới. Hôm nay ngày rằm, cả nhà cô ăn chay nên không đụng tới món tanh. Thứ cô đang mong đổi được trước giờ dọn sạp lại là một hũ muối hạt để muối vại cải mùa đông.\n\nTừ sạp giày vòng qua hàng gạo, hỏi xuống bãi củi rồi tìm quầy muối cuối đê, đôi chân bác đánh cá mỏi nhừ. Mặt trời nhô cao khỏi rặng tre bên kia sông, hắt nắng trưa hầm hập xuống mái lều chợ bến. Trên vai bác, giỏ cá thu biến thành chiếc đồng hồ cát vô hình đang đếm ngược từng phút.\n\nDưới nắng gắt, lớp vảy bạc khô xỉn lại, mang cá sẫm màu và mùi tanh bắt đầu bốc lên. Quá trưa mà chưa gặp người bán muối nào cần cá biển để mở đầu chuỗi đổi chác kia thì cả giỏ cá sẽ hỏng. Khi ấy, công sức thức trắng đêm kéo lưới ngoài khơi sẽ tan thành mây khói.\n\nTình cảnh chạy chợ hụt hơi ấy được kinh tế học gọi là sự bất trùng hợp kép về nhu cầu. Khi chưa có tiền làm nhịp cầu, cuộc đổi hàng trực tiếp đòi hỏi mong muốn của hai bên khớp nhau trong cùng khoảnh khắc. Tôi cầm sẵn thứ bạn thiếu, và ngay lúc ấy bạn cũng dư đúng thứ tôi tìm. Hễ một bên lắc đầu, cả vòng quay trao đổi lập tức đứng khựng giữa chợ đông.\n\n***\n\nNghe chuyện bến cửa sông trong căn phòng yên tĩnh tối nay, có thể bạn tự hỏi cảnh chạy vòng ba bốn sạp ấy có phóng đại không. Thực ra năm một nghìn tám trăm bảy mươi lăm, nhà kinh tế học người Anh William Stanley Jevons đã ghi lại một chuyện thật còn trớ trêu hơn nhiều.\n\nNhân vật chính là nữ ca sĩ giọng nữ cao Mademoiselle Zélie của nhà hát Théâtre Lyrique tại thủ đô Paris nước Pháp. Trong chuyến lưu diễn vòng quanh thế giới, bà ghé Quần đảo Xã Hội ở Nam Thái Bình Dương để mở một đêm hòa nhạc. Tại đây, bà cất giọng hát trích đoạn nhạc kịch cùng vài ca khúc quen thuộc.\n\nTrên đảo xa thời ấy, tiền xu hay giấy bạc châu Âu hầu như vắng bóng, nhưng cư dân rất yêu âm nhạc và kéo đến chật kín. Theo giao kèo, nữ ca sĩ hưởng một phần ba doanh thu bán vé. Tính theo mặt bằng tại Pháp lúc bấy giờ, khoản thù lao ấy trị giá khoảng bốn nghìn đồng franc, đủ trang trải cho chặng đường dài.\n\nBuổi diễn khép lại trong tiếng vỗ tay nồng nhiệt dưới bầu trời đêm nhiệt đới. Thế nhưng theo bức thư bà kể lại, lúc kiểm đếm xong phần doanh thu vé, người nghệ sĩ quen nhận ngân phiếu ở Paris đã đứng sững. Trước mắt bà chẳng khác nào một trang trại rộn rã tiếng kêu.\n\nKhán giả trên đảo đã mua vé bằng những sản vật quý nhất trong vườn nhà. Phần thù lao của bà gồm ba con lợn béo, hai mươi ba con gà tây xòe đuôi và bốn mươi bốn con gà ta cục tác. Xếp cạnh đó là ngọn núi đúng năm nghìn quả dừa cùng cơ man chuối chín, chanh tươi và cam mọng.\n\nỞ chợ trung tâm Paris, số sản vật ấy quả thật đáng giá bốn nghìn đồng franc. Nhưng giữa đại dương mênh mông, nữ ca sĩ làm sao chở ba con lợn và sáu mươi bảy con gà vượt biển hàng tháng trời về Pháp?\n\nGiả sử muốn trích một phần nhỏ thù lao để đổi vài món đồ lặt vặt trên đảo, bà cũng đành bó tay. Không ai chia nhỏ được một con gia súc đang sống hay cắt rời chiếc áo may liền để trả lại phần dư mà không làm hỏng món đồ. Đó chính là rào cản vật lý thứ hai của trao đổi hiện vật: tính không thể chia lẻ.\n\nSang những ngày sau, nắng đảo oi bức làm chuối cam chín nẫu, còn cả đàn gà lợn thì đói mồi kêu râm ran. Chẳng tiêu thụ xuể cũng không đổi đi đâu được, bà đành lấy chính số chuối và trái cây thù lao đút nuôi ngược đàn vật nuôi sống qua ngày. Chuyện thật do Jevons chép lại đã phơi bày tiếp rào cản thứ ba: hiện vật tự hao hụt và ngốn công bảo quản từng giờ.\n\n***\n\nNghe tới đây, hẳn nhiều người hình dung cư dân làng cổ suốt ngày vác gà đi đổi búa trong bế tắc, rồi đột ngột đúc tiền xu để tự cứu mình. Nhưng khi giới khảo cổ và nhân học đào sâu xuống lòng đất, lịch sử thật hóa ra thông minh và ấm tình người hơn nhiều.\n\nNăm một nghìn chín trăm tám mươi lăm, nhà nhân học Caroline Humphrey tại Đại học Cambridge đã đối chiếu tư liệu từ nhiều cộng đồng bản địa khắp các châu lục. Bà chứng minh chưa từng có ngôi làng khép kín nào duy trì đời sống thuần túy bằng lối đổi hàng đứt đoạn tại chỗ.\n\nSợi dây giúp xóm làng xưa vận hành trôi chảy là trí nhớ cộng đồng và chữ tín láng giềng. Tại làng quê Việt Nam bao đời, bà con vẫn giữ tục đổi công và ghi nợ mùa gặt. Hôm nay cả xóm sang gặt giúp thửa ruộng chín sớm đầu làng mà không đòi trả ngay hạt thóc nào. Tuần sau ruộng nhà bên chín vàng, chủ ruộng hôm trước lại sang gặt đáp lễ. Nếu bác đánh cá và bác thợ giày ở chung xóm nhỏ, đôi giày mới sẽ được trao trước kèm lời hẹn mùa cá sau trả mắm biển.\n\nBằng chứng khảo cổ còn lùi xa năm nghìn năm về châu thổ Lưỡng Hà ở Tây Á. Tại thành bang Uruk của người Sumer khoảng ba nghìn hai trăm đến ba nghìn năm trước Công nguyên, chữ viết sớm nhất đã xuất hiện trên đất sét ướt. Các học giả tại Bảo tàng Anh và Bảo tàng Đại học Pennsylvania đã giải mã kho tư liệu cổ này. Họ nhận ra khoảng tám mươi lăm phần trăm bảng đất sét sớm nhất là sổ kiểm kê thóc lúa, gia súc và công lao động.\n\nSang các thế kỷ tiếp theo khắp vùng Lưỡng Hà, kỹ thuật ghi chép ấy phát triển thành chữ hình nêm sắc nét. Nhắm mắt lại một thoáng, bạn có thể hình dung căn kho mát lạnh dưới chân đền thờ cổ. Người thư lại cầm đoạn thân sậy vát góc ở đầu, ấn nhẹ lên miếng đất sét mềm vừa nhào bùn sông. Những vết lõm nhỏ ấy lưu lại hàng vạn sổ kế toán và hợp đồng vay thóc hẹn trả sau vụ gặt.\n\nSớm hơn đồng tiền xu đúc đầu tiên hàng nghìn năm, cư dân Sumer và Babylon cổ đại đã chọn hai cây thước chuẩn để tính sổ nợ. Đó là thúng lúa mạch khô và khối lượng bạc shekel. Mỗi shekel bạc ở Babylon nặng khoảng tám phẩy ba mươi ba gam, đằm ngang hai đồng xu nhỏ đặt trên lòng bàn tay.\n\nVậy cơn đau đầu bất trùng hợp nhu cầu thực sự bùng nổ ở đâu? Nó bùng nổ ngay bên ngoài cổng làng, tại những bến chợ liên vùng nơi thương khách xa lạ từ miền biển, miền núi, miền xuôi chạm mặt nhau. Trước một người khách lạ chiều nay đã nhổ neo đi mất, không ai dám trao đôi giày mới để đổi lấy lời hứa mùa gặt năm sau.\n\nKhi giao dịch với người lạ buộc phải sòng phẳng tại chỗ mà thiếu thước đo chung, một cơn lốc số học lập tức nảy sinh. Ngay trong cuốn sách năm một nghìn tám trăm bảy mươi lăm, chính William Stanley Jevons đã tính ra con số khiến ta giật mình. Nếu chợ chỉ có ba món là cá, giày và gạo, người đi chợ nhớ ba tỷ giá. Nhưng khi chợ có một trăm mặt hàng, mỗi món phải so giá riêng với chín mươi chín món kia, sinh ra bốn nghìn chín trăm năm mươi tỷ giá đổi chéo.\n\nCả khu chợ sẽ ù đặc tiếng tranh cãi khi ai cũng quay cuồng giữa gần năm nghìn phép quy đổi rối bời. Mấy con cá ăn một đôi giày, mấy đôi giày bằng cuộn vải, rồi mấy cuộn vải ngang một lưỡi cày? Thế nhưng ngay khi cả chợ đồng thuận chọn chung một vật ngang giá để niêm yết, mọi rối rắm tan biến. Bốn nghìn chín trăm năm mươi tỷ giá chằng chịt rút gọn xuống chỉ còn đúng một trăm mức giá rành mạch.\n\n***\n\nVật ngang giá chung ấy hoạt động giống hệt ngôn ngữ phiên dịch chung ở sân bay quốc tế. Thay vì bắt một trăm hành khách từ một trăm nước học chín mươi chín ngoại ngữ, mọi người trò chuyện qua một thứ tiếng cầu nối là hiểu nhau ngay.\n\nNăm một nghìn bảy trăm bảy mươi sáu, nhà tư tưởng kinh tế Adam Smith đã điểm lại những vật từng được chọn làm tiền tệ hàng hóa sơ khai. Trong bộ sách bàn về sự giàu có của các quốc gia, ông chỉ ra cuộc tuyển chọn này không hề ngẫu nhiên. Vật trung gian phải hữu ích với số đông, bền bỉ không thiu hỏng, và chia nhỏ được cho cả món lớn lẫn món mua lẻ.\n\nTrên cao nguyên Abyssinia ở Đông Phi, người xưa cưa tảng muối mỏ rắn chắc thành từng thỏi đều đặn để mua nông cụ. Ở bờ biển lạnh giá Newfoundland phía Bắc Đại Tây Dương, cá tuyết phơi khô cứng dưới gió biển trở thành vật thanh toán suốt mùa đông. Tại một làng quê Scotland mà Adam Smith ghi nhận, người thợ mang đinh sắt rèn tay ra quán nhỏ đổi bánh mì và bia mạch nha. Ở nhiều miền cổ đại, da thuộc và gia súc cũng là vật trao đổi quý giá. Trong tiếng Latin, danh từ pecus nghĩa là đàn gia súc đã phát triển thành chữ gọi tiền bạc và của cải của người La Mã.\n\nTrên dải đất Việt Nam xưa, ông cha ta cũng chọn những vật trung gian bền bỉ gắn với đồng ruộng và biển cả. Giữa chợ quê, đấu thóc gạo phơi giòn ba nắng là thước đo quen thuộc để tính công thợ mộc hay đổi nông cụ. Trên nẻo đường nối miền xuôi với miền ngược, bát muối biển trắng và tấm vải mộc dệt tay lại làm nhịp cầu đổi măng khô cùng vỏ quế thơm nồng.\n\nDù mang hình hài thỏi muối, mảnh bạc Lưỡng Hà hay đấu thóc làng Việt, đồng tiền luôn gánh ba chức năng cốt lõi mà nhà kinh tế học Gregory Mankiw đúc kết. Trước hết là phương tiện trao đổi, bắc cây cầu giúp người bán cá không lệ thuộc vào bữa cơm hôm ấy của người đóng giày. Tiếp theo là đơn vị hạch toán, đặt cây thước chung gom bốn nghìn chín trăm năm mươi tỷ giá chéo về một bảng giá gọn gàng. Và sau cùng là phương tiện tích trữ giá trị, cất giữ công sức kéo lưới đêm nay sang tận tháng sau.\n\n***\n\nNắng chiều dịu dần thành vệt cam ấm trên mái chợ bến khi thuyền buôn thu sạp. Gió mát từ mặt sông thổi lên bờ đá, xua tan cái oi nồng buổi trưa và làm dịu mùi nhựa gỗ phơi nắng.\n\nBên bậc đá mép nước, bác đánh cá ngồi trên mạn thuyền gỗ, xỏ bàn chân chai sần vào đôi giày da mới khâu. Lớp da mềm mà chắc ôm vừa vặn mu bàn chân, từng mũi chỉ gai tẩm sáp chạy đều dọc viền đế giữ bước chân vững chãi.\n\nNhờ sáu đấu muối hạt được chợ bến quy ước làm vật trao đổi chung, bác đã bán gọn mẻ cá thu tươi ngọt cho quán cơm ven sông từ sáng. Khi bác mang muối sang sạp giày, bác thợ giày vui vẻ nhận ngay không chút đắn đo. Cuối chiều, bác thợ giày san bốn đấu muối ghé hàng gạo đổi nửa thúng nếp thơm, rồi mang hai đấu còn lại xuống bãi củi lấy bó dẻ khô đem về bếp.\n\nTrong tiếng sóng vỗ lách tách vào mạn thuyền lúc hoàng hôn, câu chuyện đầu tiên về đồng tiền khép lại thật bình dị. Thứ bác đánh cá và bác thợ giày trao nhau qua những đấu muối trắng đâu dừng ở cá biển hay miếng da thuộc. Đó là những giờ kéo lưới ngoài khơi đã tìm được đường kết nối công bằng với những giờ gõ búa, luồn kim dưới mái sạp nhỏ.\n\nTrước khi nhân loại đúc đồng xu tròn hay in tờ giấy bạc nằm gọn trong chiếc ví nhỏ hôm nay, tiền đã ra đời từ ước muốn hiền hòa ấy. Con người tìm ra một tiếng nói chung đáng tin cậy để không giọt mồ hôi lao động chân chính nào bị bỏ phí dưới nắng trưa. Ngoài bến cửa sông, vài ngọn đèn dầu trên mũi thuyền chài đã thắp lên đốm sáng vàng dịu. Mặt nước đêm phẳng lặng khẽ nâng những con thuyền gỗ nghỉ ngơi sau một ngày dài.",
+      "wordCount": 2563,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-09T16:38:31.109Z",
+      "createdAt": "2026-12-09T16:38:31.109Z",
+      "updatedAt": "2026-12-09T16:38:31.109Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.2",
+        "secondaryLines": [
+          "V.3"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
     }
   ],
   "audioTracks": [
@@ -10728,6 +11180,42 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T15:13:35.153Z"
+    },
+    {
+      "id": "c025b47a-a720-48a6-85b5-fc1489a81616",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2109743,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T16:14:11.613Z"
+    },
+    {
+      "id": "c71d029e-e910-4cb7-8581-c71f5be7bbcc",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-en-british-george",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_George_48kHz.mp3",
+      "durationSeconds": 211,
+      "fileSizeBytes": 1741992,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T16:14:11.613Z"
+    },
+    {
+      "id": "77e8e751-2b1c-4689-96e3-0b2eb70509d8",
+      "episodeId": "37e21de5-5171-4ce9-a4eb-c62bf6929580",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/tu-chiec-vi-nho-ra-the-gioi-lon/01_CCDT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 872,
+      "fileSizeBytes": 7353342,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T16:38:31.109Z"
     }
   ],
   "illustrations": [
@@ -13177,7 +13665,7 @@
       "tokenHash": "2a5af9b27c4b6abeb1b2df1024ad0a8e91fe552685940f8d96d888f3f7d2f134",
       "tokenPreview": "dms_tu-chiec...84f6",
       "createdAt": "2026-12-07T08:07:22.760Z",
-      "lastUsedAt": "2026-12-08T08:49:22.680Z"
+      "lastUsedAt": "2026-12-09T16:38:31.037Z"
     },
     {
       "id": "7a4fa0f4-5b88-48fc-b2c7-f1a53585b400",
@@ -13385,9 +13873,54 @@
       "tokenPreview": "dms_sherlock...7994",
       "createdAt": "2026-12-09T12:03:44.000Z",
       "lastUsedAt": "2026-12-09T12:04:16.543Z"
+    },
+    {
+      "id": "caf0c2e7-833c-4d6a-8a7f-3a1a9eaac340",
+      "studioName": "Xưởng 09 — Kinh điển Song ngữ (Ba Gã Cùng Thuyền)",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
+      "tokenPreview": "dms_ba-ga-cu...f71e",
+      "createdAt": "2026-12-09T15:45:38.865Z",
+      "lastUsedAt": "2026-12-09T16:14:11.417Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "bff50505-84f2-470e-86f6-e55680c22cb1",
+      "timestamp": "2026-12-09T16:38:31.109Z",
+      "source": "cli",
+      "bookSlug": "tu-chiec-vi-nho-ra-the-gioi-lon",
+      "episodeCode": "01",
+      "episodeId": "37e21de5-5171-4ce9-a4eb-c62bf6929580",
+      "title": "Trước Khi Có Tiền — Nỗi Khổ Của Bác Đánh Cá Muốn Đổi Lấy Đôi Giày Mới",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "c7f6a7ac-b4fe-47e1-ab79-e32495696f09",
+      "timestamp": "2026-12-09T16:14:11.613Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "00",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
+      "id": "5ccbc930-2224-4ad2-a9f6-8edcde682ffa",
+      "timestamp": "2026-12-09T15:45:43.171Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "COVER",
+      "episodeId": "ba-ga-cung-thuyen-1889-bilingual",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): Ba Gã Cùng Thuyền (Chưa Kể Con Chó)",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "b6d938f7-1b5e-490c-a944-391295a46f79",
       "timestamp": "2026-12-09T15:13:35.153Z",
@@ -13398,7 +13931,8 @@
       "title": "Không Có Cảm Xúc Nào Là Xấu — Vì Sao Nỗi Buồn Và Sự Lo Âu Cũng Có Nhiệm Vụ Riêng?",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "0bdf41a4-db34-4bb2-90cf-09596fa8ad3c",
@@ -13990,45 +14524,6 @@
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
-    },
-    {
-      "id": "11dfff14-7abe-4685-9005-8a2e2afe4925",
-      "timestamp": "2026-12-08T00:19:21.860Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "04e44d7b-ed38-4394-8667-09a70aff0f9a",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "d1efed38-6c25-4009-9c9b-02c6b65fd3ce",
-      "timestamp": "2026-12-07T20:36:28.233Z",
-      "source": "cli",
-      "bookSlug": "the-gioi-that-ky-quac",
-      "episodeCode": "01",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "556c05d0-caa8-4144-aa91-2afc8f787577",
-      "timestamp": "2026-12-07T20:36:27.879Z",
-      "source": "cli",
-      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
-      "episodeCode": "01",
-      "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
-      "title": "Cỗ Máy Antikythera Dưới Xác Tàu Đắm Hy Lạp — Máy Tính Cơ Khí Bánh Răng Hai Nghìn Năm Tuổi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     }
   ]
 }
