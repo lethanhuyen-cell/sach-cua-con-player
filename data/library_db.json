@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T18:13:43.242Z",
+  "exportedAt": "2026-12-09T18:17:02.539Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11425,7 +11425,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T18:11:27.117Z",
       "createdAt": "2026-12-09T18:11:27.117Z",
-      "updatedAt": "2026-12-09T18:11:27.117Z",
+      "updatedAt": "2026-12-09T18:17:02.530Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -12510,18 +12510,6 @@
       "updatedAt": "2026-12-09T18:11:23.833Z"
     },
     {
-      "id": "5d048e4a-2c7e-4e28-90ac-4ca7de52390f",
-      "episodeId": "82b215ee-fc3e-45a0-9c84-6f5ac20ed8e0",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/chiec-kinh-lup-cua-tri-oc/01_BTDN_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 893,
-      "fileSizeBytes": 7439825,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T18:11:27.117Z"
-    },
-    {
       "id": "cf890231-3138-4105-900a-e2b664929d24",
       "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12556,6 +12544,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T18:13:43.231Z"
+    },
+    {
+      "id": "5d048e4a-2c7e-4e28-90ac-4ca7de52390f",
+      "episodeId": "82b215ee-fc3e-45a0-9c84-6f5ac20ed8e0",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/chiec-kinh-lup-cua-tri-oc/01_BTDN_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 893,
+      "fileSizeBytes": 7439825,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T18:17:02.530Z"
     }
   ],
   "illustrations": [
@@ -15094,7 +15094,7 @@
       "tokenHash": "431dc6c5804501a8ceead2cae9632f01b7d8e78cc4a9ee925553570d623ed7ca",
       "tokenPreview": "dms_chiec-ki...fd09",
       "createdAt": "2026-12-07T08:07:24.002Z",
-      "lastUsedAt": "2026-12-09T18:11:27.081Z"
+      "lastUsedAt": "2026-12-09T18:17:02.488Z"
     },
     {
       "id": "db1f6e2e-ea45-48d7-addf-2e9c432ed313",
@@ -15216,6 +15216,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "c1ea26f0-5b02-4a7d-9bd3-0e68916cf8fa",
+      "timestamp": "2026-12-09T18:17:02.530Z",
+      "source": "cli",
+      "bookSlug": "chiec-kinh-lup-cua-tri-oc",
+      "episodeCode": "01",
+      "episodeId": "82b215ee-fc3e-45a0-9c84-6f5ac20ed8e0",
+      "title": "Thiên Kiến Xác Nhận — Vì Sao Khi Đã Ghét Hay Thích Điều Gì, Ta Chỉ Nhìn Thấy Bằng Chứng Ủng Hộ Mình?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "1600fe81-ed5e-49cd-8a5b-fc0b18af6faf",
       "timestamp": "2026-12-09T18:13:43.231Z",
       "source": "cli",
@@ -15225,7 +15237,8 @@
       "title": "Lời mở đầu: Xuất xứ của Tiểu Hạt Dẻ",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "e399a891-3273-45ac-87b0-af54bd4b8e3e",
@@ -15845,18 +15858,6 @@
       "actionType": "updated",
       "warnings": [],
       "cloudSynced": true
-    },
-    {
-      "id": "25a647fe-7967-4042-afdf-02a7189a3e8f",
-      "timestamp": "2026-12-08T07:19:43.713Z",
-      "source": "cli",
-      "bookSlug": "nhung-con-duong-noi-the-gioi",
-      "episodeCode": "COVER",
-      "episodeId": "8a532e6d-156e-5c36-b52a-e84827469d4a",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Những Con Đường Nối Thế Giới",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     }
   ]
 }
