@@ -752,7 +752,7 @@ export default function HomeLibraryPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3.5 items-start">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 md:gap-3.5 items-start">
             {THEMATIC_HALLS.map((hall) => {
               const preset = BOOK_PRESETS[hall.preset];
               const hallArtSrc = isNight ? hall.nightHeroUrl : hall.dayHeroUrl;
@@ -773,7 +773,7 @@ export default function HomeLibraryPage() {
                       backgroundColor: isNight ? preset.nightWash : preset.dayWash,
                       borderBottom: '1px solid var(--border-hairline)'
                     }}
-                    className="w-full aspect-[4/3] overflow-hidden relative block active:scale-[0.99]"
+                    className="w-full aspect-[16/10] overflow-hidden relative block active:scale-[0.99]"
                   >
                     <picture className="block w-full h-full">
                       {resolveThumbUrl(hallArtSrc) !== hallArtSrc && (
@@ -784,19 +784,19 @@ export default function HomeLibraryPage() {
                         alt={hall.title}
                         loading="lazy"
                         decoding="async"
-                        className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
+                        className="w-full h-full object-cover object-[50%_56%] block select-none transition duration-500 group-hover:scale-[1.03]"
                       />
                     </picture>
                   </Link>
 
-                  <div className="px-2 sm:px-2.5 py-2 flex flex-col">
-                    <div className="min-h-[30px] flex items-center justify-between gap-0.5">
+                  <div className="px-2.5 sm:px-3 py-2.5 flex flex-col">
+                    <div className="min-h-[38px] sm:min-h-[34px] flex items-center justify-between gap-1">
                       <Link href={`/halls/${hall.slug}`} className="flex-1 min-w-0 py-0.5">
                         <h3
-                          className="text-[11.5px] sm:text-[13px] md:text-[13.5px] font-bold font-editorial whitespace-nowrap tracking-[-0.015em]"
-                          style={{ color: 'var(--text-primary)', lineHeight: 1.4 }}
+                          className="text-[14px] sm:text-[14.5px] md:text-[15.5px] font-bold font-editorial tracking-[-0.01em]"
+                          style={{ color: 'var(--text-primary)', lineHeight: 1.42 }}
                         >
-                          {hall.shortTitle}
+                          {vnFlow(hall.shortTitle)}
                         </h3>
                       </Link>
 
@@ -815,10 +815,10 @@ export default function HomeLibraryPage() {
                           }))
                         }
                         style={{
-                          color: 'var(--text-primary)',
+                          color: 'var(--text-secondary)',
                           backgroundColor: isNoteExpanded ? 'var(--bg-surface)' : 'transparent'
                         }}
-                        className="w-8 h-8 -mr-1.5 rounded-[7px] flex items-center justify-center shrink-0 cursor-pointer hover:bg-[var(--bg-surface)] transition"
+                        className="w-7 h-7 -mr-1 rounded-[7px] flex items-center justify-center shrink-0 cursor-pointer hover:bg-[var(--bg-surface)] hover:text-[var(--text-primary)] transition"
                       >
                         <ChevronDownIcon
                           size={13}
@@ -833,7 +833,7 @@ export default function HomeLibraryPage() {
                           color: 'var(--text-secondary)',
                           borderTop: '1px solid var(--border-hairline)'
                         }}
-                        className="text-[11.5px] leading-relaxed mt-1.5 pt-1.5"
+                        className="text-[12px] leading-relaxed mt-1.5 pt-1.5"
                       >
                         {vnFlow(hall.epigraph)}
                       </p>
