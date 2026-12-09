@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useRef } from 'react';
 import { MAX_TONIGHT_BASKET, useLibraryPlayer } from '@/context/LibraryPlayerContext';
+import { useSwipeDownDismiss } from '@/lib/useSwipeDownDismiss';
 import { BookCover } from '@/components/ui/BookCover';
 import {
   ArrowDownIcon,
@@ -31,6 +32,9 @@ export function TonightBasketSheet() {
 
   const sheetRef = useRef<HTMLDivElement | null>(null);
   const openerRef = useRef<HTMLElement | null>(null);
+  const { sheetMotionStyle, swipeHandleProps } = useSwipeDownDismiss(closeBasket, {
+    disabled: !isBasketOpen
+  });
 
   useEffect(() => {
     if (!isBasketOpen) return;
@@ -122,23 +126,26 @@ export function TonightBasketSheet() {
         style={{
           backgroundColor: 'var(--bg-canvas)',
           borderTop: '1px solid var(--border-hairline)',
-          color: 'var(--text-primary)'
+          color: 'var(--text-primary)',
+          ...sheetMotionStyle
         }}
         className="relative z-10 rounded-t-[16px] max-h-[86vh] flex flex-col shadow-xl pb-[max(16px,env(safe-area-inset-bottom))]"
       >
-        {/* Drag Handle */}
-        <div className="pt-2.5 pb-1 flex justify-center">
-          <div
-            style={{ backgroundColor: 'var(--border-hairline)' }}
-            className="w-10 h-1 rounded-full"
-          />
-        </div>
+        {/* Swipeable Top Header Zone (Drag Handle + Title Bar) */}
+        <div {...swipeHandleProps} className="touch-none select-none">
+          {/* Drag Handle */}
+          <div className="pt-2.5 pb-1 flex justify-center cursor-grab active:cursor-grabbing">
+            <div
+              style={{ backgroundColor: 'var(--border-hairline)' }}
+              className="w-10 h-1 rounded-full"
+            />
+          </div>
 
-        {/* Clean Header */}
-        <div
-          style={{ borderBottom: '1px solid var(--border-hairline)' }}
-          className="px-4 pb-3 pt-1 flex items-start justify-between gap-3"
-        >
+          {/* Clean Header */}
+          <div
+            style={{ borderBottom: '1px solid var(--border-hairline)' }}
+            className="px-4 pb-3 pt-1 flex items-start justify-between gap-3"
+          >
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <span style={{ color: 'var(--accent-warm-text)' }} className="shrink-0">
@@ -184,9 +191,10 @@ export function TonightBasketSheet() {
             </button>
           </div>
         </div>
+        </div>
 
         {/* Ordered List (Full Episode Title + Full Book Title, Zero Ellipsis) */}
-        <div className="flex-1 overflow-y-auto px-4 py-4">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-4">
           {tonightItems.length === 0 ? (
             <div
               style={{

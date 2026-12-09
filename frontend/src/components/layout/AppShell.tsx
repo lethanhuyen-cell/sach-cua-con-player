@@ -5,6 +5,8 @@ import { usePathname, useRouter } from 'next/navigation';
 import { BedtimeSleepChoice, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { resolveBookHall } from '@/lib/halls';
 import { formatClock, formatReaderVoiceLabel } from '@/lib/presets';
+import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
+import { useSwipeDownDismiss } from '@/lib/useSwipeDownDismiss';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
 import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
@@ -67,10 +69,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     setFullPlayerOpen,
     setKidLocked,
     dismissInAppBrowserAudioHint,
+    dismissPlayback,
     retryPlayback
   } = useLibraryPlayer();
 
   useTrackLibraryRoute(books);
+
+  const { sheetMotionStyle: fullPlayerMotionStyle, swipeHandleProps: fullPlayerSwipeProps } =
+    useSwipeDownDismiss(() => setFullPlayerOpen(false), {
+      disabled: !isFullPlayerOpen || isKidLocked
+    });
 
   // Genuine 2-second press-and-hold Kid Lock unlock
   const [unlockProgress, setUnlockProgress] = useState(0);
@@ -261,12 +269,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   className="w-8 h-10 rounded-[5px] overflow-hidden shrink-0"
                   style={{ border: '1px solid var(--border-hairline)' }}
                 >
-                  <img
-                    src={activeEpisode.effectiveCoverUrl}
-                    alt=""
-                    decoding="async"
-                    className="w-full h-full object-cover block"
-                  />
+                  <picture className="block w-full h-full">
+                    {resolveThumbUrl(activeEpisode.effectiveCoverUrl) !==
+                      activeEpisode.effectiveCoverUrl && (
+                      <source
+                        srcSet={resolveThumbUrl(activeEpisode.effectiveCoverUrl)}
+                        type="image/webp"
+                      />
+                    )}
+                    <img
+                      src={activeEpisode.effectiveCoverUrl}
+                      alt=""
+                      decoding="async"
+                      className="w-full h-full object-cover block"
+                    />
+                  </picture>
                 </div>
                 <div className="flex-1 min-w-0">
                   <div
@@ -299,6 +316,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               >
                 {isPlaying ? <PauseIcon size={15} /> : <PlayIcon size={15} />}
               </button>
+              {!isPlaying && (
+                <button
+                  type="button"
+                  aria-label="Đóng thanh phát thu nhỏ"
+                  onClick={dismissPlayback}
+                  style={{ color: 'var(--text-secondary)' }}
+                  className="w-9 h-9 -mr-1 rounded-full flex items-center justify-center shrink-0 opacity-75 hover:opacity-100 hover:bg-[var(--bg-surface)] transition"
+                >
+                  <CloseIcon size={14} />
+                </button>
+              )}
             </div>
           </div>
         </div>
@@ -335,11 +363,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           role="dialog"
           aria-modal="true"
           aria-label="Trình phát sách nói toàn màn hình"
-          style={{ backgroundColor: 'var(--bg-canvas)', color: 'var(--text-primary)' }}
-          className="fixed inset-0 z-50 flex flex-col justify-between max-w-[480px] md:max-w-[720px] md:border-x md:border-[var(--border-hairline)] mx-auto px-5 md:px-7 pt-2.5 pb-[max(24px,calc(env(safe-area-inset-bottom)+14px))] overflow-y-auto"
+          style={{
+            backgroundColor: 'var(--bg-canvas)',
+            color: 'var(--text-primary)',
+            ...fullPlayerMotionStyle
+          }}
+          className="fixed inset-0 z-50 flex flex-col justify-between max-w-[480px] md:max-w-[720px] md:border-x md:border-[var(--border-hairline)] mx-auto px-5 md:px-7 pt-[max(10px,env(safe-area-inset-top))] pb-[max(24px,calc(env(safe-area-inset-bottom)+14px))] overflow-y-auto overscroll-contain"
         >
-          {/* Top bar + Pinned 5-Step Wayfinder */}
-          <div>
+          {/* Top bar + Pinned 5-Step Wayfinder (Swipe-down dismissable when unlocked) */}
+          <div {...fullPlayerSwipeProps} className={isKidLocked ? '' : 'touch-none select-none'}>
             <div className="flex items-center justify-between">
               <button
                 type="button"

@@ -61,6 +61,9 @@ case "$CMD" in
   audit|kiem-toan)
     exec /usr/bin/python3 "$ROOT_DIR/scripts/audit_library.py" "$@"
     ;;
+  thumbs)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/generate_cover_thumbs.py" "$@"
+    ;;
   r2-status)
     cd "$ROOT_DIR/backend"
     exec ./node_modules/.bin/tsx src/cli/r2MigrateCli.ts status "$@"
@@ -103,6 +106,7 @@ Các lệnh quản trị:
   ./xuatban nhac-viec --add "Nội dung" --priority P0 Ghi thêm việc mới vào Sổ Nhắc Việc
   ./xuatban nhac-viec --done NV-01                   Đánh dấu một việc đã hoàn tất
   ./xuatban audit                                    Kiểm toán dung lượng, media mồ côi & liên kết tài liệu
+  ./xuatban thumbs                                   Sinh/cập nhật bộ ảnh WebP nhẹ cho lưới Mobile & Mục lục
   ./xuatban r2-status                                Kiểm tra kết nối Cloudflare R2 & thống kê kho Media
   ./xuatban r2-migrate [--dry-run | --apply]         Di trú kho Audio/Media từ public/ sang Cloudflare R2 CDN
   ./xuatban supabase-status                          Kiểm tra kết nối Supabase PostgreSQL & thống kê DB

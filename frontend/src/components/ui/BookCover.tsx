@@ -1,6 +1,7 @@
 import React from 'react';
 import { BookPreset, CoverFocalPoint } from '@/lib/types';
 import { focalPointClass } from '@/lib/presets';
+import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 
 interface BookCoverProps {
   src: string;
@@ -38,13 +39,18 @@ export function BookCover({
       className={`aspect-[3/4] w-full rounded-[7px] overflow-hidden relative ${toneClass} ${className}`}
     >
       {src ? (
-        <img
-          src={src}
-          alt={alt}
-          loading="lazy"
-          decoding="async"
-          className={`w-full h-full object-cover block ${focalPointClass(focalPoint)}`}
-        />
+        <picture className="block w-full h-full">
+          {resolveThumbUrl(src) !== src && (
+            <source srcSet={resolveThumbUrl(src)} type="image/webp" />
+          )}
+          <img
+            src={src}
+            alt={alt}
+            loading="lazy"
+            decoding="async"
+            className={`w-full h-full object-cover block ${focalPointClass(focalPoint)}`}
+          />
+        </picture>
       ) : (
         <div className="w-full h-full p-2 flex flex-col">
           <div

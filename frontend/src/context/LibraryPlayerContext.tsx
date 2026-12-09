@@ -135,6 +135,7 @@ interface LibraryPlayerContextValue {
   setFullPlayerOpen: (open: boolean) => void;
   setKidLocked: (locked: boolean) => void;
   dismissInAppBrowserAudioHint: () => void;
+  dismissPlayback: () => void;
   retryPlayback: () => void;
   continueItems: ContinueSuggestion[];
 }
@@ -196,7 +197,7 @@ function applyDocumentTheme(night: boolean) {
   document.documentElement.classList.toggle('dark', night);
   document.documentElement.style.colorScheme = night ? 'dark' : 'light';
 
-  const themeColor = night ? '#111613' : '#F8F5EE';
+  const themeColor = night ? '#1F3226' : '#2D4737';
   const metas = document.querySelectorAll('meta[name="theme-color"]');
   if (metas.length > 0) {
     metas.forEach((m) => m.setAttribute('content', themeColor));
@@ -1687,6 +1688,50 @@ export function LibraryPlayerProvider({
     );
   }, [activeTrack, currentTime, duration, startAudioSource]);
 
+  const dismissPlayback = useCallback(() => {
+    flushActiveAudioProgress();
+    clearRetryTimer();
+    wantedPlayRef.current = false;
+    pendingSeekRef.current = null;
+    isPlayingJingleRef.current = false;
+    setIsPlayingJingle(false);
+
+    const audio = audioRef.current;
+    if (audio) {
+      try {
+        audio.pause();
+        audio.removeAttribute('src');
+        audio.load();
+      } catch {}
+    }
+
+    sleepDeadlineMs.current = null;
+    setSleepRemainingSeconds(null);
+    setIsTonightMode(false);
+    isTonightModeRef.current = false;
+    setIsPlaying(false);
+    setIsBuffering(false);
+    setPlayerError(null);
+    setCurrentTime(0);
+    setDuration(0);
+    lastKnownTimeRef.current = 0;
+    setFullPlayerOpen(false);
+    setKidLocked(false);
+
+    activeBookRef.current = null;
+    activeEpisodeRef.current = null;
+    activeTrackRef.current = null;
+    setActiveBookId(null);
+    setActiveEpisodeId(null);
+    setActiveTrackId(null);
+
+    if (typeof navigator !== 'undefined' && 'mediaSession' in navigator) {
+      try {
+        navigator.mediaSession.playbackState = 'none';
+      } catch {}
+    }
+  }, [clearRetryTimer, flushActiveAudioProgress]);
+
   // Minute-based Sleep Timer UI countdown (supplemented by hardware <audio onTimeUpdate> when screen is off)
   useEffect(() => {
     if (!sleepDeadlineMs.current || sleepTimerMode === 'off' || sleepTimerMode === 'end_of_episode') {
@@ -1997,6 +2042,7 @@ export function LibraryPlayerProvider({
         setFullPlayerOpen,
         setKidLocked,
         dismissInAppBrowserAudioHint,
+        dismissPlayback,
         retryPlayback,
         continueItems
       }}

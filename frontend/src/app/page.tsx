@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ContinueSuggestion, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { vnFlow } from '@/lib/vietnameseTypography';
 import {
@@ -774,12 +775,18 @@ export default function HomeLibraryPage() {
                     }}
                     className="w-full aspect-[4/3] overflow-hidden relative block active:scale-[0.99]"
                   >
-                    <img
-                      src={hallArtSrc}
-                      alt={hall.title}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
-                    />
+                    <picture className="block w-full h-full">
+                      {resolveThumbUrl(hallArtSrc) !== hallArtSrc && (
+                        <source srcSet={resolveThumbUrl(hallArtSrc)} type="image/webp" />
+                      )}
+                      <img
+                        src={hallArtSrc}
+                        alt={hall.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-cover object-[50%_58%] block select-none transition duration-500 group-hover:scale-[1.03]"
+                      />
+                    </picture>
                   </Link>
 
                   <div className="px-2 sm:px-2.5 py-2 flex flex-col">
@@ -1184,7 +1191,7 @@ export default function HomeLibraryPage() {
           aria-label="Không gian chung Thư viện Đồi Mơ"
           onClick={() => setIsHeroZoomOpen(false)}
           style={{ backgroundColor: 'rgba(12, 16, 14, 0.94)' }}
-          className="fixed inset-0 z-50 flex flex-col justify-between p-4"
+          className="fixed inset-0 z-50 flex flex-col justify-between px-4 pt-[max(16px,env(safe-area-inset-top))] pb-[max(16px,env(safe-area-inset-bottom))]"
         >
           <div className="flex items-center justify-end">
             <button

@@ -760,7 +760,7 @@ export function EpisodeReaderClient({
           aria-modal="true"
           aria-label="Xem tranh toàn màn hình"
           onClick={() => setLightboxIndex(null)}
-          className="fixed inset-0 z-50 bg-black/90 flex flex-col justify-between p-4"
+          className="fixed inset-0 z-50 bg-black/90 flex flex-col justify-between px-4 pt-[max(16px,env(safe-area-inset-top))] pb-[max(16px,env(safe-area-inset-bottom))]"
         >
           <div className="flex items-center justify-between text-[#EFE9DC] text-xs">
             <span className="tabular-nums">

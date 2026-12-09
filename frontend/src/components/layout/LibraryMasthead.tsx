@@ -107,7 +107,7 @@ export function LibraryMasthead({
   const { navigateToFoyer } = useLibraryPlayer();
 
   return (
-    <header className="library-masthead sticky top-0 z-20">
+    <header className="library-masthead sticky top-0 z-20 pt-[env(safe-area-inset-top)]">
       {/* Desktop (>= 768px): Single Regal Clothbound Masthead Row (62px) */}
       <div className="hidden md:flex h-[62px] px-6 items-center justify-between gap-4">
         <div className="flex items-center gap-3.5 min-w-0 flex-1">
@@ -155,7 +155,7 @@ export function LibraryMasthead({
         <div
           className={`${
             compactReader ? 'h-[44px]' : 'h-[46px]'
-          } px-3 flex items-center justify-between gap-1.5`}
+          } px-2.5 min-[390px]:px-3 flex items-center justify-between gap-1`}
         >
           <button
             type="button"
@@ -164,14 +164,16 @@ export function LibraryMasthead({
               wayfinder.onBeforeNavigate?.();
               navigateToFoyer();
             }}
-            className="inline-flex items-center gap-2 min-w-0 text-left transition active:opacity-85 disabled:opacity-45"
+            className="inline-flex items-center gap-1.5 min-[390px]:gap-2 min-w-0 text-left transition active:opacity-85 disabled:opacity-45"
           >
-            <DreamHillCrest size={compactReader ? 28 : 29} />
+            <DreamHillCrest size={compactReader ? 26 : 28} />
             <span className="inline-flex items-center min-w-0">
               <span
                 className={`gilded-masthead-title ${
-                  compactReader ? 'text-[17.5px]' : 'text-[18px] sm:text-[19.5px]'
-                } font-bold tracking-[0.01em] whitespace-nowrap py-0.5`}
+                  compactReader
+                    ? 'text-[15.5px] min-[375px]:text-[16.5px] min-[390px]:text-[17.5px]'
+                    : 'text-[16px] min-[375px]:text-[17px] min-[390px]:text-[18px] sm:text-[19.5px]'
+                } font-bold tracking-[0.01em] whitespace-nowrap truncate py-0.5`}
                 style={{ lineHeight: 1.45 }}
               >
                 Thư Viện Đồi Mơ
@@ -182,7 +184,7 @@ export function LibraryMasthead({
                 height="6"
                 viewBox="0 0 8 8"
                 fill="none"
-                className="ml-1.5 shrink-0 opacity-90 min-[410px]:hidden"
+                className="ml-1.5 shrink-0 opacity-90 hidden min-[385px]:block min-[410px]:hidden"
               >
                 <path d="M4 0.6L7.4 4L4 7.4L0.6 4L4 0.6Z" fill="#E6C278" />
               </svg>
@@ -190,7 +192,9 @@ export function LibraryMasthead({
             </span>
           </button>
 
-          {actions && <div className="flex items-center gap-1 shrink-0">{actions}</div>}
+          {actions && (
+            <div className="flex items-center gap-0.5 min-[385px]:gap-1 shrink-0">{actions}</div>
+          )}
         </div>
 
         {/* Fine Gilded Inner Divider + Tier 2 Full-Width 5-Step Wayfinder */}
@@ -201,7 +205,7 @@ export function LibraryMasthead({
           }}
           className={`${
             compactReader ? 'h-[33px]' : 'h-[35px]'
-          } px-3 flex items-center`}
+          } px-2.5 min-[390px]:px-3 flex items-center`}
         >
           <LibraryWayfinder {...wayfinder} surface="masthead" />
         </div>

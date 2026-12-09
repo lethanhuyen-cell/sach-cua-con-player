@@ -337,7 +337,7 @@ export function StorybookHeroStage({
           aria-label={alt}
           onClick={() => setIsZoomOpen(false)}
           style={{ backgroundColor: 'rgba(12, 16, 14, 0.94)' }}
-          className="fixed inset-0 z-50 flex flex-col justify-between p-4"
+          className="fixed inset-0 z-50 flex flex-col justify-between px-4 pt-[max(16px,env(safe-area-inset-top))] pb-[max(16px,env(safe-area-inset-bottom))]"
         >
           <div className="flex items-center justify-end">
             <button

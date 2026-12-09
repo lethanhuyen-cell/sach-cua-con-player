@@ -24,6 +24,7 @@ import {
 } from '@/lib/knowledge';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
+import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 import { SiblingNavItem, SiblingPager, SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
@@ -1204,14 +1205,20 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     }}
                     className="w-[34px] h-[45px] mt-0.5 rounded-[4px] overflow-hidden shrink-0 block"
                   >
-                    <img
-                      src={ep.effectiveCoverUrl}
-                      alt=""
-                      loading="lazy"
-                      className={`w-full h-full object-cover block ${focalPointClass(
-                        book.coverFocalPoint
-                      )}`}
-                    />
+                    <picture className="block w-full h-full">
+                      {resolveThumbUrl(ep.effectiveCoverUrl) !== ep.effectiveCoverUrl && (
+                        <source srcSet={resolveThumbUrl(ep.effectiveCoverUrl)} type="image/webp" />
+                      )}
+                      <img
+                        src={ep.effectiveCoverUrl}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        className={`w-full h-full object-cover block ${focalPointClass(
+                          book.coverFocalPoint
+                        )}`}
+                      />
+                    </picture>
                   </Link>
 
                   {/* Full Episode / Chapter Title (Fills Line 1 completely before wrapping) */}

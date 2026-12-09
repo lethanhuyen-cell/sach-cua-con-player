@@ -75,8 +75,8 @@ export const viewport: Viewport = {
   maximumScale: 5,
   viewportFit: 'cover',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#F8F5EE' },
-    { media: '(prefers-color-scheme: dark)', color: '#111613' }
+    { media: '(prefers-color-scheme: light)', color: '#2D4737' },
+    { media: '(prefers-color-scheme: dark)', color: '#1F3226' }
   ]
 };
 
@@ -98,7 +98,7 @@ export default async function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var n=new Date(),mins=n.getHours()*60+n.getMinutes(),a=mins>=1170||mins<330,p=mins<330?new Date(n.getTime()-43200000):n,w=p.getFullYear()+'-'+(p.getMonth()+1)+'-'+p.getDate()+(a?'-night':'-day'),raw=localStorage.getItem('litibook_theme_window_v3'),useNight=a;if(raw){var s=JSON.parse(raw);if(s&&s.windowKey===w&&typeof s.isNight==='boolean'){useNight=s.isNight;}}if(useNight){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}else{document.documentElement.classList.remove('dark');document.documentElement.style.colorScheme='light';}var tc=useNight?'#111613':'#F8F5EE',metas=document.querySelectorAll('meta[name="theme-color"]');if(metas.length>0){for(var i=0;i<metas.length;i++){metas[i].setAttribute('content',tc);}}else{var m=document.createElement('meta');m.setAttribute('name','theme-color');m.setAttribute('content',tc);document.head.appendChild(m);}}catch(e){}})();`
+            __html: `(function(){try{var n=new Date(),mins=n.getHours()*60+n.getMinutes(),a=mins>=1170||mins<330,p=mins<330?new Date(n.getTime()-43200000):n,w=p.getFullYear()+'-'+(p.getMonth()+1)+'-'+p.getDate()+(a?'-night':'-day'),raw=localStorage.getItem('litibook_theme_window_v3'),useNight=a;if(raw){var s=JSON.parse(raw);if(s&&s.windowKey===w&&typeof s.isNight==='boolean'){useNight=s.isNight;}}if(useNight){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}else{document.documentElement.classList.remove('dark');document.documentElement.style.colorScheme='light';}var tc=useNight?'#1F3226':'#2D4737',metas=document.querySelectorAll('meta[name="theme-color"]');if(metas.length>0){for(var i=0;i<metas.length;i++){metas[i].setAttribute('content',tc);}}else{var m=document.createElement('meta');m.setAttribute('name','theme-color');m.setAttribute('content',tc);document.head.appendChild(m);}}catch(e){}})();`
           }}
         />
       </head>

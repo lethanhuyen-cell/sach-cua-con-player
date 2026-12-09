@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
+import { useSwipeDownDismiss } from '@/lib/useSwipeDownDismiss';
 import { BookCover } from '@/components/ui/BookCover';
 import {
   BasketIcon,
@@ -73,6 +74,9 @@ export function SearchAndSavedSheet() {
   const [selectedConceptSlug, setSelectedConceptSlug] = useState<string>('ALL');
   const sheetRef = useRef<HTMLDivElement | null>(null);
   const sheetOpenerRef = useRef<HTMLElement | null>(null);
+  const { sheetMotionStyle, swipeHandleProps } = useSwipeDownDismiss(closeUtilitySheet, {
+    disabled: !utilitySheetTab
+  });
   const isSheetOpen = Boolean(utilitySheetTab);
 
   useEffect(() => {
@@ -246,23 +250,26 @@ export function SearchAndSavedSheet() {
         style={{
           backgroundColor: 'var(--bg-canvas)',
           borderTop: '1px solid var(--border-hairline)',
-          color: 'var(--text-primary)'
+          color: 'var(--text-primary)',
+          ...sheetMotionStyle
         }}
         className="relative z-10 rounded-t-[16px] max-h-[84vh] flex flex-col shadow-lg pb-[env(safe-area-inset-bottom)]"
       >
-        {/* Drag Handle */}
-        <div className="pt-2.5 pb-1 flex justify-center">
-          <div
-            style={{ backgroundColor: 'var(--border-hairline)' }}
-            className="w-10 h-1 rounded-full"
-          />
-        </div>
+        {/* Swipeable Top Header Zone (Drag Handle + Segmented Tabs) */}
+        <div {...swipeHandleProps} className="touch-none select-none">
+          {/* Drag Handle */}
+          <div className="pt-2.5 pb-1 flex justify-center cursor-grab active:cursor-grabbing">
+            <div
+              style={{ backgroundColor: 'var(--border-hairline)' }}
+              className="w-10 h-1 rounded-full"
+            />
+          </div>
 
-        {/* Segmented Control & Close */}
-        <div
-          style={{ borderBottom: '1px solid var(--border-hairline)' }}
-          className="px-4 pb-3 pt-1 flex items-center justify-between gap-2.5"
-        >
+          {/* Segmented Control & Close */}
+          <div
+            style={{ borderBottom: '1px solid var(--border-hairline)' }}
+            className="px-4 pb-3 pt-1 flex items-center justify-between gap-2.5"
+          >
           <div
             role="tablist"
             style={{
@@ -323,9 +330,10 @@ export function SearchAndSavedSheet() {
             <CloseIcon size={17} />
           </button>
         </div>
+        </div>
 
         {/* Scrollable Content */}
-        <div className="flex-1 overflow-y-auto px-4 py-4 space-y-5">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-4 space-y-5">
           {utilitySheetTab === 'search' ? (
             <>
               {/* Search Input */}
