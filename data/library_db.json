@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T20:11:23.369Z",
+  "exportedAt": "2026-12-09T20:15:08.921Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7353,6 +7353,15 @@
           "summary": "Mưa dầm lạnh buốt hai ngày liền khiến ba nhà thám hiểm lặng lẽ gửi thuyền ở Pangbourne, bắt tàu về London ngồi nhà hàng ấm cúng nâng ly chúc mừng"
         }
       ]
+    },
+    {
+      "id": "25bfcee4-4461-4186-803c-8a0bccdd966b",
+      "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
+      "title": "Phần 1: THE EYE – Đôi mắt có gu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 8,
+      "createdAt": "2026-12-09T20:15:08.897Z"
     }
   ],
   "episodes": [
@@ -9715,20 +9724,20 @@
     {
       "id": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
-      "partId": "gu-thoi-trang-va-phong-cach-part-01",
+      "partId": "25bfcee4-4461-4186-803c-8a0bccdd966b",
       "episodeCode": "01",
       "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
       "summary": "Thoát khỏi suy nghĩ phải có nhiều tiền hay đẹp sẵn mới có gu — chỉ cần mở mắt để ý độ gọn của nếp áo và ánh sáng mỗi sáng.",
-      "categoryTag": "Phần 1",
+      "categoryTag": "THE EYE",
       "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/cover.jpg",
-      "contentMarkdown": "# Bí mật của hai chiếc kẹp giấy sau lưng ma-nơ-canh\n\nSáng đi học, bạn lôi chiếc áo phông xám và cái quần kaki mới mua ra mặc. Hôm qua, con ma-nơ-canh trong tủ kính cũng mặc đúng bộ ấy, trông gọn gàng sáng sủa lạ thường. Vậy mà sáng nay tròng lên người mình, áo cứ rũ xuống, còn quần lại đùn thành mấy cục quanh giày. Khó chịu nhất là món đồ vẫn y nguyên, vậy mà nhìn kiểu gì cũng thấy lùng bùng hẳn đi.\n\nLần tới đi ngang tiệm quần áo ấy, bạn thử bước chệch sang bên hông tủ kính rồi ngó ra sau lưng ma-nơ-canh. Thể nào bạn cũng bật cười. Sau lưng có tới hai chiếc kẹp bướm sắt đen to đùng, giống hệt loại kẹp tập giấy dày trên bàn giáo viên, đang gom chặt cả nắm vải thừa.\n\nThì ra chẳng có chiếc áo phép màu hay dáng người chuẩn mẫu nào ở đây cả. Hai chiếc kẹp chỉ kéo cho áo ôm đúng vai, đúng eo. Phần còn lại là bàn tay người bày tủ kính: ống tay được gấp gọn, gấu quần được chỉnh vừa chạm giày. Ngoài đời, mình không thể cài kẹp sắt sau lưng đi học. Nhưng vai áo, tay áo, vạt áo và gấu quần thì tự tay chỉnh được, mỗi chỗ chừng một xăng-ti-mét, là bộ đồ sáng gọn chẳng kém ngoài tiệm.\n\n![So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01.jpg)\n\n***\n\n## Bốn chỗ chỉnh nhanh trong nửa phút trước khi đi\n\nChỗ đầu tiên nằm ngay trên vai. Bạn thử sờ tay lên đường chỉ nối thân áo với ống tay xem. Với áo phông hay sơ mi mặc vừa hằng ngày, đường chỉ ấy nằm gọn trên mỏm xương đầu vai, đúng chỗ vai bắt đầu gập xuống cánh tay. Lúc tròng áo vội, đường may hay bị xô ra sau hoặc lệch hẳn một bên, kéo cổ áo méo theo. Nắm hai bên vai áo kéo nhẹ cho hai đường chỉ về đúng đầu vai, cổ áo nằm ngay giữa, thế là xong. Còn nếu một chiếc áo vải mềm lúc nào đường vai cũng trễ xuống bắp tay chừng hai đốt ngón tay, thì đó là áo hơi rộng so với bạn, đáng nhớ cho lần chọn sau. Áo phom rộng cố ý thì khác: vải dày, đứng dáng, và đường vai được may rơi xuống bắp tay ngay từ đầu.\n\nChỗ thứ hai là ống tay áo sơ mi dài. Mấy hôm vội, nhiều người hay cuộn tròn từ cổ tay lên ba bốn vòng nhỏ xíu. Kiểu cuộn đó vừa cộm thành một cục cứng dưới khuỷu tay, vừa dễ tuột sau khi đạp xe qua hai ngã tư. Có một cách gấp hai nhịp nhanh hơn mà phẳng suốt cả buổi. Nhịp một, mở hết khuy cổ tay, cả chiếc khuy nhỏ phía trên đường xẻ tay áo, rồi lật cả bản cổ tay cứng lên tới ngay dưới khuỷu. Nhịp hai, gấp phần vải bên dưới chồng lên, chừa mép cổ tay ló ra một chút. Tay áo phẳng, ôm gọn cẳng tay, có vung tay chạy nhảy cũng khó bung. Lúc cần thả xuống, cầm mép cổ tay kéo một cái là xong.\n\n![Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02.jpg)\n\nChỗ thứ ba là vạt áo phông dài. Áo thả trùm kín hông làm thân trên trông dài ra còn chân trông ngắn lại, như thể bộ đồ chia người mình sai chỗ. Nhét vạt áo vào cạp quần, rồi giơ nhẹ hai tay lên cho vải rút ra một chút quanh eo. Không cứng nhắc như sơ-vin đi chào cờ, mà đường eo hiện ra, phần trên với phần dưới cân nhau hơn hẳn.\n\nChỗ thứ tư nằm sát dưới chân, ngay chỗ gấu quần chạm giày. Chiếc quần dư ba bốn xăng-ti-mét sẽ dồn thành cả chùm nếp đè lên mũi giày trắng. Đi lại vừa vướng, hôm trời mưa lại dễ dính nước bẩn. Gập giấu mép quần vào trong, hoặc xắn lên một hai nếp gọn, là đủ. Gấu quần chạm khẽ lưỡi giày, hoặc hở mắt cá chân một chút, bước chân sẽ nhẹ hẳn đi.\n\nCó một mẹo dễ nhớ để bộ đồ nào mặc lên cũng thoáng hơn: quy tắc ba cái cổ nhỏ, gồm cổ áo, cổ tay và cổ chân. Không cần hở nhiều đâu. Kể cả những hôm se lạnh phải khoác áo dày hay mặc chân váy dài, giữ thoáng hai trong ba chỗ là đủ. Mở khuy cổ trên cùng, đẩy tay áo lộ cổ tay, hoặc để mắt cá chân thoáng trên cổ giày. Và đừng đứng đơ như phỗng trước gương lúc thử đồ. Cứ bước thử ba bốn bước, xem lúc đầu gối co duỗi, ống quần có rủ gọn theo chân mình hay không.\n\n![Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03.jpg)\n\n## Đèn phòng thử đồ đang bật bộ lọc màu lừa mắt bạn\n\nChỉnh phom gọn gàng hết rồi, sao vẫn có lúc mua nhầm màu áo? Chuyện này chắc ai cũng dính ít nhất một lần. Trong phòng thử đồ ngoài tiệm, bạn khoác chiếc sơ mi xanh da trời lên áo phông trắng, thấy màu dịu và đẹp mê ly. Vậy mà sáng hôm sau mặc ra sân trường, chiếc áo lại mang một sắc xanh khác hẳn.\n\nThủ phạm thường là bóng đèn. Nhiều phòng thử đồ dùng đèn vàng ấm như mật ong, giống ánh bóng đèn sợi đốt ngày xưa. Thứ ánh sáng này giàu sắc đỏ, sắc vàng mà lại thiếu sắc xanh, nên nó hoạt động y như một lớp bộ lọc màu trên điện thoại. Da mặt trông ấm và hồng hào hơn, nhưng mặt vải cũng bị phủ một lớp vàng. Chiếc sơ mi xanh da trời ngả xỉn về phía xanh rêu, còn áo trắng tinh ngả màu kem. Trong góc phòng tối chưa mở rèm thì cả xanh lẫn trắng đều chìm thành xám, vì khi thiếu sáng, mắt mình dựa nhiều hơn vào loại tế bào chỉ phân biệt sáng tối chứ không phân biệt màu. Muốn biết màu thật của chiếc áo, cứ mang nó ra gần cửa sổ lúc ban ngày. Dưới ánh sáng tự nhiên, xanh da trời hiện đúng sắc xanh trong, áo trắng ra đúng trắng sạch.\n\n![Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04.jpg)\n\n## Hai tấm ảnh chụp thử ngay cạnh cửa sổ\n\nSáng mai trước khi đi học, đừng soi vội trong chiếc gương nhỏ khuất góc tủ tối nữa. Cũng đừng cúi gằm nhìn từ cằm xuống mũi giày. Nhìn từ trên xuống, phần ngực gần mắt nên trông to ra, còn chân ở xa nên trông ngắn đi, lại che mất chỗ gấu quần đùn dưới giày.\n\nThay vào đó, bạn ra đứng cạnh một khung cửa sổ sáng. Dựng điện thoại lên ghế hoặc chồng sách, cao chừng ngang thắt lưng, bấm hẹn giờ mười giây rồi lùi lại ba bốn bước, đứng thật thoải mái. Chụp từ tầm thắt lưng, ảnh giữ đúng tỉ lệ người thật, không kéo dài cũng không thu ngắn chỗ nào. Rồi chỉnh lại đường vai áo, gấp gọn hai nhịp tay áo, sửa gấu quần và chụp thêm tấm thứ hai. Đặt hai tấm cạnh nhau, bạn sẽ thấy khác biệt nằm ở vài xăng-ti-mét chỉnh khéo trên chính đồ sẵn có, chẳng tốn thêm đồng nào.\n\nMa-nơ-canh cần hai chiếc kẹp bướm mới đứng gọn được trong tủ kính. Bạn thì có nửa phút cạnh cửa sổ, và một đôi mắt đã biết dừng lại nhìn kỹ thêm một lần.",
+      "contentMarkdown": "# Bí mật của hai chiếc kẹp giấy sau lưng ma-nơ-canh\n\nSáng đi học, bạn lôi chiếc áo phông xám và cái quần kaki mới mua ra mặc. Hôm qua, con ma-nơ-canh trong tủ kính cũng mặc đúng bộ ấy, trông gọn gàng sáng sủa lạ thường. Vậy mà sáng nay tròng lên người mình, áo cứ rũ xuống, còn quần lại đùn thành mấy cục quanh giày. Khó chịu nhất là món đồ vẫn y nguyên, vậy mà nhìn kiểu gì cũng thấy lùng bùng hẳn đi.\n\nLần tới đi ngang tiệm quần áo ấy, bạn thử bước chệch sang bên hông tủ kính rồi ngó ra sau lưng ma-nơ-canh. Thể nào bạn cũng bật cười. Sau lưng có tới hai chiếc kẹp bướm sắt đen to đùng, giống hệt loại kẹp tập giấy dày trên bàn giáo viên, đang gom chặt cả nắm vải thừa.\n\nThì ra chẳng có chiếc áo phép màu hay dáng người chuẩn mẫu nào ở đây cả. Hai chiếc kẹp chỉ kéo cho áo ôm đúng vai, đúng eo. Phần còn lại là bàn tay người bày tủ kính: ống tay được gấp gọn, gấu quần được chỉnh vừa chạm giày. Ngoài đời, mình không thể cài kẹp sắt sau lưng đi học. Nhưng vai áo, tay áo, vạt áo và gấu quần thì tự tay chỉnh được, mỗi chỗ chừng một xăng-ti-mét, là bộ đồ sáng gọn chẳng kém ngoài tiệm.\n\n![So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg)\n\n***\n\n## Bốn chỗ chỉnh nhanh trong nửa phút trước khi đi\n\nChỗ đầu tiên nằm ngay trên vai. Bạn thử sờ tay lên đường chỉ nối thân áo với ống tay xem. Với áo phông hay sơ mi mặc vừa hằng ngày, đường chỉ ấy nằm gọn trên mỏm xương đầu vai, đúng chỗ vai bắt đầu gập xuống cánh tay. Lúc tròng áo vội, đường may hay bị xô ra sau hoặc lệch hẳn một bên, kéo cổ áo méo theo. Nắm hai bên vai áo kéo nhẹ cho hai đường chỉ về đúng đầu vai, cổ áo nằm ngay giữa, thế là xong. Còn nếu một chiếc áo vải mềm lúc nào đường vai cũng trễ xuống bắp tay chừng hai đốt ngón tay, thì đó là áo hơi rộng so với bạn, đáng nhớ cho lần chọn sau. Áo phom rộng cố ý thì khác: vải dày, đứng dáng, và đường vai được may rơi xuống bắp tay ngay từ đầu.\n\nChỗ thứ hai là ống tay áo sơ mi dài. Mấy hôm vội, nhiều người hay cuộn tròn từ cổ tay lên ba bốn vòng nhỏ xíu. Kiểu cuộn đó vừa cộm thành một cục cứng dưới khuỷu tay, vừa dễ tuột sau khi đạp xe qua hai ngã tư. Có một cách gấp hai nhịp nhanh hơn mà phẳng suốt cả buổi. Nhịp một, mở hết khuy cổ tay, cả chiếc khuy nhỏ phía trên đường xẻ tay áo, rồi lật cả bản cổ tay cứng lên tới ngay dưới khuỷu. Nhịp hai, gấp phần vải bên dưới chồng lên, chừa mép cổ tay ló ra một chút. Tay áo phẳng, ôm gọn cẳng tay, có vung tay chạy nhảy cũng khó bung. Lúc cần thả xuống, cầm mép cổ tay kéo một cái là xong.\n\n![Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg)\n\nChỗ thứ ba là vạt áo phông dài. Áo thả trùm kín hông làm thân trên trông dài ra còn chân trông ngắn lại, như thể bộ đồ chia người mình sai chỗ. Nhét vạt áo vào cạp quần, rồi giơ nhẹ hai tay lên cho vải rút ra một chút quanh eo. Không cứng nhắc như sơ-vin đi chào cờ, mà đường eo hiện ra, phần trên với phần dưới cân nhau hơn hẳn.\n\nChỗ thứ tư nằm sát dưới chân, ngay chỗ gấu quần chạm giày. Chiếc quần dư ba bốn xăng-ti-mét sẽ dồn thành cả chùm nếp đè lên mũi giày trắng. Đi lại vừa vướng, hôm trời mưa lại dễ dính nước bẩn. Gập giấu mép quần vào trong, hoặc xắn lên một hai nếp gọn, là đủ. Gấu quần chạm khẽ lưỡi giày, hoặc hở mắt cá chân một chút, bước chân sẽ nhẹ hẳn đi.\n\nCó một mẹo dễ nhớ để bộ đồ nào mặc lên cũng thoáng hơn: quy tắc ba cái cổ nhỏ, gồm cổ áo, cổ tay và cổ chân. Không cần hở nhiều đâu. Kể cả những hôm se lạnh phải khoác áo dày hay mặc chân váy dài, giữ thoáng hai trong ba chỗ là đủ. Mở khuy cổ trên cùng, đẩy tay áo lộ cổ tay, hoặc để mắt cá chân thoáng trên cổ giày. Và đừng đứng đơ như phỗng trước gương lúc thử đồ. Cứ bước thử ba bốn bước, xem lúc đầu gối co duỗi, ống quần có rủ gọn theo chân mình hay không.\n\n![Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg)\n\n## Đèn phòng thử đồ đang bật bộ lọc màu lừa mắt bạn\n\nChỉnh phom gọn gàng hết rồi, sao vẫn có lúc mua nhầm màu áo? Chuyện này chắc ai cũng dính ít nhất một lần. Trong phòng thử đồ ngoài tiệm, bạn khoác chiếc sơ mi xanh da trời lên áo phông trắng, thấy màu dịu và đẹp mê ly. Vậy mà sáng hôm sau mặc ra sân trường, chiếc áo lại mang một sắc xanh khác hẳn.\n\nThủ phạm thường là bóng đèn. Nhiều phòng thử đồ dùng đèn vàng ấm như mật ong, giống ánh bóng đèn sợi đốt ngày xưa. Thứ ánh sáng này giàu sắc đỏ, sắc vàng mà lại thiếu sắc xanh, nên nó hoạt động y như một lớp bộ lọc màu trên điện thoại. Da mặt trông ấm và hồng hào hơn, nhưng mặt vải cũng bị phủ một lớp vàng. Chiếc sơ mi xanh da trời ngả xỉn về phía xanh rêu, còn áo trắng tinh ngả màu kem. Trong góc phòng tối chưa mở rèm thì cả xanh lẫn trắng đều chìm thành xám, vì khi thiếu sáng, mắt mình dựa nhiều hơn vào loại tế bào chỉ phân biệt sáng tối chứ không phân biệt màu. Muốn biết màu thật của chiếc áo, cứ mang nó ra gần cửa sổ lúc ban ngày. Dưới ánh sáng tự nhiên, xanh da trời hiện đúng sắc xanh trong, áo trắng ra đúng trắng sạch.\n\n![Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K](/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg)\n\n## Hai tấm ảnh chụp thử ngay cạnh cửa sổ\n\nSáng mai trước khi đi học, đừng soi vội trong chiếc gương nhỏ khuất góc tủ tối nữa. Cũng đừng cúi gằm nhìn từ cằm xuống mũi giày. Nhìn từ trên xuống, phần ngực gần mắt nên trông to ra, còn chân ở xa nên trông ngắn đi, lại che mất chỗ gấu quần đùn dưới giày.\n\nThay vào đó, bạn ra đứng cạnh một khung cửa sổ sáng. Dựng điện thoại lên ghế hoặc chồng sách, cao chừng ngang thắt lưng, bấm hẹn giờ mười giây rồi lùi lại ba bốn bước, đứng thật thoải mái. Chụp từ tầm thắt lưng, ảnh giữ đúng tỉ lệ người thật, không kéo dài cũng không thu ngắn chỗ nào. Rồi chỉnh lại đường vai áo, gấp gọn hai nhịp tay áo, sửa gấu quần và chụp thêm tấm thứ hai. Đặt hai tấm cạnh nhau, bạn sẽ thấy khác biệt nằm ở vài xăng-ti-mét chỉnh khéo trên chính đồ sẵn có, chẳng tốn thêm đồng nào.\n\nMa-nơ-canh cần hai chiếc kẹp bướm mới đứng gọn được trong tủ kính. Bạn thì có nửa phút cạnh cửa sổ, và một đôi mắt đã biết dừng lại nhìn kỹ thêm một lần.",
       "wordCount": 1254,
-      "isTextOnly": true,
+      "isTextOnly": false,
       "sortOrder": 1,
       "status": "published",
       "publishedAt": "2026-12-07T16:39:03.922Z",
       "createdAt": "2026-12-07T16:39:03.922Z",
-      "updatedAt": "2026-12-07T20:32:41.836Z",
+      "updatedAt": "2026-12-09T20:15:08.897Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -12649,6 +12658,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T20:11:23.356Z"
+    },
+    {
+      "id": "22ee072f-0c7b-4ed6-9061-d2e6e8f85f25",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 428,
+      "fileSizeBytes": 3867280,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T20:15:08.897Z"
     }
   ],
   "illustrations": [
@@ -13973,38 +13994,6 @@
       "createdAt": "2026-12-07T19:57:41.675Z"
     },
     {
-      "id": "2361341c-9df9-417d-8b09-886b31dcafac",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01.jpg",
-      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
-      "sortOrder": 0,
-      "createdAt": "2026-12-07T20:32:41.836Z"
-    },
-    {
-      "id": "0d4195bb-5cfb-49cf-a9b8-a3d3aadec070",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02.jpg",
-      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T20:32:41.836Z"
-    },
-    {
-      "id": "f96b14a1-d053-46bd-a750-3174708832d9",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03.jpg",
-      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T20:32:41.836Z"
-    },
-    {
-      "id": "6e2446f2-3390-499f-92d0-72d133783705",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04.jpg",
-      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T20:32:41.836Z"
-    },
-    {
       "id": "cadfed00-2249-4aab-9282-d39a1717e27d",
       "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
       "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01.jpg",
@@ -14123,6 +14112,38 @@
       "altText": "Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates",
       "sortOrder": 0,
       "createdAt": "2026-12-09T18:31:10.779Z"
+    },
+    {
+      "id": "119e12ae-2010-4e5a-ba73-c54ec3d0454b",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg",
+      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
+      "sortOrder": 0,
+      "createdAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "1ef4edf3-26c3-4393-af3b-b2dad374900d",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg",
+      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "01ed15a3-1f56-441b-94c5-6790b5f89110",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg",
+      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T20:15:08.897Z"
+    },
+    {
+      "id": "2c14c4e9-07ce-4617-8299-758d4892ede8",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg",
+      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T20:15:08.897Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -14941,6 +14962,22 @@
     {
       "url": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_George_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-11T19:53:36.681Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:15:08.921Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:15:08.921Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:15:08.921Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:15:08.921Z"
     }
   ],
   "studioBindings": [
@@ -15275,7 +15312,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-08T09:16:53.927Z"
+      "lastUsedAt": "2026-12-09T20:15:08.847Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -15325,6 +15362,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "1487c45d-b570-4750-ae47-23bcfe318caa",
+      "timestamp": "2026-12-09T20:15:08.897Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "01",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ea995f37-1cc9-4fc6-a4ca-2a4374bea4b5",
       "timestamp": "2026-12-09T20:11:23.356Z",
       "source": "cli",
@@ -15334,7 +15383,8 @@
       "title": "Miệng Phun Thủy Nhiệt Đáy Biển — Nơi Những Tế Bào Đầu Tiên Thức Giấc",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "857061b5-63ab-483e-b7c9-8d802d23a5d3",
@@ -15960,19 +16010,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
-    },
-    {
-      "id": "2abe7c46-2577-460e-8d97-e9df26419ce3",
-      "timestamp": "2026-12-08T08:59:22.605Z",
-      "source": "cli",
-      "bookSlug": "the-gioi-ben-trong-minh",
-      "episodeCode": "COVER",
-      "episodeId": "a43d0273-18f1-5561-80ec-5fea79c1a772",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thế Giới Bên Trong Mình",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
     }
   ]
 }
