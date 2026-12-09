@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T12:50:04.215Z",
+  "exportedAt": "2026-12-09T12:50:11.858Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -13317,7 +13317,8 @@
       "warnings": [
         "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "23178393-97e9-4aef-ac1f-3bb4a5c7fd62",

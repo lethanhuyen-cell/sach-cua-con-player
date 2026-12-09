@@ -51,6 +51,7 @@
 1. Không gỡ `robots: noindex` tại `frontend/src/app/layout.tsx` khi chưa hoàn tất đủ `NV-01` đến `NV-05`.
 2. Không sản xuất tranh minh họa tập hay audio `48kHz` khi bản thảo `.docx` trên Bàn Duyệt `BAN_DUYET_DOI_MO/01_CHO_DUYET/` chưa qua tối thiểu 03 vòng rà soát điểm mù và chưa được Chủ dự án duyệt tường minh (`NV-15`); tổng file chờ trong `01_CHO_DUYET` không vượt quá trần `12` file theo Phương án 2.
 3. Khi chuyển sang vận hành công khai, chạy `./xuatban mode public` để mọi gói nộp mới vào Hàng đợi xét duyệt `/admin` thay vì tự lên kệ.
+4. **Tuyệt đối không sản xuất thay Xưởng tại kho Thư viện (Chống phình dung lượng):** Thư viện Đồi Mơ chỉ tư duy chiến lược chung, ra lệnh đặt hàng / chỉ đạo về các Xưởng và gác cổng nghiệm thu. Nếu Chủ thư viện lỡ ra lệnh viết bài, dịch sách, vẽ tranh hay thu âm ngay tại cửa sổ Thư viện, Agent **bắt buộc dừng lại nhắc ngay**, không làm hộ và chỉ soạn lệnh đặt hàng chỉ rõ thư mục Xưởng tương ứng.
 
 ---
 
