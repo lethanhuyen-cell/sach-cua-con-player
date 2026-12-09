@@ -144,15 +144,23 @@
 - **Điều hướng `Wayfinder` Ngữ cảnh Thực chứng ([LibraryWayfinder.tsx](../../frontend/src/components/layout/LibraryWayfinder.tsx)):** Bỏ nút `CỔNG` thường trực khỏi thanh điều hướng (chuyển lối *Ra Cổng Đồi Mơ* vào khay `Sảnh ▾`), chỉ hiển thị `Sảnh / Tủ sách` ở cấp gốc và tự nối tiếp đúng tên thật của Kệ / Bộ / Tập khi mở sâu (0 nút cấp con giả định nhảy ngầm, tách rõ nhãn `Tất cả bộ sách` và `Lưu trữ`).
 - **Tối ưu Công thái học Phòng tối & Đa thiết bị:** Thay viên thuốc `Đang nghe ▾` 2 chạm bằng thanh ngang mảnh **Nghe tiếp 1 chạm** có sẵn nút `[▶]` ở Sảnh và nút *Nghe tiếp Tập X* ngay tại Cổng; đồng bộ bộ lọc 2 Tuyến sách + *Đã có Audio* vào [SearchAndSavedSheet.tsx](../../frontend/src/components/layout/SearchAndSavedSheet.tsx); hạ độ dày icon Masthead về `1.7`, nới vùng chạm hàng Mục lục tập lên `36×36px` ([BookDetailClient.tsx](../../frontend/src/components/library/BookDetailClient.tsx)) và mở thoáng khung Desktop / iPad lên `1040px` không viền đóng hộp ([AppShell.tsx](../../frontend/src/components/layout/AppShell.tsx)).
 
+### Giai đoạn Tối 09/12/2026 (Ca 2) — Mở Mùa I *"Những Đêm Đọc Sách Cùng Đồi Mơ"* & Hoàn tất 4 Bộ Kinh Điển Tuyến *"Đồi Mơ Giới Thiệu"* (`NV-14` & `NV-20`, `commit 87ae1f8`)
+- **Tuyển chọn & Nhân bản 4 Xưởng Kinh điển Toàn văn (`Public Domain` 100%) trong Kệ VII:**
+  1. **Lá Cờ Thêu Sáu Chữ Vàng** (`la-co-theu-sau-chu-vang` · *Nguyễn Huy Tưởng*, mất `1960` · `vietnam_classic` · liên thông Kệ II `II.3`): `3` Phần · `Tập 00` Mở quyển + `12` Đêm đọc toàn văn.
+  2. **Lĩnh Nam Chích Quái — Huyền Tích Đất Việt** (`linh-nam-chich-quai` · *Trần Thế Pháp · Vũ Quỳnh & Kiều Phú*, TK XIV–XV · `vietnam_classic` · liên thông Kệ II `II.3`): `3` Phần · `Tập 00` Mở quyển + `14` Đêm chuyển ngữ văn chương đọc đêm.
+  3. **Hai Vạn Dặm Dưới Đáy Biển** (`hai-van-dam-duoi-day-bien` · *Jules Verne*, mất `1905`, bản gốc `1870` · `world_classic` · liên thông Kệ I `I.2`): `3` Phần · `Tập 00` Mở quyển + `18` Đêm hải trình tàu ngầm *Nautilus*.
+  4. **Sherlock Holmes — Những Vụ Suy Luận Kinh Điển** (`sherlock-holmes-nhung-vu-suy-luan-kinh-dien` · *Arthur Conan Doyle*, mất `1930` · `world_classic` · liên thông Kệ VIII `VIII.2` & Kệ VI `VI.2`): `3` Phần · `Tập 00` Mở quyển + `12` Đêm chuyển ngữ toàn văn `6` vụ án suy luận trí tuệ thuần khiết **0 án mạng máu me**.
+- **Hoàn tất Bìa Quốc Tế Folio `3:4` (`CD_005` + `CD_013`) & Cấp `41/41` `Studio Token`:** Đối chứng tư liệu gốc từ Bảo tàng Lịch sử Quốc gia, Di tích Cổ Loa, Thư viện Quốc gia Pháp BnF (`1870`) và Bảo tàng London (`1891`); lưu bản in `1800×2400 px @ 300 DPI` tại từng xưởng; xuất bản qua `./guibai` lên Vercel Cloud (`41/41` bộ sách đủ `100%` bìa; đồng thời thay mục dự kiến *Thanh Tịnh* ở `den-khuya-doc-truyen-kinh-dien` bằng *Nhà Mẹ Lê — Thạch Lam* sạch 100% *Public Domain*).
+
 ---
 
-## 4. Trạng thái Dự án Hiện tại & Lộ trình Tiếp Theo (Chiều 09/12/2026)
+## 4. Trạng thái Dự án Hiện tại & Lộ trình Tiếp Theo (Tối 09/12/2026)
 
 - **Kiến trúc Hệ thống (`v3.2`):** Tách rời hoàn toàn 2 dịch vụ độc lập **`frontend/`** (cổng `3000`) và **`backend/`** (cổng `4000`); Hiến pháp [GEMINI.md](../../GEMINI.md) được khóa bất biến mức hệ điều hành (`uchg`); Cửa Kiểm Soát đã kích hoạt đầy đủ cả 3 chốt chặn **`CD_005` (Bìa Folio) · `CD_013` (Thực chứng) · `CD_014` (Kiểm duyệt 6 Trụ cột)**.
 - **Kho Sách & Độ Phủ Mỹ Thuật – Âm Thanh Hiện Hành:**
-  - **Tổng danh mục chính thức:** **`37` bộ sách** trên **`9` kệ** (`Mới lên kệ` + `8` kệ chủ đề · `30` dòng nội dung), chia thành **`36` bộ *Sách Đồi Mơ*** và **`01` bộ *Đồi Mơ Giới thiệu***.
-  - **Độ phủ Bìa Quốc Tế Folio (`CD_005` + `CD_013`):** **`37/37` bộ sách (`100%`)** đã có bìa dọc `3:4` chuẩn quốc tế trực tuyến (`0` bộ thiếu bìa).
-  - **Độ phủ Tập & Bản thu `48kHz`:** **`14/37` bộ sách** đã có tập xuất bản công khai (tổng **`63` tập công khai**, **`76` bản thu Audio `48kHz`** trên `10` bộ sách; còn `23` bộ *"Đang biên tập"* cho Vòng 1 của `NV-16`); khay `BAN_DUYET_DOI_MO/01_CHO_DUYET/` đang trống (`0/12` file), **đã sẵn sàng 100% để mở Lô 03**.
+  - **Tổng danh mục chính thức:** **`41` bộ sách** trên **`9` kệ** (`Mới lên kệ` + `8` kệ chủ đề · `30` dòng nội dung), chia thành **`36` bộ *Sách Đồi Mơ*** và **`05` bộ *Đồi Mơ Giới thiệu*** (sáng đèn trọn vẹn cả 3 Ngăn trong Kệ VII và chuyên mục *Mùa I — Những Đêm Đọc Sách Cùng Đồi Mơ*).
+  - **Độ phủ Bìa Quốc Tế Folio (`CD_005` + `CD_013`) & `Studio Token`:** **`41/41` bộ sách (`100%`)** đã có bìa dọc `3:4` chuẩn quốc tế trực tuyến (`0` bộ thiếu bìa) và đủ **`41/41` `Studio Token`**.
+  - **Độ phủ Tập & Bản thu `48kHz`:** **`14/41` bộ sách** đã có tập xuất bản công khai (tổng **`63` tập công khai**, **`76` bản thu Audio `48kHz`** trên `10` bộ sách; còn `27` bộ *"Đang biên tập"* cho Vòng 1 của `NV-16`); khay `BAN_DUYET_DOI_MO/01_CHO_DUYET/` đang trống (`0/12` file), **đã sẵn sàng 100% để mở Lô 03**.
 
 ---
 
