@@ -29,7 +29,7 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 | `--accent-warm-text` | `#7C5C2B` *(> 5.2:1 AA)* | `#D4AC6E` | Chữ Đồng Cổ | Nhãn chữ nhỏ sắc Đồng Cổ (`Mới`, `Đang nghe %`, hẹn giờ ru ngủ) |
 | `--accent-berry` | `#9A5144` *(Đất Đỏ)* | `#CE7E6F` | Cảm xúc | Đánh dấu yêu thích (`Bookmark`), cảnh báo nhẹ nhàng |
 
-### 1.2. Hệ màu Nhuộm Màu Nước (Wash Presets) & Kệ Gỗ Sồi
+### 1.2. Hệ màu Nhuộm Màu Nước (Wash Presets) & Mặt Phẳng Giấy Cotton Đồng Nhất
 
 - **4 Preset màu nước ([presets.ts](../../frontend/src/lib/presets.ts)):**
   - `Moss`: Ban ngày `#EAEFE8`, Ban đêm `#17211B` (Dành cho Kệ Thiên nhiên & Vũ trụ).
@@ -37,8 +37,9 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
   - `Rosewood`: Ban ngày `#F2E7E3`, Ban đêm `#261A18` (Dành cho Kệ Hiểu mình & Trưởng thành, Giải trí & Kỳ thú).
   - `Lavender`: Ban ngày `#ECEAF1`, Ban đêm `#1E1D27` (Dành cho Kệ Tư duy & Triết học, Văn chương & Nghệ thuật).
   - *Nguyên tắc:* Chỉ dùng nhuộm nhẹ nền phía trên kệ hoặc đầu trang bộ sách, tuyệt đối không dùng làm tem/badge đè lên mặt bìa.
-- **Kệ Gỗ Sồi Nâng Đỡ Bìa Sách (`HallShelfClient.tsx`):**
-  - Thanh gờ gỗ sồi cao `10px` bo nhẹ `4px`, chuyển sắc tinh tế: Ban ngày (`#E2D2BA → #CBB594`, gờ viền `#B79F7D`), Ban đêm (`#3A2F24 → #261E16`, gờ viền `#4E3E30`). Bìa sách `3:4` đứng phẳng trên gờ, không đổ bóng giả tạo.
+- **Lưới Bìa `3:4` Phẳng Tĩnh Trên Giấy Cotton (0 Thanh Gỗ 3D, 0 Khung Nhũ Đóng Hộp):**
+  - Toàn bộ dải sách tại Sảnh (`page.tsx`), Tủ sách (`/cabinets`), từng Kệ (`HallShelfClient.tsx`) và Tất cả bộ sách (`/books`) đặt trực tiếp trên nền giấy cotton phẳng với đường kẻ chỉ mảnh `1px` (`--border-hairline`) — không dùng gờ gỗ giả 3D đổ bóng hay khung viền vàng đóng hộp.
+  - Dưới mỗi bìa sách luôn hiển thị thống nhất tên sách kèm 1 dòng trạng thái mảnh (`formatCompactBookStatus` tại [halls.ts](../../frontend/src/lib/halls.ts): `X tập nghe`, `Đã nghe X/Y tập` hoặc `Đang biên tập`) để triệt tiêu hiện tượng bấm hụt kỳ vọng.
 
 ### 1.3. Khung Tranh 2/3 Màn Hình Đầu Tiên (`StorybookHeroStage`) & Kế Thừa Ảnh Đầu Trang Tập
 
@@ -64,22 +65,25 @@ Giao diện tự động kích hoạt chế độ **Đêm ấm ru ngủ** trong 
 
 ---
 
-## CHƯƠNG 2. HỆ THỐNG ĐỊNH VỊ KHÔNG GIAN 5 NẤC (`LIBRARY WAYFINDER`)
+## CHƯƠNG 2. HỆ THỐNG ĐỊNH VỊ KHÔNG GIAN NGỮ CẢNH THỰC (`LIBRARY WAYFINDER`)
 
-Để bạn đọc nhỏ tuổi và cha mẹ không bao giờ bị lạc khi đi sâu vào các lớp không gian của thư viện, hệ thống tích hợp thanh định vị không gian 5 nấc chuẩn mực:
+Để bạn đọc nhỏ tuổi và cha mẹ không bao giờ bị lạc hoặc bấm nhầm vào các nút cấp con giả định, thanh định vị [LibraryWayfinder.tsx](../../frontend/src/components/layout/LibraryWayfinder.tsx) vận hành theo nguyên tắc **Điều hướng Ngữ cảnh Thực chứng**:
 
 ```
-[Cổng Đồi Mơ] ➔ [Sảnh sách] ➔ [Kệ sách / Tủ sách] ➔ [Bộ sách] ➔ [Tập truyện]
+Cấp gốc: [Sảnh] / [Tủ sách]
+Đi sâu : [Sảnh] / [Tủ sách] / [Tên Kệ đang mở] / [Tên Bộ đang mở] / [Tập XX]
 ```
 
 ### 2.1. Cấu trúc và Vị trí Hiện diện
 
-- **Thanh đỉnh dính cố định (`Sticky 42px`):** Luôn nổi ở đầu trang khi cuộn bài dài ở màn hình đọc tập (`/episodes/[id]`), trang bộ sách (`/books/[slug]`), trang kệ sách (`/halls/[slug]`), trang **Tủ sách** (`/cabinets`), trang **Tất cả bộ sách** (`/books`), trang đã lưu (`/saved`) và sảnh chính (`/`).
+- **Thanh đỉnh dính cố định & Khung Desktop thoáng `1040px`:** Luôn nổi ở đầu trang khi cuộn bài dài; khung nội dung mở thoáng `max-w-[480px] md:max-w-[1040px]` không viền dọc đóng hộp ([AppShell.tsx](../../frontend/src/components/layout/AppShell.tsx)), hệ icon trên Masthead dùng nét mảnh `1.7` đồng điệu với thân trang.
+- **Không chiếm chỗ nút `CỔNG` thường trực & Không nhảy mù:** Ở cấp gốc chỉ hiển thị **`Sảnh / Tủ sách`** (lối *Ra Cổng Đồi Mơ* đặt gọn trong khay mở nhanh `Sảnh ▾`); chỉ khi người dùng thực sự mở vào Kệ, Bộ hoặc Tập thì các nấc cha – con thật mới nối tiếp trên thanh định vị.
+- **Luồng "1 chạm nghe tiếp" buổi tối:** Tại Sảnh chính (và ngay trên Cổng khi thiết bị có lịch sử nghe), thanh *Nghe tiếp 1 chạm* hiển thị sẵn tên tập đang dở cùng nút **`[▶]`** phát ngay mà không cần bấm xổ 2 tầng.
 - **Phân tách rạch ròi 2 không gian duyệt danh mục & 2 tiện ích cá nhân:**
-  - **Trang `Tủ sách` (`/cabinets`, nút `TỦ` trên Wayfinder):** Trưng bày toàn cảnh `8` dải Kệ phẳng thoáng trên nền giấy cotton ngăn bằng kẻ chỉ mảnh `1px` (`8 kệ · 37 bộ`), đầu trang tinh giản 1 dòng tiêu đề cùng 1 thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`), bày trọn bộ bìa `3:4` (`3 cột` Mobile / `5–6 cột` Desktop), không hộp viền vàng nặng nề, không lặp ảnh Kệ.
-  - **Trang `Tất cả bộ sách` (`/books`):** Danh sách phẳng tra cứu nhanh toàn bộ `37` bộ sách theo hai tuyến **Sách Đồi Mơ** (`36` bộ nguyên bản) và **Đồi Mơ Giới thiệu** (`01` bộ tuyển chọn/dịch mới *Public Domain*).
+  - **Trang `Tủ sách` (`/cabinets`, mục `Tủ sách` trên Wayfinder):** Trưng bày toàn cảnh `8` dải Kệ phẳng thoáng trên nền giấy cotton ngăn bằng kẻ chỉ mảnh `1px` (`8 kệ · 37 bộ`), đầu trang tinh giản 1 dòng tiêu đề cùng 1 thanh lọc mảnh (`Tất cả · Đã có tập · Đang biên tập`), bày trọn bộ bìa `3:4` (`3 cột` Mobile / `5–6 cột` Desktop).
+  - **Trang `Tất cả bộ sách` (`/books`) & Ngăn `Tìm kiếm` (`SearchAndSavedSheet.tsx`):** Đồng bộ đầy đủ bộ lọc 2 tuyến (**Sách Đồi Mơ** `36` bộ · **Đồi Mơ Giới thiệu** `01` bộ), bộ lọc độ tuổi và lọc *Đã có Audio*.
   - **Ngăn `Giỏ sách tối nay` (`TonightBasketSheet.tsx`):** Mở riêng qua **icon Giỏ sách** trên Header (0 bày bừa lên Sảnh chính), cho phép xếp tối đa `5` tập nghe liền mạch xuyên bộ sách trong tối đó, hiển thị trọn vẹn tên tập + tên cuốn sách, nút đổi thứ tự `↑/↓` và tự làm mới ngầm sau `05:30` sáng.
-  - **Ngăn `Đã lưu` (`Bookmark`):** Lưu giữ lâu dài cả cấp **Bộ sách** (`litibook_saved_books_v1`) lẫn **Tập lẻ** (`litibook_favorites_v1`).
+  - **Ngăn `Đã lưu` (`Bookmark`) & Trang `Lưu trữ` (`/saved`):** Lưu giữ lâu dài cả cấp **Bộ sách** (`litibook_saved_books_v1`) lẫn **Tập lẻ** (`litibook_favorites_v1`).
 - **Tích hợp bên trong Trình phát Ru ngủ (`AppShell.tsx`):** Khi kéo mở trình phát toàn màn hình (`FullScreenPlayerDrawer`), Wayfinder hiển thị gọn gàng ngay dưới thanh đóng kéo, cho phép người nghe vừa nghe audio vừa chuyển nhanh về Kệ, Bộ sách hoặc Sảnh mà không cần đóng trình phát (tự động khóa khi bật chế độ *Khóa trẻ em*).
 - **Nấc hiện hành & Lối thoát 1 chạm:**
   - Nấc đang đứng hiển thị màu rêu trầm `--accent-primary`, chữ đậm `font-semibold`.
@@ -155,7 +159,7 @@ Bạn đọc thiếu nhi và gia đình tìm đến thư viện để đón nh�
 | Tên khóa | Phạm vi lưu | Mục đích sử dụng |
 | :--- | :--- | :--- |
 | `litibook_gate_session_v1` | `sessionStorage` | Ghi nhận trạng thái mở/đóng Cổng Đồi Mơ trong phiên (mặc định mở thẳng Sảnh SSR `hasPassedGate = true` theo Điều 2.1 `GEMINI.md`, chỉ ra Cổng khi người nghe chủ động bấm `CỔNG` / `Ra Cổng`). |
-| `litibook_session_audience_v2` | `sessionStorage` | Đồng bộ bộ lọc biên độ tuổi (`Tất cả · Khởi mở 8–11 · Suy tưởng 12–18`) xuyên suốt phiên đọc trên `/`, `/cabinets`, `/halls/[slug]`, `/books`; mở phiên mới luôn mặc định ở `Tất cả` (tự xóa khóa cũ `litibook_audience_filter_v1`). |
+| `litibook_session_audience_v2` | `sessionStorage` | Đồng bộ bộ lọc biên độ tuổi (`Tất cả · Khởi mở 8–11 · Suy tưởng 12–18`) trong phiên đọc trên `/`, `/halls/[slug]`, `/books` (tự động đưa về `Tất cả` nếu Kệ đang mở không có sách thuộc nhóm tuổi đã chọn ở trang trước; riêng `/cabinets` luôn hiển thị trọn `37` bộ). |
 | `litibook_theme_window_v3` | `localStorage` | Lưu trữ trạng thái Sáng/Đêm thủ công tương ứng với từng khung giờ sinh học. |
 | `litibook_tonight_basket_v1` | `localStorage` | Hàng đợi **Giỏ sách tối nay** (tối đa `5` tập nghe liền mạch xuyên bộ sách, tự làm mới ngầm sau `05:30` sáng). |
 | `litibook_saved_books_v1` | `localStorage` | Mảng ID các bộ sách được bạn đọc đánh dấu lưu lâu dài trong ngăn `Đã lưu`. |

@@ -1,4 +1,4 @@
-# DESIGN SYSTEM — Thư viện Đồi Mơ (Ấn Bản Giấy Cotton · Dual-Track Art v3.0)ok)
+# DESIGN SYSTEM — Thư viện Đồi Mơ (Ấn Bản Giấy Cotton · Dual-Track Art v3.2)
 
 | Thuộc tính | Thông tin |
 | :--- | :--- |
@@ -105,11 +105,11 @@ Cả hai phương án đều kế thừa trọn vẹn phong cách minh họa mà
 
 ## 4. Hệ lưới, Khoảng cách & Quy chuẩn Mobile-first `390px`
 
-- **Grid `390px`:** Lề hai bên `20px` (vùng nội dung `350px`), lưới tủ sách 2 cột (`165px × 220px` tỷ lệ `3:4`, khe giữa `20px`).
+- **Grid `390px` & Khung Desktop thoáng `1040px`:** Mobile `max-w-[480px]`, Tablet & Desktop mở thoáng `md:max-w-[1040px]` không kẻ viền đóng hộp `border-x`; lưới bìa phẳng trên nền giấy cotton (không gờ gỗ giả 3D, không khung viền vàng đóng hộp).
 - **Nhịp khoảng cách (8pt Rhythm):** `4 · 8 · 12 · 16 · 20 · 24 · 32 · 48px`.
-- **Safe Area & Thanh cố định:** Đỉnh `44px–54px`, đáy `34px`; `MiniPlayerBar` cao `52px`; `scroll-padding-top: 56px; scroll-padding-bottom: 96px;` chống thanh cố định che khuất tiêu điểm bàn phím; khoảng đệm cuối trang đọc chữ tối ưu cho mạch cuộn liền.
-- **Vùng chạm & Tương tác Chuẩn WCAG/Apple HIG:** Tối thiểu `36px–44px` cho nút điều khiển và `gap ≥ 6px` ở thanh đọc đêm; **`60×60px`** cho nút Phát/Tạm dừng chính trên Full-screen Player; thanh kéo tua âm thanh `.bedtime-range` cao `32px` (`touch-action: none`); gắn `touch-action: manipulation` toàn cục, `:focus-visible` + `.input-shell:focus-within`, cỡ chữ `<input>` di động `16px` (`text-base sm:text-xs`) chống iOS Safari auto-zoom, và tranh xen mạch đọc `max-h-[68dvh] object-contain`.
-- **Bộ Icon chuẩn:** Toàn bộ dùng **SVG nét mảnh `1.25px–1.5px` đầu tròn (`stroke-linecap="round"`)**, màu kế thừa theo token văn bản (`currentColor`). Tuyệt đối không dùng emoji.
+- **Safe Area & Thanh cố định:** Đỉnh `44px–62px`, đáy `34px`; `MiniPlayerBar` cao `52px`; `scroll-padding-top: 82px; scroll-padding-bottom: 96px;` chống thanh cố định che khuất tiêu điểm bàn phím; khoảng đệm cuối trang đọc chữ tối ưu cho mạch cuộn liền.
+- **Vùng chạm & Tương tác Chuẩn WCAG/Apple HIG:** Tối thiểu `36px–44px` cho nút điều khiển (bao gồm cụm 3 nút `Giỏ sách · Lưu tập · Phát` `36×36px` trên từng dòng Mục lục tập chống bấm nhầm trong phòng tối); **`60×60px`** cho nút Phát/Tạm dừng chính trên Full-screen Player; thanh kéo tua âm thanh `.bedtime-range` cao `32px` (`touch-action: none`); gắn `touch-action: manipulation` toàn cục, `:focus-visible` + `.input-shell:focus-within`, cỡ chữ `<input>` di động `16px` (`text-base sm:text-xs`) chống iOS Safari auto-zoom, và tranh xen mạch đọc `max-h-[68dvh] object-contain`.
+- **Bộ Icon chuẩn:** Toàn bộ dùng **SVG nét mảnh `1.25px–1.7px` đầu tròn (`stroke-linecap="round"`)**, màu kế thừa theo token văn bản (`currentColor`). Tuyệt đối không dùng emoji.
 - **Quy chuẩn Hiển thị Tiếng Việt (*Vietnamese Typography Guardrails*):**
   1. **Tải đúng subset `vietnamese`:** Khi nhúng `Lora`, `Playfair Display` và `Be Vietnam Pro` ở Phase 3, bắt buộc khai báo `subsets: ['vietnamese', 'latin']` (`font-display: swap`) và chuẩn hóa chuỗi văn bản ở dạng Unicode dựng sẵn **NFC**.
   2. **Cấm phông dự phòng thiếu dấu móc (`ơ`, `ư`):** Tuyệt đối **không** đưa `Iowan Old Style`, `Charter`, `Athelas`, `Hoefler Text` hoặc `Palatino` vào chuỗi `font-family` dự phòng vì các phông hệ thống này trên macOS/iOS thiếu 24 ký tự nguyên âm có móc (`Ơ/ơ, Ư/ư` và các thanh điệu đi kèm), gây hiện tượng nhảy phông chữ giữa chừng trong cùng một từ.
