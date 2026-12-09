@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T18:17:02.539Z",
+  "exportedAt": "2026-12-09T18:31:10.808Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -50,6 +50,14 @@
       "narratorName": "Bella (American English)",
       "notes": "Giọng đọc Nữ Anh–Mỹ ấm áp chuẩn 48kHz (Kokoro-82M Apache-2.0 / CC0)",
       "createdAt": "2026-12-09T15:35:00.000Z"
+    },
+    {
+      "id": "vp-en-british-emma",
+      "voiceKey": "en_british_emma",
+      "displayName": "English · British Storyteller (Emma)",
+      "narratorName": "Emma (British English)",
+      "notes": "Giọng đọc nữ Anh-Anh chuẩn kể chuyện đêm (Kokoro-82M Apache-2.0)",
+      "createdAt": "2026-12-10T00:00:00.000Z"
     }
   ],
   "books": [
@@ -9991,7 +9999,7 @@
       "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
       "summary": "Chữ hình nêm, hệ đếm cơ số 60 và bộ luật khắc trên bia đá bazan đen",
       "categoryTag": "Phần 1",
-      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/cover_3d7cc6c4.jpg",
+      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/cover.jpg",
       "contentMarkdown": "# Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên\n\nNếu được đoán những dòng chữ đầu tiên của loài người viết về điều gì, nhiều người sẽ nghĩ tới lời cầu nguyện thần linh hay chiến công của một vị vua. Thế nhưng khi giới khảo cổ đọc được những tấm bảng chữ cổ xưa bậc nhất ở Trung Đông, câu trả lời giản dị hơn nhiều. Phần lớn chúng là sổ sách: bao nhiêu lúa mạch, bao nhiêu con cừu, ai giao và ai nhận.\n\nMột tấm bảng như thế ra đời khoảng năm ba nghìn hai trăm đến ba nghìn trước Công nguyên, tại thành cổ Uruk. Mặt đất sét nhỏ vừa lòng bàn tay được chia thành từng ô. Theo cách đọc phổ biến nhất hiện nay, nó ghi hai mươi chín nghìn không trăm tám mươi sáu đơn vị lúa mạch, tính trong ba mươi bảy tháng, có lẽ dùng cho việc ủ mạch nha. Bên cạnh con số là hai ký hiệu ghép lại, đọc thành Kushim.\n\nNhiều nhà nghiên cứu cho rằng Kushim là tên một viên chức giữ kho, và đó là một trong những tên riêng sớm nhất của con người còn lưu lại. Cũng có người cho rằng đó chỉ là tên một chức vụ. Hiểu theo cách nào thì Kushim cũng không phải vua hay tướng. Chi tiết ấy hé ra một điều về buổi bình minh của chữ viết: người ta không bắt đầu viết vì muốn làm thơ. Họ viết vì thành phố đã đông đến mức trí nhớ không còn giữ xuể ai đã nộp hạt và ai còn mắc nợ.\n\nVậy nhu cầu giữ sổ kho lương ấy đã dẫn tới chữ viết bằng cách nào? Và vì sao cũng từ vùng đất này mà có cả cách chia sáu mươi phút trên mặt đồng hồ, lẫn một trong những bộ luật khắc đá nổi tiếng nhất thời cổ đại?\n\n## Đồng bằng phù sa không có đá và giấy\n\nMở bản đồ thế giới hôm nay ở nơi Kushim từng sống, ta gặp vùng Tây Nam Á, phần lớn thuộc Iraq, kéo sang đông bắc Syria và chạm rìa Thổ Nhĩ Kỳ, Iran. Hai sông lớn Euphrates và Tigris bắt nguồn từ vùng núi đông Thổ Nhĩ Kỳ, chảy về đông nam qua Baghdad rồi hợp lưu trước khi đổ ra vịnh Ba Tư. Người Hy Lạp gọi nơi này là Mesopotamia, nghĩa là vùng đất giữa các dòng sông, và tên Lưỡng Hà mang đúng nghĩa ấy. Đồng bằng nơi đây giàu phù sa nhưng nằm sát vành đai sa mạc nên quanh năm rất ít mưa.\n\nKhí hậu ấy buộc người Sumer, cư dân cổ ở miền nam Lưỡng Hà, phải sớm tổ chức cộng đồng thật chặt từ hơn năm nghìn năm trước. Mùa xuân, tuyết tan trên núi phương bắc đẩy nước hai sông dâng lên đột ngột, có thể cuốn trôi làng mạc nếu thiếu đê. Còn suốt mùa hè nắng gắt không mưa, ruộng đồng sẽ khô cháy nếu không có kênh dẫn nước vào.\n\nMột gia đình đơn lẻ không thể tự đào con kênh dài hàng chục cây số. Cả cộng đồng phải góp sức đào mương, đắp đê và gửi lúa mạch vào kho chung của những đô thị đầu tiên như Uruk. Từ kho chung ấy, hạt giống được cho vay đầu vụ, khẩu phần được phát cho thợ thủ công, đàn cừu được giao cho người chăn đưa đi ăn cỏ xa nhiều tháng.\n\nSố giao dịch nhanh chóng vượt quá sức nhớ của con người. Vậy mà đồng bằng phù sa lại thiếu gần như mọi vật liệu để ghi chép: không có mỏ đá cứng, không có rừng gỗ lớn, cũng không có cây cói giấy như bên Ai Cập. Thứ hai dòng sông để lại dồi dào nhất dưới chân người Sumer là bùn đất sét mịn và những bụi sậy ven bờ.\n\nKhông giấy, không mực, chưa có lấy một chữ cái, người giữ kho làm sao khóa chặt một món nợ bằng nắm bùn ướt?\n\n## Từ chiếc phong bì bùn đến chữ hình nêm\n\nMột lời giải nổi tiếng do nhà khảo cổ Denise Schmandt-Besserat đề xuất bắt đầu từ những viên đất nhỏ. Từ rất lâu trước khi có chữ, cư dân Trung Đông đã nặn đất thành những vật đếm cỡ đầu ngón tay. Viên hình nón nhỏ chỉ một lượng lúa mạch, viên đĩa tròn khứa chữ thập chỉ một con cừu, còn viên bầu dục chỉ một vò dầu.\n\nGiả sử kho Uruk giao sáu con cừu cho một người chăn. Hai bên đếm sáu viên đĩa, bỏ vào lòng một quả cầu đất sét rỗng còn ướt, cỡ nắm tay. Người giữ kho bịt kín miệng cầu, rồi lăn con dấu hình trụ khắc hoa văn riêng lên vỏ đất mềm để niêm phong. Ngày trả cừu, hai bên đập vỡ quả cầu, đếm viên đất bên trong là biết đàn có thiếu con nào không.\n\nCách này có một bất tiện: muốn biết trong cầu có mấy viên thì phải đập vỡ niêm phong. Thế là trước khi bỏ vật đếm vào trong, người ta ấn từng viên lên lớp vỏ ướt bên ngoài. Sáu vết lõm trên vỏ cho biết ngay bên trong có sáu con cừu. Những quả cầu mang dấu ấn như vậy đã được tìm thấy thật, ở Uruk và ở thành Susa bên Iran.\n\nTheo giả thuyết ấy, bước tiếp theo là một cú nhảy về tư duy. Khi vỏ ngoài đã cho biết đủ, viên đất bên trong trở nên thừa. Quả cầu rỗng được ép dẹt thành tấm bảng phẳng, và vật đếm ba chiều biến thành ký hiệu hai chiều. Không phải nhà nghiên cứu nào cũng tin con đường ấy thẳng tắp như vậy. Nhưng các bảng sổ sách sớm nhất ở Uruk quả thật đầy những dấu ấn tròn và nhọn, rất giống vết của vật đếm.\n\nBước cải tiến kế tiếp nằm ở cây bút. Vẽ nét cong hình bông lúa hay đầu cừu bằng que nhọn trên bùn ướt vừa chậm vừa dễ nhòe. Người viết bèn cắt cọng sậy, vát đầu thành cạnh sắc. Thay vì kéo lê, họ chỉ ấn nghiêng đầu sậy xuống đất mềm rồi nhấc lên. Mỗi nhát ấn để lại một vết đầu to, đuôi nhọn, giống chiếc nêm chẻ gỗ. Qua nhiều thế kỷ, những nét ấn ngang, dọc, chéo ấy ghép thành một hệ chữ ghi được cả con số, tên hàng lẫn âm thanh tiếng nói. Đó là chữ hình nêm.\n\n![Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates](/images/episodes/giai-ma-cac-nen-van-minh/02/scene_01_de620d5a.jpg)\n\nPhần lớn bảng chữ hằng ngày không được nung, chỉ phơi nắng cho khô cứng. Với những hợp đồng quan trọng, về sau người ta còn bọc tấm bảng trong một lớp vỏ đất sét mỏng, chép lại nội dung và lăn dấu lên vỏ. Muốn sửa lén chữ bên trong thì phải phá vỏ, và ai cũng nhìn thấy. Chiếc phong bì bùn của thời vật đếm đã quay lại dưới một hình dạng mới. Còn khi kho lưu trữ bốc cháy, giấy hay lụa sẽ hóa tro, riêng bảng đất phơi khô lại được lửa nung thành gốm. Nhờ đất và lửa, rất nhiều tấm bảng đã sống sót tới hôm nay.\n\nNhưng ghi được tên người vay mới chỉ là một nửa. Hàng nghìn đấu lúa mạch còn phải chia cho ba hộ, bốn nhóm thợ hay sáu đội đào kênh, rồi còn tính lãi. Không có máy tính, người Lưỡng Hà làm sao chia mà không vướng vào những con số lẻ?\n\n## Ngôi trường đất sét và phép đếm sáu mươi\n\nMuốn giữ sổ thì phải có người biết viết và biết tính. Vì thế các thành phố Lưỡng Hà có những ngôi trường mà người Sumer gọi là Edubba, nghĩa là ngôi nhà của bảng đất sét. Ở thành cổ Nippur, phía đông nam Baghdad, các nhà khảo cổ đã đào được một ngôi nhà nhỏ từng là lớp học, có tuổi chừng ba nghìn bảy trăm năm. Họ đặt tên cho nó là Nhà F. Bên trong có hơn một nghìn bốn trăm tấm bảng và mảnh bảng, phần lớn là bài tập của học trò.\n\nNhiều bài tập được viết trên những miếng đất tròn dẹt như chiếc bánh nhỏ. Thầy ấn mẫu vài dòng, học trò chép lại, nét chữ thường còn vụng. Ở góc sân Nhà F có một bồn xây bằng gạch, lót nhựa đường. Bài tập cũ được thả vào đó cho mềm ra, rồi nhào lại thành đất sét mới. Ở ngôi trường này, vở viết hỏng không bị vứt đi.\n\nHọc trò thời ấy còn để lại cả tiếng nói của mình. Có một bài văn Sumer mà giới nghiên cứu gọi là Những ngày đi học, được chép đi chép lại trong trường, nhiều bản tìm thấy ở Nippur. Cậu học trò trong bài kể rằng tối hôm trước đã dặn người nhà đánh thức mình thật sớm, vì sợ đến muộn bị thầy phạt. Sáng ra, cậu xin mẹ đồ ăn trưa, mẹ đưa cho hai chiếc bánh mì nhỏ, và cậu đi học. Đến lớp, cậu vẫn bị phạt vì nói chuyện riêng, vì đứng dậy khi chưa được phép, vì chữ viết chưa đẹp. Gần bốn nghìn năm đã trôi qua, mà nỗi lo của cậu nghe vẫn quen như của một học sinh hôm nay.\n\nBên cạnh tập viết, học trò phải học tính, và phép tính của họ dựa trên con số sáu mươi.\n\nNgày nay ta quen đếm theo hệ mười, có lẽ vì hai bàn tay có mười ngón. Nhưng khi chia phần, số mười có một nhược điểm: nó chỉ chia chẵn cho hai và cho năm. Đem mười đấu lúa mạch chia cho ba hộ là dư ngay.\n\nVì sao người Lưỡng Hà chọn sáu mươi thì đến nay chưa ai biết chắc. Một giả thuyết được nhắc nhiều cũng bắt đầu từ bàn tay. Mở ngửa bàn tay phải, mỗi ngón trừ ngón cái có ba đốt, cộng lại là mười hai đốt. Dùng đầu ngón cái chạm lần lượt từng đốt là đếm được tới mười hai. Mỗi lần đủ mười hai, gập một ngón bên tay trái. Gập đủ năm ngón, ta có năm lần mười hai, tức là sáu mươi. Cách đếm này dễ thử và nghe rất hợp lý, nhưng chưa có văn bản cổ nào xác nhận. Nhiều nhà nghiên cứu nghiêng về một lời giải khác: sáu mươi được chọn vì nó chia được cho rất nhiều số.\n\nQuả thật, sáu mươi đấu lúa mạch chia đều được cho hai, ba, bốn, năm, sáu, mười, mười hai, mười lăm, hai mươi hay ba mươi phần mà không dư một hạt. Đến thời các ngôi trường này, người viết đã ghi số chỉ bằng hai loại nét: một nét đứng chỉ một, một nét nằm chỉ mười. Đếm đủ sáu mươi, họ dời sang cột bên trái, giống như ta nhảy từ hàng đơn vị lên hàng chục. Cột thứ hai là hàng sáu mươi, cột thứ ba là hàng ba nghìn sáu trăm. Nhờ vậy, chỉ với hai loại nét, họ viết được những con số rất lớn.\n\nLịch hành chính của người Lưỡng Hà còn quy ước một năm có mười hai tháng, mỗi tháng ba mươi ngày. Về sau, các nhà thiên văn Babylon dùng cách chia sáu mươi để tính đường đi của các vì sao, và người Hy Lạp học lại từ họ. Ba trăm sáu mươi độ của vòng tròn, sáu mươi phút của một giờ, sáu mươi giây của một phút đều được xem là thừa hưởng từ cách đếm ấy.\n\nChữ viết đã giữ được món nợ, con số sáu mươi đã tính được từng hạt lãi. Nhưng còn một câu hỏi khó hơn sổ sách. Nếu lũ lớn tràn đê cuốn sạch ruộng lúa mạch của một nông dân nghèo thì sao? Trong kho của chủ nợ, tấm bảng ghi món vay vẫn khô cứng, không mờ đi một nét nào.\n\n## Cột đá đen và điều luật làm ướt bảng nợ\n\nMột câu trả lời được khắc vào đá khoảng năm một nghìn bảy trăm năm mươi trước Công nguyên, dưới triều vua Hammurabi của Babylon. Kinh đô này nằm bên sông Euphrates, cách Baghdad ngày nay chừng tám mươi lăm cây số về phía nam. Đến cuối đời trị vì, Hammurabi đã gom phần lớn Lưỡng Hà về dưới quyền mình.\n\nĐể việc xử kiện không tùy vào ý riêng của từng viên quan, nhà vua cho khắc luật lên đá bazan đen rất cứng mang từ miền xa về. Khối đá được tạc thành cột bia cao hai mét hai mươi lăm, vượt hẳn đầu người. Nhiều nhà nghiên cứu cho rằng cột bia từng đứng trong đền thờ thần Mặt Trời ở thành Sippar. Lời kết khắc trên đá nhắn rằng người chịu oan ức có thể đến trước bia, nhờ người đọc to điều luật để biết quyền của mình.\n\nĐỉnh cột chạm nổi hình Hammurabi đứng trước thần Mặt Trời Shamash, vị thần của công lý. Thần ngồi trên ngai, tay cầm cây gậy và chiếc vòng, biểu tượng của quyền phán xử. Bên dưới là hàng nghìn dòng chữ hình nêm khắc dọc, chia thành hai trăm tám mươi hai điều theo cách đánh số quen dùng.\n\nNhắc tới Bộ luật Hammurabi, nhiều người chỉ nhớ câu mắt đền mắt. Thật ra, rất nhiều điều trên cột đá bàn về chuyện làm ăn của một xã hội sống bằng bảng đất sét. Ai gửi bạc nhờ giữ phải có nhân chứng và hợp đồng, thiếu thì không đòi lại được. Thợ xây làm nhà ẩu để tường sập phải tự bỏ tiền xây lại. Chủ ruộng lơ là bờ đê để nước tràn sang ruộng hàng xóm phải đền lúa mạch cho người bị thiệt.\n\nCòn người nông dân sau cơn lũ được nhắc tới ở điều thứ bốn mươi tám. Nếu người mắc nợ gặp bão tố tàn phá ruộng hoặc lũ cuốn trôi mùa màng, năm ấy người đó không phải đong lúa trả chủ nợ. Ngay cả khi ruộng thiếu nước khiến lúa không mọc nổi, tiền lãi của năm thiên tai ấy cũng được miễn. Cách nói trong nguyên văn rất đáng nhớ: người vay được làm ướt tấm bảng của mình. Giới nghiên cứu hiểu đó là làm mềm bảng đất sét để sửa lại điều khoản và hoãn kỳ trả. Món nợ gốc không biến mất, nhưng năm thiên tai được để yên.\n\nBộ luật vẫn mang dấu ấn xã hội gần bốn nghìn năm trước: hình phạt cho quý tộc, dân thường và nô lệ không như nhau. Dẫu vậy, phép làm mềm bảng nợ sau cơn lũ cho thấy luật pháp đã biết tính tới rủi ro ngoài sức người. Điều ấy khớp với lời mở đầu trên cột đá: dựng luật để kẻ mạnh không áp bức kẻ yếu.\n\n## Dấu vết Lưỡng Hà trên bản đồ hôm nay\n\nHơn năm nghìn năm sau tấm bảng của Kushim, Euphrates và Tigris vẫn chở phù sa chảy qua Iraq. Nhiều nhà địa chất cho rằng vào thời Sumer, nước vịnh Ba Tư từng vào sâu trong đất liền hơn bây giờ, có thể tới khoảng hai trăm cây số, dù con số chính xác còn được bàn cãi. Trên vùng đất thấp miền nam Iraq hôm nay, người dân vẫn trồng chà là dọc những con kênh. Ở vùng đầm lầy, nhiều gia đình vẫn dựng nhà mái vòm bằng chính loài sậy ven sông từng được người xưa vót làm bút.\n\nTàn tích Uruk nằm trong khu Di sản Thế giới vùng đầm lầy miền nam Iraq mà UNESCO đã ghi danh, và Babylon cũng là một Di sản Thế giới. Các nhà khảo cổ Iraq cùng nhiều đoàn quốc tế đang kiên trì giữ gìn những bức tường gạch bùn trước nắng gió. Cột đá của Hammurabi thì đã đi một chặng đường dài. Khoảng sáu thế kỷ sau khi được dựng, nó bị một vị vua láng giềng mang về thành Susa, nay thuộc Iran. Các nhà khảo cổ Pháp tìm thấy nó ở đó vào đầu thế kỷ hai mươi, và hôm nay nó đứng trong Bảo tàng Louvre ở Paris. Trong các kho bảo tàng từ Baghdad, London tới Berlin vẫn còn rất nhiều bảng đất sét chưa ai dịch hết. Các nhà khoa học đang dùng máy quét ba chiều và trí tuệ nhân tạo để đọc tiếp từng vết ấn sậy.\n\nVà ngay trong căn phòng yên tĩnh tối nay, ba thứ bắt đầu từ nắm bùn Lưỡng Hà vẫn đang có mặt. Chữ viết giữ ký ức của con người. Hợp đồng và luật thành văn giữ lời hứa giữa người với người, kể cả khi trời làm mất mùa. Còn chiếc đồng hồ nhỏ bên đầu giường vẫn đếm sáu mươi giây cho một phút, sáu mươi phút cho một giờ, theo cách đếm mà học trò Nippur từng tập trên những miếng đất tròn. Từng nhịp nhỏ ấy cứ đều đặn đi qua đêm, như đã đi qua bốn nghìn năm.",
       "wordCount": 2899,
       "isTextOnly": false,
@@ -9999,7 +10007,7 @@
       "status": "published",
       "publishedAt": "2026-12-08T01:49:08.561Z",
       "createdAt": "2026-12-08T01:49:08.561Z",
-      "updatedAt": "2026-12-09T12:49:38.022Z",
+      "updatedAt": "2026-12-09T18:31:10.779Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -12282,30 +12290,6 @@
       "updatedAt": "2026-12-08T07:55:06.795Z"
     },
     {
-      "id": "86f66c50-5afd-48a7-b594-b1bc012340cc",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Thien_Tam_Duc_48kHz_b7b8ae00.mp3",
-      "durationSeconds": 993,
-      "fileSizeBytes": 8220079,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T12:49:38.022Z"
-    },
-    {
-      "id": "4e434bd7-612c-497e-98e7-5927ca9c09bd",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "voiceProfileId": "vp-female-quynh-anh",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Quynh_Anh_48kHz.mp3",
-      "durationSeconds": 782,
-      "fileSizeBytes": 7095749,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-08T01:49:08.561Z"
-    },
-    {
       "id": "402ccd81-0f43-45a8-a119-898e6cfe1ea9",
       "episodeId": "d2511d69-af07-441e-b9d2-8ba2619e0549",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12556,6 +12540,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T18:17:02.530Z"
+    },
+    {
+      "id": "eb816089-182b-486e-b530-bbce3d831560",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Thien_Tam_Duc_48kHz_b7b8ae00.mp3",
+      "durationSeconds": 993,
+      "fileSizeBytes": 8220079,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T18:31:10.779Z"
+    },
+    {
+      "id": "00b9f5e2-b96a-4937-bfaf-5f1eef718ebd",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_My_Duyen_48kHz.mp3",
+      "durationSeconds": 988,
+      "fileSizeBytes": 8894048,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T18:31:10.779Z"
     }
   ],
   "illustrations": [
@@ -13976,14 +13984,6 @@
       "createdAt": "2026-12-07T20:32:43.053Z"
     },
     {
-      "id": "46aa0e1b-e0c9-4b57-abd3-957b911d660c",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/scene_01_de620d5a.jpg",
-      "altText": "Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates",
-      "sortOrder": 0,
-      "createdAt": "2026-12-09T12:49:38.022Z"
-    },
-    {
       "id": "e38a59fd-3990-4a1c-abfa-b34fdab23c21",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
@@ -14030,6 +14030,14 @@
       "altText": "Mặt cắt ngang thân gỗ thông cổ thụ lộ rõ những vòng năm dày mỏng kể lại mùa mưa thuận và mùa hạn hán xưa",
       "sortOrder": 2,
       "createdAt": "2026-12-09T18:11:23.833Z"
+    },
+    {
+      "id": "dd044076-e941-4a66-8e7c-eef5d8b06110",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/scene_01_de620d5a.jpg",
+      "altText": "Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates",
+      "sortOrder": 0,
+      "createdAt": "2026-12-09T18:31:10.779Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -14832,6 +14840,10 @@
     {
       "url": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/01_CSCG_01_Quynh_Anh_48kHz_f355302e.mp3",
       "scheduledDeleteAfter": "2026-12-11T18:11:50.941Z"
+    },
+    {
+      "url": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Quynh_Anh_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-11T18:31:10.807Z"
     }
   ],
   "studioBindings": [
@@ -14842,7 +14854,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-09T18:11:11.906Z"
+      "lastUsedAt": "2026-12-09T18:31:10.717Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -15216,6 +15228,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "26eb46f3-9c23-4ca7-aa83-cfbee6263177",
+      "timestamp": "2026-12-09T18:31:10.779Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "02",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "c1ea26f0-5b02-4a7d-9bd3-0e68916cf8fa",
       "timestamp": "2026-12-09T18:17:02.530Z",
       "source": "cli",
@@ -15225,7 +15251,8 @@
       "title": "Thiên Kiến Xác Nhận — Vì Sao Khi Đã Ghét Hay Thích Điều Gì, Ta Chỉ Nhìn Thấy Bằng Chứng Ủng Hộ Mình?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "1600fe81-ed5e-49cd-8a5b-fc0b18af6faf",
@@ -15841,19 +15868,6 @@
       "episodeCode": "01",
       "episodeId": "34090360-6cc7-4938-9444-70d17a7d20d8",
       "title": "Mặt Trăng — Người bạn lặng lẽ giữ nhịp thủy triều cho biển cả",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "e638acd4-edb7-4ab5-91f6-33d709e71785",
-      "timestamp": "2026-12-08T07:19:55.216Z",
-      "source": "cli",
-      "bookSlug": "chiec-la-ban-giua-rung-thong-tin",
-      "episodeCode": "COVER",
-      "episodeId": "c3a9067c-3a7c-4338-b067-d9ee4e2b296d",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Chiếc La Bàn Giữa Rừng Thông Tin",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
