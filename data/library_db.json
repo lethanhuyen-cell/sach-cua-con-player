@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T20:19:39.646Z",
+  "exportedAt": "2026-12-09T20:23:27.731Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7371,6 +7371,15 @@
       "coverUrl": "",
       "sortOrder": 9,
       "createdAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "8891d1db-b8c3-49c8-9726-bd78c3adeac6",
+      "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
+      "title": "Phần 4: MIX & MATCH – Nghệ thuật phối đồ",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 10,
+      "createdAt": "2026-12-09T20:23:27.719Z"
     }
   ],
   "episodes": [
@@ -9817,20 +9826,20 @@
     {
       "id": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
-      "partId": "gu-thoi-trang-va-phong-cach-part-04",
+      "partId": "8891d1db-b8c3-49c8-9726-bd78c3adeac6",
       "episodeCode": "21",
       "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
       "summary": "Bí quyết đặt điểm rơi gấu áo ở eo tự nhiên để chia tỷ lệ 1/3 trên – 2/3 dưới, giúp vóc dáng thanh thoát hơn hẳn lối chia đôi 1/2 – 1/2.",
-      "categoryTag": "Phần 4",
-      "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/cover.jpg",
-      "contentMarkdown": "# Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu\n\nTấm ảnh tập thể cuối năm vừa được gửi vào nhóm lớp. Bạn và người bạn ngồi cạnh cao ngang nhau, cùng mặc áo thun trắng với quần jeans. Vậy mà trong ảnh, bạn ấy trông thanh thoát và gọn mắt hơn hẳn. Bạn phóng to tấm ảnh, nhìn mãi vẫn chưa ra vì sao.\n\nNhiều người lúc ấy nghĩ ngay đến chiều cao, có bạn còn tính chuyện đi tìm giày đế thật dày. Nhưng chiều cao của hai người vẫn y như nhau. Thủ phạm thật nằm ở một đường ngang rất nhỏ: **gấu áo**. Áo của bạn ấy được sơ vin, còn áo của bạn buông dài qua hông.\n\n![So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg)\n\nKhi bạn thả một chiếc áo thun hay áo sơ mi phủ qua hông rồi mặc cùng quần dài, đường gấu áo vô tình rơi vào khoảng giữa thân người. Nó chia bạn thành hai nửa gần bằng nhau. Mắt người nhìn dừng lại đúng ở vạch ấy, và phần chân bên dưới trông như ngắn đi một khúc.\n\n## Chuyện gì đang xảy ra trước gương?\n\nHọa sĩ đã để ý chuyện này từ rất lâu. Năm 1797, họa sĩ người Anh John Thomas Smith gọi nó là \"quy tắc một phần ba\". Ông khuyên người vẽ phong cảnh đừng chia trời và đất mỗi bên một nửa, mà nên để trời chừng một phần ba, đất hai phần ba, hoặc ngược lại. Cách chia lệch ấy làm bức tranh có nhịp hơn, bớt đứng im.\n\nBộ quần áo cũng là một khung hình, chỉ khác là khung hình ấy chính là bạn. Khi ranh giới giữa áo và quần dời lên vòng eo tự nhiên, cơ thể được chia thành khoảng **một phần ba bên trên và hai phần ba bên dưới**. Phần dưới giờ dài hơn hẳn phần trên, nên ánh mắt người đối diện dễ trượt dọc theo đôi chân, thay vì dừng lại ở giữa.\n\n![So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02.jpg)\n\nCó thể bạn từng nghe người ta gắn cách chia này với \"tỷ lệ vàng\", tức là chia một đoạn thẳng thành khoảng 62 phần và 38 phần. Hai phần ba thì vào khoảng 67 và 33, gần nhưng không trùng. Nhà vật lý thiên văn Mario Livio, người viết hẳn một cuốn sách về tỷ lệ vàng, đã chỉ ra rằng chuyện mắt người bẩm sinh ưa tỷ lệ này chưa bao giờ được chứng minh chắc chắn. Vì vậy, một phần ba – hai phần ba nên được hiểu đúng như nó vốn là: một mẹo nhìn rất được việc của giới mỹ thuật và thiết kế, chứ không phải định luật khoa học.\n\nMẹo này cũng không đòi bạn phải cao bao nhiêu. Bạn cao một mét bốn lăm hay một mét bảy lăm, là nam hay nữ, dáng mảnh hay đầy đặn, cơ thể nào cũng có một vòng eo và một đôi chân để chia tỷ lệ. Ở tuổi mười một đến mười tám, mỗi người lớn lên theo một nhịp riêng: có bạn cao vọt từ lớp sáu, có bạn phải chờ đến cấp ba. Chiều cao không phải thứ cần sửa. Thứ bạn đang điều chỉnh chỉ là một đường gấu áo, và bạn hoàn toàn có quyền để yên nó.\n\n***\n\n## Công thức áp dụng ngay\n\nNhiều bạn ngại sơ vin kín cả vòng vì sợ trông như sắp đi chào cờ. Dưới đây là **ba cách chia tỷ lệ một phần ba – hai phần ba** vừa tự nhiên vừa trẻ trung, làm được ngay với đồ đang có trong tủ.\n\n![Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg)\n\n**Cách thứ nhất là sơ vin nửa vạt trước.** Bạn nhét gọn phần vạt áo phía trước vào cạp quần jeans hoặc quần kaki, còn vạt hai bên sườn và sau lưng thì để buông tự nhiên. Đường cạp quần lộ ra vừa đủ để chia lại tỷ lệ, mà bạn vẫn thoải mái khi đạp xe hay ngồi học cả buổi.\n\n**Cách thứ hai là chọn áo dài vừa chạm cạp quần.** Không phải lúc nào cũng cần sơ vin. Với bạn nam, một chiếc áo polo hay áo thun cotton dừng ngang cạp quần, không phủ xuống quá hông, đã đủ gọn gàng. Với bạn nữ, áo thun vừa chạm cạp quần ống suông hay chân váy chữ A cũng tự tạo sẵn tỷ lệ này, mà vẫn thoáng mát giữa trưa nắng. Cạp quần nằm càng gần eo tự nhiên, đường chia càng rõ.\n\n**Cách thứ ba là khoác ngoài và để mở cúc.** Khi trời se lạnh miền Bắc hay phải ngồi phòng điều hòa, bạn sơ vin gọn chiếc áo thun bên trong, rồi khoác sơ mi rộng hoặc áo khoác kaki mỏng bên ngoài, để mở cúc. Qua khoảng hở ở giữa, mắt người nhìn vẫn bắt được đường eo bên trong. Còn hai vạt áo khoác buông thẳng tạo thành hai đường dọc, khiến cả dáng người trông dài và thoáng hơn.\n\nTất nhiên, đây là mẹo để dùng khi bạn muốn, không phải luật bắt buộc. Những hôm chơi bóng rổ, đá cầu hay đạp xe đường dài, cứ thả áo cho rộng, cho thoáng, theo đúng nhịp vận động của mình.\n\n## Thử ngay 3 phút hôm nay\n\nKhông cần đợi đến lần mua quần áo tiếp theo. Chỉ với ba phút trước gương, bạn sẽ tự thấy một đường gấu áo làm được những gì.\n\n![Ba phút thử đổi kiểu gấu áo trước gương](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04.jpg)\n\n**Bước một, mặc chiếc quần dài bạn hay mặc nhất.** Ghép với một chiếc áo thun trơn quen thuộc trong tủ, rồi đứng cách gương chừng hai bước chân để nhìn trọn từ đầu đến giày.\n\n**Bước hai, lần lượt thử ba kiểu gấu áo trên cùng bộ đồ đó.** Đầu tiên, thả buông hoàn toàn để nhìn rõ kiểu chia một nửa – một nửa. Tiếp theo, sơ vin nửa vạt trước. Cuối cùng, sơ vin cả vòng rồi kéo áo phồng nhẹ lên một chút cho mềm, đừng kéo căng.\n\n**Bước ba, chụp ba tấm ảnh ở cùng một chỗ đứng.** Đặt ba tấm cạnh nhau trên màn hình điện thoại, bạn sẽ thấy đường chia trên người mình dịch lên chừng một gang tay, và đôi chân trong ảnh trông dài ra theo.\n\nCó thể bạn sẽ thích tấm thứ ba. Cũng có thể bạn vẫn thấy chiếc áo buông thõng mới đúng là mình, nhất là vào những ngày chỉ muốn thật thoải mái. Cả hai đều ổn. Lần tới, khi một tấm ảnh tập thể được gửi vào nhóm lớp, có lẽ bạn sẽ là người đầu tiên nhận ra vì sao một bộ đồ trông gọn mắt. Còn gấu áo của mình nằm ở đâu, sơ vin hay buông thõng, thì hoàn toàn do bạn chọn, tùy theo từng ngày.",
+      "categoryTag": "MIX & MATCH",
+      "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/cover_f3753ed3.jpg",
+      "contentMarkdown": "# Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu\n\nTấm ảnh tập thể cuối năm vừa được gửi vào nhóm lớp. Bạn và người bạn ngồi cạnh cao ngang nhau, cùng mặc áo thun trắng với quần jeans. Vậy mà trong ảnh, bạn ấy trông thanh thoát và gọn mắt hơn hẳn. Bạn phóng to tấm ảnh, nhìn mãi vẫn chưa ra vì sao.\n\nNhiều người lúc ấy nghĩ ngay đến chiều cao, có bạn còn tính chuyện đi tìm giày đế thật dày. Nhưng chiều cao của hai người vẫn y như nhau. Thủ phạm thật nằm ở một đường ngang rất nhỏ: **gấu áo**. Áo của bạn ấy được sơ vin, còn áo của bạn buông dài qua hông.\n\n![So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg)\n\nKhi bạn thả một chiếc áo thun hay áo sơ mi phủ qua hông rồi mặc cùng quần dài, đường gấu áo vô tình rơi vào khoảng giữa thân người. Nó chia bạn thành hai nửa gần bằng nhau. Mắt người nhìn dừng lại đúng ở vạch ấy, và phần chân bên dưới trông như ngắn đi một khúc.\n\n## Chuyện gì đang xảy ra trước gương?\n\nHọa sĩ đã để ý chuyện này từ rất lâu. Năm 1797, họa sĩ người Anh John Thomas Smith gọi nó là \"quy tắc một phần ba\". Ông khuyên người vẽ phong cảnh đừng chia trời và đất mỗi bên một nửa, mà nên để trời chừng một phần ba, đất hai phần ba, hoặc ngược lại. Cách chia lệch ấy làm bức tranh có nhịp hơn, bớt đứng im.\n\nBộ quần áo cũng là một khung hình, chỉ khác là khung hình ấy chính là bạn. Khi ranh giới giữa áo và quần dời lên vòng eo tự nhiên, cơ thể được chia thành khoảng **một phần ba bên trên và hai phần ba bên dưới**. Phần dưới giờ dài hơn hẳn phần trên, nên ánh mắt người đối diện dễ trượt dọc theo đôi chân, thay vì dừng lại ở giữa.\n\n![So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg)\n\nCó thể bạn từng nghe người ta gắn cách chia này với \"tỷ lệ vàng\", tức là chia một đoạn thẳng thành khoảng 62 phần và 38 phần. Hai phần ba thì vào khoảng 67 và 33, gần nhưng không trùng. Nhà vật lý thiên văn Mario Livio, người viết hẳn một cuốn sách về tỷ lệ vàng, đã chỉ ra rằng chuyện mắt người bẩm sinh ưa tỷ lệ này chưa bao giờ được chứng minh chắc chắn. Vì vậy, một phần ba – hai phần ba nên được hiểu đúng như nó vốn là: một mẹo nhìn rất được việc của giới mỹ thuật và thiết kế, chứ không phải định luật khoa học.\n\nMẹo này cũng không đòi bạn phải cao bao nhiêu. Bạn cao một mét bốn lăm hay một mét bảy lăm, là nam hay nữ, dáng mảnh hay đầy đặn, cơ thể nào cũng có một vòng eo và một đôi chân để chia tỷ lệ. Ở tuổi mười một đến mười tám, mỗi người lớn lên theo một nhịp riêng: có bạn cao vọt từ lớp sáu, có bạn phải chờ đến cấp ba. Chiều cao không phải thứ cần sửa. Thứ bạn đang điều chỉnh chỉ là một đường gấu áo, và bạn hoàn toàn có quyền để yên nó.\n\n***\n\n## Công thức áp dụng ngay\n\nNhiều bạn ngại sơ vin kín cả vòng vì sợ trông như sắp đi chào cờ. Dưới đây là **ba cách chia tỷ lệ một phần ba – hai phần ba** vừa tự nhiên vừa trẻ trung, làm được ngay với đồ đang có trong tủ.\n\n![Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg)\n\n**Cách thứ nhất là sơ vin nửa vạt trước.** Bạn nhét gọn phần vạt áo phía trước vào cạp quần jeans hoặc quần kaki, còn vạt hai bên sườn và sau lưng thì để buông tự nhiên. Đường cạp quần lộ ra vừa đủ để chia lại tỷ lệ, mà bạn vẫn thoải mái khi đạp xe hay ngồi học cả buổi.\n\n**Cách thứ hai là chọn áo dài vừa chạm cạp quần.** Không phải lúc nào cũng cần sơ vin. Với bạn nam, một chiếc áo polo hay áo thun cotton dừng ngang cạp quần, không phủ xuống quá hông, đã đủ gọn gàng. Với bạn nữ, áo thun vừa chạm cạp quần ống suông hay chân váy chữ A cũng tự tạo sẵn tỷ lệ này, mà vẫn thoáng mát giữa trưa nắng. Cạp quần nằm càng gần eo tự nhiên, đường chia càng rõ.\n\n**Cách thứ ba là khoác ngoài và để mở cúc.** Khi trời se lạnh miền Bắc hay phải ngồi phòng điều hòa, bạn sơ vin gọn chiếc áo thun bên trong, rồi khoác sơ mi rộng hoặc áo khoác kaki mỏng bên ngoài, để mở cúc. Qua khoảng hở ở giữa, mắt người nhìn vẫn bắt được đường eo bên trong. Còn hai vạt áo khoác buông thẳng tạo thành hai đường dọc, khiến cả dáng người trông dài và thoáng hơn.\n\nTất nhiên, đây là mẹo để dùng khi bạn muốn, không phải luật bắt buộc. Những hôm chơi bóng rổ, đá cầu hay đạp xe đường dài, cứ thả áo cho rộng, cho thoáng, theo đúng nhịp vận động của mình.\n\n## Thử ngay 3 phút hôm nay\n\nKhông cần đợi đến lần mua quần áo tiếp theo. Chỉ với ba phút trước gương, bạn sẽ tự thấy một đường gấu áo làm được những gì.\n\n![Ba phút thử đổi kiểu gấu áo trước gương](/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg)\n\n**Bước một, mặc chiếc quần dài bạn hay mặc nhất.** Ghép với một chiếc áo thun trơn quen thuộc trong tủ, rồi đứng cách gương chừng hai bước chân để nhìn trọn từ đầu đến giày.\n\n**Bước hai, lần lượt thử ba kiểu gấu áo trên cùng bộ đồ đó.** Đầu tiên, thả buông hoàn toàn để nhìn rõ kiểu chia một nửa – một nửa. Tiếp theo, sơ vin nửa vạt trước. Cuối cùng, sơ vin cả vòng rồi kéo áo phồng nhẹ lên một chút cho mềm, đừng kéo căng.\n\n**Bước ba, chụp ba tấm ảnh ở cùng một chỗ đứng.** Đặt ba tấm cạnh nhau trên màn hình điện thoại, bạn sẽ thấy đường chia trên người mình dịch lên chừng một gang tay, và đôi chân trong ảnh trông dài ra theo.\n\nCó thể bạn sẽ thích tấm thứ ba. Cũng có thể bạn vẫn thấy chiếc áo buông thõng mới đúng là mình, nhất là vào những ngày chỉ muốn thật thoải mái. Cả hai đều ổn. Lần tới, khi một tấm ảnh tập thể được gửi vào nhóm lớp, có lẽ bạn sẽ là người đầu tiên nhận ra vì sao một bộ đồ trông gọn mắt. Còn gấu áo của mình nằm ở đâu, sơ vin hay buông thõng, thì hoàn toàn do bạn chọn, tùy theo từng ngày.",
       "wordCount": 1139,
-      "isTextOnly": true,
+      "isTextOnly": false,
       "sortOrder": 21,
       "status": "published",
       "publishedAt": "2026-12-07T16:39:07.879Z",
       "createdAt": "2026-12-07T16:39:07.879Z",
-      "updatedAt": "2026-12-07T20:32:43.053Z",
+      "updatedAt": "2026-12-09T20:23:27.719Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -12691,6 +12700,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "74bef952-f80f-4724-a770-792a800f7b34",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_My_Duyen_48kHz.mp3",
+      "durationSeconds": 396,
+      "fileSizeBytes": 3554212,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T20:23:27.719Z"
     }
   ],
   "illustrations": [
@@ -14015,38 +14036,6 @@
       "createdAt": "2026-12-07T19:57:41.675Z"
     },
     {
-      "id": "e8c097d6-0a0e-48da-bc22-6e2e3d8a5e15",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
-      "sortOrder": 0,
-      "createdAt": "2026-12-07T20:32:43.053Z"
-    },
-    {
-      "id": "e990817a-b847-4f71-8d3b-436abcad14cb",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-07T20:32:43.053Z"
-    },
-    {
-      "id": "4cb8c7e7-b65f-4c68-9b0d-b950f6b0dabe",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
-      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
-      "sortOrder": 2,
-      "createdAt": "2026-12-07T20:32:43.053Z"
-    },
-    {
-      "id": "43021b07-9a2f-4a49-865a-6f38bc5ccbd9",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04.jpg",
-      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
-      "sortOrder": 3,
-      "createdAt": "2026-12-07T20:32:43.053Z"
-    },
-    {
       "id": "e38a59fd-3990-4a1c-abfa-b34fdab23c21",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
@@ -14165,6 +14154,38 @@
       "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
       "sortOrder": 3,
       "createdAt": "2026-12-09T20:19:39.636Z"
+    },
+    {
+      "id": "689ec71e-1de5-4219-a4ff-c3adc0b68476",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
+      "sortOrder": 0,
+      "createdAt": "2026-12-09T20:23:27.719Z"
+    },
+    {
+      "id": "b21762ad-1c54-4710-8e48-d30ae91e15be",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-09T20:23:27.719Z"
+    },
+    {
+      "id": "488d5065-5d85-4ef0-98ec-a8ffa3a2db55",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
+      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
+      "sortOrder": 2,
+      "createdAt": "2026-12-09T20:23:27.719Z"
+    },
+    {
+      "id": "e61f0456-667c-4f31-a0ef-ef9a7911d5df",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg",
+      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
+      "sortOrder": 3,
+      "createdAt": "2026-12-09T20:23:27.719Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -15007,6 +15028,14 @@
     {
       "url": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04.jpg",
       "scheduledDeleteAfter": "2026-12-11T20:19:39.646Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:23:27.731Z"
+    },
+    {
+      "url": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04.jpg",
+      "scheduledDeleteAfter": "2026-12-11T20:23:27.731Z"
     }
   ],
   "studioBindings": [
@@ -15341,7 +15370,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-09T20:19:39.591Z"
+      "lastUsedAt": "2026-12-09T20:23:27.665Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -15391,6 +15420,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "230b9046-8924-4234-9bab-108bbcb60117",
+      "timestamp": "2026-12-09T20:23:27.719Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "21",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "c492c629-62b4-4573-b010-b8eddad782a5",
       "timestamp": "2026-12-09T20:19:39.636Z",
       "source": "cli",
@@ -15400,7 +15441,8 @@
       "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "1487c45d-b570-4750-ae47-23bcfe318caa",
@@ -16028,18 +16070,6 @@
       "actionType": "updated",
       "warnings": [],
       "cloudSynced": true
-    },
-    {
-      "id": "31faef7c-ab79-49dd-b2e5-1b3a37cb86ca",
-      "timestamp": "2026-12-08T09:02:09.853Z",
-      "source": "cli",
-      "bookSlug": "la-ban-cua-nguoi-tu-chu",
-      "episodeCode": "COVER",
-      "episodeId": "f551f7c4-ee48-5361-a530-87711d01bea1",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Nghệ Thuật Tự Học & Tập Trung",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     }
   ]
 }
