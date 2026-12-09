@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T17:27:01.055Z",
+  "exportedAt": "2026-12-09T17:27:03.790Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10303,6 +10303,459 @@
         "cognitiveDensity": "balanced",
         "narrativeForm": "lich-su-phat-kien"
       }
+    },
+    {
+      "id": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "bookId": "ba-ga-cung-thuyen-1889-bilingual",
+      "partId": "ba-ga-cung-thuyen-part-01",
+      "episodeCode": "01",
+      "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+      "titleEn": "Chapter I (Night A) — Three Imaginary Invalids and the Medical Dictionary at the British Museum",
+      "summary": "Đọc sách y học một buổi chiều mà thấy mình mắc đủ mọi chứng bệnh trên đời trừ đúng bệnh tràn dịch đầu gối",
+      "categoryTag": "Quyển 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh\n\n*Chuyến du ngoạn ngược dòng sông Thames của chúng ta không bắt đầu trên mặt nước, mà mở ra giữa một căn phòng ấm cúng ở London. Tại đó, ba chàng thanh niên khỏe mạnh cùng một chú chó sục nhỏ đầy hoài nghi đang hết sức nghiêm túc tin rằng sức khỏe của mình sắp lâm nguy tới nơi.*\n\n* * *\n\nTất cả chúng tôi gồm bốn mống — George, William Samuel Harris, bản thân tôi, và chú chó Montmorency. Cả đám đang ngồi quây quần trong phòng tôi, nhả khói tẩu và bàn tán xem tình trạng của mình tệ hại đến mức nào — dĩ nhiên ý tôi là tệ hại dưới góc độ y học ấy.\n\nAi nấy đều thấy trong người uể oải rã rời, đến mức đâm ra lo sốt vó. Harris kể rằng thỉnh thoảng cậu ấy lại lên những cơn choáng váng kỳ lạ đến nỗi chẳng còn biết mình đang làm gì nữa. Thế là George cũng vội nhận ngay rằng chính cậu ấy cũng hay lên những cơn choáng váng hệt như thế, và cũng chẳng biết mình đang làm gì nốt. Riêng với tôi thì chắc chắn là lá gan đang trục trặc rồi. Tôi biết đích xác gan mình có vấn đề vì tôi vừa đọc xong một tờ rơi quảng cáo thuốc viên bổ gan. Tờ giấy ấy liệt kê tỉ mỉ đủ mọi triệu chứng giúp người ta nhận biết lá gan đang bất ổn, và tôi có không thiếu một triệu chứng nào.\n\nKể cũng lạ lùng thật, chưa bao giờ tôi đọc một mẩu quảng cáo thuốc mà không đi thẳng tới kết luận rằng mình đang mắc chính căn bệnh trong đó. Đáng sợ hơn, lúc nào cũng phải là thể bệnh ác tính nhất mới khổ chứ. Mọi lời chẩn đoán trên mặt giấy bao giờ cũng khớp in hệt từng cảm giác mà tôi từng trải qua trong đời.\n\nTôi còn nhớ có một dạo mình ghé thư viện Bảo tàng Anh để tra cách chữa một chứng bệnh vặt mới chớm — hình như chỉ là hắt hơi sổ mũi mùa phấn hoa thôi. Tôi lấy quyển bách khoa y học trên giá xuống và đọc xong đúng phần cần tìm. Rồi trong một thoáng đãng trí chẳng nghĩ ngợi gì, tôi cứ thế lơ đễnh lật sang trang bên cạnh, thong thả đọc chơi về các chứng bệnh nói chung. Tôi quên mất căn bệnh đầu tiên mình đọc phải là bệnh gì, chỉ nhớ đó là một tai ương khủng khiếp và tàn khốc lắm. Mới liếc chưa tới nửa danh sách những dấu hiệu báo trước, tôi đã bàng hoàng nhận ra mình mắc chứng ấy rành rành rồi.\n\nTôi ngồi chết lặng một hồi vì kinh hãi, rồi trong cơn tuyệt vọng rã rời, tôi lại lật tiếp sang những trang sau. Tôi chạm mặt bệnh thương hàn — đọc thử triệu chứng — phát hiện ra mình đang mắc thương hàn thật, hẳn phải ủ bệnh hàng mấy tháng trời rồi mà không hề hay biết. Đâm ra tò mò không biết trong người còn chứa thêm bệnh gì nữa, tôi giở tới chứng múa giật Thánh Vitus, và chẳng ngoài dự đoán, tôi cũng mắc luôn chứng ấy. Lúc này tôi bắt đầu thấy ca bệnh của mình hấp dẫn ra phết nên quyết tâm tra cứu cho ra nhẽ từ gốc tới ngọn. Tôi lật sách dò theo đúng thứ tự bảng chữ cái: đọc mục sốt rét cơn thì hay tin mình đang phát bệnh và giai đoạn cấp tính sẽ ập tới sau khoảng hai tuần nữa. Sang tới bệnh viêm thận Bright, tôi thở phào nhẹ nhõm khi thấy mình mới mắc ở thể nhẹ, riêng khoản này thì vẫn còn cầm cự được thêm ít năm. Bệnh tả thì tôi mắc kèm biến chứng nặng; còn bệnh bạch hầu xem chừng tôi đã mang sẵn từ thuở lọt lòng. Tôi cặm cụi dò hết sức nghiêm túc suốt hai mươi sáu chữ cái từ đầu đến cuối, và căn bệnh duy nhất tôi có thể kết luận mình chưa mắc phải là chứng sưng khớp gối của người lau sàn nhà.\n\nThoạt đầu, tôi thấy hơi tự ái về chuyện này, cứ như thể mình vừa bị y học xem thường vậy. Tại sao tôi lại không được mắc chứng sưng khớp gối? Sao lại có sự chừa phần bất công thế kia chứ? Thế nhưng ngồi ngẫm một lúc, lòng tham lam trong tôi cũng dịu bớt. Tôi tự nhủ rằng một mình mình đã ôm trọn mọi chứng bệnh còn lại của ngành dược học rồi, thôi thì đừng ích kỷ nữa, tập sống thiếu chứng sưng khớp gối cũng đành. Bệnh gút ở giai đoạn hiểm độc nhất xem ra đã quật ngã tôi tự bao giờ mà tôi chẳng hay; còn chứng nhiễm khuẩn lên men rõ ràng đã đeo bám tôi từ thời niên thiếu. Sau mục chữ cái cuối cùng ấy thì hết sạch danh mục bệnh trong sách, nên tôi yên tâm kết luận rằng cơ thể mình không còn trục trặc gì thêm nữa.\n\nTôi ngồi trầm ngâm suy tư. Nghĩ mà xem, dưới góc nhìn y khoa thì tôi hẳn phải là một ca bệnh quý hiếm nhường nào, một báu vật thực sự cho bất kỳ giảng đường đại học y nào! Đám sinh viên y khoa sẽ chẳng cần phải vất vả đi thực tập hết bệnh viện này sang bệnh viện khác nữa nếu họ có tôi. Tự thân tôi đã là nguyên một cái bệnh viện di động rồi. Việc duy nhất họ cần làm là đi bộ một vòng quanh người tôi, thế rồi ung dung cầm bằng tốt nghiệp ra về.\n\nRồi tôi tự hỏi không biết mình còn sống được bao lâu nữa. Tôi thử tự khám cho chính mình. Tôi bắt mạch cổ tay. Thoạt tiên chẳng thấy tăm hơi nhịp mạch nào cả. Rồi đùng một cái, mạch như thể bất thình lình phóng vọt đi. Tôi rút đồng hồ bỏ túi ra bấm giờ đếm thử. Tròn một trăm bốn mươi bảy nhịp một phút. Tôi đặt tay lên ngực tìm nhịp tim. Chẳng thấy tim đâu cả. Tim tôi ngừng đập mất rồi. Về sau ngẫm lại, tôi cũng bị thuyết phục rằng quả tim hẳn vẫn phải nằm nguyên trong lồng ngực suốt lúc ấy và vẫn phải đập đều, dù tôi chẳng tài nào giải thích nổi vì sao lúc đó không thấy. Tôi lấy tay vỗ khẽ khắp mặt trước ngực, từ chỗ tôi vẫn gọi là eo lên tới tận đầu, rồi lần sang hai bên mạng sườn và vòng lên một chút sau lưng. Vẫn chẳng nghe hay cảm thấy động tĩnh gì. Tôi thử tự soi lưỡi mình. Tôi thè lưỡi dài hết cỡ, nhắm tịt một mắt lại rồi cố lấy mắt kia liếc xuống xem. Khổ nỗi tôi chỉ nhìn thấy mỗi cái chóp lưỡi, và thu hoạch duy nhất từ nỗ lực ấy là củng cố thêm niềm tin chắc nịch rằng mình đã mắc thêm bệnh sốt tinh hồng nhiệt.\n\nTôi đã sải bước vào phòng đọc sách ấy như một chàng trai khỏe mạnh, yêu đời. Lúc lê bước bò ra, tôi chỉ còn là một thân tàn ma dại.\n\n* * *\n\nTôi tìm thẳng tới bác sĩ riêng của mình. Cậu ấy vốn là bạn nối khố của tôi. Mỗi lần tôi tưởng tượng ra mình ốm, cậu ấy đều bắt mạch, xem lưỡi rồi tán chuyện thời tiết hoàn toàn miễn phí, nên tôi nghĩ bụng phen này ghé thăm chính là làm phước cho bạn. Tôi tự nhủ: \"Thứ một thầy thuốc cần nhất là cơ hội thực hành. Cậu ấy cứ việc thực hành trên người mình. Khám một mình mình thôi cũng bằng tích lũy kinh nghiệm trên một nghìn bảy trăm bệnh nhân xoàng xĩnh chỉ lèo tèo một hai bệnh ngoài kia.\" Thế là tôi leo thẳng lên phòng mạch gặp bạn, và cậu ấy hỏi:\n\n\"Nào, hôm nay ông bạn làm sao đấy?\"\n\nTôi đáp:\n\n\"Mình sẽ không làm mất thời giờ quý báu của cậu bằng cách kể lể xem mình mắc những bệnh gì đâu, bạn hiền ạ. Đời người ngắn ngủi lắm, khéo mình chưa kể xong thì cậu đã qua đời vì tuổi già rồi. Nhưng mình sẽ nói gọn cho cậu biết thứ duy nhất mình *không* mắc. Mình không bị sưng khớp gối của người lau sàn. Vì sao mình không bị sưng khớp gối thì mình chịu không giải thích nổi, nhưng sự thật là không có bệnh ấy. Còn lại mọi thứ bệnh khác trên đời thì mình *có* đủ cả.\"\n\nRồi tôi kể đầu đuôi cho cậu ấy nghe làm thế nào tôi phát hiện ra ngần ấy bệnh tật trong thư viện.\n\nNghe xong, cậu ấy bảo tôi há miệng để nhìn sâu vào cổ họng rồi nắm chặt lấy cổ tay tôi. Đột nhiên cậu ấy gõ bốp một cú vào giữa ngực lúc tôi không phòng bị — đánh lén thế theo tôi là hèn hạ lắm. Ngay sau đó, cậu ấy lại ghé thái dương cụng thẳng vào ngực tôi để nghe tim phổi. Khám xét xong xuôi, cậu ấy ngồi xuống bàn hí hoáy kê một toa thuốc, gấp gọn trao tận tay tôi. Tôi đút mảnh giấy vào túi áo rồi cáo từ ra về.\n\nTôi chẳng buồn mở toa thuốc ra xem. Tôi rảo bước tới hiệu thuốc gần nhất, chìa tờ giấy qua quầy. Ông dược sĩ mở ra đọc, rồi lặng lẽ đẩy trả lại cho tôi.\n\nÔng ấy bảo tiệm của ông không trữ sẵn mặt hàng này.\n\nTôi ngạc nhiên hỏi:\n\n\"Ông là dược sĩ cơ mà?\"\n\nÔng ấy điềm nhiên đáp:\n\n\"Vâng, tôi là dược sĩ. Giá như tôi là cửa hàng bách hóa tổng hợp kiêm luôn khách sạn gia đình thì may ra tôi mới chiều lòng quý khách được. Đằng này chỉ là một người bán thuốc đơn thuần nên đành chịu bó tay.\"\n\nLúc ấy tôi mới mở tờ toa thuốc ra đọc. Trên giấy viết rõ rành rành:\n\n\"Một cân Anh thịt bò bít tết kèm một cốc lớn bia đắng, dùng đều đặn cứ sáu tiếng một lần. Đi bộ mười dặm mỗi buổi sáng. Lên giường đi ngủ đúng mười một giờ mỗi tối. Và đừng có nhồi nhét vào đầu những thứ mà cậu chẳng hiểu gì sất.\"\n\nTôi làm theo đúng từng dòng chỉ dẫn ấy. Kết quả thật mỹ mãn đối với bản thân tôi, bởi mạng sống của tôi đã được bảo toàn và vẫn tiếp diễn tốt đẹp tới tận hôm nay.\n\n* * *\n\nQuay trở lại buổi tối hôm ấy với tờ quảng cáo thuốc gan trong phòng, rõ ràng tôi có đủ mọi triệu chứng không trật đi đâu được. Trong đó, triệu chứng nổi bật nhất chính là \"cảm giác chán ghét toàn diện đối với bất kỳ công việc lao động nào\".\n\nNỗi thống khổ tôi phải chịu đựng vì căn bệnh ấy quả thật không lời nào tả xiết. Ngay từ thuở còn nằm nôi, tôi đã là một kẻ tử đạo của chứng bệnh này rồi. Suốt những năm tháng thiếu thời, hầu như chẳng có lấy một ngày nào căn bệnh buông tha cho tôi. Khổ nỗi người lớn thời bấy giờ chưa biết đấy là tại lá gan của tôi. Nền y học thuở ấy còn lạc hậu xa so với bây giờ, nên người ta cứ quy hết cả cho tội lười biếng.\n\n\"Này cái thằng ranh trốn việc kia,\" mọi người thường quát lên như thế, \"dậy ngay mà làm lấy một việc gì cho ra hồn xem nào!\" — tất nhiên là bởi họ đâu có thấu hiểu rằng tôi đang lâm bệnh nặng.\n\nVà họ cũng chẳng cho tôi uống viên thuốc bổ gan nào sất; thứ họ ban cho tôi là những cái cốc đầu vào bên thái dương. Ấy thế mà lạ lùng thay, mấy cú cốc đầu ấy lại thường chữa khỏi bệnh cho tôi ngay tắp lự — ít nhất là khỏi tạm thời lúc đó. Tôi từng thấy chỉ một cái cốc đầu thôi mà công hiệu với lá gan của mình hơn hẳn cả hộp thuốc viên bây giờ. Nó khiến tôi bỗng dưng hăng hái đứng phắt dậy ngay tức khắc, đi thẳng tới làm cho xong việc được giao mà chẳng lần lữa thêm một giây nào nữa.\n\nNghĩ cho cùng ở đời vẫn thường như vậy — những phương thuốc dân dã cổ truyền đôi khi lại hiệu nghiệm gấp mấy lần đủ thứ dược phẩm bày trong tủ kính hiệu thuốc.\n\nBa đứa chúng tôi ngồi đồng suốt nửa tiếng đồng hồ chỉ để tả bệnh cho nhau nghe. Tôi giảng giải tỉ mỉ cho George và William Harris biết sáng ngủ dậy người tôi rệu rã thế nào. William Harris thuật lại cho chúng tôi nghe tối bước lên giường cậu ấy khổ sở ra sao. Còn George thì đứng hẳn lên tấm thảm trước lò sưởi, trổ tài diễn xuất vô cùng sinh động để minh họa cảnh nửa đêm cậu ấy vật vã thế nào.\n\nThật ra George cứ *tưởng tượng* ra là mình ốm thế thôi; chứ cậu ấy thì có bao giờ mắc bệnh gì thật đâu, bạn biết đấy.\n\nĐúng lúc cuộc hội chẩn đang hồi gay cấn thì bà chủ nhà Poppets gõ cửa hỏi xem chúng tôi đã muốn dọn bữa tối chưa. Ba đứa nhìn nhau mỉm cười buồn bã, bảo nhau thôi thì ráng nuốt tạm chút gì cho có lệ vậy. Harris nhận định rằng bỏ một chút thức ăn vào dạ dày đôi khi cũng giúp kìm hãm đà phát tác của bệnh tật. Thế là bà Poppets bưng khay đồ ăn vào; chúng tôi kéo ghế ngồi quanh bàn, uể oải nhấm nháp đôi chút thịt bít tết xào hành tây cùng mấy miếng bánh nướng nhân đại hoàng.\n\nHẳn lúc ấy cơ thể tôi suy nhược dữ lắm. Bằng chứng là chỉ sau chừng nửa tiếng ăn không ngơi miệng, tôi bỗng chẳng còn thiết tha gì với đồ ăn nữa — chuyện cực kỳ hiếm gặp ở tôi — và thậm chí còn từ chối cả phô mai tráng miệng.\n\nHoàn thành xong nghĩa vụ ăn uống nặng nề ấy, chúng tôi rót đầy lại ly, châm tẩu thuốc và quay lại cuộc thảo luận nghiêm túc về tình trạng sức khỏe của cả nhóm. Rốt cuộc chúng tôi thực sự mắc bệnh gì thì chẳng ai dám chắc. Thế nhưng cả ba đều nhất trí tuyệt đối rằng căn bệnh ấy, dù là bệnh gì đi nữa, đích thị là hậu quả của việc lao lực làm việc quá sức.\n\n\"Thứ chúng ta cần bây giờ là nghỉ ngơi,\" Harris phán.\n\n\"Nghỉ ngơi và thay đổi hoàn toàn môi trường sống,\" George tiếp lời. \"Sự căng thẳng quá tải dồn lên đại não đã gây ra trạng thái suy nhược chung trên toàn bộ hệ thống cơ thể. Việc thay đổi cảnh quan, cộng thêm sự vắng mặt hoàn toàn của nhu cầu phải động não suy nghĩ, sẽ khôi phục lại trạng thái cân bằng tinh thần cho chúng ta.\"\n\nSố là George có một ông anh họ thường xuyên có tên trên biên bản đồn cảnh sát dưới chức danh sinh viên y khoa. Thành thử cách ăn nói của cậu ấy tự nhiên cũng mang đậm phong thái uyên bác của một vị bác sĩ gia đình như thế đấy.",
+      "wordCount": 2668,
+      "isBilingual": true,
+      "contentMarkdownEn": "# Chapter I (Night A) — Three Imaginary Invalids and the Medical Dictionary at the British Museum\n\n*Our journey up the River Thames does not begin on the water at all, but inside a cosy London sitting-room where three perfectly healthy young men—and one sceptical little fox-terrier—have convinced themselves that they are on the brink of medical collapse.*\n\n* * *\n\nThere were four of us—George, and William Samuel Harris, and myself, and Montmorency. We were sitting in my room, smoking, and talking about how bad we were—bad from a medical point of view I mean, of course.\n\nWe were all feeling seedy, and we were getting quite nervous about it. Harris said he felt such extraordinary fits of giddiness come over him at times, that he hardly knew what he was doing; and then George said that *he* had fits of giddiness too, and hardly knew what *he* was doing. With me, it was my liver that was out of order. I knew it was my liver that was out of order, because I had just been reading a patent liver-pill circular, in which were detailed the various symptoms by which a man could tell when his liver was out of order. I had them all.\n\nIt is a most extraordinary thing, but I never read a patent medicine advertisement without being impelled to the conclusion that I am suffering from the particular disease therein dealt with in its most virulent form. The diagnosis seems in every case to correspond exactly with all the sensations that I have ever felt.\n\nI remember going to the British Museum one day to read up the treatment for some slight ailment of which I had a touch—hay fever, I fancy it was. I got down the book, and read all I came to read; and then, in an unthinking moment, I idly turned the leaves, and began to indolently study diseases, generally. I forget which was the first distemper I plunged into—some fearful, devastating scourge, I know—and, before I had glanced half down the list of \"premonitory symptoms,\" it was borne in upon me that I had fairly got it.\n\nI sat for awhile, frozen with horror; and then, in the listlessness of despair, I again turned over the pages. I came to typhoid fever—read the symptoms—discovered that I had typhoid fever, must have had it for months without knowing it—wondered what else I had got; turned up St. Vitus's Dance—found, as I expected, that I had that too,—began to get interested in my case, and determined to sift it to the bottom, and so started alphabetically—read up ague, and learnt that I was sickening for it, and that the acute stage would commence in about another fortnight. Bright's disease, I was relieved to find, I had only in a modified form, and, so far as that was concerned, I might live for years. Cholera I had, with severe complications; and diphtheria I seemed to have been born with. I plodded conscientiously through the twenty-six letters, and the only malady I could conclude I had not got was housemaid's knee.\n\nI felt rather hurt about this at first; it seemed somehow to be a sort of slight. Why hadn't I got housemaid's knee? Why this invidious reservation? After a while, however, less grasping feelings prevailed. I reflected that I had every other known malady in the pharmacology, and I grew less selfish, and determined to do without housemaid's knee. Gout, in its most malignant stage, it would appear, had seized me without my being aware of it; and zymosis I had evidently been suffering with from boyhood. There were no more diseases after zymosis, so I concluded there was nothing else the matter with me.\n\nI sat and pondered. I thought what an interesting case I must be from a medical point of view, what an acquisition I should be to a class! Students would have no need to \"walk the hospitals,\" if they had me. I was a hospital in myself. All they need do would be to walk round me, and, after that, take their diploma.\n\nThen I wondered how long I had to live. I tried to examine myself. I felt my pulse. I could not at first feel any pulse at all. Then, all of a sudden, it seemed to start off. I pulled out my watch and timed it. I made it a hundred and forty-seven to the minute. I tried to feel my heart. I could not feel my heart. It had stopped beating. I have since been induced to come to the opinion that it must have been there all the time, and must have been beating, but I cannot account for it. I patted myself all over my front, from what I call my waist up to my head, and I went a bit round each side, and a little way up the back. But I could not feel or hear anything. I tried to look at my tongue. I stuck it out as far as ever it would go, and I shut one eye, and tried to examine it with the other. I could only see the tip, and the only thing that I could gain from that was to feel more certain than before that I had scarlet fever.\n\nI had walked into that reading-room a happy, healthy man. I crawled out a decrepit wreck.\n\n* * *\n\nI went to my medical man. He is an old chum of mine, and feels my pulse, and looks at my tongue, and talks about the weather, all for nothing, when I fancy I'm ill; so I thought I would do him a good turn by going to him now. \"What a doctor wants,\" I said, \"is practice. He shall have me. He will get more practice out of me than out of seventeen hundred of your ordinary, commonplace patients, with only one or two diseases each.\" So I went straight up and saw him, and he said:\n\n\"Well, what's the matter with you?\"\n\nI said:\n\n\"I will not take up your time, dear boy, with telling you what is the matter with me. Life is brief, and you might pass away before I had finished. But I will tell you what is *not* the matter with me. I have not got housemaid's knee. Why I have not got housemaid's knee, I cannot tell you; but the fact remains that I have not got it. Everything else, however, I *have* got.\"\n\nAnd I told him how I came to discover it all.\n\nThen he opened me and looked down me, and clutched hold of my wrist, and then he hit me over the chest when I wasn't expecting it—a cowardly thing to do, I call it—and immediately afterwards butted me with the side of his head. After that, he sat down and wrote out a prescription, and folded it up and gave it me, and I put it in my pocket and went out.\n\nI did not open it. I took it to the nearest chemist's, and handed it in. The man read it, and then handed it back.\n\nHe said he didn't keep it.\n\nI said:\n\n\"You are a chemist?\"\n\nHe said:\n\n\"I am a chemist. If I was a co-operative stores and family hotel combined, I might be able to oblige you. Being only a chemist hampers me.\"\n\nI read the prescription. It ran:\n\n\"1 lb. beefsteak, with 1 pt. bitter beer every 6 hours. 1 ten-mile walk every morning. 1 bed at 11 sharp every night. And don't stuff up your head with things you don't understand.\"\n\nI followed the directions, with the happy result—speaking for myself—that my life was preserved, and is still going on.\n\n* * *\n\nIn the present instance, going back to the liver-pill circular, I had the symptoms, beyond all mistake, the chief among them being \"a general disinclination to work of any kind.\"\n\nWhat I suffer in that way no tongue can tell. From my earliest infancy I have been a martyr to it. As a boy, the disease hardly ever left me for a day. They did not know, then, that it was my liver. Medical science was in a far less advanced state than now, and they used to put it down to laziness.\n\n\"Why, you skulking little devil, you,\" they would say, \"get up and do something for your living, can't you?\"—not knowing, of course, that I was ill.\n\nAnd they didn't give me pills; they gave me clumps on the side of the head. And, strange as it may appear, those clumps on the head often cured me—for the time being. I have known one clump on the head have more effect upon my liver, and make me feel more anxious to go straight away then and there, and do what was wanted to be done, without further loss of time, than a whole box of pills does now.\n\nYou know, it often is so—those simple, old-fashioned remedies are sometimes more efficacious than all the dispensary stuff.\n\nWe sat there for half-an-hour, describing to each other our maladies. I explained to George and William Harris how I felt when I got up in the morning, and William Harris told us how he felt when he went to bed; and George stood on the hearth-rug, and gave us a clever and powerful piece of acting, illustrative of how he felt in the night.\n\nGeorge *fancies* he is ill; but there's never anything really the matter with him, you know.\n\nAt this point, Mrs. Poppets knocked at the door to know if we were ready for supper. We smiled sadly at one another, and said we supposed we had better try to swallow a bit. Harris said a little something in one's stomach often kept the disease in check; and Mrs. Poppets brought the tray in, and we drew up to the table, and toyed with a little steak and onions, and some rhubarb tart.\n\nI must have been very weak at the time; because I know, after the first half-hour or so, I seemed to take no interest whatever in my food—an unusual thing for me—and I didn't want any cheese.\n\nThis duty done, we refilled our glasses, lit our pipes, and resumed the discussion upon our state of health. What it was that was actually the matter with us, we none of us could be sure of; but the unanimous opinion was that it—whatever it was—had been brought on by overwork.\n\n\"What we want is rest,\" said Harris.\n\n\"Rest and a complete change,\" said George. \"The overstrain upon our brains has produced a general depression throughout the system. Change of scene, and absence of the necessity for thought, will restore the mental equilibrium.\"\n\nGeorge has a cousin, who is usually described in the charge-sheet as a medical student, so that he naturally has a somewhat family-physicianary way of putting things.",
+      "wordCountEn": 1829,
+      "bilingualPayload": {
+        "book_slug": "ba-ga-cung-thuyen",
+        "episode_code": "01",
+        "title_vi": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+        "title_en": "Chapter I (Night A) — Three Imaginary Invalids and the Medical Dictionary at the British Museum",
+        "words_vi": 2646,
+        "words_en": 1878,
+        "paragraph_count": 38,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*Our journey up the River Thames does not begin on the water at all, but inside a cosy London sitting-room where three perfectly healthy young men—and one sceptical little fox-terrier—have convinced themselves that they are on the brink of medical collapse.*",
+            "vi": "*Chuyến du ngoạn ngược dòng sông Thames của chúng ta không bắt đầu trên mặt nước, mà mở ra giữa một căn phòng ấm cúng ở London. Tại đó, ba chàng thanh niên khỏe mạnh cùng một chú chó sục nhỏ đầy hoài nghi đang hết sức nghiêm túc tin rằng sức khỏe của mình sắp lâm nguy tới nơi.*",
+            "words_en": 45,
+            "words_vi": 60
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "There were four of us—George, and William Samuel Harris, and myself, and Montmorency. We were sitting in my room, smoking, and talking about how bad we were—bad from a medical point of view I mean, of course.",
+            "vi": "Tất cả chúng tôi gồm bốn mống — George, William Samuel Harris, bản thân tôi, và chú chó Montmorency. Cả đám đang ngồi quây quần trong phòng tôi, nhả khói tẩu và bàn tán xem tình trạng của mình tệ hại đến mức nào — dĩ nhiên ý tôi là tệ hại dưới góc độ y học ấy.",
+            "words_en": 39,
+            "words_vi": 56
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "We were all feeling seedy, and we were getting quite nervous about it. Harris said he felt such extraordinary fits of giddiness come over him at times, that he hardly knew what he was doing; and then George said that *he* had fits of giddiness too, and hardly knew what *he* was doing. With me, it was my liver that was out of order. I knew it was my liver that was out of order, because I had just been reading a patent liver-pill circular, in which were detailed the various symptoms by which a man could tell when his liver was out of order. I had them all.",
+            "vi": "Ai nấy đều thấy trong người uể oải rã rời, đến mức đâm ra lo sốt vó. Harris kể rằng thỉnh thoảng cậu ấy lại lên những cơn choáng váng kỳ lạ đến nỗi chẳng còn biết mình đang làm gì nữa. Thế là George cũng vội nhận ngay rằng chính cậu ấy cũng hay lên những cơn choáng váng hệt như thế, và cũng chẳng biết mình đang làm gì nốt. Riêng với tôi thì chắc chắn là lá gan đang trục trặc rồi. Tôi biết đích xác gan mình có vấn đề vì tôi vừa đọc xong một tờ rơi quảng cáo thuốc viên bổ gan. Tờ giấy ấy liệt kê tỉ mỉ đủ mọi triệu chứng giúp người ta nhận biết lá gan đang bất ổn, và tôi có không thiếu một triệu chứng nào.",
+            "words_en": 110,
+            "words_vi": 138
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "It is a most extraordinary thing, but I never read a patent medicine advertisement without being impelled to the conclusion that I am suffering from the particular disease therein dealt with in its most virulent form. The diagnosis seems in every case to correspond exactly with all the sensations that I have ever felt.",
+            "vi": "Kể cũng lạ lùng thật, chưa bao giờ tôi đọc một mẩu quảng cáo thuốc mà không đi thẳng tới kết luận rằng mình đang mắc chính căn bệnh trong đó. Đáng sợ hơn, lúc nào cũng phải là thể bệnh ác tính nhất mới khổ chứ. Mọi lời chẩn đoán trên mặt giấy bao giờ cũng khớp in hệt từng cảm giác mà tôi từng trải qua trong đời.",
+            "words_en": 54,
+            "words_vi": 70
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "I remember going to the British Museum one day to read up the treatment for some slight ailment of which I had a touch—hay fever, I fancy it was. I got down the book, and read all I came to read; and then, in an unthinking moment, I idly turned the leaves, and began to indolently study diseases, generally. I forget which was the first distemper I plunged into—some fearful, devastating scourge, I know—and, before I had glanced half down the list of \"premonitory symptoms,\" it was borne in upon me that I had fairly got it.",
+            "vi": "Tôi còn nhớ có một dạo mình ghé thư viện Bảo tàng Anh để tra cách chữa một chứng bệnh vặt mới chớm — hình như chỉ là hắt hơi sổ mũi mùa phấn hoa thôi. Tôi lấy quyển bách khoa y học trên giá xuống và đọc xong đúng phần cần tìm. Rồi trong một thoáng đãng trí chẳng nghĩ ngợi gì, tôi cứ thế lơ đễnh lật sang trang bên cạnh, thong thả đọc chơi về các chứng bệnh nói chung. Tôi quên mất căn bệnh đầu tiên mình đọc phải là bệnh gì, chỉ nhớ đó là một tai ương khủng khiếp và tàn khốc lắm. Mới liếc chưa tới nửa danh sách những dấu hiệu báo trước, tôi đã bàng hoàng nhận ra mình mắc chứng ấy rành rành rồi.",
+            "words_en": 100,
+            "words_vi": 133
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "I sat for awhile, frozen with horror; and then, in the listlessness of despair, I again turned over the pages. I came to typhoid fever—read the symptoms—discovered that I had typhoid fever, must have had it for months without knowing it—wondered what else I had got; turned up St. Vitus's Dance—found, as I expected, that I had that too,—began to get interested in my case, and determined to sift it to the bottom, and so started alphabetically—read up ague, and learnt that I was sickening for it, and that the acute stage would commence in about another fortnight. Bright's disease, I was relieved to find, I had only in a modified form, and, so far as that was concerned, I might live for years. Cholera I had, with severe complications; and diphtheria I seemed to have been born with. I plodded conscientiously through the twenty-six letters, and the only malady I could conclude I had not got was housemaid's knee.",
+            "vi": "Tôi ngồi chết lặng một hồi vì kinh hãi, rồi trong cơn tuyệt vọng rã rời, tôi lại lật tiếp sang những trang sau. Tôi chạm mặt bệnh thương hàn — đọc thử triệu chứng — phát hiện ra mình đang mắc thương hàn thật, hẳn phải ủ bệnh hàng mấy tháng trời rồi mà không hề hay biết. Đâm ra tò mò không biết trong người còn chứa thêm bệnh gì nữa, tôi giở tới chứng múa giật Thánh Vitus, và chẳng ngoài dự đoán, tôi cũng mắc luôn chứng ấy. Lúc này tôi bắt đầu thấy ca bệnh của mình hấp dẫn ra phết nên quyết tâm tra cứu cho ra nhẽ từ gốc tới ngọn. Tôi lật sách dò theo đúng thứ tự bảng chữ cái: đọc mục sốt rét cơn thì hay tin mình đang phát bệnh và giai đoạn cấp tính sẽ ập tới sau khoảng hai tuần nữa. Sang tới bệnh viêm thận Bright, tôi thở phào nhẹ nhõm khi thấy mình mới mắc ở thể nhẹ, riêng khoản này thì vẫn còn cầm cự được thêm ít năm. Bệnh tả thì tôi mắc kèm biến chứng nặng; còn bệnh bạch hầu xem chừng tôi đã mang sẵn từ thuở lọt lòng. Tôi cặm cụi dò hết sức nghiêm túc suốt hai mươi sáu chữ cái từ đầu đến cuối, và căn bệnh duy nhất tôi có thể kết luận mình chưa mắc phải là chứng sưng khớp gối của người lau sàn nhà.",
+            "words_en": 170,
+            "words_vi": 248
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "I felt rather hurt about this at first; it seemed somehow to be a sort of slight. Why hadn't I got housemaid's knee? Why this invidious reservation? After a while, however, less grasping feelings prevailed. I reflected that I had every other known malady in the pharmacology, and I grew less selfish, and determined to do without housemaid's knee. Gout, in its most malignant stage, it would appear, had seized me without my being aware of it; and zymosis I had evidently been suffering with from boyhood. There were no more diseases after zymosis, so I concluded there was nothing else the matter with me.",
+            "vi": "Thoạt đầu, tôi thấy hơi tự ái về chuyện này, cứ như thể mình vừa bị y học xem thường vậy. Tại sao tôi lại không được mắc chứng sưng khớp gối? Sao lại có sự chừa phần bất công thế kia chứ? Thế nhưng ngồi ngẫm một lúc, lòng tham lam trong tôi cũng dịu bớt. Tôi tự nhủ rằng một mình mình đã ôm trọn mọi chứng bệnh còn lại của ngành dược học rồi, thôi thì đừng ích kỷ nữa, tập sống thiếu chứng sưng khớp gối cũng đành. Bệnh gút ở giai đoạn hiểm độc nhất xem ra đã quật ngã tôi tự bao giờ mà tôi chẳng hay; còn chứng nhiễm khuẩn lên men rõ ràng đã đeo bám tôi từ thời niên thiếu. Sau mục chữ cái cuối cùng ấy thì hết sạch danh mục bệnh trong sách, nên tôi yên tâm kết luận rằng cơ thể mình không còn trục trặc gì thêm nữa.",
+            "words_en": 108,
+            "words_vi": 161
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "I sat and pondered. I thought what an interesting case I must be from a medical point of view, what an acquisition I should be to a class! Students would have no need to \"walk the hospitals,\" if they had me. I was a hospital in myself. All they need do would be to walk round me, and, after that, take their diploma.",
+            "vi": "Tôi ngồi trầm ngâm suy tư. Nghĩ mà xem, dưới góc nhìn y khoa thì tôi hẳn phải là một ca bệnh quý hiếm nhường nào, một báu vật thực sự cho bất kỳ giảng đường đại học y nào! Đám sinh viên y khoa sẽ chẳng cần phải vất vả đi thực tập hết bệnh viện này sang bệnh viện khác nữa nếu họ có tôi. Tự thân tôi đã là nguyên một cái bệnh viện di động rồi. Việc duy nhất họ cần làm là đi bộ một vòng quanh người tôi, thế rồi ung dung cầm bằng tốt nghiệp ra về.",
+            "words_en": 63,
+            "words_vi": 104
+          },
+          {
+            "type": "paragraph",
+            "index": 9,
+            "code_en": "P09",
+            "code_vi": "Đ09",
+            "en": "Then I wondered how long I had to live. I tried to examine myself. I felt my pulse. I could not at first feel any pulse at all. Then, all of a sudden, it seemed to start off. I pulled out my watch and timed it. I made it a hundred and forty-seven to the minute. I tried to feel my heart. I could not feel my heart. It had stopped beating. I have since been induced to come to the opinion that it must have been there all the time, and must have been beating, but I cannot account for it. I patted myself all over my front, from what I call my waist up to my head, and I went a bit round each side, and a little way up the back. But I could not feel or hear anything. I tried to look at my tongue. I stuck it out as far as ever it would go, and I shut one eye, and tried to examine it with the other. I could only see the tip, and the only thing that I could gain from that was to feel more certain than before that I had scarlet fever.",
+            "vi": "Rồi tôi tự hỏi không biết mình còn sống được bao lâu nữa. Tôi thử tự khám cho chính mình. Tôi bắt mạch cổ tay. Thoạt tiên chẳng thấy tăm hơi nhịp mạch nào cả. Rồi đùng một cái, mạch như thể bất thình lình phóng vọt đi. Tôi rút đồng hồ bỏ túi ra bấm giờ đếm thử. Tròn một trăm bốn mươi bảy nhịp một phút. Tôi đặt tay lên ngực tìm nhịp tim. Chẳng thấy tim đâu cả. Tim tôi ngừng đập mất rồi. Về sau ngẫm lại, tôi cũng bị thuyết phục rằng quả tim hẳn vẫn phải nằm nguyên trong lồng ngực suốt lúc ấy và vẫn phải đập đều, dù tôi chẳng tài nào giải thích nổi vì sao lúc đó không thấy. Tôi lấy tay vỗ khẽ khắp mặt trước ngực, từ chỗ tôi vẫn gọi là eo lên tới tận đầu, rồi lần sang hai bên mạng sườn và vòng lên một chút sau lưng. Vẫn chẳng nghe hay cảm thấy động tĩnh gì. Tôi thử tự soi lưỡi mình. Tôi thè lưỡi dài hết cỡ, nhắm tịt một mắt lại rồi cố lấy mắt kia liếc xuống xem. Khổ nỗi tôi chỉ nhìn thấy mỗi cái chóp lưỡi, và thu hoạch duy nhất từ nỗ lực ấy là củng cố thêm niềm tin chắc nịch rằng mình đã mắc thêm bệnh sốt tinh hồng nhiệt.",
+            "words_en": 202,
+            "words_vi": 234
+          },
+          {
+            "type": "paragraph",
+            "index": 10,
+            "code_en": "P10",
+            "code_vi": "Đ10",
+            "en": "I had walked into that reading-room a happy, healthy man. I crawled out a decrepit wreck.",
+            "vi": "Tôi đã sải bước vào phòng đọc sách ấy như một chàng trai khỏe mạnh, yêu đời. Lúc lê bước bò ra, tôi chỉ còn là một thân tàn ma dại.",
+            "words_en": 17,
+            "words_vi": 31
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 11,
+            "code_en": "P11",
+            "code_vi": "Đ11",
+            "en": "I went to my medical man. He is an old chum of mine, and feels my pulse, and looks at my tongue, and talks about the weather, all for nothing, when I fancy I'm ill; so I thought I would do him a good turn by going to him now. \"What a doctor wants,\" I said, \"is practice. He shall have me. He will get more practice out of me than out of seventeen hundred of your ordinary, commonplace patients, with only one or two diseases each.\" So I went straight up and saw him, and he said:",
+            "vi": "Tôi tìm thẳng tới bác sĩ riêng của mình. Cậu ấy vốn là bạn nối khố của tôi. Mỗi lần tôi tưởng tượng ra mình ốm, cậu ấy đều bắt mạch, xem lưỡi rồi tán chuyện thời tiết hoàn toàn miễn phí, nên tôi nghĩ bụng phen này ghé thăm chính là làm phước cho bạn. Tôi tự nhủ: \"Thứ một thầy thuốc cần nhất là cơ hội thực hành. Cậu ấy cứ việc thực hành trên người mình. Khám một mình mình thôi cũng bằng tích lũy kinh nghiệm trên một nghìn bảy trăm bệnh nhân xoàng xĩnh chỉ lèo tèo một hai bệnh ngoài kia.\" Thế là tôi leo thẳng lên phòng mạch gặp bạn, và cậu ấy hỏi:",
+            "words_en": 99,
+            "words_vi": 121
+          },
+          {
+            "type": "paragraph",
+            "index": 12,
+            "code_en": "P12",
+            "code_vi": "Đ12",
+            "en": "\"Well, what's the matter with you?\"",
+            "vi": "\"Nào, hôm nay ông bạn làm sao đấy?\"",
+            "words_en": 7,
+            "words_vi": 8
+          },
+          {
+            "type": "paragraph",
+            "index": 13,
+            "code_en": "P13",
+            "code_vi": "Đ13",
+            "en": "I said:",
+            "vi": "Tôi đáp:",
+            "words_en": 2,
+            "words_vi": 2
+          },
+          {
+            "type": "paragraph",
+            "index": 14,
+            "code_en": "P14",
+            "code_vi": "Đ14",
+            "en": "\"I will not take up your time, dear boy, with telling you what is the matter with me. Life is brief, and you might pass away before I had finished. But I will tell you what is *not* the matter with me. I have not got housemaid's knee. Why I have not got housemaid's knee, I cannot tell you; but the fact remains that I have not got it. Everything else, however, I *have* got.\"",
+            "vi": "\"Mình sẽ không làm mất thời giờ quý báu của cậu bằng cách kể lể xem mình mắc những bệnh gì đâu, bạn hiền ạ. Đời người ngắn ngủi lắm, khéo mình chưa kể xong thì cậu đã qua đời vì tuổi già rồi. Nhưng mình sẽ nói gọn cho cậu biết thứ duy nhất mình *không* mắc. Mình không bị sưng khớp gối của người lau sàn. Vì sao mình không bị sưng khớp gối thì mình chịu không giải thích nổi, nhưng sự thật là không có bệnh ấy. Còn lại mọi thứ bệnh khác trên đời thì mình *có* đủ cả.\"",
+            "words_en": 77,
+            "words_vi": 104
+          },
+          {
+            "type": "paragraph",
+            "index": 15,
+            "code_en": "P15",
+            "code_vi": "Đ15",
+            "en": "And I told him how I came to discover it all.",
+            "vi": "Rồi tôi kể đầu đuôi cho cậu ấy nghe làm thế nào tôi phát hiện ra ngần ấy bệnh tật trong thư viện.",
+            "words_en": 11,
+            "words_vi": 23
+          },
+          {
+            "type": "paragraph",
+            "index": 16,
+            "code_en": "P16",
+            "code_vi": "Đ16",
+            "en": "Then he opened me and looked down me, and clutched hold of my wrist, and then he hit me over the chest when I wasn't expecting it—a cowardly thing to do, I call it—and immediately afterwards butted me with the side of his head. After that, he sat down and wrote out a prescription, and folded it up and gave it me, and I put it in my pocket and went out.",
+            "vi": "Nghe xong, cậu ấy bảo tôi há miệng để nhìn sâu vào cổ họng rồi nắm chặt lấy cổ tay tôi. Đột nhiên cậu ấy gõ bốp một cú vào giữa ngực lúc tôi không phòng bị — đánh lén thế theo tôi là hèn hạ lắm. Ngay sau đó, cậu ấy lại ghé thái dương cụng thẳng vào ngực tôi để nghe tim phổi. Khám xét xong xuôi, cậu ấy ngồi xuống bàn hí hoáy kê một toa thuốc, gấp gọn trao tận tay tôi. Tôi đút mảnh giấy vào túi áo rồi cáo từ ra về.",
+            "words_en": 75,
+            "words_vi": 97
+          },
+          {
+            "type": "paragraph",
+            "index": 17,
+            "code_en": "P17",
+            "code_vi": "Đ17",
+            "en": "I did not open it. I took it to the nearest chemist's, and handed it in. The man read it, and then handed it back.",
+            "vi": "Tôi chẳng buồn mở toa thuốc ra xem. Tôi rảo bước tới hiệu thuốc gần nhất, chìa tờ giấy qua quầy. Ông dược sĩ mở ra đọc, rồi lặng lẽ đẩy trả lại cho tôi.",
+            "words_en": 26,
+            "words_vi": 35
+          },
+          {
+            "type": "paragraph",
+            "index": 18,
+            "code_en": "P18",
+            "code_vi": "Đ18",
+            "en": "He said he didn't keep it.",
+            "vi": "Ông ấy bảo tiệm của ông không trữ sẵn mặt hàng này.",
+            "words_en": 7,
+            "words_vi": 12
+          },
+          {
+            "type": "paragraph",
+            "index": 19,
+            "code_en": "P19",
+            "code_vi": "Đ19",
+            "en": "I said:",
+            "vi": "Tôi ngạc nhiên hỏi:",
+            "words_en": 2,
+            "words_vi": 4
+          },
+          {
+            "type": "paragraph",
+            "index": 20,
+            "code_en": "P20",
+            "code_vi": "Đ20",
+            "en": "\"You are a chemist?\"",
+            "vi": "\"Ông là dược sĩ cơ mà?\"",
+            "words_en": 4,
+            "words_vi": 6
+          },
+          {
+            "type": "paragraph",
+            "index": 21,
+            "code_en": "P21",
+            "code_vi": "Đ21",
+            "en": "He said:",
+            "vi": "Ông ấy điềm nhiên đáp:",
+            "words_en": 2,
+            "words_vi": 5
+          },
+          {
+            "type": "paragraph",
+            "index": 22,
+            "code_en": "P22",
+            "code_vi": "Đ22",
+            "en": "\"I am a chemist. If I was a co-operative stores and family hotel combined, I might be able to oblige you. Being only a chemist hampers me.\"",
+            "vi": "\"Vâng, tôi là dược sĩ. Giá như tôi là cửa hàng bách hóa tổng hợp kiêm luôn khách sạn gia đình thì may ra tôi mới chiều lòng quý khách được. Đằng này chỉ là một người bán thuốc đơn thuần nên đành chịu bó tay.\"",
+            "words_en": 28,
+            "words_vi": 46
+          },
+          {
+            "type": "paragraph",
+            "index": 23,
+            "code_en": "P23",
+            "code_vi": "Đ23",
+            "en": "I read the prescription. It ran:",
+            "vi": "Lúc ấy tôi mới mở tờ toa thuốc ra đọc. Trên giấy viết rõ rành rành:",
+            "words_en": 6,
+            "words_vi": 16
+          },
+          {
+            "type": "paragraph",
+            "index": 24,
+            "code_en": "P24",
+            "code_vi": "Đ24",
+            "en": "\"1 lb. beefsteak, with 1 pt. bitter beer every 6 hours. 1 ten-mile walk every morning. 1 bed at 11 sharp every night. And don't stuff up your head with things you don't understand.\"",
+            "vi": "\"Một cân Anh thịt bò bít tết kèm một cốc lớn bia đắng, dùng đều đặn cứ sáu tiếng một lần. Đi bộ mười dặm mỗi buổi sáng. Lên giường đi ngủ đúng mười một giờ mỗi tối. Và đừng có nhồi nhét vào đầu những thứ mà cậu chẳng hiểu gì sất.\"",
+            "words_en": 37,
+            "words_vi": 53
+          },
+          {
+            "type": "paragraph",
+            "index": 25,
+            "code_en": "P25",
+            "code_vi": "Đ25",
+            "en": "I followed the directions, with the happy result—speaking for myself—that my life was preserved, and is still going on.",
+            "vi": "Tôi làm theo đúng từng dòng chỉ dẫn ấy. Kết quả thật mỹ mãn đối với bản thân tôi, bởi mạng sống của tôi đã được bảo toàn và vẫn tiếp diễn tốt đẹp tới tận hôm nay.",
+            "words_en": 21,
+            "words_vi": 38
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 26,
+            "code_en": "P26",
+            "code_vi": "Đ26",
+            "en": "In the present instance, going back to the liver-pill circular, I had the symptoms, beyond all mistake, the chief among them being \"a general disinclination to work of any kind.\"",
+            "vi": "Quay trở lại buổi tối hôm ấy với tờ quảng cáo thuốc gan trong phòng, rõ ràng tôi có đủ mọi triệu chứng không trật đi đâu được. Trong đó, triệu chứng nổi bật nhất chính là \"cảm giác chán ghét toàn diện đối với bất kỳ công việc lao động nào\".",
+            "words_en": 31,
+            "words_vi": 52
+          },
+          {
+            "type": "paragraph",
+            "index": 27,
+            "code_en": "P27",
+            "code_vi": "Đ27",
+            "en": "What I suffer in that way no tongue can tell. From my earliest infancy I have been a martyr to it. As a boy, the disease hardly ever left me for a day. They did not know, then, that it was my liver. Medical science was in a far less advanced state than now, and they used to put it down to laziness.",
+            "vi": "Nỗi thống khổ tôi phải chịu đựng vì căn bệnh ấy quả thật không lời nào tả xiết. Ngay từ thuở còn nằm nôi, tôi đã là một kẻ tử đạo của chứng bệnh này rồi. Suốt những năm tháng thiếu thời, hầu như chẳng có lấy một ngày nào căn bệnh buông tha cho tôi. Khổ nỗi người lớn thời bấy giờ chưa biết đấy là tại lá gan của tôi. Nền y học thuở ấy còn lạc hậu xa so với bây giờ, nên người ta cứ quy hết cả cho tội lười biếng.",
+            "words_en": 63,
+            "words_vi": 96
+          },
+          {
+            "type": "paragraph",
+            "index": 28,
+            "code_en": "P28",
+            "code_vi": "Đ28",
+            "en": "\"Why, you skulking little devil, you,\" they would say, \"get up and do something for your living, can't you?\"—not knowing, of course, that I was ill.",
+            "vi": "\"Này cái thằng ranh trốn việc kia,\" mọi người thường quát lên như thế, \"dậy ngay mà làm lấy một việc gì cho ra hồn xem nào!\" — tất nhiên là bởi họ đâu có thấu hiểu rằng tôi đang lâm bệnh nặng.",
+            "words_en": 28,
+            "words_vi": 42
+          },
+          {
+            "type": "paragraph",
+            "index": 29,
+            "code_en": "P29",
+            "code_vi": "Đ29",
+            "en": "And they didn't give me pills; they gave me clumps on the side of the head. And, strange as it may appear, those clumps on the head often cured me—for the time being. I have known one clump on the head have more effect upon my liver, and make me feel more anxious to go straight away then and there, and do what was wanted to be done, without further loss of time, than a whole box of pills does now.",
+            "vi": "Và họ cũng chẳng cho tôi uống viên thuốc bổ gan nào sất; thứ họ ban cho tôi là những cái cốc đầu vào bên thái dương. Ấy thế mà lạ lùng thay, mấy cú cốc đầu ấy lại thường chữa khỏi bệnh cho tôi ngay tắp lự — ít nhất là khỏi tạm thời lúc đó. Tôi từng thấy chỉ một cái cốc đầu thôi mà công hiệu với lá gan của mình hơn hẳn cả hộp thuốc viên bây giờ. Nó khiến tôi bỗng dưng hăng hái đứng phắt dậy ngay tức khắc, đi thẳng tới làm cho xong việc được giao mà chẳng lần lữa thêm một giây nào nữa.",
+            "words_en": 83,
+            "words_vi": 112
+          },
+          {
+            "type": "paragraph",
+            "index": 30,
+            "code_en": "P30",
+            "code_vi": "Đ30",
+            "en": "You know, it often is so—those simple, old-fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+            "vi": "Nghĩ cho cùng ở đời vẫn thường như vậy — những phương thuốc dân dã cổ truyền đôi khi lại hiệu nghiệm gấp mấy lần đủ thứ dược phẩm bày trong tủ kính hiệu thuốc.",
+            "words_en": 20,
+            "words_vi": 34
+          },
+          {
+            "type": "paragraph",
+            "index": 31,
+            "code_en": "P31",
+            "code_vi": "Đ31",
+            "en": "We sat there for half-an-hour, describing to each other our maladies. I explained to George and William Harris how I felt when I got up in the morning, and William Harris told us how he felt when he went to bed; and George stood on the hearth-rug, and gave us a clever and powerful piece of acting, illustrative of how he felt in the night.",
+            "vi": "Ba đứa chúng tôi ngồi đồng suốt nửa tiếng đồng hồ chỉ để tả bệnh cho nhau nghe. Tôi giảng giải tỉ mỉ cho George và William Harris biết sáng ngủ dậy người tôi rệu rã thế nào. William Harris thuật lại cho chúng tôi nghe tối bước lên giường cậu ấy khổ sở ra sao. Còn George thì đứng hẳn lên tấm thảm trước lò sưởi, trổ tài diễn xuất vô cùng sinh động để minh họa cảnh nửa đêm cậu ấy vật vã thế nào.",
+            "words_en": 68,
+            "words_vi": 87
+          },
+          {
+            "type": "paragraph",
+            "index": 32,
+            "code_en": "P32",
+            "code_vi": "Đ32",
+            "en": "George *fancies* he is ill; but there's never anything really the matter with him, you know.",
+            "vi": "Thật ra George cứ *tưởng tượng* ra là mình ốm thế thôi; chứ cậu ấy thì có bao giờ mắc bệnh gì thật đâu, bạn biết đấy.",
+            "words_en": 17,
+            "words_vi": 27
+          },
+          {
+            "type": "paragraph",
+            "index": 33,
+            "code_en": "P33",
+            "code_vi": "Đ33",
+            "en": "At this point, Mrs. Poppets knocked at the door to know if we were ready for supper. We smiled sadly at one another, and said we supposed we had better try to swallow a bit. Harris said a little something in one's stomach often kept the disease in check; and Mrs. Poppets brought the tray in, and we drew up to the table, and toyed with a little steak and onions, and some rhubarb tart.",
+            "vi": "Đúng lúc cuộc hội chẩn đang hồi gay cấn thì bà chủ nhà Poppets gõ cửa hỏi xem chúng tôi đã muốn dọn bữa tối chưa. Ba đứa nhìn nhau mỉm cười buồn bã, bảo nhau thôi thì ráng nuốt tạm chút gì cho có lệ vậy. Harris nhận định rằng bỏ một chút thức ăn vào dạ dày đôi khi cũng giúp kìm hãm đà phát tác của bệnh tật. Thế là bà Poppets bưng khay đồ ăn vào; chúng tôi kéo ghế ngồi quanh bàn, uể oải nhấm nháp đôi chút thịt bít tết xào hành tây cùng mấy miếng bánh nướng nhân đại hoàng.",
+            "words_en": 76,
+            "words_vi": 107
+          },
+          {
+            "type": "paragraph",
+            "index": 34,
+            "code_en": "P34",
+            "code_vi": "Đ34",
+            "en": "I must have been very weak at the time; because I know, after the first half-hour or so, I seemed to take no interest whatever in my food—an unusual thing for me—and I didn't want any cheese.",
+            "vi": "Hẳn lúc ấy cơ thể tôi suy nhược dữ lắm. Bằng chứng là chỉ sau chừng nửa tiếng ăn không ngơi miệng, tôi bỗng chẳng còn thiết tha gì với đồ ăn nữa — chuyện cực kỳ hiếm gặp ở tôi — và thậm chí còn từ chối cả phô mai tráng miệng.",
+            "words_en": 41,
+            "words_vi": 51
+          },
+          {
+            "type": "paragraph",
+            "index": 35,
+            "code_en": "P35",
+            "code_vi": "Đ35",
+            "en": "This duty done, we refilled our glasses, lit our pipes, and resumed the discussion upon our state of health. What it was that was actually the matter with us, we none of us could be sure of; but the unanimous opinion was that it—whatever it was—had been brought on by overwork.",
+            "vi": "Hoàn thành xong nghĩa vụ ăn uống nặng nề ấy, chúng tôi rót đầy lại ly, châm tẩu thuốc và quay lại cuộc thảo luận nghiêm túc về tình trạng sức khỏe của cả nhóm. Rốt cuộc chúng tôi thực sự mắc bệnh gì thì chẳng ai dám chắc. Thế nhưng cả ba đều nhất trí tuyệt đối rằng căn bệnh ấy, dù là bệnh gì đi nữa, đích thị là hậu quả của việc lao lực làm việc quá sức.",
+            "words_en": 53,
+            "words_vi": 81
+          },
+          {
+            "type": "paragraph",
+            "index": 36,
+            "code_en": "P36",
+            "code_vi": "Đ36",
+            "en": "\"What we want is rest,\" said Harris.",
+            "vi": "\"Thứ chúng ta cần bây giờ là nghỉ ngơi,\" Harris phán.",
+            "words_en": 7,
+            "words_vi": 11
+          },
+          {
+            "type": "paragraph",
+            "index": 37,
+            "code_en": "P37",
+            "code_vi": "Đ37",
+            "en": "\"Rest and a complete change,\" said George. \"The overstrain upon our brains has produced a general depression throughout the system. Change of scene, and absence of the necessity for thought, will restore the mental equilibrium.\"",
+            "vi": "\"Nghỉ ngơi và thay đổi hoàn toàn môi trường sống,\" George tiếp lời. \"Sự căng thẳng quá tải dồn lên đại não đã gây ra trạng thái suy nhược chung trên toàn bộ hệ thống cơ thể. Việc thay đổi cảnh quan, cộng thêm sự vắng mặt hoàn toàn của nhu cầu phải động não suy nghĩ, sẽ khôi phục lại trạng thái cân bằng tinh thần cho chúng ta.\"",
+            "words_en": 35,
+            "words_vi": 70
+          },
+          {
+            "type": "paragraph",
+            "index": 38,
+            "code_en": "P38",
+            "code_vi": "Đ38",
+            "en": "George has a cousin, who is usually described in the charge-sheet as a medical student, so that he naturally has a somewhat family-physicianary way of putting things.",
+            "vi": "Số là George có một ông anh họ thường xuyên có tên trên biên bản đồn cảnh sát dưới chức danh sinh viên y khoa. Thành thử cách ăn nói của cậu ấy tự nhiên cũng mang đậm phong thái uyên bác của một vị bác sĩ gia đình như thế đấy.",
+            "words_en": 29,
+            "words_vi": 52
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-09T17:27:03.776Z",
+      "createdAt": "2026-12-09T17:27:03.776Z",
+      "updatedAt": "2026-12-09T17:27:03.776Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "VIII.1"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
     }
   ],
   "audioTracks": [
@@ -11301,6 +11754,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-09T17:27:01.029Z"
+    },
+    {
+      "id": "50fd6ed2-5f09-4a2e-addc-db18449d5425",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7453133,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T17:27:03.776Z"
+    },
+    {
+      "id": "8002f16a-dc66-4063-86f7-067040ff81bf",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-en-british-george",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_George_48kHz.mp3",
+      "durationSeconds": 708,
+      "fileSizeBytes": 5653176,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T17:27:03.776Z"
     }
   ],
   "illustrations": [
@@ -13966,10 +14443,22 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-09T17:27:00.948Z"
+      "lastUsedAt": "2026-12-09T17:27:03.694Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "48d8eda4-5873-4ebc-87bd-7acf4f4c01e2",
+      "timestamp": "2026-12-09T17:27:03.776Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "01",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
     {
       "id": "d209c626-c0f3-42d4-a8ad-e53c0c081306",
       "timestamp": "2026-12-09T17:27:01.029Z",
@@ -13984,7 +14473,8 @@
         "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
-      ]
+      ],
+      "cloudSynced": false
     },
     {
       "id": "b56ec59b-e431-46fd-935b-3725034af198",
@@ -14593,19 +15083,6 @@
       "warnings": [
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
-      "cloudSynced": true
-    },
-    {
-      "id": "f38acd20-0aef-4ccb-8269-00b24fa4e01f",
-      "timestamp": "2026-12-08T01:49:00.825Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "04e44d7b-ed38-4394-8667-09a70aff0f9a",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
-      "finalStatus": "published",
-      "actionType": "deleted",
-      "warnings": [],
       "cloudSynced": true
     }
   ]
