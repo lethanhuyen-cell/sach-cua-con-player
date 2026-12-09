@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T17:08:14.592Z",
+  "exportedAt": "2026-12-09T17:27:01.055Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10193,7 +10193,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T16:14:11.613Z",
       "createdAt": "2026-12-09T16:14:11.613Z",
-      "updatedAt": "2026-12-09T16:14:11.613Z",
+      "updatedAt": "2026-12-09T17:27:01.029Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -11243,30 +11243,6 @@
       "updatedAt": "2026-12-09T15:13:35.153Z"
     },
     {
-      "id": "c025b47a-a720-48a6-85b5-fc1489a81616",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 248,
-      "fileSizeBytes": 2109743,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T16:14:11.613Z"
-    },
-    {
-      "id": "c71d029e-e910-4cb7-8581-c71f5be7bbcc",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-en-british-george",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_George_48kHz.mp3",
-      "durationSeconds": 211,
-      "fileSizeBytes": 1741992,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T16:14:11.613Z"
-    },
-    {
       "id": "77e8e751-2b1c-4689-96e3-0b2eb70509d8",
       "episodeId": "37e21de5-5171-4ce9-a4eb-c62bf6929580",
       "voiceProfileId": "vp-male-tam-duc",
@@ -11301,6 +11277,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T17:08:14.573Z"
+    },
+    {
+      "id": "c025b47a-a720-48a6-85b5-fc1489a81616",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2109743,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T17:27:01.029Z"
+    },
+    {
+      "id": "c71d029e-e910-4cb7-8581-c71f5be7bbcc",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-en-british-george",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_George_48kHz.mp3",
+      "durationSeconds": 211,
+      "fileSizeBytes": 1741992,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-09T17:27:01.029Z"
     }
   ],
   "illustrations": [
@@ -13966,10 +13966,26 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-09T16:14:11.417Z"
+      "lastUsedAt": "2026-12-09T17:27:00.948Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "d209c626-c0f3-42d4-a8ad-e53c0c081306",
+      "timestamp": "2026-12-09T17:27:01.029Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "00",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
+      ]
+    },
     {
       "id": "b56ec59b-e431-46fd-935b-3725034af198",
       "timestamp": "2026-12-09T17:08:14.573Z",
@@ -13980,7 +13996,8 @@
       "title": "Vì Sao Bầu Trời Ban Ngày Xanh Biếc Nhưng Hoàng Hôn Lại Đỏ Rực?",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "aae48d87-e6a1-4d01-9879-3ccbe2486078",
@@ -14589,21 +14606,6 @@
       "finalStatus": "published",
       "actionType": "deleted",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3d221603-74ec-4033-8098-b9b4a70e9299",
-      "timestamp": "2026-12-08T00:54:24.883Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "04e44d7b-ed38-4394-8667-09a70aff0f9a",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
