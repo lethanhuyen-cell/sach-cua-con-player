@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-09T20:02:00.789Z",
+  "exportedAt": "2026-12-09T20:11:23.369Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11477,6 +11477,36 @@
         "cognitiveDensity": "balanced",
         "narrativeForm": "giai-ma-doi-thuong"
       }
+    },
+    {
+      "id": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
+      "bookId": "bc47d5a0-0f13-56db-b52a-2b08960767c3",
+      "partId": "ban-giao-huong-bon-ty-nam-part-01",
+      "episodeCode": "01",
+      "title": "Miệng Phun Thủy Nhiệt Đáy Biển — Nơi Những Tế Bào Đầu Tiên Thức Giấc",
+      "summary": "Sự sống đã bắt đầu như thế nào trong bóng tối ấm nóng dưới lòng đại dương nguyên thủy?",
+      "categoryTag": "Phần 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Miệng Phun Thủy Nhiệt Đáy Biển — Nơi Những Tế Bào Đầu Tiên Thức Giấc\n\nHai nghìn năm trăm mét dưới mặt sóng Thái Bình Dương, ánh nắng mặt trời đã tắt lịm từ lâu. Bao quanh quả cầu titan của tàu lặn Alvin chỉ còn khối nước tối đặc lạnh hai độ C. Áp suất nơi đáy vực ép nặng như có hơn hai trăm năm mươi kilôgam đè lên mỗi xăng-ti-mét vuông, nhỏ cỡ móng ngón tay út. Trong khoang cầu chật hẹp chỉ rộng nhỉnh hơn một sải tay người lớn, tiếng xung âm sonar ngân từng nhịp khẽ giữa bóng tối mênh mông.\n\nHôm ấy là ngày mười bảy tháng hai năm một nghìn chín trăm bảy mươi bảy, tại đới tách giãn Galápagos cách bờ biển đất liền Ecuador khoảng sáu trăm bốn mươi kilômét về phía tây. Trên mặt sóng, tàu nghiên cứu Knorr và tàu mẹ Lulu của Viện Hải dương học Woods Hole đang giữ vị trí giữa biển khơi. Còn dưới đáy sâu, phi công Jack Donnelly cùng hai nhà địa chất Jack Corliss và Tjeerd van Andel chăm chú nhìn qua ô cửa kính dày. Họ lặn xuống đây chỉ để tìm những vết nứt phun nước ấm trên nền đá bazan.\n\nSuốt nhiều thập niên của thế kỷ hai mươi, sách sinh học vẫn tin rằng thiếu ánh nắng thì không thể có hệ sinh thái trù phú. Dưới độ sâu hai cây số rưỡi, nguồn thức ăn duy nhất chỉ là chút bụi hữu cơ rơi thưa thớt từ tầng nước mặt. Ai nấy trong đoàn khảo sát đều chắc mẩm đáy vực trước mũi tàu chỉ là một hoang mạc đá đen tĩnh lặng.\n\nThế rồi qua ô cửa kính tròn, làn nước trước mũi tàu Alvin bỗng rung rinh như không khí trên mặt đường nhựa trưa hè. Nhiệt kế ngoài vỏ tàu nhích nhanh từ hai độ C lên tám độ, rồi mười lăm độ. Ngay lúc chùm đèn pha quét qua luồng nước ấm, cả ba người trong khoang cầu đều nín lặng.\n\nGiữa bóng đêm vĩnh cửu, từng bãi trai trắng khổng lồ to cỡ chiếc đĩa ăn lớn nằm chen chúc quanh khe đá ấm, xen lẫn cua trắng và tôm mù. Trong những chuyến lặn nối tiếp ngay sau đó cùng nhóm của Robert Ballard và John Edmond, đáy vực còn mở ra một cảnh tượng choáng ngợp hơn. Hàng trăm chiếc ống trắng muốt mọc thẳng đứng như rặng tre ngầm, nhiều ống vươn cao tới hai phẩy bốn mét, vượt quá đầu người. Từ đỉnh mỗi ống trắng xòe ra chùm tơ đỏ thẫm đung đưa mềm mại theo dòng nước ấm.\n\nKhi những mẫu giun ống Riftia được đưa lên boong tàu Knorr, giới sinh học lại đón thêm một bất ngờ lớn. Loài giun dài hơn hai mét ấy không hề có miệng, không có dạ dày và cũng không có ruột. Phần thân nằm trong chiếc ống trắng chỉ chứa một khối mô xốp nuôi hàng tỷ vi khuẩn tí hon.\n\nChùm tơ đỏ trên đầu giun hoạt động như lá phổi ngoài, thu gom khí oxy trong nước biển cùng khí hydro sunfua phun lên từ lòng đất. Dòng máu đỏ tươi chở hai thứ khí ấy xuống nuôi đàn vi khuẩn cộng sinh bên trong. Chẳng cần một tia nắng nào, vi khuẩn vẫn dùng năng lượng hóa học từ khoáng chất để ghép khí cacbonic thành dưỡng chất nuôi vật chủ. Đó là quá trình hóa tổng hợp ngay giữa lòng biển tối.\n\nPhát hiện dưới đáy vực Galápagos năm một nghìn chín trăm bảy mươi bảy đã đánh thức một câu hỏi sâu xa hơn nhiều. Hơn bốn tỷ năm trước, mặt đất sơ khai còn rực lửa thiên thạch và chưa có lấy một chiếc lá xanh đón nắng. Vậy những tế bào sống đầu tiên đã lấy năng lượng từ đâu để thức giấc giữa đại dương tối thẳm?\n\n***\n\nĐể tìm lời giải, kim đồng hồ địa chất phải quay ngược về hơn bốn phẩy hai tỷ năm trước, vào nửa cuối liên đại Hadean thuở Trái Đất còn non trẻ. Trên bầu trời chưa có mây trắng quen thuộc, Mặt Trăng hiện ra khổng lồ vì nằm gần hành tinh của chúng ta hơn ngày nay nhiều lần. Lực hút mạnh mẽ ấy kéo những con sóng thủy triều cao hàng chục mét quét qua các đảo đá núi lửa mới nguội.\n\nBầu khí quyển cổ hầu như chưa có oxy tự do, mà đặc quánh khí cacbonic, khí nitơ cùng hơi nước. Phía trên cao chưa có tầng ozone che chở, nên tia cực tím gay gắt dội thẳng xuống mặt biển, xen lẫn những trận mưa thiên thạch làm bốc hơi từng vùng nước rộng.\n\nTrước hải trình Galápagos, nhiều nhà khoa học từng nghĩ sự sống bắt đầu trong các vũng nước nông trên mặt đất khi bị sét đánh. Năm một nghìn chín trăm năm mươi ba, Stanley Miller và Harold Urey phóng tia lửa điện qua bình thủy tinh chứa hỗn hợp khí mô phỏng bầu trời cổ. Sau một tuần, thành bình đọng lại vài loại axit amin, những viên gạch rời tạo nên chất đạm.\n\nThế nhưng vài viên gạch rời trên bãi cát vẫn khác xa một ngôi nhà sống biết tự vận hành. Ngoài mặt nước cạn thuở sơ khai, tia sét vừa khâu được vài phân tử nhỏ thì bức xạ cực tím và thiên thạch đã bẻ gãy chúng. Mọi chuyện chẳng khác nào cố xếp tháp bài giấy giữa cơn giông ngoài sân trống.\n\nĐể những chuỗi phân tử mỏng manh yên ổn kết nối, mầm sống cần một mái che dày hàng cây số nước biển. Khối nước sâu chặn đứng tia cực tím từ bầu trời, trong khi nền đá bên dưới vẫn âm ỉ tỏa hơi ấm và khoáng chất.\n\nDẫu vậy, không phải mạch nước nóng nào dưới đáy biển cũng làm được chiếc nôi êm cho tế bào sơ khai. Hai năm sau chuyến lặn ở Galápagos, các nhà hải dương học tìm thấy dọc sống núi lửa ngầm những cột nước axit đen ngòm gọi là ống khói đen. Nước biển ở đó bị đá nóng chảy đun trực tiếp tới ba trăm năm mươi hoặc bốn trăm độ C.\n\nNếu thả vài ngọn rau non vào nồi áp suất đang hầm sục sôi, từng thớ lá mềm sẽ rữa nát ngay. Ở mức nhiệt gần bốn trăm độ C kèm độ axit gắt của ống khói đen, chuỗi RNA và lớp màng sơ khai cũng đứt gãy tức thì. Ống khói đen giống một lò rèn dữ dội hơn là chiếc nôi ấp ủ sự sống. Vậy dưới đáy đại dương cổ có nơi nào ấm dịu và bền bỉ hơn thế không?\n\n***\n\nMảnh ghép còn thiếu ấy bất ngờ lộ diện vào đêm mùng bốn tháng mười hai năm hai nghìn, giữa lòng Đại Tây Dương. Đoàn khảo sát của nhà địa chất biển Deborah Kelley đang thả dàn máy quay sâu Argo, chậm rãi quét qua khối núi ngầm Atlantis ở độ sâu từ bảy trăm năm mươi đến chín trăm mét. Khối núi này nằm tách xa trục dung nham núi lửa nên ai cũng nghĩ bên dưới chỉ toàn đá nguội. Chợt trên màn hình tàu nghiên cứu hiện ra những tòa tháp trắng ngà sừng sững như một thành quách cổ chìm dưới biển đêm.\n\nĐoàn thám hiểm đặt tên cho cánh đồng thủy nhiệt ấy là Lost City, nghĩa là Thành phố Đã mất. Nơi đây không phun khói đen, mà dựng lên hàng chục trụ đá vôi cacbonat trắng sáng. Ngọn tháp đồ sộ nhất mang tên Poseidon vươn cao hơn sáu mươi mét, tương đương tòa nhà hai mươi tầng. Từ các khe đá mịn trên đỉnh tháp, làn nước ấm trong veo khẽ lan vào biển lạnh.\n\nHơi ấm của Thành phố Đã mất sinh ra nhờ một phản ứng địa hóa âm thầm gọi là quá trình serpentin hóa. Khi đáy biển nứt nhẹ, nước thấm sâu xuống gặp tầng đá manti peridotit giàu sắt và magiê bên dưới. Phản ứng chậm rãi giữa nước và đá tự tỏa mức nhiệt êm dịu từ bốn mươi đến khoảng chín mươi độ C. Độ ấm ấy vừa vặn như chậu nước gừng ngâm chân ngày rét ngọt, hay làn suối khoáng nóng Bình Châu, Quang Hanh ở nước ta.\n\nDòng nước đi ra từ tầng đá sâu còn mang tính kiềm rõ rệt với độ pH từ chín đến mười một. Quan trọng hơn, khi nước tác dụng với lớp đá giàu sắt dưới lòng đất, phản ứng giải phóng dồi dào khí hydro phân tử và khí mêtan hòa tan. Trong hóa học của sự sống, khí hydro chính là nguồn nhiên liệu giàu điện tử bậc nhất.\n\nTừ manh mối ấy, các nhà khoa học Michael Russell, William Martin và John Baross đã hoàn thiện một trong những giả thuyết thuyết phục nhất hiện nay về nguồn gốc sự sống. Khi soi mẫu đá của miệng phun kiềm dưới kính hiển vi, họ thấy khối tháp tưởng chừng đặc cứng bên ngoài thực ra lại xốp rỗng hệt miếng bọt biển.\n\nRuột đá ấy chia thành hàng triệu ngăn nhỏ li ti nối thông nhau, nhiều hốc có vách mỏng chỉ cỡ vài phần mười sợi tóc. Khác với biển hiện đại, đại dương liên đại Hadean hơn bốn tỷ năm trước chưa có oxy nên hòa tan rất nhiều sắt và kim loại. Bởi vậy, những miệng phun kiềm dưới biển cổ đã kết tủa nên mê cung vách khoáng đính đầy vi tinh thể sắt, niken và lưu huỳnh.\n\nTheo giả thuyết này, chính mê cung đá xốp ấm áp đó đã tạo sẵn một nguồn năng lượng tự nhiên chạy bền bỉ suốt hàng triệu năm. Mỗi vách khoáng siêu mỏng ngăn đôi hai làn nước trái ngược nhau. Bên trong hốc đá là dòng nước kiềm ấm từ lòng đất, dồi dào khí hydro nhưng rất ít hạt điện tích dương proton. Bên ngoài vách đá lại là đại dương cổ giàu khí cacbonic, hơi chua nhẹ nên tập trung dày đặc hạt proton.\n\nSự chênh lệch ấy giống hệt một con đập tự nhiên ngăn mặt hồ cao nhiều hạt mang điện dương ở ngoài với lòng kênh thấp ở trong. Dòng hạt proton từ nước biển cổ cứ thế thấm qua vách khoáng mỏng vào hốc đá, như luồng nước quay chiếc guồng cối xay không mỏi. Ngay trên bề mặt xúc tác sắt, niken và lưu huỳnh, dòng chảy ấy tiếp sức để khí hydro trao điện tử cho khí cacbonic. Từng nguyên tử cacbon rời nhờ đó được khâu thành muối axetat, axit amin và những viên gạch hữu cơ đầu tiên.\n\n***\n\nTrong hàng triệu ngăn đá ấm từ bốn mươi đến chín mươi độ C, các phân tử mới sinh không bị sóng biển cuốn trôi loãng mất. Sự chênh lệch nhiệt dọc theo các khe hẹp giữ chúng lắng tụ đậm đặc như búp trà dưới đáy ấm sành. Khi mật độ đủ dày, những viên gạch nhỏ dần nối dài thành chuỗi RNA lưu giữ thông tin cùng các cụm chất đạm sơ khai.\n\nTheo thời gian, các phân tử chất béo lipid cũng tự sắp xếp thành lớp màng mỏng như bong bóng xà phòng lót dọc vách đá. Nhưng để rời nôi đá ra biển rộng, mầm sống phải tự mang theo được cơ chế tạo năng lượng của miệng phun. Bước ngoặt lớn nhất mở ra khi trên lớp màng mỏng ấy hình thành hai cỗ máy protein tí hon. Một cỗ máy đón dòng proton chảy qua để quay tuabin đúc ra phân tử năng lượng ATP. Cỗ máy còn lại chủ động bơm hạt proton ra ngoài màng, tái tạo đúng con đập chênh lệch của vách đá xưa.\n\nKhi tế bào nhỏ bé tự vận hành được cục pin proton trên màng của riêng mình, những cư dân đầu tiên đã tách khỏi vách đá mẹ để trôi ra đại dương. Từ cộng đồng vi sinh sơ khai quanh các miệng phun cổ ấy, một nhánh bền bỉ đã trở thành gốc rễ chung của muôn loài hôm nay. Giới khoa học gọi vị tổ tiên đó là LUCA, tổ tiên chung cuối cùng của mọi sinh vật tế bào trên Trái Đất.\n\nChân dung của LUCA vẫn in đậm trong mã di truyền của thế giới sinh vật hiện đại. Năm hai nghìn mười sáu, nhóm của Madeline Weiss và William Martin đối chiếu hàng triệu gen vi khuẩn cùng cổ khuẩn để tìm phần gia sản chung. Họ truy nguyên được ba trăm năm mươi lăm họ protein cốt lõi mang đậm dấu ấn của môi trường thủy nhiệt. Đến năm hai nghìn hai mươi tư, nhóm của Edmund Moody hiệu chuẩn đồng hồ phân tử với hóa thạch cổ, qua đó xác định LUCA đã sống từ khoảng bốn phẩy hai tỷ năm trước.\n\nCác công trình ấy cho thấy LUCA không phải tế bào đầu tiên nảy sinh lẻ loi từ hư không. Đó là một sinh vật nhân sơ đã khá hoàn chỉnh, chung sống giữa cả cộng đồng vi sinh sơ khai. Vị tổ tiên tí hon ấy sống kỵ khí trong bóng tối ấm và ăn khí hydro làm nguồn sống. Để ghép khí cacbonic thành cơ thể mình, LUCA vận hành chu trình hóa sinh Wood–Ljungdahl, gắn chặt với các cụm sắt, niken và lưu huỳnh giống hệt vách khoáng nơi đáy biển xưa.\n\n***\n\nBốn phẩy hai tỷ năm đã trôi qua từ thuở họ hàng của LUCA lặng lẽ nhân đôi bên những tháp đá ấm dưới vực sâu. Từ chiếc nôi thủy nhiệt ấy, hậu duệ của chúng tỏa đi khắp đại dương rồi từng bước vươn lên phủ xanh đất liền. Từ cọng lúa non ngoài đồng châu thổ, con thạch sùng trên tường vôi đến hạt sen thơm trong bếp ấm và chính cơ thể người, muôn loài đều chung một cội rễ biển sâu.\n\nCâu hỏi từng làm những nhà thám hiểm trong khoang tàu Alvin ngỡ ngàng năm một nghìn chín trăm bảy mươi bảy nay đã có lời giải sáng rõ. Sự sống nhiều khả năng không khởi đầu bằng tiếng sấm chói lòa trên mặt nước giông bão. Nó thức giấc thật êm trong bóng tối tĩnh lặng dưới đáy biển cổ, giữa những ngăn đá xốp giữ ấm từng chuỗi phân tử mỏng manh. Chính tại đó, dòng chảy bền bỉ của các hạt proton giữa hai làn nước đã thắp lên nhịp năng lượng đầu tiên.\n\nDi sản của miệng phun thủy nhiệt cổ xưa ấy vẫn hiện diện ngay trong căn phòng yên tĩnh tối nay. Khi ánh đèn đã dịu và đôi mắt khép lại sau một ngày dài, hàng chục nghìn tỷ tế bào trong cơ thể chúng ta vẫn lặng lẽ thức. Bên trong chúng, hàng triệu tỷ ty thể nhỏ bé vẫn âm thầm làm việc. Qua từng lớp màng siêu mỏng, ty thể đều đặn bơm các dòng hạt proton để quay những tuabin phân tử li ti. Nhờ vòng quay siêu nhỏ ấy, nguồn năng lượng ấm áp liên tục được đúc ra để giữ nhịp đập bình yên cho trái tim.\n\nMỗi hơi thở nhẹ nhàng trong đêm nay vì thế đang nối dài một dòng chảy chưa từng đứt quãng suốt hơn bốn tỷ năm. Dưới đáy sâu Thái Bình Dương và Đại Tây Dương giờ phút này, những tòa tháp đá vôi trắng vẫn lặng lẽ tỏa hơi ấm vào biển lạnh. Giữa lòng đại dương sâu thẳm và yên bình, chúng vẫn giữ nguyên ký ức về những căn phòng đá ấm đầu tiên của sự sống trên hành tinh này.",
+      "wordCount": 2683,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-09T20:11:23.356Z",
+      "createdAt": "2026-12-09T20:11:23.356Z",
+      "updatedAt": "2026-12-09T20:11:23.356Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "I",
+        "primaryLine": "I.3",
+        "secondaryLines": [
+          "I.2"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "lich-su-phat-kien"
+      }
     }
   ],
   "audioTracks": [
@@ -12607,6 +12637,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-09T20:02:00.768Z"
+    },
+    {
+      "id": "959be6f2-c043-454c-967d-c3f99ecd6425",
+      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ban-giao-huong-bon-ty-nam/01_BTSN_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 938,
+      "fileSizeBytes": 7843427,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-09T20:11:23.356Z"
     }
   ],
   "illustrations": [
@@ -15026,7 +15068,7 @@
       "tokenHash": "52730b8cf794850cb28f12a2f84f47653643450a84f485e8020ce1a45bafb207",
       "tokenPreview": "dms_ban-giao...c192",
       "createdAt": "2026-12-07T08:07:22.321Z",
-      "lastUsedAt": "2026-12-08T07:11:00.809Z"
+      "lastUsedAt": "2026-12-09T20:11:23.312Z"
     },
     {
       "id": "bfdb725d-5b94-4dec-8e34-920ca20b8503",
@@ -15283,6 +15325,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ea995f37-1cc9-4fc6-a4ca-2a4374bea4b5",
+      "timestamp": "2026-12-09T20:11:23.356Z",
+      "source": "cli",
+      "bookSlug": "ban-giao-huong-bon-ty-nam",
+      "episodeCode": "01",
+      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
+      "title": "Miệng Phun Thủy Nhiệt Đáy Biển — Nơi Những Tế Bào Đầu Tiên Thức Giấc",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
       "id": "857061b5-63ab-483e-b7c9-8d802d23a5d3",
       "timestamp": "2026-12-09T20:02:00.768Z",
       "source": "cli",
@@ -15292,7 +15346,8 @@
       "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "02813039-b4bc-4eec-b6bb-42c02850b60b",
@@ -15918,18 +15973,6 @@
       "actionType": "updated",
       "warnings": [],
       "cloudSynced": true
-    },
-    {
-      "id": "80b90ef9-fb9f-4172-a8fa-b6ec841425bf",
-      "timestamp": "2026-12-08T08:59:20.822Z",
-      "source": "cli",
-      "bookSlug": "mua-cay-thay-la-moi",
-      "episodeCode": "COVER",
-      "episodeId": "30cb3ada-026e-48b3-8aae-2ea95604f0c4",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Mùa Cây Thay Lá Mới",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
     }
   ]
 }
