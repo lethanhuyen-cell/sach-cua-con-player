@@ -59,34 +59,41 @@ function useEmagReveal() {
   return { ref, visible };
 }
 
-function EngravedCompassCrest() {
+function EngravedLibraryAstrolabe() {
   return (
     <span
       aria-hidden="true"
       style={{
         border: '1px solid var(--accent-warm)',
-        color: 'var(--accent-warm)'
+        color: 'var(--accent-warm)',
+        boxShadow: 'inset 0 0 0 3px transparent, inset 0 0 0 3.75px rgba(158, 123, 67, 0.22)'
       }}
-      className="w-10 h-10 sm:w-11 sm:h-11 rounded-full inline-flex items-center justify-center opacity-85"
+      className="w-12 h-12 sm:w-[52px] sm:h-[52px] rounded-full inline-flex items-center justify-center opacity-90"
     >
       <svg
-        width="20"
-        height="20"
+        width="23"
+        height="23"
         viewBox="0 0 24 24"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
         <path
-          d="M12 5.2C10.1 4.1 7.2 4 4.3 5V18.6C7.2 17.6 10.1 17.7 12 18.8M12 5.2C13.9 4.1 16.8 4 19.7 5V18.6C16.8 17.6 13.9 17.7 12 18.8M12 5.2V18.8"
+          d="M12 5.4C10.1 4.3 7.2 4.2 4.3 5.2V18.6C7.2 17.6 10.1 17.7 12 18.8M12 5.4C13.9 4.3 16.8 4.2 19.7 5.2V18.6C16.8 17.6 13.9 17.7 12 18.8M12 5.4V18.8"
           stroke="currentColor"
-          strokeWidth="1.3"
+          strokeWidth="1.25"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
-          d="M7.2 8.6H9.6M7.2 11.6H9.6M14.4 8.6H16.8M14.4 11.6H16.8"
+          d="M12 1.9V3.5M9.5 2.7L10.1 3.7M14.5 2.7L13.9 3.7"
           stroke="currentColor"
-          strokeWidth="1.2"
+          strokeWidth="1.15"
+          strokeLinecap="round"
+        />
+        <path
+          d="M7 9H9.5M7 12H9.5M14.5 9H17M14.5 12H17"
+          stroke="currentColor"
+          strokeWidth="1.15"
           strokeLinecap="round"
         />
       </svg>
@@ -94,19 +101,47 @@ function EngravedCompassCrest() {
   );
 }
 
-function CopperDiamondRule({ className = '' }: { className?: string }) {
+function BotanicalScrollRule({ className = '' }: { className?: string }) {
   return (
-    <div aria-hidden="true" className={`flex items-center justify-center gap-3 ${className}`}>
+    <div
+      aria-hidden="true"
+      className={`flex items-center justify-center gap-2.5 sm:gap-3.5 w-full ${className}`}
+    >
       <span
-        style={{ backgroundColor: 'var(--accent-warm)' }}
-        className="w-10 sm:w-12 h-[1px] block opacity-55"
+        style={{
+          background: 'linear-gradient(90deg, transparent 0%, var(--accent-warm) 100%)'
+        }}
+        className="flex-1 max-w-[74px] sm:max-w-[96px] h-[1px] opacity-55"
       />
-      <svg width="7" height="7" viewBox="0 0 8 8" fill="none">
-        <path d="M4 0.6L7.4 4L4 7.4L0.6 4L4 0.6Z" fill="var(--accent-warm)" />
+      <svg
+        width="44"
+        height="14"
+        viewBox="0 0 44 14"
+        fill="none"
+        style={{ color: 'var(--accent-warm)' }}
+        className="opacity-85 shrink-0"
+      >
+        <path
+          d="M2 7C9 7 13 3.2 17.5 3.2C20.2 3.2 21.2 5.2 22 7C22.8 8.8 23.8 10.8 26.5 10.8C31 10.8 35 7 42 7"
+          stroke="currentColor"
+          strokeWidth="1.05"
+          strokeLinecap="round"
+        />
+        <path
+          d="M22 2.4L24.4 7L22 11.6L19.6 7L22 2.4Z"
+          fill="currentColor"
+          fillOpacity="0.22"
+          stroke="currentColor"
+          strokeWidth="1"
+        />
+        <circle cx="9.5" cy="7" r="1.1" fill="currentColor" />
+        <circle cx="34.5" cy="7" r="1.1" fill="currentColor" />
       </svg>
       <span
-        style={{ backgroundColor: 'var(--accent-warm)' }}
-        className="w-10 sm:w-12 h-[1px] block opacity-55"
+        style={{
+          background: 'linear-gradient(90deg, var(--accent-warm) 0%, transparent 100%)'
+        }}
+        className="flex-1 max-w-[74px] sm:max-w-[96px] h-[1px] opacity-55"
       />
     </div>
   );
@@ -188,6 +223,20 @@ function TopSkyLineArt({ isNight }: { isNight: boolean }) {
           stroke={stroke}
           strokeWidth="0.9"
         />
+      </svg>
+      <svg
+        className="absolute top-6 left-[8%] w-4 h-4 opacity-[0.22]"
+        viewBox="0 0 24 24"
+        fill="none"
+      >
+        <path d="M12 2V22M2 12H22" stroke="var(--accent-warm)" strokeWidth="1.2" strokeLinecap="round" />
+      </svg>
+      <svg
+        className="absolute top-8 right-[10%] w-4 h-4 opacity-[0.22]"
+        viewBox="0 0 24 24"
+        fill="none"
+      >
+        <path d="M12 2V22M2 12H22" stroke="var(--accent-warm)" strokeWidth="1.2" strokeLinecap="round" />
       </svg>
     </div>
   );
@@ -325,14 +374,169 @@ function InlineEditorialLink({
       href={href}
       style={{
         color: 'var(--accent-warm-text)',
-        textDecorationColor: 'rgba(158, 123, 67, 0.38)'
+        textDecorationColor: 'rgba(158, 123, 67, 0.42)'
       }}
-      className={`underline underline-offset-[3px] decoration-[1px] hover:opacity-85 transition-opacity ${
+      className={`underline underline-offset-[3px] decoration-[1px] hover:opacity-80 transition-opacity ${
         italic ? 'italic' : 'font-medium'
       }`}
     >
       {children}
     </Link>
+  );
+}
+
+function SectionChapterHeader({
+  roman,
+  id,
+  title,
+  isNight
+}: {
+  roman: string;
+  id: string;
+  title: string;
+  isNight: boolean;
+}) {
+  return (
+    <div className="mb-4">
+      <div className="flex items-center gap-2.5 mb-2">
+        <span
+          aria-hidden="true"
+          style={{
+            color: 'var(--accent-warm-text)',
+            border: isNight
+              ? '1px solid rgba(212, 172, 110, 0.34)'
+              : '1px solid rgba(158, 123, 67, 0.34)',
+            backgroundColor: isNight
+              ? 'rgba(212, 172, 110, 0.08)'
+              : 'rgba(158, 123, 67, 0.07)'
+          }}
+          className="px-2 py-0.5 rounded-full text-[10px] font-semibold tracking-[0.18em] uppercase"
+        >
+          Phần {roman}
+        </span>
+        <span
+          aria-hidden="true"
+          style={{
+            background: isNight
+              ? 'linear-gradient(90deg, rgba(212, 172, 110, 0.28) 0%, transparent 100%)'
+              : 'linear-gradient(90deg, rgba(158, 123, 67, 0.28) 0%, transparent 100%)'
+          }}
+          className="flex-1 max-w-[140px] h-[1px]"
+        />
+      </div>
+      <h2
+        id={id}
+        style={{ color: 'var(--text-primary)' }}
+        className="font-masthead-display font-bold text-[20px] sm:text-[23px] leading-[1.42] tracking-tight"
+      >
+        {title}
+      </h2>
+    </div>
+  );
+}
+
+const EIGHT_SHELF_DOORS = [
+  { roman: 'I', label: 'Thiên nhiên & Vũ trụ', href: '/halls/thien-nhien-vu-tru' },
+  { roman: 'II', label: 'Dòng chảy Nhân loại', href: '/halls/dong-chay-nhan-loai' },
+  { roman: 'III', label: 'Thế giới Hôm nay', href: '/halls/the-gioi-hom-nay' },
+  { roman: 'IV', label: 'Hiểu mình & Trưởng thành', href: '/halls/hieu-minh-truong-thanh' },
+  { roman: 'V', label: 'Đời sống & Thực hành', href: '/halls/doi-song-thuc-hanh' },
+  { roman: 'VI', label: 'Tư duy & Triết học', href: '/halls/tu-duy-triet-hoc' },
+  { roman: 'VII', label: 'Văn chương & Nghệ thuật', href: '/halls/van-chuong-nghe-thuat' },
+  { roman: 'VIII', label: 'Giải trí & Kỳ thú', href: '/halls/giai-tri-ky-thu' }
+] as const;
+
+function AgeMilestoneIcon({ kind }: { kind: 'seed' | 'star' | 'compass' | 'hearth' }) {
+  if (kind === 'seed') {
+    return (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 20V11M12 11C12 7 8.5 4.5 4.5 5C4.5 9 7.5 11.5 12 11ZM12 13.5C12 9.8 15.3 7.3 19.5 7.8C19.2 11.6 16.2 13.8 12 13.5Z"
+          stroke="currentColor"
+          strokeWidth="1.4"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+  if (kind === 'star') {
+    return (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 3L14.3 9.2L20.8 10L15.8 14.2L17.3 20.6L12 17.2L6.7 20.6L8.2 14.2L3.2 10L9.7 9.2L12 3Z"
+          stroke="currentColor"
+          strokeWidth="1.35"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+  if (kind === 'compass') {
+    return (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="8.5" stroke="currentColor" strokeWidth="1.35" />
+        <path
+          d="M15.6 8.4L13.5 13.5L8.4 15.6L10.5 10.5L15.6 8.4Z"
+          stroke="currentColor"
+          strokeWidth="1.35"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+      <path
+        d="M12 6.5C10.2 5.4 7.4 5.3 4.5 6.3V18.3C7.4 17.3 10.2 17.4 12 18.5M12 6.5C13.8 5.4 16.6 5.3 19.5 6.3V18.3C16.6 17.3 13.8 17.4 12 18.5M12 6.5V18.5"
+        stroke="currentColor"
+        strokeWidth="1.35"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function RitualMedallionIcon({ kind }: { kind: 'door' | 'listen' | 'moon' }) {
+  if (kind === 'door') {
+    return (
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M6 20V9.5C6 6.2 8.7 3.5 12 3.5C15.3 3.5 18 6.2 18 9.5V20M4 20H20"
+          stroke="currentColor"
+          strokeWidth="1.35"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <circle cx="14.6" cy="12.5" r="0.9" fill="currentColor" />
+      </svg>
+    );
+  }
+  if (kind === 'listen') {
+    return (
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M4.5 13.5V12A7.5 7.5 0 0 1 19.5 12V13.5"
+          stroke="currentColor"
+          strokeWidth="1.35"
+          strokeLinecap="round"
+        />
+        <rect x="3.5" y="13" width="3.5" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.35" />
+        <rect x="17" y="13" width="3.5" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.35" />
+      </svg>
+    );
+  }
+  return (
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+      <path
+        d="M19.5 14.5A7.8 7.8 0 0 1 9.5 4.5A7.8 7.8 0 1 0 19.5 14.5Z"
+        stroke="currentColor"
+        strokeWidth="1.35"
+        strokeLinejoin="round"
+      />
+      <path d="M16.5 5.2V7.6M15.3 6.4H17.7" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" />
+    </svg>
   );
 }
 
@@ -375,8 +579,15 @@ export default function WhatIsInDreamHillPage() {
     : 'linear-gradient(180deg, #ECE5D5 0%, #F6F2E7 16%, #FAF7F0 56%, #F1EBDD 84%, #E3DEC9 100%)';
 
   const sectionBorder = isNight
-    ? '1px solid rgba(212, 172, 110, 0.16)'
-    : '1px solid rgba(158, 123, 67, 0.16)';
+    ? '1px solid rgba(212, 172, 110, 0.18)'
+    : '1px solid rgba(158, 123, 67, 0.18)';
+
+  const cardSurface = isNight ? 'rgba(26, 36, 30, 0.46)' : 'rgba(253, 251, 246, 0.56)';
+  const cardBorder = isNight
+    ? '1px solid rgba(212, 172, 110, 0.20)'
+    : '1px solid rgba(158, 123, 67, 0.20)';
+  const pillSurface = isNight ? 'rgba(28, 39, 32, 0.65)' : 'rgba(253, 251, 246, 0.78)';
+  const quoteRailColor = isNight ? 'rgba(212, 172, 110, 0.40)' : 'rgba(158, 123, 67, 0.44)';
 
   return (
     <div className="flex-1 flex flex-col">
@@ -495,6 +706,9 @@ export default function WhatIsInDreamHillPage() {
         />
       </div>
 
+      {/* ====================================================================
+          UNIFIED ATMOSPHERIC BROADSIDE CANVAS
+         ==================================================================== */}
       <div
         style={{ background: unifiedCanvasBackground }}
         className="relative flex-1 overflow-hidden flex flex-col justify-between transition-colors duration-300"
@@ -504,108 +718,142 @@ export default function WhatIsInDreamHillPage() {
 
         <article
           aria-labelledby="guide-title"
-          className="relative z-10 w-full max-w-[760px] mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-6"
+          className="relative z-10 w-full max-w-[780px] mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-6"
         >
           <div
             ref={sheetReveal.ref}
-            className={`broadside-sheet relative rounded-[12px] px-6 py-8 sm:px-14 sm:py-14 md:px-[72px] md:py-16 emag-reveal ${
+            className={`broadside-sheet relative rounded-[12px] px-5 py-8 sm:px-14 sm:py-14 md:px-[68px] md:py-16 emag-reveal ${
               sheetReveal.visible ? 'is-visible' : ''
             }`}
           >
             <BroadsideCornerMarks />
 
-            {/* Subtle back link to the letter */}
-            <div className="mb-5">
+            {/* Top Editorial Navigation Bar: Return to Letter + Quick Anchor Index */}
+            <div
+              style={{ borderBottom: sectionBorder }}
+              className="pb-3.5 mb-7 flex flex-wrap items-center justify-between gap-2"
+            >
               <Link
                 href="/gioi-thieu"
                 style={{ color: 'var(--accent-warm-text)' }}
                 className="inline-flex items-center gap-1 text-xs font-medium hover:underline underline-offset-4"
               >
-                <ChevronLeftIcon size={13} strokeWidth={1.8} />
+                <ChevronLeftIcon size={13} strokeWidth={1.85} />
                 <span>Lá thư từ Đồi Mơ</span>
               </Link>
+
+              <nav
+                aria-label="Mục lục nhanh trên trang"
+                className="flex flex-wrap items-center gap-1.5 text-[11px]"
+              >
+                <a
+                  href="#guide-sec-1"
+                  style={{ color: 'var(--text-secondary)' }}
+                  className="hover:underline underline-offset-4"
+                >
+                  I · Tám kệ sách
+                </a>
+                <span aria-hidden="true" style={{ color: 'var(--border-hairline)' }}>
+                  ·
+                </span>
+                <a
+                  href="#guide-sec-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                  className="hover:underline underline-offset-4"
+                >
+                  II · Độ tuổi
+                </a>
+                <span aria-hidden="true" style={{ color: 'var(--border-hairline)' }}>
+                  ·
+                </span>
+                <a
+                  href="#guide-sec-3"
+                  style={{ color: 'var(--text-secondary)' }}
+                  className="hover:underline underline-offset-4"
+                >
+                  III · Nếp đọc – nghe
+                </a>
+              </nav>
             </div>
 
+            {/* Broadside Masthead */}
             <header className="flex flex-col items-center text-center">
-              <EngravedCompassCrest />
+              <EngravedLibraryAstrolabe />
               <p
                 style={{ color: 'var(--accent-warm-text)' }}
-                className="vn-eyebrow tracking-[0.17em] mt-3"
+                className="vn-eyebrow tracking-[0.17em] mt-3.5"
               >
                 KHÔNG GIAN THƯ PHÒNG · DREAM HILL LIBRARY
               </p>
               <h1
                 id="guide-title"
                 style={{ color: 'var(--text-primary)' }}
-                className="font-masthead-display font-bold text-[26px] sm:text-[34px] md:text-[38px] leading-[1.34] mt-2.5 tracking-tight"
+                className="font-masthead-display font-bold text-[27px] sm:text-[35px] md:text-[39px] leading-[1.34] mt-2 tracking-tight"
               >
                 Đồi Mơ có gì?
               </h1>
               <p
                 style={{ color: 'var(--text-secondary)' }}
-                className="font-editorial italic text-[15px] sm:text-[16.5px] leading-[1.72] max-w-[520px] mt-2.5"
+                className="font-editorial italic text-[15px] sm:text-[16.8px] leading-[1.76] max-w-[530px] mt-2.5"
               >
                 Bức tranh khái quát về thế giới tri thức trong tám kệ sách, hành trình đồng hành
                 cùng từng độ tuổi và nếp đọc – nghe văn minh mỗi tối tại Đồi Mơ.
               </p>
-              <CopperDiamondRule className="mt-4 mb-8" />
+              <BotanicalScrollRule className="mt-5 mb-8" />
             </header>
 
             <div
               style={{ color: 'var(--text-primary)' }}
-              className="max-w-[590px] mx-auto story-prose text-[15.6px] sm:text-[16.8px] leading-[1.9] sm:leading-[1.94]"
+              className="max-w-[610px] mx-auto story-prose text-[15.5px] sm:text-[16.8px] leading-[1.9] sm:leading-[1.94]"
             >
-              {/* SECTION I */}
-              <section aria-labelledby="guide-sec-1">
-                <h2
+              {/* ============================================================
+                  SECTION I — TẦM NHÌN BAO QUÁT TRONG TÁM KỆ SÁCH
+                 ============================================================ */}
+              <section aria-labelledby="guide-sec-1" className="scroll-mt-24">
+                <SectionChapterHeader
+                  roman="I"
                   id="guide-sec-1"
-                  style={{ color: 'var(--accent-warm-text)' }}
-                  className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
-                >
-                  1. Tầm nhìn bao quát trong tám kệ sách
-                </h2>
+                  title="Tầm nhìn bao quát trong tám kệ sách"
+                  isNight={isNight}
+                />
 
-                <p>
-                  Đồi Mơ không được làm ra như một kho truyện kể ngẫu nhiên, mà được quy hoạch thành
-                  một chỉnh thể tri thức và tâm hồn toàn diện — bao quát những nền tảng cốt lõi mà
-                  một con người cần bồi đắp từ thuở thiếu thời đến khi trưởng thành. Bước qua Không
-                  gian chung vào <InlineEditorialLink href="/cabinets">Tủ sách</InlineEditorialLink>
-                  , bạn đọc sẽ đi qua tám kệ sách lớn:{' '}
-                  <InlineEditorialLink href="/halls/thien-nhien-vu-tru">
-                    Thiên nhiên &amp; Vũ trụ
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/dong-chay-nhan-loai">
-                    Dòng chảy Nhân loại
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/the-gioi-hom-nay">
-                    Thế giới Hôm nay
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/hieu-minh-truong-thanh">
-                    Hiểu mình &amp; Trưởng thành
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/doi-song-thuc-hanh">
-                    Đời sống &amp; Thực hành
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/tu-duy-triet-hoc">
-                    Tư duy &amp; Triết học
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/van-chuong-nghe-thuat">
-                    Văn chương &amp; Nghệ thuật
-                  </InlineEditorialLink>{' '}
-                  và{' '}
-                  <InlineEditorialLink href="/halls/giai-tri-ky-thu">
-                    Giải trí &amp; Kỳ thú
-                  </InlineEditorialLink>
-                  .
+                <p className="letter-drop-cap">Đồi Mơ không được làm ra như một kho truyện kể ngẫu nhiên, mà được quy hoạch thành một chỉnh thể tri thức và tâm hồn toàn diện — bao quát những nền tảng cốt lõi mà một con người cần bồi đắp từ thuở thiếu thời đến khi trưởng thành. Bước qua Không gian chung vào{' '}
+                  <InlineEditorialLink href="/cabinets">Tủ sách</InlineEditorialLink>, bạn đọc sẽ đi
+                  qua tám kệ sách lớn:
                 </p>
 
-                <p className="mt-4">
+                {/* Tactile 8-Shelf Bookplate Grid — exact 8 shelf names as clickable copperplate doorways */}
+                <div className="my-5 grid grid-cols-1 sm:grid-cols-2 gap-2 not-italic font-sans">
+                  {EIGHT_SHELF_DOORS.map((shelf) => (
+                    <Link
+                      key={shelf.href}
+                      href={shelf.href}
+                      style={{
+                        backgroundColor: pillSurface,
+                        border: cardBorder,
+                        color: 'var(--text-primary)'
+                      }}
+                      className="group h-10 px-3.5 rounded-[8px] flex items-center justify-between gap-2 transition hover:brightness-[1.02] active:scale-[0.99]"
+                    >
+                      <span className="inline-flex items-center gap-2 min-w-0">
+                        <span
+                          style={{ color: 'var(--accent-warm-text)' }}
+                          className="font-masthead-display font-bold text-[11px] tracking-wider w-7 shrink-0"
+                        >
+                          {shelf.roman}.
+                        </span>
+                        <span className="text-[13.5px] font-medium truncate">{shelf.label}</span>
+                      </span>
+                      <ChevronRightIcon
+                        size={13}
+                        strokeWidth={1.75}
+                        className="shrink-0 opacity-45 group-hover:opacity-90 group-hover:translate-x-0.5 transition-all"
+                      />
+                    </Link>
+                  ))}
+                </div>
+
+                <p>
                   Ở đó, những bộ sách nguyên bản được Đồi Mơ biên khảo nghiêm cẩn đứng cạnh những
                   tác phẩm kinh điển của Việt Nam và thế giới — đặt cội nguồn văn hóa Đất Việt
                   trong cuộc đối thoại rộng mở với tinh hoa nhân loại, trong đó một số tác phẩm nước
@@ -615,28 +863,59 @@ export default function WhatIsInDreamHillPage() {
                   mỹ cảm, không giật gân hù dọa và không giáo điều áp đặt.
                 </p>
 
-                <p className="mt-4">
-                  Đồi Mơ là một thư viện sống được chăm chút bền bỉ qua từng ngày: các tập thu âm
-                  mới liên tục sáng đèn tại góc{' '}
-                  <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>,
-                  còn những bộ sách ghi dòng nhỏ <em>“Đang biên tập”</em> vẫn đang được đội ngũ gọt
-                  giũa từng trang viết, bức tranh và nhịp đọc trước khi lần lượt ra mắt.
-                </p>
+                {/* Living Library Callout Band */}
+                <div
+                  style={{
+                    backgroundColor: cardSurface,
+                    border: cardBorder
+                  }}
+                  className="mt-5 rounded-[10px] px-4 py-3.5 sm:px-5 sm:py-4 text-[14.8px] sm:text-[15.6px] leading-[1.82]"
+                >
+                  <p className="m-0">
+                    Đồi Mơ là một thư viện sống được chăm chút bền bỉ qua từng ngày: các tập thu âm
+                    mới liên tục sáng đèn tại góc{' '}
+                    <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>,
+                    còn những bộ sách ghi dòng nhỏ <em>“Đang biên tập”</em> vẫn đang được đội ngũ
+                    gọt giũa từng trang viết, bức tranh và nhịp đọc trước khi lần lượt ra mắt.
+                  </p>
+                </div>
               </section>
 
-              {/* SECTION II */}
-              <section
-                aria-labelledby="guide-sec-2"
-                style={{ borderTop: sectionBorder }}
-                className="mt-8 pt-7"
+              {/* Delicate Whisper Butterfly Divider */}
+              <div
+                aria-hidden="true"
+                className="my-8 flex items-center justify-center gap-3 select-none pointer-events-none"
               >
-                <h2
+                <span
+                  style={{
+                    background: 'linear-gradient(90deg, transparent 0%, var(--accent-warm) 100%)'
+                  }}
+                  className="w-16 sm:w-24 h-[1px] opacity-35"
+                />
+                <img
+                  src="/images/home/about-spot-butterfly.webp"
+                  alt=""
+                  decoding="async"
+                  className="spot-watercolor w-[25px] sm:w-[28px] h-auto block -rotate-[8deg]"
+                />
+                <span
+                  style={{
+                    background: 'linear-gradient(90deg, var(--accent-warm) 0%, transparent 100%)'
+                  }}
+                  className="w-16 sm:w-24 h-[1px] opacity-35"
+                />
+              </div>
+
+              {/* ============================================================
+                  SECTION II — HÀNH TRÌNH CHO TỪNG ĐỘ TUỔI TRÊN CÙNG MỘT NGỌN ĐỒI
+                 ============================================================ */}
+              <section aria-labelledby="guide-sec-2" className="scroll-mt-24">
+                <SectionChapterHeader
+                  roman="II"
                   id="guide-sec-2"
-                  style={{ color: 'var(--accent-warm-text)' }}
-                  className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
-                >
-                  2. Hành trình cho từng độ tuổi trên cùng một ngọn đồi
-                </h2>
+                  title="Hành trình cho từng độ tuổi trên cùng một ngọn đồi"
+                  isNight={isNight}
+                />
 
                 <p>
                   Đồng hành suốt quãng đời từ tuổi thơ bước sang niên thiếu và mở rộng tự nhiên tới
@@ -645,138 +924,298 @@ export default function WhatIsInDreamHillPage() {
                   trong ô <em>Tìm kiếm</em> ở góc trên):
                 </p>
 
-                <p className="mt-4">
-                  <strong>6–10 tuổi (Khởi mở tuổi thơ):</strong> Nuôi dưỡng trí tò mò đầu đời qua
-                  đồng thoại sinh học, chuyện kể căn bếp ấm áp và bốn mùa quê hương gần gũi như{' '}
-                  <InlineEditorialLink href="/books/lim-va-me-vacci" italic>
-                    Lim và Vacci trong thế giới diệu kỳ
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/tieu-hat-de-thich-an-vung" italic>
-                    Tiểu Hạt Dẻ Thích Ăn Vụng
-                  </InlineEditorialLink>{' '}
-                  hay{' '}
-                  <InlineEditorialLink href="/books/den-long-ke-chuyen-dat-viet" italic>
-                    Đèn Lồng Kể Chuyện Đất Việt
-                  </InlineEditorialLink>
-                  .
-                </p>
+                {/* Vertical Copper-Thread Growth Timeline */}
+                <div className="relative mt-6 pl-4 sm:pl-6 space-y-3.5">
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      background: isNight
+                        ? 'linear-gradient(180deg, rgba(212,172,110,0.45) 0%, rgba(212,172,110,0.22) 85%, transparent 100%)'
+                        : 'linear-gradient(180deg, rgba(158,123,67,0.45) 0%, rgba(158,123,67,0.22) 85%, transparent 100%)'
+                    }}
+                    className="absolute left-[5px] sm:left-[7px] top-3 bottom-3 w-[1px]"
+                  />
 
-                <p className="mt-3.5">
-                  <strong>9–14 tuổi (Tò mò và khám phá):</strong> Mở rộng chân trời ra bầu trời sao,
-                  lịch sử dân tộc, chiều sâu tiếng Việt, những biến chuyển đầu tiên của tuổi đang
-                  lớn và các cuộc phiêu lưu kinh điển qua{' '}
-                  <InlineEditorialLink href="/books/nhung-ngon-den-ben-kia-bau-troi" italic>
-                    Những Ngọn Đèn Bên Kia Bầu Trời
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/mua-cay-thay-la-moi" italic>
-                    Mùa Cây Thay Lá Mới
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/hat-giong-trong-tung-tieng-noi" italic>
-                    Hạt Giống Trong Từng Tiếng Nói
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/la-co-theu-sau-chu-vang" italic>
-                    Lá Cờ Thêu Sáu Chữ Vàng
-                  </InlineEditorialLink>{' '}
-                  hay{' '}
-                  <InlineEditorialLink href="/books/hai-van-dam-duoi-day-bien" italic>
-                    Hai Vạn Dặm Dưới Đáy Biển
-                  </InlineEditorialLink>
-                  .
-                </p>
+                  {/* Age Band 1: 6–10 tuổi */}
+                  <div
+                    style={{ backgroundColor: cardSurface, border: cardBorder }}
+                    className="relative rounded-[10px] p-4 sm:p-5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1.5px solid var(--accent-warm)'
+                      }}
+                      className="absolute -left-[15px] sm:-left-[21px] top-5 w-2.5 h-2.5 rounded-full"
+                    />
+                    <div className="flex items-start justify-between gap-2 mb-1.5">
+                      <div
+                        style={{ color: 'var(--accent-warm-text)' }}
+                        className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase"
+                      >
+                        <AgeMilestoneIcon kind="seed" />
+                        <span>6–10 tuổi · Khởi mở tuổi thơ</span>
+                      </div>
+                      <img
+                        src="/images/home/about-spot-lim-vacci.webp"
+                        alt=""
+                        aria-hidden="true"
+                        decoding="async"
+                        className="spot-watercolor w-[74px] sm:w-[86px] h-auto block -mt-2 -mr-1 shrink-0 select-none pointer-events-none"
+                      />
+                    </div>
+                    <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
+                      Nuôi dưỡng trí tò mò đầu đời qua đồng thoại sinh học, chuyện kể căn bếp ấm áp
+                      và bốn mùa quê hương gần gũi như{' '}
+                      <InlineEditorialLink href="/books/lim-va-me-vacci" italic>
+                        Lim và Vacci trong thế giới diệu kỳ
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/tieu-hat-de-thich-an-vung" italic>
+                        Tiểu Hạt Dẻ Thích Ăn Vụng
+                      </InlineEditorialLink>{' '}
+                      hay{' '}
+                      <InlineEditorialLink href="/books/den-long-ke-chuyen-dat-viet" italic>
+                        Đèn Lồng Kể Chuyện Đất Việt
+                      </InlineEditorialLink>
+                      .
+                    </p>
+                  </div>
 
-                <p className="mt-3.5">
-                  <strong>14–18 tuổi (Suy tư và hình thành chính kiến):</strong> Bước vào những cuộc
-                  đối thoại sâu sắc hơn về văn minh nhân loại, thế giới số, luật lệ xã hội, tư duy
-                  phản biện và triết học nhân sinh cùng{' '}
-                  <InlineEditorialLink href="/books/1001-chuyen-de-nghi" italic>
-                    1001 Chuyện Để Nghĩ
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/giai-ma-cac-nen-van-minh" italic>
-                    Giải Mã Các Nền Văn Minh
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/chiec-la-ban-giua-rung-thong-tin" italic>
-                    Chiếc La Bàn Giữa Rừng Thông Tin
-                  </InlineEditorialLink>{' '}
-                  hay{' '}
-                  <InlineEditorialLink href="/books/chiec-kinh-lup-cua-tri-oc" italic>
-                    Bẫy Tư Duy &amp; Ngụy Biện
-                  </InlineEditorialLink>
-                  .
-                </p>
+                  {/* Age Band 2: 9–14 tuổi */}
+                  <div
+                    style={{ backgroundColor: cardSurface, border: cardBorder }}
+                    className="relative rounded-[10px] p-4 sm:p-5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1.5px solid var(--accent-warm)'
+                      }}
+                      className="absolute -left-[15px] sm:-left-[21px] top-5 w-2.5 h-2.5 rounded-full"
+                    />
+                    <div
+                      style={{ color: 'var(--accent-warm-text)' }}
+                      className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
+                    >
+                      <AgeMilestoneIcon kind="star" />
+                      <span>9–14 tuổi · Tò mò và khám phá</span>
+                    </div>
+                    <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
+                      Mở rộng chân trời ra bầu trời sao, lịch sử dân tộc, chiều sâu tiếng Việt,
+                      những biến chuyển đầu tiên của tuổi đang lớn và các cuộc phiêu lưu kinh điển
+                      qua{' '}
+                      <InlineEditorialLink href="/books/nhung-ngon-den-ben-kia-bau-troi" italic>
+                        Những Ngọn Đèn Bên Kia Bầu Trời
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/mua-cay-thay-la-moi" italic>
+                        Mùa Cây Thay Lá Mới
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/hat-giong-trong-tung-tieng-noi" italic>
+                        Hạt Giống Trong Từng Tiếng Nói
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/la-co-theu-sau-chu-vang" italic>
+                        Lá Cờ Thêu Sáu Chữ Vàng
+                      </InlineEditorialLink>{' '}
+                      hay{' '}
+                      <InlineEditorialLink href="/books/hai-van-dam-duoi-day-bien" italic>
+                        Hai Vạn Dặm Dưới Đáy Biển
+                      </InlineEditorialLink>
+                      .
+                    </p>
+                  </div>
 
-                <p className="mt-3.5">
-                  <strong>Cha mẹ và người trưởng thành:</strong> Những trang văn chương kinh điển,
-                  huyền tích và khảo cứu văn hóa như{' '}
-                  <InlineEditorialLink href="/books/den-khuya-doc-truyen-kinh-dien" italic>
-                    Tuyển Tập Truyện Ngắn Kinh Điển
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/linh-nam-chich-quai" italic>
-                    Lĩnh Nam Chích Quái
-                  </InlineEditorialLink>{' '}
-                  hay{' '}
-                  <InlineEditorialLink href="/books/ba-ga-cung-thuyen" italic>
-                    Ba Gã Cùng Thuyền
-                  </InlineEditorialLink>{' '}
-                  luôn đủ chiều sâu để người lớn tìm thấy sự đồng điệu khi ngồi nghe cùng con hoặc
-                  tự giữ cho mình một khoảng tĩnh tại cuối ngày.
-                </p>
+                  {/* Age Band 3: 14–18 tuổi */}
+                  <div
+                    style={{ backgroundColor: cardSurface, border: cardBorder }}
+                    className="relative rounded-[10px] p-4 sm:p-5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1.5px solid var(--accent-warm)'
+                      }}
+                      className="absolute -left-[15px] sm:-left-[21px] top-5 w-2.5 h-2.5 rounded-full"
+                    />
+                    <div
+                      style={{ color: 'var(--accent-warm-text)' }}
+                      className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
+                    >
+                      <AgeMilestoneIcon kind="compass" />
+                      <span>14–18 tuổi · Suy tư và hình thành chính kiến</span>
+                    </div>
+                    <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
+                      Bước vào những cuộc đối thoại sâu sắc hơn về văn minh nhân loại, thế giới số,
+                      luật lệ xã hội, tư duy phản biện và triết học nhân sinh cùng{' '}
+                      <InlineEditorialLink href="/books/1001-chuyen-de-nghi" italic>
+                        1001 Chuyện Để Nghĩ
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/giai-ma-cac-nen-van-minh" italic>
+                        Giải Mã Các Nền Văn Minh
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/chiec-la-ban-giua-rung-thong-tin" italic>
+                        Chiếc La Bàn Giữa Rừng Thông Tin
+                      </InlineEditorialLink>{' '}
+                      hay{' '}
+                      <InlineEditorialLink href="/books/chiec-kinh-lup-cua-tri-oc" italic>
+                        Bẫy Tư Duy &amp; Ngụy Biện
+                      </InlineEditorialLink>
+                      .
+                    </p>
+                  </div>
+
+                  {/* Age Band 4: Cha mẹ và người trưởng thành */}
+                  <div
+                    style={{ backgroundColor: cardSurface, border: cardBorder }}
+                    className="relative rounded-[10px] p-4 sm:p-5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        backgroundColor: 'var(--bg-elevated)',
+                        border: '1.5px solid var(--accent-warm)'
+                      }}
+                      className="absolute -left-[15px] sm:-left-[21px] top-5 w-2.5 h-2.5 rounded-full"
+                    />
+                    <div
+                      style={{ color: 'var(--accent-warm-text)' }}
+                      className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
+                    >
+                      <AgeMilestoneIcon kind="hearth" />
+                      <span>Cha mẹ và người trưởng thành</span>
+                    </div>
+                    <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
+                      Những trang văn chương kinh điển, huyền tích và khảo cứu văn hóa như{' '}
+                      <InlineEditorialLink href="/books/den-khuya-doc-truyen-kinh-dien" italic>
+                        Tuyển Tập Truyện Ngắn Kinh Điển
+                      </InlineEditorialLink>
+                      ,{' '}
+                      <InlineEditorialLink href="/books/linh-nam-chich-quai" italic>
+                        Lĩnh Nam Chích Quái
+                      </InlineEditorialLink>{' '}
+                      hay{' '}
+                      <InlineEditorialLink href="/books/ba-ga-cung-thuyen" italic>
+                        Ba Gã Cùng Thuyền
+                      </InlineEditorialLink>{' '}
+                      luôn đủ chiều sâu để người lớn tìm thấy sự đồng điệu khi ngồi nghe cùng con
+                      hoặc tự giữ cho mình một khoảng tĩnh tại cuối ngày.
+                    </p>
+                  </div>
+                </div>
               </section>
 
-              {/* SECTION III */}
+              {/* ============================================================
+                  SECTION III — MỘT NẾP ĐỌC – NGHE VĂN MINH MỖI BUỔI TỐI
+                 ============================================================ */}
               <section
                 aria-labelledby="guide-sec-3"
                 style={{ borderTop: sectionBorder }}
-                className="mt-8 pt-7"
+                className="mt-9 pt-8 scroll-mt-24"
               >
-                <h2
+                <SectionChapterHeader
+                  roman="III"
                   id="guide-sec-3"
-                  style={{ color: 'var(--accent-warm-text)' }}
-                  className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
+                  title="Một nếp đọc – nghe văn minh mỗi buổi tối"
+                  isNight={isNight}
+                />
+
+                {/* Editorial Pull-Quote on Digital Civilization */}
+                <blockquote
+                  style={{
+                    borderLeft: `2px solid ${quoteRailColor}`,
+                    color: 'var(--text-primary)'
+                  }}
+                  className="my-4 pl-4 sm:pl-5 font-editorial italic text-[16px] sm:text-[17.5px] leading-[1.82]"
                 >
-                  3. Một nếp đọc – nghe văn minh mỗi buổi tối
-                </h2>
-
-                <p>
                   Giữa thời đại số luôn tìm cách giữ ánh nhìn trên màn hình càng lâu càng tốt, Đồi
-                  Mơ được chăm chút theo hướng ngược lại — đặt sự an yên, quyền riêng tư và giấc
-                  ngủ lành của bạn đọc lên trước hết:
-                </p>
+                  Mơ được chăm chút theo hướng ngược lại — đặt sự an yên, quyền riêng tư và giấc ngủ
+                  lành của bạn đọc lên trước hết:
+                </blockquote>
 
-                <p className="mt-4">
-                  <strong>Mở cửa tự do, không quảng cáo, tôn trọng sự riêng tư:</strong> Bạn và gia
-                  đình bước thẳng vào nghe mà không cần tạo tài khoản, không bị quảng cáo cắt ngang
-                  và không bị theo dõi dữ liệu cá nhân; thiết bị vẫn tự nhớ vị trí đang nghe dở
-                  cùng danh sách <em>Đã lưu</em> cho buổi tối hôm sau.
-                </p>
+                {/* 3 Civilized Evening Ritual Rows */}
+                <div className="mt-5 divide-y" style={{ borderColor: 'var(--border-hairline)' }}>
+                  <div className="py-4 flex items-start gap-3.5">
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        border: cardBorder,
+                        backgroundColor: pillSurface,
+                        color: 'var(--accent-warm-text)'
+                      }}
+                      className="w-9 h-9 rounded-full shrink-0 inline-flex items-center justify-center mt-0.5"
+                    >
+                      <RitualMedallionIcon kind="door" />
+                    </span>
+                    <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
+                      <strong>Mở cửa tự do, không quảng cáo, tôn trọng sự riêng tư:</strong> Bạn và
+                      gia đình bước thẳng vào nghe mà không cần tạo tài khoản, không bị quảng cáo
+                      cắt ngang và không bị theo dõi dữ liệu cá nhân; thiết bị vẫn tự nhớ vị trí
+                      đang nghe dở cùng danh sách <em>Đã lưu</em> cho buổi tối hôm sau.
+                    </p>
+                  </div>
 
-                <p className="mt-3.5">
-                  <strong>Nghe khi màn hình đã khép, hoặc đọc chậm như sách in:</strong> Chỉ một
-                  chạm phát từ Không gian chung hay mục lục bộ sách là bạn có thể tắt màn hình điện
-                  thoại để lắng nghe trọn vẹn; khi muốn tự đọc chậm rãi, mỗi tập đều có trang chữ
-                  liền mạch kèm tranh minh họa khổ dọc (và chuyển đổi linh hoạt Việt – Anh ở các
-                  tập song ngữ).
-                </p>
+                  <div
+                    style={{ borderTop: sectionBorder }}
+                    className="py-4 flex items-start gap-3.5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        border: cardBorder,
+                        backgroundColor: pillSurface,
+                        color: 'var(--accent-warm-text)'
+                      }}
+                      className="w-9 h-9 rounded-full shrink-0 inline-flex items-center justify-center mt-0.5"
+                    >
+                      <RitualMedallionIcon kind="listen" />
+                    </span>
+                    <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
+                      <strong>Nghe khi màn hình đã khép, hoặc đọc chậm như sách in:</strong> Chỉ một
+                      chạm phát từ Không gian chung hay mục lục bộ sách là bạn có thể tắt màn hình
+                      điện thoại để lắng nghe trọn vẹn; khi muốn tự đọc chậm rãi, mỗi tập đều có
+                      trang chữ liền mạch kèm tranh minh họa khổ dọc (và chuyển đổi linh hoạt Việt –
+                      Anh ở các tập song ngữ).
+                    </p>
+                  </div>
 
-                <p className="mt-3.5">
-                  <strong>Nhịp nghỉ vừa vặn và “Hết tập dừng êm”:</strong> Bạn có thể chọn chất
-                  giọng đọc hợp tai, điều chỉnh tốc độ, hẹn giờ tắt hoặc chọn trước vài tập bỏ vào{' '}
-                  <em>Giỏ sách tối nay</em>. Mặc định mỗi câu chuyện luôn khép lại trọn vẹn và tự
-                  dừng êm ái trong sắc <em>Đêm ấm</em> dịu mắt — đủ đầy cho một nghi thức tinh thần
-                  đẹp đẽ trước khi chìm vào giấc ngủ.
-                </p>
+                  <div
+                    style={{ borderTop: sectionBorder }}
+                    className="py-4 flex items-start gap-3.5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        border: cardBorder,
+                        backgroundColor: pillSurface,
+                        color: 'var(--accent-warm-text)'
+                      }}
+                      className="w-9 h-9 rounded-full shrink-0 inline-flex items-center justify-center mt-0.5"
+                    >
+                      <RitualMedallionIcon kind="moon" />
+                    </span>
+                    <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
+                      <strong>Nhịp nghỉ vừa vặn và “Hết tập dừng êm”:</strong> Bạn có thể chọn chất
+                      giọng đọc hợp tai, điều chỉnh tốc độ, hẹn giờ tắt hoặc chọn trước vài tập bỏ
+                      vào <em>Giỏ sách tối nay</em>. Mặc định mỗi câu chuyện luôn khép lại trọn vẹn
+                      và tự dừng êm ái trong sắc <em>Đêm ấm</em> dịu mắt — đủ đầy cho một nghi thức
+                      tinh thần đẹp đẽ trước khi chìm vào giấc ngủ.
+                    </p>
+                  </div>
+                </div>
               </section>
 
               {/* Footer Actions */}
               <div
                 style={{ borderTop: sectionBorder }}
-                className="mt-9 pt-6 flex flex-wrap items-center justify-center sm:justify-start gap-2.5 sm:gap-3"
+                className="mt-8 pt-6 flex flex-wrap items-center justify-center sm:justify-start gap-2.5 sm:gap-3 font-sans"
               >
                 <button
                   type="button"
