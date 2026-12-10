@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T04:09:31.037Z",
+  "exportedAt": "2026-12-10T05:08:44.128Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10228,7 +10228,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T16:14:11.613Z",
       "createdAt": "2026-12-09T16:14:11.613Z",
-      "updatedAt": "2026-12-09T19:46:14.171Z",
+      "updatedAt": "2026-12-10T05:08:44.110Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -12663,30 +12663,6 @@
       "updatedAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "13b7c6f1-7a15-4a83-9569-5d13db19f1f6",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 248,
-      "fileSizeBytes": 2109743,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T19:46:14.171Z"
-    },
-    {
-      "id": "f2eff006-a78c-4264-a499-1d8db6046195",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-en-british-emma",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_Emma_48kHz.mp3",
-      "durationSeconds": 179,
-      "fileSizeBytes": 1667448,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T19:46:14.171Z"
-    },
-    {
       "id": "c7eeb2dd-e038-4b22-b5d8-8a6b9b50c252",
       "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12877,6 +12853,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-10T04:09:31.027Z"
+    },
+    {
+      "id": "26c1bf1d-2783-4953-a64a-26b25c510f48",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2109743,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T05:08:44.110Z"
+    },
+    {
+      "id": "72280ae7-908f-4402-b6f3-2847f7fca6b9",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 179,
+      "fileSizeBytes": 1667448,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-10T05:08:44.110Z"
     }
   ],
   "illustrations": [
@@ -15620,10 +15620,26 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-09T19:53:36.629Z"
+      "lastUsedAt": "2026-12-10T05:08:44.064Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "821fb7a5-17b6-41b7-8a04-ce49f8189357",
+      "timestamp": "2026-12-10T05:08:44.110Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "00",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
+      ]
+    },
     {
       "id": "c5b92f8e-c74e-4674-a5d3-291969f762fb",
       "timestamp": "2026-12-10T04:09:31.027Z",
@@ -15636,7 +15652,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": false
     },
     {
       "id": "ea7c3a28-6b8b-46b9-9ea5-3d442c1c99de",
@@ -16277,18 +16294,6 @@
       "episodeCode": "COVER",
       "episodeId": "0cd1dccf-028a-5f67-ac32-086b17071d4b",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Thần Thoại & Sử Thi Thế Giới",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "69b40050-a71a-498f-8d9f-f0cae2027718",
-      "timestamp": "2026-12-08T11:04:25.937Z",
-      "source": "cli",
-      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
-      "episodeCode": "COVER",
-      "episodeId": "06188aaf-1e8d-4bf7-bef1-61a3b445610a",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thanh Âm, Sắc Màu & Nghệ Thuật Sống",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
