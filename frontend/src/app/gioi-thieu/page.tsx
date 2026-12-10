@@ -6,6 +6,7 @@ import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import {
   BasketIcon,
+  BookOpenIcon,
   BookmarkIcon,
   ChevronRightIcon,
   MoonIcon,
@@ -48,7 +49,7 @@ function useEmagReveal() {
           }
         }
       },
-      { threshold: 0.08 }
+      { threshold: 0.06 }
     );
 
     observer.observe(el);
@@ -66,11 +67,11 @@ function EngravedCrest() {
         border: '1px solid var(--accent-warm)',
         color: 'var(--accent-warm)'
       }}
-      className="w-11 h-11 rounded-full inline-flex items-center justify-center opacity-85"
+      className="w-10 h-10 sm:w-11 sm:h-11 rounded-full inline-flex items-center justify-center opacity-85"
     >
       <svg
-        width="22"
-        height="22"
+        width="21"
+        height="21"
         viewBox="0 0 24 24"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -103,24 +104,6 @@ function EngravedCrest() {
         />
       </svg>
     </span>
-  );
-}
-
-function CopperDiamondRule({ className = '' }: { className?: string }) {
-  return (
-    <div aria-hidden="true" className={`flex items-center justify-center gap-3 ${className}`}>
-      <span
-        style={{ backgroundColor: 'var(--accent-warm)' }}
-        className="w-10 sm:w-12 h-[1px] block opacity-55"
-      />
-      <svg width="7" height="7" viewBox="0 0 8 8" fill="none">
-        <path d="M4 0.6L7.4 4L4 7.4L0.6 4L4 0.6Z" fill="var(--accent-warm)" />
-      </svg>
-      <span
-        style={{ backgroundColor: 'var(--accent-warm)' }}
-        className="w-10 sm:w-12 h-[1px] block opacity-55"
-      />
-    </div>
   );
 }
 
@@ -264,7 +247,7 @@ function DreamHillMistyHorizon({ isNight }: { isNight: boolean }) {
   return (
     <div
       aria-hidden="true"
-      className="relative w-full h-[140px] sm:h-[185px] -mt-6 pointer-events-none select-none overflow-hidden"
+      className="relative w-full h-[136px] sm:h-[184px] -mt-5 sm:-mt-6 pointer-events-none select-none overflow-hidden"
     >
       {/* 4-Plane Atmospheric Misty Hills */}
       <svg
@@ -360,6 +343,97 @@ function DreamHillMistyHorizon({ isNight }: { isNight: boolean }) {
   );
 }
 
+function EngravedOakLantern({ isNight }: { isNight: boolean }) {
+  return (
+    <div
+      aria-hidden="true"
+      className="relative w-[54px] h-[68px] shrink-0 flex items-center justify-center -mb-1 select-none pointer-events-none"
+    >
+      <div
+        style={{
+          background: isNight
+            ? 'radial-gradient(circle, rgba(245, 212, 139, 0.72) 0%, rgba(245, 212, 139, 0.22) 55%, transparent 76%)'
+            : 'radial-gradient(circle, rgba(245, 212, 139, 0.56) 0%, rgba(245, 212, 139, 0.14) 52%, transparent 74%)'
+        }}
+        className="lantern-aura absolute w-11 h-11 top-[18px] left-[5px] rounded-full"
+      />
+      <svg width="54" height="68" viewBox="0 0 54 68" fill="none" className="relative z-10">
+        {/* Delicate oak twig arcing in from top-right */}
+        <path
+          d="M51 8C42 13 33 15 24 14.5"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.15"
+          strokeLinecap="round"
+        />
+        {/* Two tiny engraved oak leaves */}
+        <path
+          d="M36 14.2C38.5 9.5 44 8 46.5 11.2C44 13.8 39 14.8 36 14.2Z"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.05"
+          strokeLinejoin="round"
+          fill="rgba(158, 123, 67, 0.10)"
+        />
+        <path
+          d="M40 13.6C43 17 48 17.8 49.5 15.2C47.5 13 43 12.8 40 13.6Z"
+          stroke="var(--accent-warm)"
+          strokeWidth="1"
+          strokeLinejoin="round"
+          fill="rgba(158, 123, 67, 0.08)"
+        />
+        {/* Hanging brass ring & cord */}
+        <path
+          d="M26 14.5V22"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.1"
+          strokeLinecap="round"
+        />
+        <circle cx="26" cy="24.2" r="2.1" stroke="var(--accent-warm)" strokeWidth="1.1" />
+        {/* Lantern cap */}
+        <path
+          d="M26 26.3L16.5 32.5H35.5L26 26.3Z"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.15"
+          strokeLinejoin="round"
+          fill="rgba(212, 172, 110, 0.15)"
+        />
+        <path
+          d="M15 32.5H37"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.15"
+          strokeLinecap="round"
+        />
+        {/* Lantern glass body & ribs */}
+        <path
+          d="M17.5 32.5L19 52.5H33L34.5 32.5"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.15"
+          strokeLinejoin="round"
+          fill="rgba(245, 212, 139, 0.16)"
+        />
+        <path
+          d="M22.8 32.5L23.2 52.5M29.2 32.5L28.8 52.5"
+          stroke="var(--accent-warm)"
+          strokeWidth="0.95"
+        />
+        {/* Gentle candle flame */}
+        <path
+          d="M26 39.5C27.9 42.2 28.4 45.2 26 47.4C23.6 45.2 24.1 42.2 26 39.5Z"
+          fill="#F5D48B"
+          stroke="var(--accent-warm)"
+          strokeWidth="0.9"
+        />
+        {/* Base rim */}
+        <path
+          d="M17.5 52.5H34.5L32.5 55.2H19.5L17.5 52.5Z"
+          stroke="var(--accent-warm)"
+          strokeWidth="1.1"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </div>
+  );
+}
+
 export default function AboutDreamHillPage() {
   const {
     isNight,
@@ -397,6 +471,9 @@ export default function AboutDreamHillPage() {
   const unifiedCanvasBackground = isNight
     ? 'linear-gradient(180deg, #0D1410 0%, #121A15 18%, #141D17 58%, #17221B 84%, #0E1612 100%)'
     : 'linear-gradient(180deg, #ECE5D5 0%, #F6F2E7 16%, #FAF7F0 56%, #F1EBDD 84%, #E3DEC9 100%)';
+
+  const dividerTint = isNight ? 'rgba(212, 172, 110, 0.24)' : 'rgba(158, 123, 67, 0.28)';
+  const quoteRailColor = isNight ? 'rgba(212, 172, 110, 0.38)' : 'rgba(158, 123, 67, 0.42)';
 
   return (
     <div className="flex-1 flex flex-col">
@@ -525,14 +602,14 @@ export default function AboutDreamHillPage() {
         <CottonPaperGrain isNight={isNight} />
         <TopSkyLineArt isNight={isNight} />
 
-        {/* Single Unbroken Literary Stream */}
+        {/* Single Unbroken Literary Stream with Delicate Lim & Vacci Marginalia */}
         <article
           aria-labelledby="about-letter-title"
-          className="relative z-10 w-full max-w-[760px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-6"
+          className="relative z-10 w-full max-w-[760px] mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-6"
         >
           <div
             ref={sheetReveal.ref}
-            className={`broadside-sheet relative rounded-[12px] px-6 py-9 sm:px-14 sm:py-14 md:px-[76px] md:py-16 emag-reveal ${
+            className={`broadside-sheet relative rounded-[12px] px-6 py-8 sm:px-16 sm:py-14 md:px-[74px] md:py-16 emag-reveal ${
               sheetReveal.visible ? 'is-visible' : ''
             }`}
           >
@@ -543,36 +620,61 @@ export default function AboutDreamHillPage() {
               <EngravedCrest />
               <p
                 style={{ color: 'var(--accent-warm-text)' }}
-                className="vn-eyebrow tracking-[0.18em] mt-3"
+                className="vn-eyebrow tracking-[0.17em] mt-3"
               >
                 LÁ THƯ TỪ ĐỒI MƠ · DREAM HILL LIBRARY
               </p>
               <h1
                 id="about-letter-title"
                 style={{ color: 'var(--text-primary)' }}
-                className="font-masthead-display font-bold text-[26px] sm:text-[33px] md:text-[37px] leading-[1.34] editorial-balance mt-2.5 tracking-tight"
+                className="font-masthead-display font-bold text-[25px] sm:text-[33px] md:text-[37px] leading-[1.38] sm:leading-[1.34] mt-2.5 tracking-tight"
               >
-                Ngọn đồi nhỏ của những giấc mơ
+                Ngọn đồi nhỏ
+                <br />
+                của những giấc mơ
               </h1>
-              <CopperDiamondRule className="mt-4 mb-8" />
+
+              {/* SPOT 1: Bé Lim & Mẹ Vacci perched on slender mossy twig flanking hairlines */}
+              <div className="mt-3.5 mb-6 sm:mt-4 sm:mb-7 flex items-center justify-center gap-3 sm:gap-4 w-full">
+                <span
+                  aria-hidden="true"
+                  style={{
+                    background: 'linear-gradient(90deg, transparent 0%, var(--accent-warm) 100%)'
+                  }}
+                  className="flex-1 max-w-[68px] sm:max-w-[78px] h-[1px] opacity-55"
+                />
+                <img
+                  src="/images/home/about-spot-lim-vacci.webp"
+                  alt="Bé Lim đội mũ nồi xanh và Mẹ Vacci quàng khăn bạc hà đậu bên nhau trên nhành rêu mảnh"
+                  decoding="async"
+                  className="spot-watercolor w-[136px] sm:w-[162px] h-auto block select-none pointer-events-none -mt-0.5"
+                />
+                <span
+                  aria-hidden="true"
+                  style={{
+                    background: 'linear-gradient(90deg, var(--accent-warm) 0%, transparent 100%)'
+                  }}
+                  className="flex-1 max-w-[68px] sm:max-w-[78px] h-[1px] opacity-55"
+                />
+              </div>
             </header>
 
             {/* Unbroken Letter Body */}
             <div className="max-w-[590px] mx-auto">
               <p
                 style={{ color: 'var(--accent-warm-text)', lineHeight: 1.65 }}
-                className="font-editorial italic text-[16.5px] sm:text-[18px] mb-5"
+                className="font-editorial italic text-[16px] sm:text-[18px] mb-[18px]"
               >
                 Bạn đọc thân mến,
               </p>
 
               <div
                 style={{ color: 'var(--text-primary)' }}
-                className="story-prose text-[16px] sm:text-[17px] leading-[1.94] space-y-5"
+                className="story-prose text-[15.6px] sm:text-[17px] leading-[1.9] sm:leading-[1.94]"
               >
-                <p className="text-[17px] sm:text-[18.5px] leading-[1.9] letter-drop-cap">Mỗi giấc mơ thời thơ ấu đều cần một khoảng đồi cao và yên tĩnh để phóng tầm mắt ra thế giới. Thư viện đọc và nghe nhỏ bé Đồi Mơ (<em>Dream Hill Library</em>) đã ra đời từ hình ảnh giản dị ấy.</p>
+                <p className="text-[16px] sm:text-[17.5px] leading-[1.9] letter-drop-cap">Mỗi giấc mơ thời thơ ấu đều cần một khoảng đồi cao và yên tĩnh để phóng tầm mắt ra thế giới. Thư viện đọc và nghe nhỏ bé Đồi Mơ (<em>Dream Hill Library</em>) đã ra đời từ hình ảnh giản dị ấy.</p>
 
-                <p>
+                <p className="mt-[18px] sm:mt-5">
                   Được khởi dựng từ tình yêu dành cho tuổi thơ và khát vọng về một nền giáo dục
                   khai phóng, Đồi Mơ mong muốn trở thành một không gian tinh thần giàu tri thức,
                   đẹp đẽ về thẩm mỹ, sâu sắc về tư tưởng và rộng mở trước những khác biệt. Nơi trí
@@ -581,14 +683,56 @@ export default function AboutDreamHillPage() {
                   mẫu có sẵn.
                 </p>
 
+                {/* SPOT 2: Whisper Blue Butterfly Breath Mark between Screen 1 and Screen 2 */}
+                <div
+                  aria-hidden="true"
+                  className="my-4 flex items-center gap-2.5 pl-0.5 select-none pointer-events-none"
+                >
+                  <img
+                    src="/images/home/about-spot-butterfly.webp"
+                    alt=""
+                    decoding="async"
+                    className="spot-watercolor w-[26px] sm:w-[30px] h-auto block -rotate-[8deg]"
+                  />
+                  <span
+                    style={{ color: 'var(--accent-warm)' }}
+                    className="text-xs tracking-[0.42em] opacity-65"
+                  >
+                    ···
+                  </span>
+                  <span
+                    style={{
+                      background: `linear-gradient(90deg, ${dividerTint} 0%, transparent 100%)`
+                    }}
+                    className="flex-1 max-w-[110px] h-[1px]"
+                  />
+                </div>
+
                 <p>
-                  Bên trong thư viện Đồi Mơ, bên cạnh những bộ sách nguyên bản được biên soạn cẩn
-                  trọng từ nguồn tư liệu xác thực là những tác phẩm kinh điển và các dòng sách quý
+                  Bên trong thư phòng, bên cạnh những bộ sách nguyên bản được Đồi Mơ biên soạn cẩn
+                  trọng từ nguồn tư liệu xác thực; là những tác phẩm kinh điển và các dòng sách quý
                   của Việt Nam cùng thế giới mà chúng tôi chọn lọc để giới thiệu. Từng câu chữ,
                   từng nhịp đọc đều được chăm chút chậm rãi bằng lòng yêu tiếng Việt — mong sao đủ
                   trong trẻo với tuổi lên tám, đủ suy tư cho tuổi mười lăm, mười tám, và đủ gần gũi
                   để cha mẹ có thể ngồi nghe cùng con.
                 </p>
+
+                {/* SPOT 3: Miniature Sóc Nâu tucked flush right against the inner broadside border */}
+                <div className="my-3.5 sm:my-4 flex items-end justify-end gap-2.5 -mr-[18px] sm:-mr-[58px] md:-mr-[68px]">
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      background: `linear-gradient(90deg, transparent 0%, ${dividerTint} 65%, var(--accent-warm) 100%)`
+                    }}
+                    className="flex-1 h-[1px] mb-3.5 opacity-75"
+                  />
+                  <img
+                    src="/images/home/about-spot-squirrel.webp"
+                    alt="Chú Sóc Nâu nhỏ ôm hạt dẻ ghé nhìn từ lề trang sách"
+                    decoding="async"
+                    className="spot-watercolor h-[60px] sm:h-[74px] w-auto block select-none pointer-events-none"
+                  />
+                </div>
 
                 <p>
                   Khi ngày dài khép lại và màn hình đã tắt, Đồi Mơ chỉ mong là một góc nhỏ khẽ
@@ -596,7 +740,7 @@ export default function AboutDreamHillPage() {
                   trả về cho bạn giấc ngủ lành.
                 </p>
 
-                <p>
+                <p className="mt-[18px] sm:mt-5">
                   Đồi Mơ tin rằng những điều đẹp đẽ được gieo vào tâm trí trong những năm tháng đầu
                   đời có thể âm thầm làm nên tầm vóc tinh thần của một con người, có chiều sâu hiểu
                   biết, có năng lực cảm nhận cái đẹp, có sự độc lập trong tư tưởng và lòng thiết
@@ -608,70 +752,100 @@ export default function AboutDreamHillPage() {
               <div
                 aria-hidden="true"
                 style={{ backgroundColor: 'var(--accent-warm)' }}
-                className="w-10 h-[1px] my-6 opacity-55"
+                className="w-10 h-[1px] mt-6 mb-[18px] opacity-55"
               />
 
               <p
-                style={{ color: 'var(--text-primary)' }}
-                className="font-editorial italic text-[17px] sm:text-[18.5px] leading-[1.86]"
+                style={{
+                  color: 'var(--text-primary)',
+                  borderLeft: `1.5px solid ${quoteRailColor}`
+                }}
+                className="pl-3.5 sm:pl-[18px] font-editorial italic text-[16.2px] sm:text-[18.5px] leading-[1.84] sm:leading-[1.86]"
               >
                 Mỗi đêm, một trang sách, một câu chuyện, một chân trời mới. Để từ ngọn đồi nhỏ bé
                 ấy, những giấc mơ có thể đi xa hơn rất nhiều nơi chúng đã bắt đầu...
               </p>
 
-              {/* Benediction, Signature & Quiet Entry */}
-              <p
-                style={{ color: 'var(--text-secondary)', lineHeight: 1.65 }}
-                className="font-editorial italic text-[15px] sm:text-[15.5px] mt-8"
-              >
-                Chúc bạn những buổi tối thật bình yên,
-              </p>
+              {/* Benediction, Signature & Bespoke Engraved Oak Lantern */}
+              <div className="mt-7 flex items-end justify-between gap-3">
+                <div>
+                  <p
+                    style={{ color: 'var(--text-secondary)', lineHeight: 1.65 }}
+                    className="font-editorial italic text-[14.5px] sm:text-[15.5px]"
+                  >
+                    Chúc bạn những buổi tối thật bình yên,
+                  </p>
+                  <p
+                    style={{ color: 'var(--accent-warm-text)', lineHeight: 1.45 }}
+                    className="font-masthead-display font-bold text-[19px] sm:text-[21px] mt-1.5 tracking-wide"
+                  >
+                    Thư viện Đồi Mơ
+                  </p>
+                  <p
+                    style={{ color: 'var(--text-secondary)' }}
+                    className="font-editorial italic text-xs mt-0.5"
+                  >
+                    Dream Hill Library
+                  </p>
+                </div>
 
-              <p
-                style={{ color: 'var(--accent-warm-text)', lineHeight: 1.45 }}
-                className="font-masthead-display font-bold text-[19px] sm:text-[21px] mt-2 tracking-wide"
-              >
-                Thư viện Đồi Mơ
-              </p>
-              <p
-                style={{ color: 'var(--text-secondary)' }}
-                className="font-editorial italic text-xs mt-0.5"
-              >
-                Dream Hill Library
-              </p>
+                <EngravedOakLantern isNight={isNight} />
+              </div>
 
+              {/* Quiet Entry CTAs + 3rd Button "Đồi Mơ có gì?" below */}
               <div
                 style={{
                   borderTop: isNight
                     ? '1px solid rgba(212, 172, 110, 0.18)'
                     : '1px solid rgba(158, 123, 67, 0.18)'
                 }}
-                className="mt-8 pt-6 flex flex-wrap items-center justify-center sm:justify-start gap-3"
+                className="mt-7 pt-6 flex flex-col items-center sm:items-start gap-3"
               >
-                <button
-                  type="button"
-                  onClick={navigateToFoyer}
-                  style={{
-                    backgroundColor: 'var(--accent-primary)',
-                    color: 'var(--accent-primary-fg)',
-                    border: '1px solid var(--border-hairline)'
-                  }}
-                  className="h-10 px-5 rounded-full text-xs sm:text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shadow-sm transition hover:brightness-105 active:scale-[0.98] cursor-pointer"
-                >
-                  <span>Bước vào Không gian chung</span>
-                  <ChevronRightIcon size={14} strokeWidth={1.85} />
-                </button>
+                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 sm:gap-3">
+                  <button
+                    type="button"
+                    onClick={navigateToFoyer}
+                    style={{
+                      backgroundColor: 'var(--accent-primary)',
+                      color: 'var(--accent-primary-fg)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="h-10 px-5 rounded-full text-xs sm:text-[13px] font-semibold inline-flex items-center justify-center gap-1.5 shadow-sm transition hover:brightness-105 active:scale-[0.98] cursor-pointer"
+                  >
+                    <span>Bước vào Không gian chung</span>
+                    <ChevronRightIcon size={14} strokeWidth={1.85} />
+                  </button>
 
+                  <Link
+                    href="/cabinets"
+                    style={{
+                      backgroundColor: 'var(--bg-elevated)',
+                      color: 'var(--text-primary)',
+                      border: '1px solid var(--border-hairline)'
+                    }}
+                    className="h-10 px-5 rounded-full text-xs sm:text-[13px] font-medium inline-flex items-center justify-center transition hover:opacity-90 active:scale-[0.98]"
+                  >
+                    Khám phá 8 Kệ sách
+                  </Link>
+                </div>
+
+                {/* 3rd button directly below the 2 main entry buttons */}
                 <Link
-                  href="/cabinets"
+                  href="/doi-mo-co-gi"
                   style={{
-                    backgroundColor: 'var(--bg-elevated)',
-                    color: 'var(--text-primary)',
-                    border: '1px solid var(--border-hairline)'
+                    color: 'var(--accent-warm-text)',
+                    border: isNight
+                      ? '1px solid rgba(212, 172, 110, 0.30)'
+                      : '1px solid rgba(158, 123, 67, 0.30)',
+                    backgroundColor: isNight
+                      ? 'rgba(212, 172, 110, 0.06)'
+                      : 'rgba(158, 123, 67, 0.05)'
                   }}
-                  className="h-10 px-5 rounded-full text-xs sm:text-[13px] font-medium inline-flex items-center justify-center transition hover:opacity-90 active:scale-[0.98]"
+                  className="h-9 px-4 rounded-full text-xs sm:text-[12.5px] font-medium inline-flex items-center justify-center gap-1.5 transition hover:opacity-90 active:scale-[0.98]"
                 >
-                  Khám phá 8 Kệ sách
+                  <BookOpenIcon size={13} strokeWidth={1.7} />
+                  <span>Đồi Mơ có gì?</span>
+                  <ChevronRightIcon size={13} strokeWidth={1.8} />
                 </Link>
               </div>
             </div>

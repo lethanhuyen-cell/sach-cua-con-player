@@ -24,6 +24,7 @@ export function resolveRouteDisplayLabel(
   if (pathname === '/') return 'Sảnh';
   if (pathname === '/cabinets') return 'Tủ sách';
   if (pathname === '/gioi-thieu') return 'Về Đồi Mơ';
+  if (pathname === '/doi-mo-co-gi') return 'Đồi Mơ có gì?';
   if (pathname === '/books') return 'Tất cả bộ sách';
   if (pathname === '/saved') return 'Lưu trữ';
 

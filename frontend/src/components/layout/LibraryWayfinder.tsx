@@ -651,6 +651,35 @@ export function LibraryWayfinder({
                     Lối tắt Thư viện
                   </p>
                   <div className="flex flex-wrap gap-1.5">
+                    {pathname === '/doi-mo-co-gi' ? (
+                      <button
+                        type="button"
+                        onClick={() => navigateToHref('/gioi-thieu')}
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          border: '1px solid var(--border-hairline)',
+                          color: 'var(--accent-warm-text)'
+                        }}
+                        className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <FeatherIcon size={13} />
+                        <span>Lá thư Đồi Mơ</span>
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => navigateToHref('/doi-mo-co-gi')}
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          border: '1px solid var(--border-hairline)',
+                          color: 'var(--accent-warm-text)'
+                        }}
+                        className="h-9 px-3 rounded-[7px] text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <BookOpenIcon size={13} />
+                        <span>Đồi Mơ có gì?</span>
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={goFoyer}

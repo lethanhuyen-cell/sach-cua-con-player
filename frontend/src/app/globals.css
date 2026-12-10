@@ -241,13 +241,24 @@ html.dark .input-shell:focus-within {
 .letter-drop-cap::first-letter {
   float: left;
   font-family: var(--font-playfair), var(--font-lora), Georgia, "Times New Roman", serif;
-  font-size: 3.35rem;
-  line-height: 0.86;
+  font-size: 3.15rem;
+  line-height: 0.85;
   padding-top: 4px;
-  padding-right: 12px;
+  padding-right: 7px;
   padding-bottom: 2px;
   font-weight: 700;
   color: var(--accent-warm-text);
+}
+
+.spot-watercolor {
+  filter: saturate(0.95) drop-shadow(0 2px 6px rgba(56, 44, 24, 0.07));
+  opacity: 0.96;
+  transition: filter 260ms ease, opacity 260ms ease;
+}
+
+html.dark .spot-watercolor {
+  filter: brightness(0.92) contrast(1.03) drop-shadow(0 3px 12px rgba(245, 212, 139, 0.14));
+  opacity: 0.94;
 }
 
 .emag-reveal {
