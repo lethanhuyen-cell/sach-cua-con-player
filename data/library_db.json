@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T00:42:18.412Z",
+  "exportedAt": "2026-12-10T00:42:20.147Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8279,7 +8279,7 @@
       "status": "published",
       "publishedAt": "2026-11-27T14:55:00.000Z",
       "createdAt": "2026-11-01T12:30:00.000Z",
-      "updatedAt": "2026-12-09T18:13:43.231Z",
+      "updatedAt": "2026-12-10T00:42:20.138Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -12534,18 +12534,6 @@
       "updatedAt": "2026-12-09T18:11:50.931Z"
     },
     {
-      "id": "5e97c7b2-7a05-41d7-8bbf-8e1ba51700c9",
-      "episodeId": "ep-thd-00",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de-thich-an-vung/00_male_thien_tam_duc_48khz.mp3",
-      "durationSeconds": 686,
-      "fileSizeBytes": 5674162,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T18:13:43.231Z"
-    },
-    {
       "id": "5d048e4a-2c7e-4e28-90ac-4ca7de52390f",
       "episodeId": "82b215ee-fc3e-45a0-9c84-6f5ac20ed8e0",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12712,6 +12700,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-10T00:42:18.403Z"
+    },
+    {
+      "id": "298a8a31-37ab-41bb-97cf-63bc88621717",
+      "episodeId": "ep-thd-00",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/tieu-hat-de-thich-an-vung/00_male_thien_tam_duc_48khz.mp3",
+      "durationSeconds": 686,
+      "fileSizeBytes": 5674162,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T00:42:20.138Z"
     }
   ],
   "illustrations": [
@@ -15154,7 +15154,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-09T18:13:43.193Z"
+      "lastUsedAt": "2026-12-10T00:42:20.094Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -15420,6 +15420,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "f4328ab5-f9b1-4ac5-9097-6b9549060eb5",
+      "timestamp": "2026-12-10T00:42:20.138Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "00",
+      "episodeId": "ep-thd-00",
+      "title": "Lời mở đầu: Xuất xứ của Tiểu Hạt Dẻ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "44f67569-2f10-4069-86ea-ed106627eaab",
       "timestamp": "2026-12-10T00:42:18.403Z",
       "source": "cli",
@@ -15429,7 +15441,8 @@
       "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "e6518fe2-807a-494c-8476-308cd0564b3f",
@@ -16055,18 +16068,6 @@
       "episodeCode": "COVER",
       "episodeId": "324debbb-866f-52fa-a70a-638703298cf0",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Bẫy Tư Duy & Ngụy Biện",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "7597af5c-c6ed-4ec6-a122-6fcc05a9eb70",
-      "timestamp": "2026-12-08T09:12:10.318Z",
-      "source": "cli",
-      "bookSlug": "nhung-la-thu-tu-khu-vuon-triet-hoc",
-      "episodeCode": "COVER",
-      "episodeId": "f08793be-a4c8-5a86-805b-2dcbf2fe5ae7",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Đối Thoại Cùng Các Triết Gia",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
