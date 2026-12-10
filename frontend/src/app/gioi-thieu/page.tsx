@@ -570,10 +570,7 @@ export default function AboutDreamHillPage() {
                 style={{ color: 'var(--text-primary)' }}
                 className="story-prose text-[16px] sm:text-[17px] leading-[1.94] space-y-5"
               >
-                <p className="text-[17px] sm:text-[18.5px] leading-[1.9] letter-drop-cap">
-                  Đồi Mơ – <em>Dream Hill Library</em> – mang trong mình hình ảnh một ngọn đồi của
-                  những giấc mơ.
-                </p>
+                <p className="text-[17px] sm:text-[18.5px] leading-[1.9] letter-drop-cap">Mỗi giấc mơ thời thơ ấu đều cần một khoảng đồi cao và yên tĩnh để phóng tầm mắt ra thế giới. Thư viện đọc và nghe nhỏ bé Đồi Mơ (<em>Dream Hill Library</em>) đã ra đời từ hình ảnh giản dị ấy.</p>
 
                 <p>
                   Được khởi dựng từ tình yêu dành cho tuổi thơ và khát vọng về một nền giáo dục
