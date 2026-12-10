@@ -248,7 +248,7 @@ export default function HomeLibraryPage() {
           <img
             src={gateArtSrc}
             alt="Thư viện Đồi Mơ"
-            className="w-full h-full object-cover object-[57%_50%] lg:w-[min(100vw,100dvh)] lg:object-[54%_35%] block select-none lg:[mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)]"
+            className="w-full h-full object-cover object-[47%_50%] sm:object-[50%_50%] lg:w-[min(100vw,100dvh)] lg:object-[50%_52%] block select-none lg:[mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)]"
           />
         </div>
 

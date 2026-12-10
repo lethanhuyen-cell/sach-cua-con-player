@@ -44,7 +44,7 @@ flowchart TD
 
 1. **Lớp 1 — Cổng Đồi Mơ (mở theo yêu cầu qua nút `CỔNG` / `Ra Cổng`):**
    - Mặc định khi mở đường dẫn `/`, người đọc **vào thẳng Không gian chung (Lớp 2)** ngay từ SSR (0ms chờ trắng, đúng Điều 2.1 `GEMINI.md`), không bị chặn bởi cổng chờ hay tự đóng cổng sau 45 phút.
-   - Tranh nền Ngày/Đêm chuẩn Folio–Đồi Mơ (`doi-mo-day.jpg` / `doi-mo-night.jpg` · `CD_005` + `CD_016`): đại cảnh sườn đồi thảo nguyên trập trùng nhìn ra thung lũng sương, cột biển gỗ treo đèn lồng khắc *"Thư viện Đồi Mơ"* bên lối mòn lát đá chữ Z, bóng lưng bạn đọc ôm sách bước lên đại thụ sồi có sảnh gốc vòm dây leo, các gian đọc sách kính vòm lệch tầng duyên dáng và chú cáo đỏ cuộn ngủ yên bình.
+   - Tranh nền Ngày/Đêm chuẩn Folio–Đồi Mơ (`doi-mo-day.jpg` / `doi-mo-night.jpg` · `CD_005` + `CD_016`): ngọn đồi thảo nguyên cao rộng nhìn xuống thung lũng sâu mờ sương và núi xa, đại thụ sồi cổ thụ gốc cực to vững chãi với vòm cành lá sum suê thế bất đối xứng, sảnh thư viện Tầng 1 và hai gian đọc sách trên cây 100% bằng gỗ sồi ấm cổ điển tinh tế (cửa gỗ vòm mở hé lộ kệ sách sáng đèn, 0 đá gạch), quy tụ ấm áp mẹ con nhà cáo, đôi thỏ nâu trên triền cỏ hoa, sóc ôm hạt dẻ, chim cổ đỏ, cú nhỏ trên chạc cây, đàn én bay xa và cột biển gỗ *"Thư viện Đồi Mơ"* bên lối lát đá dẫn lên đỉnh đồi.
    - Bất kỳ lúc nào ở bên trong, người đọc có thể chạm biểu tượng `CỔNG` / `Ra Cổng` trên Wayfinder để ngắm Cổng Đồi Mơ, rồi nhấn **`Mời vào!`** quay lại Sảnh sách (`480ms`).
 2. **Lớp 2 — Sảnh sách (`/` mặc định — `Audio-First & Bedtime-First` · `37` Bộ sách 2 Tuyến):**
    - **Viên thuốc `Đang nghe` / Thẻ Nghe Tối Nay (1 chạm):** Luôn mở sẵn ngay màn hình đầu tiên — tự động khôi phục tập đang nghe/đọc dở hoặc chọn sẵn `01` tập có Audio phù hợp buổi tối cho khách mới vào lần đầu.
