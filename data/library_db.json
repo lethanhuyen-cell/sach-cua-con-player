@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T00:42:12.877Z",
+  "exportedAt": "2026-12-10T00:42:15.801Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9797,7 +9797,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:05.692Z",
       "createdAt": "2026-12-07T16:39:05.692Z",
-      "updatedAt": "2026-12-09T20:19:39.636Z",
+      "updatedAt": "2026-12-10T00:42:15.791Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -12678,18 +12678,6 @@
       "updatedAt": "2026-12-09T20:11:23.356Z"
     },
     {
-      "id": "dc26565b-b3aa-430b-9773-f0be95839f96",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_My_Duyen_48kHz.mp3",
-      "durationSeconds": 467,
-      "fileSizeBytes": 4193111,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T20:19:39.636Z"
-    },
-    {
       "id": "74bef952-f80f-4724-a770-792a800f7b34",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -12712,6 +12700,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-10T00:42:12.856Z"
+    },
+    {
+      "id": "2972ff7d-2923-4acc-8cfa-9fb529bd5e2d",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_My_Duyen_48kHz.mp3",
+      "durationSeconds": 467,
+      "fileSizeBytes": 4193111,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T00:42:15.791Z"
     }
   ],
   "illustrations": [
@@ -14092,38 +14092,6 @@
       "createdAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "d61035ef-a102-47d7-8604-c35c3f07571b",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg",
-      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
-      "sortOrder": 0,
-      "createdAt": "2026-12-09T20:19:39.636Z"
-    },
-    {
-      "id": "25c23ef2-95f7-4fe1-b9fc-917f8973048b",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
-      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-09T20:19:39.636Z"
-    },
-    {
-      "id": "6584ed24-8c25-46fd-a5e9-8ea267727119",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
-      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
-      "sortOrder": 2,
-      "createdAt": "2026-12-09T20:19:39.636Z"
-    },
-    {
-      "id": "f17321cf-85f9-4b60-b3fd-01efd0fd821a",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg",
-      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
-      "sortOrder": 3,
-      "createdAt": "2026-12-09T20:19:39.636Z"
-    },
-    {
       "id": "689ec71e-1de5-4219-a4ff-c3adc0b68476",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
@@ -14186,6 +14154,38 @@
       "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
       "sortOrder": 3,
       "createdAt": "2026-12-10T00:42:12.856Z"
+    },
+    {
+      "id": "1d3da582-7f74-479a-9919-c33aae530dfb",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg",
+      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
+      "sortOrder": 0,
+      "createdAt": "2026-12-10T00:42:15.791Z"
+    },
+    {
+      "id": "81149da0-8095-42d2-b788-a7f13b8ae390",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
+      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-10T00:42:15.791Z"
+    },
+    {
+      "id": "1235de63-daed-4bf6-8a4a-89de0e3a609a",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
+      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
+      "sortOrder": 2,
+      "createdAt": "2026-12-10T00:42:15.791Z"
+    },
+    {
+      "id": "3b791333-765e-4dd0-8464-28156b071442",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg",
+      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
+      "sortOrder": 3,
+      "createdAt": "2026-12-10T00:42:15.791Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -15370,7 +15370,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-10T00:42:12.813Z"
+      "lastUsedAt": "2026-12-10T00:42:15.745Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -15420,6 +15420,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "e6518fe2-807a-494c-8476-308cd0564b3f",
+      "timestamp": "2026-12-10T00:42:15.791Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "07",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "e46775b1-0fb8-406c-9771-63a3063daeef",
       "timestamp": "2026-12-10T00:42:12.856Z",
       "source": "cli",
@@ -15429,7 +15441,8 @@
       "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "230b9046-8924-4234-9bab-108bbcb60117",
@@ -16053,19 +16066,6 @@
       "episodeCode": "COVER",
       "episodeId": "8695cda1-bfc2-5cf0-a189-f8f81369ae8e",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Phía Sau Vạch Đích",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3ac84b42-cfd7-4e30-8cd7-716d66b197cf",
-      "timestamp": "2026-12-08T09:03:14.862Z",
-      "source": "cli",
-      "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
-      "episodeCode": "COVER",
-      "episodeId": "74b4a8ea-89b5-573f-8be0-8ab4e219e7ec",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Bình Tĩnh Xoay Xở Giữa Đời Thực",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
