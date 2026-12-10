@@ -232,6 +232,20 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   </span>
                 </>
               )}
+              {pathname !== '/doi-mo-co-gi' && (
+                <>
+                  <Link
+                    href="/doi-mo-co-gi"
+                    style={{ color: 'var(--accent-warm-text)' }}
+                    className="font-medium hover:underline underline-offset-4"
+                  >
+                    Đồi Mơ có gì?
+                  </Link>
+                  <span aria-hidden="true" style={{ color: 'var(--border-hairline)' }}>
+                    ·
+                  </span>
+                </>
+              )}
               <span>Copyright &copy; Nancy &amp; Liti</span>
             </p>
           </footer>

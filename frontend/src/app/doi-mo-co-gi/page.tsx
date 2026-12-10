@@ -532,7 +532,7 @@ export default function WhatIsInDreamHillPage() {
                 style={{ color: 'var(--accent-warm-text)' }}
                 className="vn-eyebrow tracking-[0.17em] mt-3"
               >
-                CẨM NANG THƯ PHÒNG · DREAM HILL LIBRARY
+                CHỈ DẪN NHỎ · DREAM HILL LIBRARY
               </p>
               <h1
                 id="guide-title"
@@ -543,10 +543,9 @@ export default function WhatIsInDreamHillPage() {
               </h1>
               <p
                 style={{ color: 'var(--text-secondary)' }}
-                className="font-editorial italic text-[15px] sm:text-[16.5px] leading-[1.72] max-w-[500px] mt-2.5"
+                className="font-editorial italic text-[15px] sm:text-[16.5px] leading-[1.72] max-w-[490px] mt-2.5"
               >
-                Đôi dòng chỉ dẫn về cấu trúc tám kệ sách, hành trình cho từng độ tuổi và cách sử
-                dụng thư phòng mỗi buổi tối.
+                Đôi dòng gợi mở để bạn và gia đình dễ tìm thấy cuốn sách hợp với buổi tối của mình.
               </p>
               <CopperDiamondRule className="mt-4 mb-8" />
             </header>
@@ -562,56 +561,25 @@ export default function WhatIsInDreamHillPage() {
                   style={{ color: 'var(--accent-warm-text)' }}
                   className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
                 >
-                  1. Kiến trúc thư phòng và định hướng nội dung
+                  1. Những trang sách bên trong Đồi Mơ
                 </h2>
 
                 <p>
-                  Bước qua Không gian chung và góc{' '}
-                  <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>,
-                  Đồi Mơ được sắp xếp thành tám kệ sách lớn tương ứng với những nền tảng hiểu biết
-                  và tâm hồn cần thiết trên chặng đường lớn lên của một con người:{' '}
-                  <InlineEditorialLink href="/halls/thien-nhien-vu-tru">
-                    Thiên nhiên &amp; Vũ trụ
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/dong-chay-nhan-loai">
-                    Dòng chảy Nhân loại
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/the-gioi-hom-nay">
-                    Thế giới Hôm nay
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/hieu-minh-truong-thanh">
-                    Hiểu mình &amp; Trưởng thành
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/doi-song-thuc-hanh">
-                    Đời sống &amp; Thực hành
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/tu-duy-triet-hoc">
-                    Tư duy &amp; Triết học
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/halls/van-chuong-nghe-thuat">
-                    Văn chương &amp; Nghệ thuật
-                  </InlineEditorialLink>{' '}
-                  và{' '}
-                  <InlineEditorialLink href="/halls/giai-tri-ky-thu">
-                    Giải trí &amp; Kỳ thú
-                  </InlineEditorialLink>
-                  .
+                  Từ Không gian chung bước vào{' '}
+                  <InlineEditorialLink href="/cabinets">Tủ sách</InlineEditorialLink>, bạn sẽ bắt
+                  gặp những câu chuyện trải rộng từ tự nhiên, bầu trời đêm, lịch sử văn minh, nếp
+                  sống Đất Việt cho tới thế giới nội tâm, những câu hỏi tư duy, văn chương và các
+                  mẩu chuyện thư giãn nhẹ nhàng. Bên cạnh những bộ sách do Đồi Mơ viết và kể mới là
+                  các tác phẩm kinh điển của Việt Nam và thế giới được chọn lọc giới thiệu — trong
+                  đó một số tác phẩm nước ngoài có cả chế độ đọc và nghe song ngữ Việt – Anh đối
+                  chiếu từng đoạn.
                 </p>
 
                 <p className="mt-4">
-                  Trên tám kệ ấy có hai mạch sách cùng hiện diện: những bộ sách nguyên bản do Đồi
-                  Mơ biên soạn từ nguồn tư liệu học thuật xác thực, và những tác phẩm kinh điển
-                  cùng các dòng sách quý của Việt Nam và thế giới được chọn lọc trong tuyến{' '}
-                  <em>Đồi Mơ Giới thiệu</em>. Thay vì cung cấp các cuốn sách dạy kỹ năng theo công
-                  thức hay lời khuyên áp đặt, thư phòng chọn tinh thần giáo dục khai phóng — kể
-                  lại trung thực thế giới đang vận hành như nó vốn là, để mỗi người đọc tự cảm
-                  nhận, tự suy ngẫm và chọn cách trưởng thành của riêng mình.
+                  Thư phòng được bồi đắp tập mới đều đặn tại góc{' '}
+                  <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>;
+                  những bộ sách đang ghi dòng nhỏ <em>“Đang biên tập”</em> sẽ lần lượt lên sóng khi
+                  hoàn thiện bản thu.
                 </p>
               </section>
 
@@ -626,20 +594,17 @@ export default function WhatIsInDreamHillPage() {
                   style={{ color: 'var(--accent-warm-text)' }}
                   className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
                 >
-                  2. Bạn đọc ở từng độ tuổi tìm thấy mình ở đâu?
+                  2. Gợi ý điểm bắt đầu theo độ tuổi
                 </h2>
 
                 <p>
-                  Đồi Mơ được biên soạn cho quãng tuổi từ tuổi thơ bước sang niên thiếu (trọng tâm
-                  từ 8 đến 18 tuổi, có góc khởi mở từ 6 tuổi) và mở rộng tự nhiên tới cha mẹ qua
-                  những tác phẩm liên độ tuổi:
+                  Ngay trên từng kệ sách hoặc trong ô <em>Tìm kiếm</em> (biểu tượng kính lúp góc
+                  trên), bạn có thể lọc nhanh theo lứa tuổi hoặc gõ tìm một chủ đề mình đang tò mò:
                 </p>
 
                 <p className="mt-4">
-                  <strong>Tuổi khởi mở (6–10 tuổi):</strong> Các em nhỏ có thể bắt đầu từ những câu
-                  chuyện đồng thoại sinh học, chuyện kể căn bếp ấm áp hay bốn mùa quê hương gần gũi
-                  ở kệ <em>Thiên nhiên &amp; Vũ trụ</em>, <em>Đời sống &amp; Thực hành</em> và{' '}
-                  <em>Dòng chảy Nhân loại</em> — tiêu biểu như{' '}
+                  <strong>6–10 tuổi:</strong> Dễ bắt đầu từ đồng thoại loài vật, chuyện căn bếp ấm
+                  áp hay bốn mùa quê hương như{' '}
                   <InlineEditorialLink href="/books/lim-va-me-vacci" italic>
                     Lim và Vacci trong thế giới diệu kỳ
                   </InlineEditorialLink>
@@ -654,21 +619,15 @@ export default function WhatIsInDreamHillPage() {
                   .
                 </p>
 
-                <p className="mt-4">
-                  <strong>Tuổi tò mò và khám phá (9–14 tuổi):</strong> Khi tầm mắt mở rộng ra bầu
-                  trời sao, lịch sử dân tộc, vẻ đẹp tiếng Việt, những biến chuyển đầu tiên của cơ
-                  thể và các chuyến phiêu lưu kỳ thú, bạn đọc sẽ gặp thế giới của mình qua những bộ
-                  sách như{' '}
+                <p className="mt-3.5">
+                  <strong>9–14 tuổi:</strong> Hợp với những hành trình khám phá bầu trời sao, tiếng
+                  Việt, tuổi dậy thì và phiêu lưu kinh điển như{' '}
                   <InlineEditorialLink href="/books/nhung-ngon-den-ben-kia-bau-troi" italic>
                     Những Ngọn Đèn Bên Kia Bầu Trời
                   </InlineEditorialLink>
                   ,{' '}
                   <InlineEditorialLink href="/books/mua-cay-thay-la-moi" italic>
                     Mùa Cây Thay Lá Mới
-                  </InlineEditorialLink>
-                  ,{' '}
-                  <InlineEditorialLink href="/books/hat-giong-trong-tung-tieng-noi" italic>
-                    Hạt Giống Trong Từng Tiếng Nói
                   </InlineEditorialLink>
                   ,{' '}
                   <InlineEditorialLink href="/books/la-co-theu-sau-chu-vang" italic>
@@ -681,12 +640,9 @@ export default function WhatIsInDreamHillPage() {
                   .
                 </p>
 
-                <p className="mt-4">
-                  <strong>Tuổi suy tư và hình thành chính kiến (14–18 tuổi):</strong> Ở lứa tuổi
-                  bắt đầu đặt câu hỏi sâu hơn về văn minh nhân loại, thế giới số và trí tuệ nhân
-                  tạo, đồng tiền, luật lệ, tư duy phản biện cùng triết học nhân sinh, các kệ{' '}
-                  <em>Tư duy &amp; Triết học</em>, <em>Thế giới Hôm nay</em> và{' '}
-                  <em>Dòng chảy Nhân loại</em> mở ra nhiều cuộc đối thoại đáng suy ngẫm như{' '}
+                <p className="mt-3.5">
+                  <strong>14–18 tuổi:</strong> Có thể tìm tới những cuộc trò chuyện sâu hơn về văn
+                  minh, thế giới số, tư duy độc lập và triết học nhân sinh qua{' '}
                   <InlineEditorialLink href="/books/1001-chuyen-de-nghi" italic>
                     1001 Chuyện Để Nghĩ
                   </InlineEditorialLink>
@@ -705,9 +661,9 @@ export default function WhatIsInDreamHillPage() {
                   .
                 </p>
 
-                <p className="mt-4">
-                  <strong>Cha mẹ và người trưởng thành:</strong> Nhiều bộ văn chương kinh điển,
-                  huyền tích và khảo cứu văn hóa như{' '}
+                <p className="mt-3.5">
+                  <strong>Cha mẹ và người lớn:</strong> Những trang văn chương, huyền tích và chuyện
+                  kể hóm hỉnh như{' '}
                   <InlineEditorialLink href="/books/den-khuya-doc-truyen-kinh-dien" italic>
                     Tuyển Tập Truyện Ngắn Kinh Điển
                   </InlineEditorialLink>
@@ -719,8 +675,7 @@ export default function WhatIsInDreamHillPage() {
                   <InlineEditorialLink href="/books/ba-ga-cung-thuyen" italic>
                     Ba Gã Cùng Thuyền
                   </InlineEditorialLink>{' '}
-                  đủ lắng đọng để người lớn ngồi nghe cùng con hoặc tự dành cho mình ít phút thư
-                  thái trước giờ nghỉ ngơi.
+                  rất hợp để ngồi nghe cùng con hoặc thư giãn cuối ngày.
                 </p>
               </section>
 
@@ -735,29 +690,27 @@ export default function WhatIsInDreamHillPage() {
                   style={{ color: 'var(--accent-warm-text)' }}
                   className="font-masthead-display font-bold text-[19px] sm:text-[21px] leading-[1.45] mb-3"
                 >
-                  3. Sử dụng Đồi Mơ ra sao mỗi buổi tối?
+                  3. Nghe và đọc mỗi tối sao cho thuận tiện?
                 </h2>
 
                 <p>
-                  Thư phòng mở thẳng để bạn đọc và gia đình vào nghe ngay mà không cần tạo tài
-                  khoản hay đăng nhập. Từ Không gian chung hoặc mục lục từng bộ sách, bạn chỉ cần
-                  chạm nút phát rồi tắt màn hình điện thoại để lắng nghe trọn vẹn trong ánh đèn
-                  dịu.
+                  <strong>Mở thẳng, không tài khoản, không quảng cáo:</strong> Bạn vào nghe ngay mà
+                  không cần đăng ký và không bị quảng cáo cắt ngang. Máy vẫn tự nhớ đoạn đang nghe
+                  dở cùng danh sách <em>Đã lưu</em> cho lần mở sau.
                 </p>
 
-                <p className="mt-4">
-                  Mỗi tập có độ dài vừa vặn khoảng mười lăm đến hai mươi phút và luôn khép lại trọn
-                  vẹn một câu chuyện. Đồi Mơ mặc định chế độ <em>“Hết tập dừng êm”</em> — không tự
-                  động phát nối tiếp liên miên, không gửi thông báo níu kéo — bởi mục đích cuối
-                  cùng của thư phòng là trao lại cho bạn một giấc ngủ đúng giờ và an lành.
+                <p className="mt-3.5">
+                  <strong>Nghe tắt màn hình hoặc đọc chữ, xem tranh:</strong> Chạm nút phát rồi khóa
+                  màn hình điện thoại để nghe trọn vẹn, hoặc mở trang đọc chữ liền mạch kèm tranh
+                  minh họa (và chuyển đổi Tiếng Việt – Tiếng Anh ở các tập song ngữ).
                 </p>
 
-                <p className="mt-4">
-                  Đi kèm mỗi bản thu âm là trang đọc chữ liền mạch với tranh minh họa khổ dọc để
-                  bạn tự đọc chậm khi muốn. Bạn cũng có thể chọn trước một hai tập đưa vào{' '}
-                  <em>Giỏ sách tối nay</em>, bấm <em>Đã lưu</em> những bộ sách yêu thích để nghe
-                  dần; và từ 19 giờ 30 mỗi tối, giao diện thư phòng sẽ tự chuyển sang sắc{' '}
-                  <em>Đêm ấm</em> dịu mắt để đồng hành cùng bạn khép lại một ngày dài.
+                <p className="mt-3.5">
+                  <strong>Giọng đọc, hẹn giờ và Giỏ sách tối nay:</strong> Nhiều tập có nhiều giọng
+                  đọc để bạn chọn chất giọng hợp tai, kèm nút chỉnh tốc độ và hẹn giờ tắt trên thanh
+                  phát. Mặc định thư phòng luôn dừng êm khi hết một tập để giữ giấc ngủ đúng giờ;
+                  bạn cũng có thể chọn trước vài tập bỏ vào <em>Giỏ sách tối nay</em> trong sắc{' '}
+                  <em>Đêm ấm</em> dịu mắt lúc cuối ngày.
                 </p>
               </section>
 
