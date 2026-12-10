@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T05:08:49.037Z",
+  "exportedAt": "2026-12-10T11:04:54.833Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9470,26 +9470,29 @@
       "partId": "ebec8748-c4cc-4455-a7f5-7cf38e56821d",
       "episodeCode": "00",
       "title": "Lời mở đầu: Tiếng vọng từ những tầng đất ngủ yên",
-      "summary": "Bộ sách nói phi hư cấu giải mã 40 nền văn minh và dòng chảy văn hóa nhân loại qua bằng chứng khảo cổ học hiện đại, công nghệ cổ đại vượt thời đại và những hiện vật có thật — dành cho thanh thiếu niên và người lớn nghe lắng dịu trước giờ ngủ.",
-      "categoryTag": "Khảo cổ học",
-      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/00/cover.jpg",
-      "contentMarkdown": "# Lời mở đầu: Tiếng vọng từ những tầng đất ngủ yên\n\nĐầu ngọn chổi lông mềm khẽ quét qua lớp bụi vôi trắng muốt trên sườn một ngọn đồi trọc ở đông nam Thổ Nhĩ Kỳ. Dưới đầu chổi, đường chạm nổi hình một con cáo thuôn dài dần hiện ra từ khối đá nặng hàng chục tấn, nguyên vẹn như thể người thợ khắc vừa buông lưỡi đá lửa cách đây vài hôm chứ không phải hơn mười một nghìn năm trước.\n\nNhững nền văn minh đã đi qua Trái Đất hiếm khi để lại lời tự thuật trọn vẹn. Phần lớn trí tuệ của họ nằm lại trong thứ vật chất câm lặng nhất: lớp xỉ đồng đóng váng đáy nồi đất, mảnh gốm vỡ có khắc vạch đếm mùa màng, hay thớ đá bị búa bazan gõ mòn từng milimet trong nhiều thế hệ.\n\n***\n\nCuốn sách này bước chầm chậm vào những không gian ngủ yên ấy, khi ánh đèn bàn chỉ đủ soi sáng một hiện vật duy nhất. Ở vùng Thượng Lưỡng Hà khô gió, con người thời chưa biết làm gốm hay trồng lúa mì đã biết hợp sức dựng những vòng tròn cột đá cao bằng căn nhà hai tầng. Xa về phía đông bắc vùng bán sa mạc Ba Tư, những người thợ đào giếng lặng lẽ nối các mạch nước ngầm dài hàng chục ki-lô-mét dưới lòng cát cháy để nuôi sống những khu vườn xanh mát giữa sa mạc.\n\nGiữa Thái Bình Dương bao la không một bóng đảo trên chân trời, người Polynesia lại đặt lòng bàn tay xuống sàn thuyền đọc nhịp sóng dội từ rặng san hô cách hàng trăm hải lý, biến chuyển động của đại dương và vị trí sao đêm thành thứ bản đồ sống không cần la bàn. Còn trên những cánh đồng ngập mặn vùng sông Cấm ở Việt Nam, lớp bùn đen kỵ khí đã ôm giữ suốt hơn hai thiên niên kỷ một chiếc quan tài thân cây khoét rỗng phủ sơn ta bóng loáng, bên cạnh cả trăm món đồ đồng Đông Sơn mỏng nhẹ đến mức thợ đúc hiện đại vẫn phải cúi xuống quan sát thật lâu.\n\n***\n\nKhi lắng nghe những câu chuyện ấy trong bóng tối, ta nhận ra ranh giới giữa người xưa và người hôm nay không xa như những con số niên đại trên trang sách. Bàn tay ghè mảnh đá lửa, trộn tỷ lệ thiếc vào đồng, hay nêm gỗ khô tách đá nguyên khối đều mang cùng một nhịp suy tư kiên nhẫn: quan sát vật liệu quanh mình, thử sai qua nhiều đời và truyền lại kinh nghiệm bằng tất cả sự cẩn trọng.\n\nTừng chương nối tiếp nhau mở ra như những ngọn đèn nhỏ rọi xuống các lớp trầm tích thời gian — từ những bình minh cổ xưa nơi lưu vực các dòng sông phương Đông, qua biển Địa Trung Hải, những cánh rừng châu Mỹ, tới vùng biển gió mùa Đông Nam Á và cội nguồn văn hóa Việt Nam. Mỗi đêm khép lại một hiện vật, để lại khoảng tĩnh cho người đọc tự lắng nghe tiếng vọng âm thầm từ lòng đất cổ.",
-      "wordCount": 542,
-      "isTextOnly": true,
+      "summary": "Cách khảo cổ học đọc lại ký ức nhân loại từ những mảnh vỡ dưới lòng đất",
+      "categoryTag": "Lời mở đầu",
+      "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/00/cover_9de46234.jpg",
+      "contentMarkdown": "# Lời mở đầu: Tiếng vọng từ những tầng đất ngủ yên\n\nChiều tháng 10 năm 1994, nắng cuối ngày nhuộm ấm những triền đồi ở tỉnh Urfa, đông nam Thổ Nhĩ Kỳ. Trước đó, tại ngôi làng gần đấy, một cụ già nghe hỏi quanh vùng có đồi đá lửa không đã gật đầu dứt khoát rồi cử cậu bé dẫn đường. Nhà khảo cổ Klaus Schmidt cùng đồng nghiệp và bác tài xế để xe bên rìa bãi đá bazan. Họ đi bộ qua sườn đồi gập ghềnh chưa lộ ra một bức tường cổ hay mảnh gốm nào. Quanh đồi chỉ có dấu chân những đàn cừu và dê được đưa lên ăn cỏ.\n\nBước hết bãi đá bazan để chạm cao nguyên đá vôi xám trơ trụi, cả nhóm chợt chậm bước. Phía đối diện, gò đất đỏ Göbekli Tepe nhô cao với nhiều đỉnh gò xen các hõm trũng. Khi tiến sát sườn gò, mặt đá gốc bỗng ánh lên dưới nắng chiều như một lớp tuyết mùa đông. Nâng từng mảnh nhỏ lên tay, Klaus Schmidt kiểm tra nhiều lần. Lớp thảm phủ nền đá kia không phải đá vỡ tự nhiên. Đó là mảnh tước, lưỡi dao và lõi đá lửa do người xưa ghè đẽo từ thời Đồ đá mới chưa có đồ gốm.\n\nMen theo bờ đá do nông dân dọn ruộng xếp lại nhiều thập niên, ông bắt gặp một tảng đá lớn đã qua đẽo gọt. Nó mang dáng đầu trụ chữ T giống kiến trúc ở Nevalı Çori trước khi nơi ấy ngập dưới hồ đập năm 1991. Năm 1995, cuộc khai quật bắt đầu. Ngay mùa đầu tiên, một chủ đất dọn đá ở hõm trũng đông nam đã đào trúng hai đầu trụ chữ T và vung búa tạ đập vào một trụ.\n\nMay sao bác nông dân được thuyết phục dừng tay kịp lúc. Mùa khai quật năm 1996 phủi đất, đưa hai trụ đá trung tâm Công trình A ra ánh sáng. Trên mặt đá hiện rõ phù điêu bò đực, cáo, chim sếu, cừu đực và mạng lưới rắn. Khoảnh khắc đầu chổi chạm vệt khắc xưa mở ra câu hỏi dịu dàng của bộ sách này. Người bình dị dựng nên các nền văn minh cổ hiếm khi để lại nhật ký. Làm sao mảnh đá, đất sét hay lớp đồng dưới đất lại giữ trọn bữa ăn và trí tuệ của họ?\n\n***\n\n## * Vệt mòn cối đá và chữ trên đất sét\n\nMở bản đồ thế giới hôm nay, những tầng đất giữ ký ức nhân loại trải dài qua nhiều châu lục. Ở đông nam Thổ Nhĩ Kỳ, dãy núi Germuş cao khoảng 770 m nhìn xuống đồng bằng Harran giữa thượng nguồn hai sông Euphrates và Tigris. Từ đây, mạch đất cổ nối sang Trung Đông rồi chạm tới cao nguyên Giza tại Ai Cập. Vượt đại dương là rừng nhiệt đới vùng đất thấp trên bán đảo Yucatan và miền bắc Guatemala. Còn ở phương Đông là lưu vực các dòng sông lớn miền bắc và bắc trung bộ Việt Nam ngày nay. Lòng đất những miền quê ấy vẫn giữ chung cuốn sổ đời sống loài người.\n\nTrở lại gò đất đỏ Göbekli Tepe cao khoảng 15 m, đường kính chừng 300 m trên cao nguyên đá vôi dãy Germuş, trầm tích nơi đây rất lạ. Gò đồi không bồi tụ từ đất thịt mà kết từ đá cuội vôi, mảnh xương và đá lửa trộn rất ít đất. Từ nửa sau thiên niên kỷ X trước Công nguyên, các cộng đồng săn bắt và hái lượm ở Tây Nam Á bắt đầu tụ hội tại đây. Họ dựng nên những công trình đá vôi hình tròn và bầu dục rộng khoảng 20 m.\n\nDọc vách tường bảo tồn cao tới 2,5 m có bệ ghế đá và các trụ tường cao tới 4 m. Chúng vây quanh cặp trụ chữ T trung tâm cao tới 5,5 m trên bệ đá gốc gọt phẳng hoặc sàn vôi nung trộn đá dăm. Một số thân trụ chạm cánh tay, bàn tay và trang phục gợi dáng người, còn nhiều trụ khắc phù điêu thú hoang cùng ký hiệu trừu tượng. Trong các công trình còn tìm thấy tượng đá tạc hình người và thú như lợn rừng nanh lớn. Năm công trình lớn đã được khai quật, còn radar xuyên đất cho thấy nhiều vòng đá khác vẫn nằm dưới đồi. Bao quanh chúng trên bậc thềm có tường chắn và cầu thang là các gian nhà chữ nhật. Các nhà nhỏ rộng tới 5 m², nhà lớn rộng tới 29 m² và đôi khi có trụ cao tới 2 m.\n\nĐể nuôi lực lượng đông đảo đẽo đá trước khi chủ động lấp đất khép lại từng tòa nhà, người xưa ăn uống ra sao? Hạt ngũ cốc cháy thành than còn rất ít vì vỡ vụn khi lấp đất. Lời giải nằm ở hơn 7.000 hiện vật chế biến thức ăn tìm thấy tại di chỉ. Trong đó nổi bật là các cối bát đá lõm sâu và gần 3.400 hòn nghiền cầm tay bằng đá bazan lấy cách đồi khoảng 2 km.\n\nTrong công bố năm 2019 trên tạp chí PLOS ONE, nhóm nghiên cứu của Laura Dietrich đã dựng mô hình 3D và đúc bản sao đá để nghiền thử. Họ đồng thời soi vết mòn dưới kính hiển vi và phân tích hạt vi thể thực vật từ trầm tích lẫn mặt đá nghiền. Họ phân biệt được 10 kiểu hòn nghiền trong mẫu khảo sát và chỉ ra cư dân nơi đây đã chế tạo công cụ nghiền chuẩn hóa, phần lớn dùng chế biến ngũ cốc. Các kỹ thuật sơ chế như bóc vỏ, xát hạt hay nghiền bột mịn giúp ngũ cốc dễ tiêu hóa, giảm thời gian nấu và tăng năng lượng. Cối nghiền tập trung quanh các nhà chữ nhật trên thềm đồi, đi cùng dấu tích săn linh dương quy mô lớn từ giữa hạ sang thu mà không thấy kho trữ lương thực lớn. Từ đó, nhóm nghiên cứu lập luận rằng thức ăn và đồ uống được chế biến để dùng ngay trong những bữa tiệc lao động lớn theo mùa.\n\nKhi ký ức vượt quá sức chứa của lời kể, cư dân Trung Đông cổ đại gửi chữ hình nêm lên những tấm bảng đất sét. Như nhà nghiên cứu Julian Reade tổng kết năm 2017 trên chuyên san khảo cổ Iraq, phần lớn hiểu biết về lịch sử Trung Đông cổ đại dựa trên các bản ghi ấy. Việc xử lý, lưu chuyển và đánh giá những tấm bảng này được khảo sát từ các cuộc phát hiện lớn đầu tiên vào năm 1850. Nhiều tấm bảng từng bị tách khỏi hiện vật khảo cổ đi kèm và đặt ra nhiều thách thức bảo tồn khi tìm thấy trong các điều kiện thực địa khác nhau. Sau những thử nghiệm nung giữ chữ sớm ở Bảo tàng Anh và tại Babylon, Friedrich Rathgen đã hệ thống hóa quy trình bảo tồn ở Berlin khoảng năm 1900.\n\n***\n\n## * Người thám tử lắng nghe sắc đồng cổ\n\nHành trình đọc lại vết mòn trên cối đá hay nét chữ trên đất sét cho thấy nhà sử học làm việc rất giống một người thám tử kiên nhẫn và ân cần. Muốn phục dựng cuộc sống đã lùi xa trong sương mù năm tháng, họ lặng lẽ đi tìm từng mảnh bằng chứng còn ở lại, tức những nguồn tư liệu lịch sử.\n\nTrong ký ức dân gian, những câu chuyện thần thoại, truyền thuyết và cổ tích kể bên nhau qua nhiều đời tạo nên nguồn tư liệu truyền miệng giàu hơi ấm. Chúng giữ lại một phần hiện thực lịch sử, dù thường không nêu chính xác thời gian và địa điểm. Bên cạnh đó, tư liệu chữ viết gồm bản chép tay, sách in hay văn khắc như bia Tiến sĩ ở Văn Miếu tại Hà Nội lại ghi chép tương đối đầy đủ. Dẫu vậy, người đọc sử vẫn lắng nghe thật điềm tĩnh, bởi tư liệu chữ viết thường mang ý thức chủ quan của tác giả.\n\nChính ở nơi trang giấy lặng im, tư liệu hiện vật là những di tích và đồ vật trong lòng đất hay trên mặt đất lại cất tiếng nói dịu dàng. Tự thân chúng không biết tô vẽ, nhưng lại kể khá cụ thể và trung thực về đời sống vật chất cùng một phần đời sống tinh thần của người xưa. Một góc Hoàng thành Thăng Long ở số 18 Hoàng Diệu, Hà Nội hay viên ngói úp đất nung trang trí đôi chim phượng tìm thấy tại đó đều là tư liệu gốc đáng tin cậy nhất. Trước những chứng cứ khoa học mộc mạc ấy, quá khứ không còn xa cách mà dần sáng rõ qua từng cách lý giải cẩn trọng và giàu sự thấu cảm.\n\nSức kể chuyện của hiện vật thể hiện rõ ở buổi đầu dựng nước trên lưu vực các dòng sông lớn miền bắc và bắc trung bộ Việt Nam ngày nay. Khoảng thế kỷ VII trước Công nguyên, công cụ đồng và sắt phát triển đã làm chuyển biến sản xuất của cư dân Việt cổ. Nhu cầu thủy lợi và tự vệ thúc đẩy sự ra đời nhà nước Văn Lang gồm 15 bộ, khi chưa có chữ viết và luật thành văn. Cuối thế kỷ III trước Công nguyên, khoảng năm 208 trước Công nguyên, người Lạc Việt và Âu Việt lập nước Âu Lạc. Kinh đô chuyển từ Phong Châu xuống Cổ Loa ở Đông Anh, Hà Nội ngày nay. Lòng đất Cổ Loa vẫn giữ dấu thành xoáy trôn ốc ba vòng khép kín dài 16.000 m cùng lẫy nỏ và mũi tên đồng.\n\nDù thiếu sử chép đương thời, kỹ thuật đúc đồng phát triển và nghề rèn sắt bước đầu của người Việt cổ đã để lại trống đồng Ngọc Lũ, thạp đồng Đào Thịnh cùng lưỡi cày đồng hình bướm. Trên trống đồng Ngọc Lũ, chiếc trống tiêu biểu của trống đồng Đông Sơn, hiện rõ họa tiết mái nhà cong, hình thuyền và người giã gạo, cùng cảnh múa hát khắc trên trống đồng. Kết hợp tư liệu thời Văn Lang và Âu Lạc, đời sống xưa hiện lên với nhà sàn bằng tre, nứa, lá, gỗ bên ruộng lúa nước, nương hoa màu và bãi dâu nuôi tằm. Thức ăn chính của cư dân là gạo nếp, gạo tẻ, muối và mắm cá. Dịp lễ hội nông nghiệp gắn với tục thờ tổ tiên cùng thần Sông, thần Núi, thần Mặt Trời, họ đội mũ lông chim và đeo vòng tay, hạt chuỗi, khuyên tai. Không cần một dòng mực, sắc đồng trầm tĩnh vẫn giữ hộ bao thế hệ hơi ấm mái nhà sàn và niềm vui sum họp mùa màng.\n\n***\n\n## * Tia sáng xuyên rừng và hạt vũ trụ\n\nKhông phải tầng ký ức nào cũng chạm tới được bằng xẻng và chổi lông. Có những thành phố cổ ẩn dưới rừng rậm khó tới, và có những khối đá lớn mà mũi khoan sẽ gây tổn thương. Thế kỷ XXI đã giúp khảo cổ học lắng nghe lòng đất không xâm lấn.\n\nTại vùng đất thấp nhiệt đới trên bán đảo Yucatan và miền phụ cận, văn minh Maya từng hưng thịnh hơn 2.500 năm. Lịch sử ấy trải dài từ khoảng năm 1000 trước Công nguyên đến năm 1500 sau Công nguyên. Dù tinh vi về chữ viết, nghệ thuật, kiến trúc, thiên văn và toán học, quy mô đô thị và dân cư Maya vẫn đầy bí ẩn dưới rừng sâu khó tới.\n\nTheo công bố năm 2018 của nhóm Marcello Canuto trên tạp chí Science, một cuộc khảo sát LiDAR liên ngành đã diễn ra tại miền bắc Guatemala vào năm 2016. Máy bay quét tia laser qua 2.144 km² rừng, lập bản đồ 3D địa hình tự nhiên và các dấu tích khảo cổ ẩn dưới tán cây. Khi lọc bỏ tán rừng, mặt đất lộ ra mạng lưới thành phố đông đúc, có phòng thủ và kết nối toàn vùng. Dữ liệu này cho thấy bằng chứng đầu tư vào hạ tầng cải tạo cảnh quan. Đồng thời, kết quả cũng phơi bày các phương thức canh tác nông nghiệp giúp tối ưu năng suất đất và sự tương tác giữa cộng đồng nông thôn với đô thị Maya.\n\nTrên cao nguyên Giza ở Ai Cập, giới khoa học cũng tìm cách lắng nghe phần sâu kín nhất bên trong Đại Kim tự tháp của vua Khufu thuộc Vương triều thứ 4. Dù đây là một trong những công trình lớn và cổ xưa bậc nhất Trái Đất, cách xây tháp đến nay vẫn chưa có sự đồng thuận. Thay vì khoan cắt vào đá cổ, dự án ScanPyramids chụp ảnh xuyên thấu bằng hạt muon từ tia vũ trụ chỉ bị đá hấp thụ một phần.\n\nNăm 2017, trên tạp chí Nature, nhóm Kunihiro Morishima thuộc dự án ScanPyramids công bố Khoảng rỗng lớn phía trên Hành lang Lớn, dài tối thiểu 30 m và có tiết diện tương đương. Đây là cấu trúc nội thất lớn đầu tiên tìm thấy trong Đại Kim tự tháp kể từ thế kỷ XIX. Kết quả được xác nhận độc lập bởi ba công nghệ dò hạt muon và ba phân tích riêng biệt. Nhóm đã đặt phim nhũ tương hạt nhân và hệ đầu dò nhấp nháy trong Phòng Hoàng hậu, đồng thời lắp đầu dò khí bên ngoài tháp. Dù mục đích khoảng rỗng chưa rõ, mưa hạt vũ trụ đã soi sáng di sản xưa.\n\n***\n\n## * Hơi ấm bàn tay xưa trong đêm nay\n\nThế kỷ XXI đang trôi qua hiền hòa trên những miền đất từng nâng niu buổi sớm văn minh nhân loại. Ở đông nam Thổ Nhĩ Kỳ, cao nguyên đá vôi trên dãy Germuş vẫn trầm mặc nhìn xuống đồng bằng Harran, nơi việc nghiên cứu địa tầng Göbekli Tepe nối dài. Bên kia đại dương, vòm rừng bắc Guatemala và vùng Yucatan vẫn êm đềm phủ lên các di chỉ Maya, gợi mở nhiều hướng điền dã mới. Tại miền bắc và bắc trung bộ Việt Nam ngày nay, vùng kinh đô Âu Lạc xưa là đất Cổ Loa bình yên ở Đông Anh, Hà Nội. Và tín ngưỡng thờ cúng Hùng Vương từ thời Văn Lang vẫn ấm áp tiếp nối qua lễ hội Đền Hùng ở Phú Thọ mùng 10 tháng 3 âm lịch hằng năm.\n\nDưới ánh đèn dịu của các gian trưng bày yên tĩnh, từng chứng nhân bước lên từ lòng đất vẫn đang được nâng niu cho mai sau. Mặt trống đồng Ngọc Lũ nằm trang trọng tại Bảo tàng Lịch sử Quốc gia, song hành cùng khu di tích Hoàng thành Thăng Long số 18 Hoàng Diệu và hàng bia Tiến sĩ Văn Miếu giữa Hà Nội. Tại Göbekli Tepe, cuộc khai quật mở màn từ năm 1995 qua sự hợp tác giữa Bảo tàng Şanlıurfa và Viện Khảo cổ học Đức. Được Bộ Văn hóa và Du lịch Cộng hòa Thổ Nhĩ Kỳ cấp phép, các nhà khoa học vẫn tỉ mỉ dựng mô hình 3D để lắng nghe từng hiện vật đá. Với bảng đất sét chữ hình nêm, việc gìn giữ khởi đi từ thử nghiệm sớm tại Bảo tàng Anh, tại Babylon rồi hệ thống hóa ở Berlin khoảng năm 1900. Thảo luận tìm cách bảo tồn tối ưu vẫn tiếp diễn cùng công nghệ LiDAR và hạt muon ở Giza.\n\nNgẫm lại trong tĩnh lặng, khảo cổ học chưa bao giờ là chuyện xa xôi về những phế tích lạnh lẽo. Thực phẩm từ ngũ cốc có bằng chứng nghiền bột sớm từ khoảng 21.000 năm trước Công nguyên rồi mở rộng vào buổi đầu Đồ đá mới. Đến hôm nay, thức ăn ngũ cốc ấy vẫn là một trong những thành phần chính nuôi dưỡng bữa ăn của nhân loại hiện đại. Chữ viết vẫn giữ hộ con người ký ức, còn lối tự lý giải sự việc bằng chứng cứ khoa học là người thám tử điềm tĩnh trong mỗi chúng ta. Đằng sau cối đá, viên ngói chim phượng hay hoa văn trống đồng đều là những con người bình dị từng chăm chút bữa ăn ấm và nếp sống hiền hòa. Giữa căn phòng êm ả tối nay, tầng đất ngủ yên khẽ mở ra từng đêm lắng nghe chậm rãi, để hơi ấm bàn tay xưa đưa lòng ta lắng lại bình yên.",
+      "wordCount": 2817,
+      "isTextOnly": false,
       "sortOrder": 0,
       "status": "published",
       "publishedAt": "2026-12-04T11:05:05.743Z",
       "createdAt": "2026-12-04T11:05:05.743Z",
-      "updatedAt": "2026-12-04T11:42:20.392Z",
+      "updatedAt": "2026-12-10T11:04:54.792Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
         "primaryLine": "II.1",
         "secondaryLines": [
-          "I.1",
-          "IV.1"
+          "II.4",
+          "I.4"
         ],
-        "narrativeForm": "khao-co-giai-ma",
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "deep",
+        "narrativeForm": "lich-su-phat-kien",
         "recommendedNote": "Khảo cổ học hiện đại & công nghệ cổ đại vượt thời đại"
       }
     },
@@ -12877,6 +12880,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-10T05:08:47.680Z"
+    },
+    {
+      "id": "2d260b78-8018-47de-a710-2c6528b1812a",
+      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/00_GMVM_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 976,
+      "fileSizeBytes": 8201533,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T11:04:54.792Z"
     }
   ],
   "illustrations": [
@@ -15251,7 +15266,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-10T04:09:30.988Z"
+      "lastUsedAt": "2026-12-10T11:04:54.666Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -15624,6 +15639,18 @@
     }
   ],
   "ingestLogs": [
+    {
+      "id": "e8181db3-93b6-4833-9a2a-257f28c29638",
+      "timestamp": "2026-12-10T11:04:54.792Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "00",
+      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "title": "Lời mở đầu: Tiếng vọng từ những tầng đất ngủ yên",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "547f84db-b451-4923-ac86-dd023b901a76",
       "timestamp": "2026-12-10T05:08:47.680Z",
@@ -16285,18 +16312,6 @@
       "episodeCode": "COVER",
       "episodeId": "0b859583-8cff-41a1-a587-6405bdaff285",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Lá Cờ Thêu Sáu Chữ Vàng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "85c61f16-6548-4c64-b66c-5e20a250d77b",
-      "timestamp": "2026-12-08T11:04:29.276Z",
-      "source": "cli",
-      "bookSlug": "ho-so-nhung-bi-an-chua-khep-lai",
-      "episodeCode": "COVER",
-      "episodeId": "51a15f72-f294-5686-9630-fa9a9a342c00",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Hồ Sơ Những Bí Ẩn Chưa Khép Lại",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
