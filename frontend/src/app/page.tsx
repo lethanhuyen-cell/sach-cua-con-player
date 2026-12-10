@@ -236,11 +236,21 @@ export default function HomeLibraryPage() {
           isOpeningGate ? 'opacity-0 scale-[1.03]' : 'opacity-100 scale-100'
         }`}
       >
+        {/* Ambient full-bleed watercolor wash on widescreen Desktop so full vertical scene never crops canopy or signpost */}
         <img
           src={gateArtSrc}
-          alt="Thư viện Đồi Mơ"
-          className="w-full h-full object-cover object-center block select-none"
+          alt=""
+          aria-hidden="true"
+          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-80 pointer-events-none select-none"
         />
+
+        <div className="relative w-full h-full flex items-center justify-center">
+          <img
+            src={gateArtSrc}
+            alt="Thư viện Đồi Mơ"
+            className="w-full h-full object-cover object-[57%_50%] lg:w-[min(100vw,100dvh)] lg:object-[54%_35%] block select-none lg:[mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_10%,black_90%,transparent_100%)]"
+          />
+        </div>
 
         {/* Subtle Top Vignette for Day/Night Toggle Clarity */}
         <div
@@ -273,30 +283,13 @@ export default function HomeLibraryPage() {
           <>
             <div
               aria-hidden="true"
-              style={{
-                background:
-                  'radial-gradient(circle, rgba(212,172,110,0.42) 0%, rgba(212,172,110,0) 72%)'
-              }}
-              className="lantern-aura absolute top-[30%] left-[20%] w-20 h-20 rounded-full"
-            />
-            <div
-              aria-hidden="true"
-              style={{
-                background:
-                  'radial-gradient(circle, rgba(212,172,110,0.36) 0%, rgba(212,172,110,0) 72%)',
-                animationDelay: '1.8s'
-              }}
-              className="lantern-aura absolute top-[28%] right-[18%] w-16 h-16 rounded-full"
-            />
-            <div
-              aria-hidden="true"
               style={{ backgroundColor: '#F3D289' }}
               className="firefly-dot absolute bottom-[34%] left-[28%] w-1.5 h-1.5 rounded-full"
             />
             <div
               aria-hidden="true"
               style={{ backgroundColor: '#F3D289', animationDelay: '2.1s' }}
-              className="firefly-dot absolute bottom-[40%] right-[26%] w-1.5 h-1.5 rounded-full"
+              className="firefly-dot absolute bottom-[39%] right-[24%] w-1.5 h-1.5 rounded-full"
             />
           </>
         )}

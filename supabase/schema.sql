@@ -61,11 +61,16 @@ create table if not exists public.episodes (
   part_id text references public.parts(id) on delete set null,
   episode_code text not null default '01',
   title text not null,
+  title_en text default '',
   summary text default '',
   category_tag text default '',
   cover_url text default '',
   content_markdown text not null default '',
   word_count integer not null default 0,
+  is_bilingual boolean not null default false,
+  content_markdown_en text default '',
+  word_count_en integer not null default 0,
+  bilingual_payload jsonb default null,
   is_text_only boolean not null default false,
   sort_order integer not null default 0,
   status text not null default 'draft' check (status in ('draft', 'published')),
@@ -100,9 +105,14 @@ create table if not exists public.illustrations (
   created_at timestamptz not null default now()
 );
 
--- Safe non-destructive migration for existing deployments (Knowledge Architecture v2.0)
+-- Safe non-destructive migration for existing deployments (Knowledge Architecture v2.0 & Bilingual v3.2)
 alter table public.books add column if not exists knowledge_meta jsonb not null default '{}'::jsonb;
 alter table public.episodes add column if not exists knowledge_meta jsonb not null default '{}'::jsonb;
+alter table public.episodes add column if not exists title_en text default '';
+alter table public.episodes add column if not exists is_bilingual boolean not null default false;
+alter table public.episodes add column if not exists content_markdown_en text default '';
+alter table public.episodes add column if not exists word_count_en integer not null default 0;
+alter table public.episodes add column if not exists bilingual_payload jsonb default null;
 
 -- Indexes for fast mobile queries (< 2.5s on 4G) & faceted knowledge discovery
 create index if not exists idx_books_status on public.books(status, deleted_at, sort_order);

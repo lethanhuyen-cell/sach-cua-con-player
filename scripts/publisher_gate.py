@@ -147,8 +147,80 @@ def normalize_nfc(text: str) -> str:
     return unicodedata.normalize("NFC", text or "")
 
 
-def extract_text_from_docx(docx_path: Path) -> str:
-    """Đọc toàn văn .docx bằng Python stdlib và loại bỏ khung metadata đầu trang / mã [Đ01]."""
+def strip_accents_ascii(text: str) -> str:
+    s = unicodedata.normalize("NFD", text or "")
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return s.replace("đ", "d").replace("Đ", "D")
+
+
+OS_EMOJI_CHECK_RE = re.compile(
+    "[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF\U0001F900-\U0001F9FF\uFE0F\u200D]"
+)
+DANGEROUS_HTML_CHECK_RE = re.compile(
+    r"<\s*/?\s*(?:script|iframe|object|embed|form|style|link|meta|svg|math)\b|on[a-z]+\s*=|javascript\s*:",
+    re.IGNORECASE,
+)
+GUTENBERG_PICTURE_CHECK_RE = re.compile(r"\[\s*(?:Picture|Illustration)\s*[:\]]", re.IGNORECASE)
+
+
+def has_forbidden_os_emoji(text: str) -> Optional[str]:
+    for m in OS_EMOJI_CHECK_RE.finditer(text or ""):
+        ch = m.group(0)
+        if ch == "\u2766":  # Cho phép duy nhất dấu hoa văn trang sách ❦
+            continue
+        return ch
+    return None
+
+
+def extract_bilingual_columns_from_docx(docx_path: Path) -> Tuple[str, str]:
+    """
+    Trích xuất riêng cột Tiếng Việt [Đxx] và cột Tiếng Anh [Pxx] từ file .docx bảng 2 cột (Xưởng 09).
+    Tuyệt đối không gộp chung chữ Anh + chữ Việt gây lỗi báo giả tỷ lệ khớp ~50%.
+    Nếu file .docx là bản đơn ngữ 1 cột thông thường (không có ô [Đxx]/[Pxx]), trả về ("", "").
+    """
+    with zipfile.ZipFile(docx_path, "r") as zf:
+        xml_bytes = zf.read("word/document.xml")
+    root = ET.fromstring(xml_bytes)
+    ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+    body = root.find("w:body", ns)
+    if body is None:
+        return "", ""
+
+    en_paragraphs: List[str] = []
+    vi_paragraphs: List[str] = []
+
+    for tbl in body.findall("w:tbl", ns):
+        for tr in tbl.findall("w:tr", ns):
+            for tc in tr.findall("w:tc", ns):
+                cell_lines: List[str] = []
+                for p in tc.findall("w:p", ns):
+                    runs = [t.text for t in p.findall(".//w:t", ns) if t.text]
+                    ln = normalize_nfc("".join(runs)).strip()
+                    if ln:
+                        cell_lines.append(ln)
+                if not cell_lines:
+                    continue
+                cell_text = "\n".join(cell_lines).strip()
+                if re.match(r"^\[Đ\d{2,4}\]\s*", cell_text, flags=re.IGNORECASE):
+                    cleaned_vi = re.sub(r"^\[Đ\d{2,4}\]\s*", "", cell_text, flags=re.IGNORECASE).strip()
+                    if cleaned_vi:
+                        vi_paragraphs.append(cleaned_vi)
+                elif re.match(r"^\[P\d{2,4}\]\s*", cell_text, flags=re.IGNORECASE):
+                    cleaned_en = re.sub(r"^\[P\d{2,4}\]\s*", "", cell_text, flags=re.IGNORECASE).strip()
+                    if cleaned_en:
+                        en_paragraphs.append(cleaned_en)
+
+    return "\n\n".join(vi_paragraphs), "\n\n".join(en_paragraphs)
+
+
+def extract_text_from_docx(docx_path: Path, lang: str = "vi") -> str:
+    """Đọc toàn văn .docx bằng Python stdlib (hỗ trợ cả bản A4 1 cột và bản Song Ngữ 2 cột [Pxx]|[Đxx])."""
+    vi_col, en_col = extract_bilingual_columns_from_docx(docx_path)
+    if lang == "en" and en_col:
+        return en_col
+    if lang == "vi" and vi_col:
+        return vi_col
+
     with zipfile.ZipFile(docx_path, "r") as zf:
         xml_bytes = zf.read("word/document.xml")
     root = ET.fromstring(xml_bytes)
@@ -171,6 +243,8 @@ def extract_text_from_docx(docx_path: Path) -> str:
         # Bỏ các dòng khung bao Phiếu Bàn Duyệt A4 để đo độ khớp 1:1 với bản văn gốc
         if line.startswith("PHIẾU TRÌNH DUYỆT BẢN THẢO GỐC"):
             continue
+        if line.startswith("BÀN DUYỆT BẢN THẢO SÁCH KỂ"):
+            continue
         if line.startswith("Cách duyệt nhanh:"):
             continue
         if line.startswith("[Vị trí Tranh/Artboard 3:4"):
@@ -180,7 +254,7 @@ def extract_text_from_docx(docx_path: Path) -> str:
         if line.startswith("— HẾT BẢN THẢO ("):
             break
         # Bỏ mã đánh dấu đoạn [Đ01], [Đ02]... trên bản duyệt A4
-        line = re.sub(r"^\[Đ\d{2,4}\]\s*", "", line)
+        line = re.sub(r"^\[(?:Đ|P)\d{2,4}\]\s*", "", line)
         paragraphs.append(line)
     return "\n\n".join(paragraphs)
 
@@ -206,12 +280,25 @@ def tokenize_for_approval_diff(text: str) -> List[str]:
 
 
 def compute_approval_similarity(story_text: str, approved_text: str) -> float:
-    story_tokens = tokenize_for_approval_diff(story_text)
     approved_tokens = tokenize_for_approval_diff(approved_text)
-    if not story_tokens or not approved_tokens:
+    if not approved_tokens:
         return 0.0
-    matcher = difflib.SequenceMatcher(None, approved_tokens, story_tokens, autojunk=False)
-    return round(matcher.ratio(), 4)
+    story_tokens = tokenize_for_approval_diff(story_text)
+    if not story_tokens:
+        return 0.0
+    best = difflib.SequenceMatcher(None, approved_tokens, story_tokens, autojunk=False).ratio()
+
+    # Với bản .docx 2 cột, tiêu đề # H1 nằm ở khung banner trên bảng [Pxx]|[Đxx]
+    stripped_h1 = re.sub(r"^\s*#[^\n]+\n+", "", normalize_nfc(story_text), count=1)
+    if stripped_h1 != normalize_nfc(story_text):
+        body_tokens = tokenize_for_approval_diff(stripped_h1)
+        if body_tokens:
+            body_ratio = difflib.SequenceMatcher(
+                None, approved_tokens, body_tokens, autojunk=False
+            ).ratio()
+            if body_ratio > best:
+                best = body_ratio
+    return round(best, 4)
 
 
 def scan_text_lines(text: str) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
@@ -303,42 +390,19 @@ def discover_approved_docx(
 ) -> Optional[Path]:
     """
     Tự động tìm tệp .docx đã được Chủ dự án duyệt (nếu có) tại:
-    1. Ngăn lưu trữ bản duyệt chốt gốc của chính Xưởng: workspace/00_file_goc/03_ban_duyet_chu_du_an/
-    2. Bàn Duyệt trung tâm: ~/Desktop/BAN_DUYET_DOI_MO/03_DA_DUYET_CHOT_GOC/ (chỉ khi khớp rõ tên/mã tập)
+    1. Bàn Duyệt trung tâm: ~/Desktop/BAN_DUYET_DOI_MO/03_DA_DUYET_CHOT_GOC/ (khi khớp rõ tên sách + mã tập)
+    2. Ngăn lưu trữ bản duyệt của chính Xưởng:
+       - workspace/00_file_goc/03_ban_duyet_chu_du_an/
+       - 00_file_goc/03_ban_duyet_chu_du_an/
+       - 01_ban_duyet_2cot_docx/ (Xưởng 09 Song Ngữ 2 cột)
     Nếu tập thuộc thế hệ trước NV-15 chưa có .docx trong kho, trả về None để không chặn nhầm.
     """
     ep_num = re.sub(r"\D+", "", episode_code or "")
     ep_num_padded = ep_num.zfill(2) if ep_num else ""
 
-    # 1. Tìm trong ngăn 03_ban_duyet_chu_du_an của chính Xưởng sản xuất
-    if bundle_dir:
-        cur = bundle_dir.resolve()
-        for parent in [cur] + list(cur.parents)[:6]:
-            studio_approved_dir = parent / "workspace" / "00_file_goc" / "03_ban_duyet_chu_du_an"
-            if not studio_approved_dir.is_dir():
-                studio_approved_dir = parent / "00_file_goc" / "03_ban_duyet_chu_du_an"
-            if studio_approved_dir.is_dir():
-                docx_files = sorted(
-                    p
-                    for p in studio_approved_dir.rglob("*.docx")
-                    if not p.name.startswith("~$")
-                )
-                if docx_files:
-                    for p in docx_files:
-                        low = p.name.lower()
-                        if ep_num_padded and (
-                            f"-{ep_num_padded}]" in low
-                            or f"tap {ep_num_padded}" in low
-                            or f"chuong {ep_num_padded}" in low
-                            or f"_{ep_num_padded}" in low
-                        ):
-                            return p
-                    if len(docx_files) == 1 and ep_num_padded in ("01", "1", ""):
-                        return docx_files[0]
-
-    # 2. Tìm trên Bàn Duyệt trung tâm nếu khớp rõ slug tên sách + số tập
+    # 1. Tìm trên Bàn Duyệt trung tâm nếu khớp rõ slug tên sách + số tập
     slug_tokens = [
-        t for t in re.split(r"[^a-z0-9]+", (book_slug or "").lower()) if len(t) >= 3
+        t for t in re.split(r"[^a-z0-9]+", (book_slug or "").lower()) if len(t) >= 2
     ]
     if slug_tokens and ep_num_padded:
         candidates_roots = [
@@ -353,18 +417,228 @@ def discover_approved_docx(
             for p in sorted(root.rglob("*.docx")):
                 if p.name.startswith("~$"):
                     continue
-                low = normalize_nfc(p.name).lower()
+                low_ascii = strip_accents_ascii(normalize_nfc(p.name)).lower()
                 has_ep = (
-                    f"-{ep_num_padded}]" in low
-                    or f"tap {ep_num_padded}" in low
-                    or f"chuong {ep_num_padded}" in low
+                    f"-{ep_num_padded}]" in low_ascii
+                    or f"tap {ep_num_padded}" in low_ascii
+                    or f"chuong {ep_num_padded}" in low_ascii
+                    or f"_{ep_num_padded}." in low_ascii
                 )
                 if not has_ep:
                     continue
-                matched_tokens = sum(1 for tok in slug_tokens if tok in low)
+                matched_tokens = sum(1 for tok in slug_tokens if tok in low_ascii)
                 if matched_tokens >= min(3, len(slug_tokens)):
                     return p
+
+    # 2. Tìm trong ngăn bản duyệt của chính Xưởng sản xuất (gồm cả 01_ban_duyet_2cot_docx cho Xưởng 09)
+    if bundle_dir:
+        cur = bundle_dir.resolve()
+        for parent in [cur] + list(cur.parents)[:6]:
+            candidate_dirs = [
+                parent / "workspace" / "00_file_goc" / "03_ban_duyet_chu_du_an",
+                parent / "00_file_goc" / "03_ban_duyet_chu_du_an",
+                parent / "01_ban_duyet_2cot_docx",
+            ]
+            for studio_approved_dir in candidate_dirs:
+                if not studio_approved_dir.is_dir():
+                    continue
+                docx_files = sorted(
+                    p
+                    for p in studio_approved_dir.rglob("*.docx")
+                    if not p.name.startswith("~$")
+                )
+                if not docx_files:
+                    continue
+                for p in docx_files:
+                    low_ascii = strip_accents_ascii(normalize_nfc(p.name)).lower()
+                    if ep_num_padded and (
+                        f"-{ep_num_padded}]" in low_ascii
+                        or f"tap {ep_num_padded}" in low_ascii
+                        or f"chuong {ep_num_padded}" in low_ascii
+                        or f"_{ep_num_padded}" in low_ascii
+                    ):
+                        return p
+                if len(docx_files) == 1 and ep_num_padded in ("01", "1", ""):
+                    return docx_files[0]
+
     return None
+
+
+def audit_bilingual_bundle_files(
+    bundle_dir: Path,
+) -> Tuple[Optional[Path], Optional[str], List[Dict[str, Any]], List[Dict[str, Any]]]:
+    """
+    Khử trùng & kiểm định story_en.md + story_bilingual.json (PRD Mục 3.1.3):
+    - Kiểm tra Unicode NFC, 0 OS emoji, 0 thẻ HTML độc hại, 0 chuỗi rác [Picture: từ Gutenberg
+    - Kiểm tra story_bilingual.json có >= 1 khối paragraph với cả en & vi không rỗng
+    """
+    red_flags: List[Dict[str, Any]] = []
+    yellow_flags: List[Dict[str, Any]] = []
+
+    manifest_path = bundle_dir / "manifest.json"
+    manifest: Dict[str, Any] = {}
+    if manifest_path.is_file():
+        try:
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            manifest = {}
+
+    en_rel = str(manifest.get("storyEnFile") or "story_en.md").strip()
+    bi_rel = str(manifest.get("storyBilingualFile") or "story_bilingual.json").strip()
+    en_file = bundle_dir / en_rel if en_rel else None
+    bi_file = bundle_dir / bi_rel if bi_rel else None
+
+    story_en_text: Optional[str] = None
+    if en_file and en_file.is_file():
+        raw_en = en_file.read_text(encoding="utf-8")
+        story_en_text = normalize_nfc(raw_en)
+        bad_emoji = has_forbidden_os_emoji(story_en_text)
+        if bad_emoji:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_BILINGUAL_OS_EMOJI",
+                    "pillar": "P5. Chuẩn mực Ngôn từ & Song Ngữ",
+                    "line": 0,
+                    "matched": bad_emoji,
+                    "excerpt": f"{en_file.name} chứa OS emoji '{bad_emoji}'",
+                    "reason": "Cấm tuyệt đối emoji hệ điều hành trong story_en.md theo Điều 3.2 GEMINI.md.",
+                }
+            )
+        m_html = DANGEROUS_HTML_CHECK_RE.search(story_en_text)
+        if m_html:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_DANGEROUS_HTML",
+                    "pillar": "P5. An toàn Mã nguồn Song Ngữ",
+                    "line": 0,
+                    "matched": m_html.group(0),
+                    "excerpt": f"{en_file.name}: {m_html.group(0)}",
+                    "reason": "Cấm chèn thẻ HTML độc hại / script trong story_en.md.",
+                }
+            )
+        m_pic = GUTENBERG_PICTURE_CHECK_RE.search(story_en_text)
+        if m_pic:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_GUTENBERG_ARTIFACT",
+                    "pillar": "P5. Vệ sinh Nguyên tác Tiếng Anh",
+                    "line": 0,
+                    "matched": m_pic.group(0),
+                    "excerpt": f"{en_file.name}: còn sót thẻ {m_pic.group(0)}",
+                    "reason": "Còn sót chuỗi rác [Picture: / [Illustration: từ nguồn Gutenberg chưa dọn sạch.",
+                }
+            )
+        en_red, _en_yellow = scan_text_lines(story_en_text)
+        red_flags.extend(en_red)
+
+    if bi_file and bi_file.is_file():
+        raw_bi_text = normalize_nfc(bi_file.read_text(encoding="utf-8"))
+        bad_emoji_bi = has_forbidden_os_emoji(raw_bi_text)
+        if bad_emoji_bi:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_BILINGUAL_OS_EMOJI",
+                    "pillar": "P5. Chuẩn mực Ngôn từ & Song Ngữ",
+                    "line": 0,
+                    "matched": bad_emoji_bi,
+                    "excerpt": f"{bi_file.name} chứa OS emoji '{bad_emoji_bi}'",
+                    "reason": "Cấm tuyệt đối emoji hệ điều hành trong story_bilingual.json.",
+                }
+            )
+        m_html_bi = DANGEROUS_HTML_CHECK_RE.search(raw_bi_text)
+        if m_html_bi:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_DANGEROUS_HTML",
+                    "pillar": "P5. An toàn Mã nguồn Song Ngữ",
+                    "line": 0,
+                    "matched": m_html_bi.group(0),
+                    "excerpt": f"{bi_file.name}: {m_html_bi.group(0)}",
+                    "reason": "Cấm chèn thẻ HTML độc hại / script trong story_bilingual.json.",
+                }
+            )
+        m_pic_bi = GUTENBERG_PICTURE_CHECK_RE.search(raw_bi_text)
+        if m_pic_bi:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_GUTENBERG_ARTIFACT",
+                    "pillar": "P5. Vệ sinh Nguyên tác Tiếng Anh",
+                    "line": 0,
+                    "matched": m_pic_bi.group(0),
+                    "excerpt": f"{bi_file.name}: còn sót thẻ {m_pic_bi.group(0)}",
+                    "reason": "Còn sót chuỗi rác [Picture: / [Illustration: trong story_bilingual.json.",
+                }
+            )
+        try:
+            bi_obj = json.loads(raw_bi_text)
+            blocks = bi_obj.get("blocks") if isinstance(bi_obj, dict) else None
+            if not isinstance(blocks, list) or not blocks:
+                red_flags.append(
+                    {
+                        "severity": "RED",
+                        "ruleId": "P5_BILINGUAL_SCHEMA",
+                        "pillar": "P5. Cấu trúc Song Ngữ 1–1",
+                        "line": 0,
+                        "matched": "blocks=[]",
+                        "excerpt": f"{bi_file.name} thiếu mảng blocks[]",
+                        "reason": "Tệp story_bilingual.json bắt buộc có mảng blocks[] không rỗng.",
+                    }
+                )
+            else:
+                para_count = 0
+                empty_pairs = 0
+                for idx_b, blk in enumerate(blocks, start=1):
+                    if not isinstance(blk, dict):
+                        continue
+                    if blk.get("type") == "paragraph":
+                        para_count += 1
+                        en_val = normalize_nfc(str(blk.get("en") or "")).strip()
+                        vi_val = normalize_nfc(str(blk.get("vi") or "")).strip()
+                        if not en_val or not vi_val:
+                            empty_pairs += 1
+                            red_flags.append(
+                                {
+                                    "severity": "RED",
+                                    "ruleId": "P5_BILINGUAL_EMPTY_PAIR",
+                                    "pillar": "P5. Khóa khớp Song Ngữ 1–1",
+                                    "line": idx_b,
+                                    "matched": f"block#{idx_b}",
+                                    "excerpt": f"Cặp đoạn #{idx_b} bị rỗng en hoặc vi",
+                                    "reason": "Mọi phần tử paragraph trong story_bilingual.json bắt buộc có cả en và vi không rỗng.",
+                                }
+                            )
+                if para_count == 0 and empty_pairs == 0:
+                    red_flags.append(
+                        {
+                            "severity": "RED",
+                            "ruleId": "P5_BILINGUAL_NO_PARAGRAPH",
+                            "pillar": "P5. Khóa khớp Song Ngữ 1–1",
+                            "line": 0,
+                            "matched": "paragraph_count=0",
+                            "excerpt": f"{bi_file.name} không có khối paragraph nào",
+                            "reason": "Tệp story_bilingual.json phải có ít nhất 1 cặp đoạn paragraph hợp lệ.",
+                        }
+                    )
+        except Exception as exc:
+            red_flags.append(
+                {
+                    "severity": "RED",
+                    "ruleId": "P5_BILINGUAL_INVALID_JSON",
+                    "pillar": "P5. Cấu trúc Song Ngữ 1–1",
+                    "line": 0,
+                    "matched": "JSONDecodeError",
+                    "excerpt": str(exc)[:140],
+                    "reason": "Tệp story_bilingual.json bị lỗi cú pháp JSON.",
+                }
+            )
+
+    return (en_file if en_file and en_file.is_file() else None), story_en_text, red_flags, yellow_flags
 
 
 def run_audit(
@@ -376,6 +650,7 @@ def run_audit(
     red_flags: List[Dict[str, Any]] = []
     yellow_flags: List[Dict[str, Any]] = []
 
+    story_en_text: Optional[str] = None
     if bundle_dir:
         story_candidates = [
             bundle_dir / "story.md",
@@ -387,6 +662,9 @@ def run_audit(
         meta_red, meta_yellow = scan_bundle_metadata(bundle_dir)
         red_flags.extend(meta_red)
         yellow_flags.extend(meta_yellow)
+        _en_file, story_en_text, bi_red, bi_yellow = audit_bilingual_bundle_files(bundle_dir)
+        red_flags.extend(bi_red)
+        yellow_flags.extend(bi_yellow)
     elif target_path:
         story_file = target_path
     else:
@@ -412,35 +690,45 @@ def run_audit(
                 }
             )
         else:
-            approved_text = extract_text_from_docx(approved_docx)
-            sim = compute_approval_similarity(story_text, approved_text)
+            vi_col, en_col = extract_bilingual_columns_from_docx(approved_docx)
+            is_bilingual_2col = bool(vi_col)
+            approved_vi_text = vi_col if is_bilingual_2col else extract_text_from_docx(approved_docx, lang="vi")
+            sim_vi = compute_approval_similarity(story_text, approved_vi_text)
+            sim_en: Optional[float] = None
+            if story_en_text and en_col:
+                sim_en = compute_approval_similarity(story_en_text, en_col)
+
+            effective_sim = min(sim_vi, sim_en) if sim_en is not None else sim_vi
             approval_info = {
                 "approvedDocx": str(approved_docx),
-                "similarity": sim,
+                "isBilingualTwoColumn": is_bilingual_2col,
+                "similarity": effective_sim,
+                "similarityVi": sim_vi,
+                **({"similarityEn": sim_en} if sim_en is not None else {}),
                 "threshold": min_similarity,
-                "passed": sim >= min_similarity,
+                "passed": effective_sim >= min_similarity,
             }
-            if sim < 0.85:
+            if effective_sim < 0.85:
                 red_flags.append(
                     {
                         "severity": "RED",
                         "ruleId": "P6_SEVERE_APPROVAL_MISMATCH",
                         "pillar": "P6. Đối soát Bản duyệt gốc",
                         "line": 0,
-                        "matched": f"similarity={sim:.2%}",
-                        "excerpt": f"Độ khớp với {approved_docx.name} chỉ đạt {sim:.2%} (< 85%).",
+                        "matched": f"similarity={effective_sim:.2%}",
+                        "excerpt": f"Độ khớp với {approved_docx.name} chỉ đạt {effective_sim:.2%} (< 85%).",
                         "reason": "Văn bản nộp khác xa bản .docx Chủ dự án đã phê duyệt (nghi đóng gói nhầm tập hoặc tự ý viết lại sau duyệt).",
                     }
                 )
-            elif sim < min_similarity:
+            elif effective_sim < min_similarity:
                 yellow_flags.append(
                     {
                         "severity": "YELLOW",
                         "ruleId": "P6_APPROVAL_DRIFT",
                         "pillar": "P6. Đối soát Bản duyệt gốc",
                         "line": 0,
-                        "matched": f"similarity={sim:.2%}",
-                        "excerpt": f"Độ khớp với {approved_docx.name} đạt {sim:.2%} (dưới ngưỡng {min_similarity:.0%}).",
+                        "matched": f"similarity={effective_sim:.2%}",
+                        "excerpt": f"Độ khớp với {approved_docx.name} đạt {effective_sim:.2%} (dưới ngưỡng {min_similarity:.0%}).",
                         "reason": "Có chỉnh sửa câu chữ > 2% so với bản .docx đã duyệt — tự động chuyển vào Hàng đợi /admin để Chủ thư viện duyệt lại.",
                     }
                 )

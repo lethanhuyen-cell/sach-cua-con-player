@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T05:08:47.696Z",
+  "exportedAt": "2026-12-10T05:08:49.037Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -15634,7 +15634,8 @@
       "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "fbf982fb-bbfe-4439-b72c-f8ead2f399da",

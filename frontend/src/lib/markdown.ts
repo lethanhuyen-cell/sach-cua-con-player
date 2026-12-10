@@ -67,8 +67,12 @@ export function parseStoryMarkdown(markdown: string, episodeTitle?: string): Sto
       if (!passedOpeningBody) {
         const upper = headingText.toUpperCase();
         if (
+          /^#\s+/.test(trimmed) ||
           upper.includes('LIM VÀ MẸ VACCI') ||
           upper.startsWith('CHƯƠNG ') ||
+          upper.startsWith('CHAPTER ') ||
+          upper.startsWith('PROLOGUE') ||
+          upper.startsWith('LỜI MỞ ') ||
           upper.startsWith('TẬP ') ||
           upper.startsWith('CHUYẾN KHÁM PHÁ') ||
           (episodeTitle && upper === episodeTitle.toUpperCase())

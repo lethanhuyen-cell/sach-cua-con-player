@@ -78,6 +78,7 @@ submissionRoutes.get('/rules', async (c) => {
       'Chú thích ảnh (caption)',
       'Emoji hệ điều hành',
       'Badge/sticker đè lên mặt tranh bìa',
+      'Giọng đọc ngoài cặp chuẩn CD_015 (female_quynh_anh, thien-minh...)',
       'Cờ Đỏ CD_014 (xâm phạm chủ quyền quốc gia, ngôn từ tục tĩu/khiêu dâm, xúi trẻ thử chất độc/tự hại, phản y học, TTS CC BY-NC, nguồn ảnh rác Pinterest/Freepik)'
     ],
     publisherGate: {
@@ -87,10 +88,11 @@ submissionRoutes.get('/rules', async (c) => {
       cleanPass: 'Theo chế độ hiện hành của Thư viện (Demo: auto_publish | Public: review_draft)'
     },
     voiceKeys: [
-      { key: 'female_my_duyen', label: 'Cô Mỹ Duyên' },
-      { key: 'female_quynh_anh', label: 'Cô Quỳnh Anh' },
-      { key: 'male_thien_tam_duc', label: 'Chú Thiên Tâm Đức' },
-      { key: 'thien-minh', label: 'Bạn Thiên Minh' }
+      { key: 'female_my_duyen', label: 'Cô Mỹ Duyên', language: 'vi' },
+      { key: 'male_thien_tam_duc', label: 'Chú Thiền Tâm Đức', language: 'vi' },
+      { key: 'en_british_george', label: 'English · British Classic (George)', language: 'en' },
+      { key: 'en_british_emma', label: 'English · British Storyteller (Emma)', language: 'en' },
+      { key: 'en_american_bella', label: 'English · American Warm (Bella)', language: 'en' }
     ],
     endpoints: {
       rules: 'GET /api/submissions/rules',
@@ -102,8 +104,12 @@ submissionRoutes.get('/rules', async (c) => {
       scope: 'Chỉ áp dụng cho đúng bookSlug khớp X-Studio-Token hợp lệ; cấm tác động sang bộ sách khác và cấm đổi cờ tuyển chọn cấp Thư viện (isRecommended, recommendedOrder, recommendedNote).',
       allowedEpisodeFields: [
         'title',
+        'titleEn',
         'summary',
         'contentMarkdown',
+        'contentMarkdownEn',
+        'bilingualPayload',
+        'isBilingual',
         'partTitle',
         'sortOrder',
         'coverUrl',
@@ -510,10 +516,12 @@ submissionRoutes.post('/', async (c) => {
 
     const publisherGate = evaluatePublisherComplianceGate({
       title: String(raw.title || ''),
+      titleEn: typeof raw.titleEn === 'string' ? raw.titleEn : undefined,
       summary: typeof raw.summary === 'string' ? raw.summary : undefined,
       partTitle: typeof raw.partTitle === 'string' ? raw.partTitle : undefined,
       categoryTag: typeof raw.categoryTag === 'string' ? raw.categoryTag : undefined,
       contentMarkdown: typeof raw.contentMarkdown === 'string' ? raw.contentMarkdown : '',
+      contentMarkdownEn: typeof raw.contentMarkdownEn === 'string' ? raw.contentMarkdownEn : undefined,
       rawMetadataStrings,
       approvalCheck: rawApprovalCheck
     });
@@ -557,10 +565,15 @@ submissionRoutes.post('/', async (c) => {
           ? raw.replacesEpisodeCode.trim()
           : undefined,
       title: String(raw.title || ''),
+      titleEn: typeof raw.titleEn === 'string' ? raw.titleEn : undefined,
       summary: typeof raw.summary === 'string' ? raw.summary : undefined,
       categoryTag: typeof raw.categoryTag === 'string' ? raw.categoryTag : undefined,
       coverUrl: typeof raw.coverUrl === 'string' ? raw.coverUrl : undefined,
       contentMarkdown: typeof raw.contentMarkdown === 'string' ? raw.contentMarkdown : '',
+      isBilingual: raw.isBilingual !== undefined ? Boolean(raw.isBilingual) : undefined,
+      contentMarkdownEn:
+        typeof raw.contentMarkdownEn === 'string' ? raw.contentMarkdownEn : undefined,
+      bilingualPayload: raw.bilingualPayload,
       isTextOnly: raw.isTextOnly !== undefined ? Boolean(raw.isTextOnly) : undefined,
       sortOrder: typeof raw.sortOrder === 'number' ? raw.sortOrder : undefined,
       knowledgeMeta:

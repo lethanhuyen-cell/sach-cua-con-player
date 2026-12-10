@@ -8,6 +8,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   --bg-canvas: #F8F5EE;
   --bg-surface: #F1ECE1;
   --bg-elevated: #FDFBF6;
@@ -37,6 +38,7 @@
 }
 
 html.dark {
+  color-scheme: dark;
   --bg-canvas: #111613;
   --bg-surface: #19201C;
   --bg-elevated: #212A24;

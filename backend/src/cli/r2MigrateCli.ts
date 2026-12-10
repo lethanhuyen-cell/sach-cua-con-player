@@ -116,6 +116,12 @@ function collectMigrationTasks(db: LibraryDatabase, includeImages: boolean): Map
         registerUrl(m, 'image');
       }
     }
+    if (includeImages && ep.contentMarkdownEn) {
+      const matchesEn = ep.contentMarkdownEn.match(/\/images\/[^\s"')]+/g) || [];
+      for (const m of matchesEn) {
+        registerUrl(m, 'image');
+      }
+    }
   }
 
   return tasks;
@@ -283,6 +289,13 @@ async function runMigrate(flags: Set<string>): Promise<number> {
       for (const [oldUrl, newUrl] of urlRewriteMap.entries()) {
         if (oldUrl.startsWith('/images/') && ep.contentMarkdown.includes(oldUrl)) {
           ep.contentMarkdown = ep.contentMarkdown.split(oldUrl).join(newUrl);
+        }
+      }
+    }
+    if (includeImages && ep.contentMarkdownEn) {
+      for (const [oldUrl, newUrl] of urlRewriteMap.entries()) {
+        if (oldUrl.startsWith('/images/') && ep.contentMarkdownEn.includes(oldUrl)) {
+          ep.contentMarkdownEn = ep.contentMarkdownEn.split(oldUrl).join(newUrl);
         }
       }
     }

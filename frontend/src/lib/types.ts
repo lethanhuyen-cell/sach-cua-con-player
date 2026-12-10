@@ -27,12 +27,17 @@ export interface PendingEpisodeRevision {
   bookSlug: string;
   episodeCode: string;
   title: string;
+  titleEn?: string;
   summary: string;
   categoryTag: string;
   partId: string | null;
   coverUrl: string;
   contentMarkdown: string;
   wordCount: number;
+  isBilingual?: boolean;
+  contentMarkdownEn?: string;
+  wordCountEn?: number;
+  bilingualPayload?: BilingualStoryPayload;
   isTextOnly: boolean;
   knowledgeMeta?: KnowledgeMetadata;
   audioTracks: AudioTrack[];
@@ -120,6 +125,31 @@ export type NarrativeForm =
 
 export type ClassicShelfKind = 'original' | 'curated' | 'vietnam_classic' | 'world_classic';
 export type LibraryLineKind = 'original' | 'curated';
+export type StoryLanguageCode = 'vi' | 'en';
+export type BilingualReadMode = 'vi' | 'en' | 'bilingual';
+
+export interface BilingualAlignmentBlock {
+  type: 'paragraph' | 'break' | 'heading';
+  index?: number;
+  code_en?: string;
+  code_vi?: string;
+  en: string;
+  vi: string;
+  words_en?: number;
+  words_vi?: number;
+}
+
+export interface BilingualStoryPayload {
+  book_slug?: string;
+  episode_code?: string;
+  title_vi?: string;
+  title_en?: string;
+  words_vi?: number;
+  words_en?: number;
+  paragraph_count?: number;
+  cd014_status?: string;
+  blocks: BilingualAlignmentBlock[];
+}
 
 export interface CuriosityTrailLink {
   targetEpisodeId: string;
@@ -146,6 +176,8 @@ export interface KnowledgeMetadata {
   classicShelf?: ClassicShelfKind;
   readingSeason?: string;
   librarianNote?: string;
+  isBilingual?: boolean;
+  languages?: StoryLanguageCode[];
 }
 
 export interface VoiceProfile {
@@ -204,11 +236,16 @@ export interface Episode {
   partId: string | null;
   episodeCode: string;
   title: string;
+  titleEn?: string;
   summary: string;
   categoryTag: string;
   coverUrl: string;
   contentMarkdown: string;
   wordCount: number;
+  isBilingual?: boolean;
+  contentMarkdownEn?: string;
+  wordCountEn?: number;
+  bilingualPayload?: BilingualStoryPayload;
   isTextOnly: boolean;
   sortOrder: number;
   status: PublishStatus;

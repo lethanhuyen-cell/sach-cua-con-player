@@ -589,6 +589,23 @@ def main() -> int:
             f"[CỜ VÀNG CD_014 ({publisher_gate_report['yellowCount']} điểm lưu ý)] Tập sẽ tự động rẽ vào Hàng đợi /admin để Chủ thư viện duyệt ngữ cảnh."
         )
 
+    allowed_cd015_voices = {
+        "female_my_duyen",
+        "male_thien_tam_duc",
+        "en_british_george",
+        "en_british_emma",
+        "en_american_bella",
+    }
+    for trk in bundle.get("audioTracks", []):
+        raw_vk = str(trk.get("voiceKey") or "").strip()
+        norm_vk = raw_vk.lower().replace("-", "_")
+        if norm_vk not in allowed_cd015_voices:
+            print(
+                f"[CHẶN CỨNG CD_015 — VI PHẠM QUY CHUẨN GIỌNG ĐỌC]: Mã giọng '{raw_vk}' đã ngừng sử dụng. Tiếng Việt chỉ chấp nhận 'female_my_duyen' (Mỹ Duyên) và 'male_thien_tam_duc' (Thiền Tâm Đức).",
+                file=sys.stderr,
+            )
+            return 2
+
     studio_token = discover_studio_token(bundle_dir, bundle["bookSlug"], args.studio_token)
     client = SubmitOnlyClient(args.backend_url, args.submit_key, studio_token=studio_token)
 
@@ -603,6 +620,14 @@ def main() -> int:
                     "replacesEpisodeCode": replaces_episode_code or None,
                     "replaceAudioTracks": replace_audio_tracks,
                     "title": bundle["title"],
+                    "titleEn": bundle.get("titleEn") or None,
+                    "isBilingual": bool(bundle.get("isBilingual")),
+                    "hasStoryEn": bool(bundle.get("contentMarkdownEn")),
+                    "bilingualBlocksCount": (
+                        len(bundle["bilingualPayload"].get("blocks", []))
+                        if isinstance(bundle.get("bilingualPayload"), dict)
+                        else 0
+                    ),
                     "audioTracksCount": len(bundle["audioTracks"]),
                     "illustrationsCount": len(bundle["illustrations"]),
                     "publisherGate": publisher_gate_report,
@@ -729,6 +754,14 @@ def main() -> int:
         payload["sortOrder"] = bundle["sortOrder"]
     if bundle["knowledgeMeta"] is not None:
         payload["knowledgeMeta"] = bundle["knowledgeMeta"]
+    if bundle.get("titleEn"):
+        payload["titleEn"] = bundle["titleEn"]
+    if bundle.get("isBilingual"):
+        payload["isBilingual"] = True
+    if bundle.get("contentMarkdownEn"):
+        payload["contentMarkdownEn"] = bundle["contentMarkdownEn"]
+    if bundle.get("bilingualPayload") is not None:
+        payload["bilingualPayload"] = bundle["bilingualPayload"]
 
     status, resp = client.request_json("POST", "/api/submissions", payload)
     if resp.get("issuedStudioToken") and args.source != "inbox":

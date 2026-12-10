@@ -89,6 +89,12 @@ def infer_voice_from_filename(file_name: str) -> Tuple[str, str, str]:
     stem = Path(file_name).stem
     norm = slugify_vi(stem).replace("-", "_")
     known = [
+        ("en_british_george", "en_british_george", "English · British Classic (George)", "George (British English)"),
+        ("british_george", "en_british_george", "English · British Classic (George)", "George (British English)"),
+        ("en_british_emma", "en_british_emma", "English · British Storyteller (Emma)", "Emma (British English)"),
+        ("british_emma", "en_british_emma", "English · British Storyteller (Emma)", "Emma (British English)"),
+        ("en_american_bella", "en_american_bella", "English · American Warm (Bella)", "Bella (American English)"),
+        ("american_bella", "en_american_bella", "English · American Warm (Bella)", "Bella (American English)"),
         ("my_duyen", "female_my_duyen", "Nữ · Mỹ Duyên", "Mỹ Duyên"),
         ("quynh_anh", "female_quynh_anh", "Nữ · Quỳnh Anh", "Quỳnh Anh"),
         ("thien_tam_duc", "male_thien_tam_duc", "Nam · Thiền Tâm Đức", "Thiền Tâm Đức"),
@@ -452,13 +458,50 @@ def discover_bundle(
             break
     if not md_path:
         for f in sorted(bundle_dir.glob("*.md")):
-            if f.name.lower() not in ("readme.md", "changelog.md"):
+            if f.name.lower() not in ("readme.md", "changelog.md", "story_en.md"):
                 md_path = f
                 break
 
     content_md = ""
     if md_path and md_path.is_file():
         content_md = unicodedata.normalize("NFC", md_path.read_text(encoding="utf-8"))
+
+    # Locate optional Bilingual English Markdown & 1:1 Alignment JSON (PRD Song Ngữ v1.0)
+    en_md_rel = str(manifest.get("storyEnFile") or "story_en.md").strip()
+    en_md_path = bundle_dir / en_md_rel if en_md_rel else None
+    content_md_en = ""
+    if en_md_path and en_md_path.is_file():
+        content_md_en = unicodedata.normalize("NFC", en_md_path.read_text(encoding="utf-8"))
+
+    bilingual_rel = str(manifest.get("storyBilingualFile") or "story_bilingual.json").strip()
+    bilingual_path = bundle_dir / bilingual_rel if bilingual_rel else None
+    bilingual_payload: Optional[Dict[str, Any]] = None
+    if bilingual_path and bilingual_path.is_file():
+        raw_bi = unicodedata.normalize("NFC", bilingual_path.read_text(encoding="utf-8"))
+        bilingual_payload = json.loads(raw_bi)
+
+    title_en = unicodedata.normalize(
+        "NFC",
+        str(
+            manifest.get("titleEn")
+            or (bilingual_payload.get("title_en") if isinstance(bilingual_payload, dict) else "")
+            or ""
+        ).strip(),
+    )
+    if not title_en and content_md_en:
+        for line in content_md_en.splitlines()[:10]:
+            s = line.strip()
+            if s.startswith("#"):
+                cand_en = s.lstrip("#").strip()
+                if cand_en and len(cand_en) <= 180:
+                    title_en = cand_en
+                    break
+
+    is_bilingual = bool(
+        manifest.get("isBilingual")
+        if "isBilingual" in manifest
+        else (bool(content_md_en) or bilingual_payload is not None)
+    )
 
     # Infer episodeCode & title from folder or markdown H1 if not in manifest
     folder_name = bundle_dir.name
@@ -606,12 +649,16 @@ def discover_bundle(
         "replacesEpisodeCode": str(manifest.get("replacesEpisodeCode") or "").strip(),
         "replaceAudioTracks": manifest.get("replaceAudioTracks"),
         "title": title,
+        "titleEn": title_en,
+        "isBilingual": is_bilingual,
         "summary": manifest.get("summary") or "",
         "categoryTag": manifest.get("categoryTag") or "",
         "isTextOnly": manifest.get("isTextOnly", len(audio_entries) == 0),
         "sortOrder": manifest.get("sortOrder"),
         "knowledgeMeta": manifest.get("knowledgeMeta"),
         "contentMarkdown": content_md,
+        "contentMarkdownEn": content_md_en,
+        "bilingualPayload": bilingual_payload,
         "coverFile": cover_file,
         "bookCoverFile": book_cover_file,
         "illustrations": ill_entries,
@@ -755,7 +802,15 @@ def main() -> int:
             "bookSlug": bundle["bookSlug"],
             "episodeCode": bundle["episodeCode"],
             "title": bundle["title"],
+            "titleEn": bundle["titleEn"] or None,
+            "isBilingual": bundle["isBilingual"],
             "markdownChars": len(bundle["contentMarkdown"]),
+            "markdownEnChars": len(bundle["contentMarkdownEn"]),
+            "bilingualBlocksCount": (
+                len(bundle["bilingualPayload"].get("blocks", []))
+                if isinstance(bundle["bilingualPayload"], dict)
+                else 0
+            ),
             "coverFile": str(bundle["coverFile"]) if bundle["coverFile"] else None,
             "illustrationsCount": len(bundle["illustrations"]),
             "audioTracks": [
@@ -874,6 +929,14 @@ def main() -> int:
         payload["sortOrder"] = bundle["sortOrder"]
     if bundle["knowledgeMeta"] is not None:
         payload["knowledgeMeta"] = bundle["knowledgeMeta"]
+    if bundle["titleEn"]:
+        payload["titleEn"] = bundle["titleEn"]
+    if bundle["isBilingual"]:
+        payload["isBilingual"] = True
+    if bundle["contentMarkdownEn"]:
+        payload["contentMarkdownEn"] = bundle["contentMarkdownEn"]
+    if bundle["bilingualPayload"] is not None:
+        payload["bilingualPayload"] = bundle["bilingualPayload"]
 
     status, resp = client.request_json("POST", "/api/admin/ingest", payload)
     if local_warnings:

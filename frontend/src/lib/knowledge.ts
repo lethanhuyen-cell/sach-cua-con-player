@@ -599,16 +599,23 @@ export function buildKnowledgeSearchBlob(meta?: KnowledgeMetadata): string {
   if (meta.librarianNote) {
     parts.push(meta.librarianNote);
   }
+  if (meta.isBilingual || (meta.languages && meta.languages.includes('en'))) {
+    parts.push('song ngữ', 'song ngu', 'bilingual', 'english', 'tiếng anh', 'anh việt');
+  }
   return normalizeText(parts.join(' '));
 }
 
 export function matchesEpisodeKnowledgeQuery(
-  episode: Pick<Episode, 'title' | 'episodeCode' | 'categoryTag' | 'summary' | 'knowledgeMeta'>,
+  episode: Pick<
+    Episode,
+    'title' | 'titleEn' | 'episodeCode' | 'categoryTag' | 'summary' | 'knowledgeMeta'
+  >,
   normalizedQuery: string
 ): boolean {
   if (!normalizedQuery) return true;
   if (
     normalizeText(episode.title).includes(normalizedQuery) ||
+    normalizeText(episode.titleEn).includes(normalizedQuery) ||
     normalizeText(episode.episodeCode).includes(normalizedQuery) ||
     normalizeText(episode.categoryTag).includes(normalizedQuery) ||
     normalizeText(episode.summary).includes(normalizedQuery)
@@ -622,7 +629,7 @@ export function matchesBookKnowledgeQuery(
   book: Pick<Book, 'title' | 'subtitle' | 'author' | 'ageRange' | 'genreTag' | 'knowledgeMeta'> & {
     episodes?: Pick<
       Episode,
-      'title' | 'episodeCode' | 'categoryTag' | 'summary' | 'knowledgeMeta'
+      'title' | 'titleEn' | 'episodeCode' | 'categoryTag' | 'summary' | 'knowledgeMeta'
     >[];
   },
   normalizedQuery: string
@@ -752,7 +759,7 @@ export function sanitizeKnowledgeMetadata(
     typeof val === 'string'
       ? val
           .normalize('NFC')
-          .replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '')
+          .replace(/[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]/gu, '')
           .replace(/\s+/g, ' ')
           .trim()
           .slice(0, maxLen)
@@ -760,6 +767,12 @@ export function sanitizeKnowledgeMetadata(
 
   const readingSeason = cleanInlineField(raw.readingSeason, 48);
   const librarianNote = cleanInlineField(raw.librarianNote, 220);
+  const isBilingual = raw.isBilingual === true ? true : undefined;
+  const languages = Array.isArray(raw.languages)
+    ? Array.from(
+        new Set(raw.languages.filter((lang): lang is 'vi' | 'en' => lang === 'vi' || lang === 'en'))
+      )
+    : undefined;
 
   const cleaned: KnowledgeMetadata = {
     ...(primaryPillar ? { primaryPillar } : {}),
@@ -782,7 +795,9 @@ export function sanitizeKnowledgeMetadata(
     ...(recommendedOrder !== undefined ? { recommendedOrder } : {}),
     ...(classicShelf ? { classicShelf } : {}),
     ...(readingSeason ? { readingSeason } : {}),
-    ...(librarianNote ? { librarianNote } : {})
+    ...(librarianNote ? { librarianNote } : {}),
+    ...(isBilingual ? { isBilingual: true } : {}),
+    ...(languages && languages.length > 0 ? { languages } : {})
   };
 
   return Object.keys(cleaned).length > 0 ? cleaned : undefined;

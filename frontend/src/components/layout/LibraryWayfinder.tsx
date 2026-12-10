@@ -325,7 +325,7 @@ export function LibraryWayfinder({
   const popoverZ = elevateZIndex ? 'z-[60]' : 'z-40';
   const popoverTop = elevateZIndex
     ? 'top-[96px] md:top-[104px]'
-    : 'top-[80px] md:top-[62px]';
+    : 'top-[88px] md:top-[72px]';
 
   const isReaderCompact = variant === 'reader' && Boolean(currentBook);
   const isMasthead = surface === 'masthead';
@@ -344,17 +344,14 @@ export function LibraryWayfinder({
           <button
             type="button"
             disabled={disabled}
-            onClick={() => navigateToHref(`/books/${currentBook.slug}`)}
+            onClick={goFoyer}
             style={{
-              color: isMasthead ? 'var(--masthead-fg)' : 'var(--accent-primary)',
+              color: isMasthead ? 'var(--masthead-fg-muted)' : 'var(--text-secondary)',
               lineHeight: 1.45
             }}
-            className="h-[34px] md:h-[38px] px-1 inline-flex items-center gap-0.5 text-[12.5px] md:text-[13.5px] font-semibold min-w-0 shrink cursor-pointer transition hover:opacity-90"
+            className="h-[30px] md:h-[36px] px-1.5 rounded-[6px] inline-flex items-center text-xs md:text-[13px] font-medium whitespace-nowrap shrink-0 cursor-pointer transition hover:bg-white/10 hover:opacity-95"
           >
-            <ChevronLeftIcon size={15} strokeWidth={1.9} className="shrink-0" />
-            <span className="truncate max-w-[168px] sm:max-w-[230px] md:max-w-[260px] py-0.5">
-              {currentBook.title}
-            </span>
+            Sảnh
           </button>
 
           <span
@@ -370,14 +367,16 @@ export function LibraryWayfinder({
           <button
             type="button"
             disabled={disabled}
-            onClick={goFoyer}
+            onClick={() => navigateToHref(`/books/${currentBook.slug}`)}
             style={{
-              color: isMasthead ? 'var(--masthead-fg-muted)' : 'var(--text-secondary)',
+              color: isMasthead ? 'var(--masthead-fg)' : 'var(--accent-primary)',
               lineHeight: 1.45
             }}
-            className="h-[34px] md:h-[38px] px-1.5 inline-flex items-center text-xs md:text-[13px] font-medium whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-90"
+            className="h-[30px] md:h-[36px] px-1.5 rounded-[6px] inline-flex items-center text-[12.5px] md:text-[13.5px] font-semibold min-w-0 shrink overflow-hidden cursor-pointer transition hover:bg-white/10 hover:opacity-95"
           >
-            Trang chủ
+            <span className="min-w-0 truncate max-w-[176px] sm:max-w-[260px] md:max-w-[186px] lg:max-w-[290px] py-0.5">
+              {currentBook.title}
+            </span>
           </button>
 
           <span
@@ -411,8 +410,8 @@ export function LibraryWayfinder({
             }
             className={
               isMasthead
-                ? 'h-[28px] md:h-[32px] px-2.5 md:px-3 rounded-full inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 shadow-sm cursor-pointer transition hover:brightness-105'
-                : 'h-[38px] md:h-[42px] px-1.5 inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85'
+                ? 'h-[27px] md:h-[32px] px-2.5 md:px-3 rounded-full inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 shadow-sm cursor-pointer transition hover:brightness-105'
+                : 'h-[36px] md:h-[40px] px-1.5 inline-flex items-center gap-1 text-xs md:text-[13px] font-bold whitespace-nowrap shrink-0 cursor-pointer transition hover:opacity-85'
             }
           >
             <span className="py-0.5">

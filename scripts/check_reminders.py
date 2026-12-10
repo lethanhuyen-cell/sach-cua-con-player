@@ -25,7 +25,7 @@ DB_PATH = os.path.join(ROOT, "data", "library_db.json")
 LAYOUT = os.path.join(ROOT, "frontend", "src", "app", "layout.tsx")
 
 ROW_RE = re.compile(r"^\|\s*(NV-\d+[a-z]?)\s*\|\s*(P\d)\s*\|\s*(\[[^\]]+\])\s*\|\s*(.+?)\s*\|\s*(.*?)\s*\|\s*$")
-OPEN_STATES = ("[Chờ xử lý]", "[Đang thực hiện]")
+OPEN_STATES = ("[Chờ xử lý]", "[Đang thực hiện]", "[Đang vận hành]", "[Đang triển khai]")
 
 
 def nfc(s):

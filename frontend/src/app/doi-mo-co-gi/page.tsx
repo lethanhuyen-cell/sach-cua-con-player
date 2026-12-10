@@ -771,7 +771,7 @@ export default function WhatIsInDreamHillPage() {
                   style={{ color: 'var(--text-secondary)' }}
                   className="hover:underline underline-offset-4"
                 >
-                  III · Nếp đọc – nghe
+                  III · Cách nghe – đọc
                 </a>
               </nav>
             </div>
@@ -783,7 +783,7 @@ export default function WhatIsInDreamHillPage() {
                 style={{ color: 'var(--accent-warm-text)' }}
                 className="vn-eyebrow tracking-[0.17em] mt-3.5"
               >
-                KHÔNG GIAN THƯ PHÒNG · DREAM HILL LIBRARY
+                THƯ PHÒNG ĐỒI MƠ · DREAM HILL LIBRARY
               </p>
               <h1
                 id="guide-title"
@@ -794,10 +794,9 @@ export default function WhatIsInDreamHillPage() {
               </h1>
               <p
                 style={{ color: 'var(--text-secondary)' }}
-                className="font-editorial italic text-[15px] sm:text-[16.8px] leading-[1.76] max-w-[530px] mt-2.5"
+                className="font-editorial italic text-[15px] sm:text-[16.8px] leading-[1.76] max-w-[510px] mt-2.5"
               >
-                Bức tranh khái quát về thế giới tri thức trong tám kệ sách, hành trình đồng hành
-                cùng từng độ tuổi và nếp đọc – nghe văn minh mỗi tối tại Đồi Mơ.
+                Tám kệ sách, gợi ý cho từng độ tuổi và cách sử dụng thư phòng mỗi buổi tối.
               </p>
               <BotanicalScrollRule className="mt-5 mb-8" />
             </header>
@@ -807,19 +806,20 @@ export default function WhatIsInDreamHillPage() {
               className="max-w-[610px] mx-auto story-prose text-[15.5px] sm:text-[16.8px] leading-[1.9] sm:leading-[1.94]"
             >
               {/* ============================================================
-                  SECTION I — TẦM NHÌN BAO QUÁT TRONG TÁM KỆ SÁCH
+                  SECTION I — TÁM KỆ SÁCH CỦA THƯ PHÒNG
                  ============================================================ */}
               <section aria-labelledby="guide-sec-1" className="scroll-mt-24">
                 <SectionChapterHeader
                   roman="I"
                   id="guide-sec-1"
-                  title="Tầm nhìn bao quát trong tám kệ sách"
+                  title="Tám kệ sách của thư phòng"
                   isNight={isNight}
                 />
 
-                <p className="letter-drop-cap">Đồi Mơ không được làm ra như một kho truyện kể ngẫu nhiên, mà được quy hoạch thành một chỉnh thể tri thức và tâm hồn toàn diện — bao quát những nền tảng cốt lõi mà một con người cần bồi đắp từ thuở thiếu thời đến khi trưởng thành. Bước qua Không gian chung vào{' '}
-                  <InlineEditorialLink href="/cabinets">Tủ sách</InlineEditorialLink>, bạn đọc sẽ đi
-                  qua tám kệ sách lớn:
+                <p className="letter-drop-cap">Thay vì gom góp những mẩu chuyện rời rạc, Đồi Mơ sắp xếp{' '}
+                  <InlineEditorialLink href="/cabinets">Tủ sách</InlineEditorialLink> thành tám kệ
+                  lớn — đi từ thế giới tự nhiên, lịch sử nhân loại, xã hội hôm nay cho tới đời sống
+                  nội tâm, tư duy, văn chương và những phút thư giãn cuối ngày:
                 </p>
 
                 {/* Tactile 8-Shelf Bookplate Grid — exact 8 shelf names as clickable copperplate doorways */}
@@ -854,13 +854,11 @@ export default function WhatIsInDreamHillPage() {
                 </div>
 
                 <p>
-                  Ở đó, những bộ sách nguyên bản được Đồi Mơ biên khảo nghiêm cẩn đứng cạnh những
-                  tác phẩm kinh điển của Việt Nam và thế giới — đặt cội nguồn văn hóa Đất Việt
-                  trong cuộc đối thoại rộng mở với tinh hoa nhân loại, trong đó một số tác phẩm nước
-                  ngoài có cả không gian đọc và nghe song ngữ Việt – Anh đối chiếu từng đoạn. Dù là
-                  khoa học, lịch sử, triết học hay chuyện kể thư giãn, mọi trang sách đều giữ chung
-                  một chuẩn mực văn minh: trung thực với tri thức, nâng niu vẻ đẹp tiếng Việt, giàu
-                  mỹ cảm, không giật gân hù dọa và không giáo điều áp đặt.
+                  Trên mỗi kệ, các bộ sách do Đồi Mơ biên soạn từ nguồn tư liệu xác thực đứng cạnh
+                  những tác phẩm kinh điển của Việt Nam và thế giới; một số cuốn nước ngoài có thêm
+                  bản đọc và nghe song ngữ Việt – Anh đối chiếu từng đoạn. Dù viết về khoa học, lịch
+                  sử, triết học hay chuyện kể giải trí, Đồi Mơ đều giữ sự trung thực của tri thức và
+                  sự trong sáng của tiếng Việt — không giật gân, không hù dọa, không dạy đời.
                 </p>
 
                 {/* Living Library Callout Band */}
@@ -872,11 +870,10 @@ export default function WhatIsInDreamHillPage() {
                   className="mt-5 rounded-[10px] px-4 py-3.5 sm:px-5 sm:py-4 text-[14.8px] sm:text-[15.6px] leading-[1.82]"
                 >
                   <p className="m-0">
-                    Đồi Mơ là một thư viện sống được chăm chút bền bỉ qua từng ngày: các tập thu âm
-                    mới liên tục sáng đèn tại góc{' '}
-                    <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>,
-                    còn những bộ sách ghi dòng nhỏ <em>“Đang biên tập”</em> vẫn đang được đội ngũ
-                    gọt giũa từng trang viết, bức tranh và nhịp đọc trước khi lần lượt ra mắt.
+                    Thư phòng được bồi đắp thêm tập mới đều đặn tại góc{' '}
+                    <InlineEditorialLink href="/halls/moi-len-ke">Mới lên kệ</InlineEditorialLink>.
+                    Những bộ sách ghi dòng <em>“Đang biên tập”</em> là các dự án đội ngũ còn đang
+                    hoàn thiện bản thảo, tranh vẽ và thu âm trước khi lần lượt đưa lên kệ.
                   </p>
                 </div>
               </section>
@@ -907,21 +904,20 @@ export default function WhatIsInDreamHillPage() {
               </div>
 
               {/* ============================================================
-                  SECTION II — HÀNH TRÌNH CHO TỪNG ĐỘ TUỔI TRÊN CÙNG MỘT NGỌN ĐỒI
+                  SECTION II — MỖI ĐỘ TUỔI TÌM THẤY GÌ Ở ĐỒI MƠ?
                  ============================================================ */}
               <section aria-labelledby="guide-sec-2" className="scroll-mt-24">
                 <SectionChapterHeader
                   roman="II"
                   id="guide-sec-2"
-                  title="Hành trình cho từng độ tuổi trên cùng một ngọn đồi"
+                  title="Mỗi độ tuổi tìm thấy gì ở Đồi Mơ?"
                   isNight={isNight}
                 />
 
                 <p>
-                  Đồng hành suốt quãng đời từ tuổi thơ bước sang niên thiếu và mở rộng tự nhiên tới
-                  người lớn, mỗi chặng tuổi đều có thể tìm thấy điểm tựa tinh thần của riêng mình
-                  (bạn có thể lọc nhanh theo lứa tuổi ngay trên từng kệ sách hoặc gõ tìm chủ đề
-                  trong ô <em>Tìm kiếm</em> ở góc trên):
+                  Sách trong thư phòng trải từ tuổi đầu cấp một đến cuối bậc phổ thông và mở rộng tự
+                  nhiên tới người lớn. Bạn có thể lọc nhanh theo độ tuổi ngay trên từng kệ sách,
+                  hoặc gõ tìm chủ đề trong ô <em>Tìm kiếm</em> ở góc trên:
                 </p>
 
                 {/* Vertical Copper-Thread Growth Timeline */}
@@ -955,7 +951,7 @@ export default function WhatIsInDreamHillPage() {
                         className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase"
                       >
                         <AgeMilestoneIcon kind="seed" />
-                        <span>6–10 tuổi · Khởi mở tuổi thơ</span>
+                        <span>6–10 tuổi</span>
                       </div>
                       <img
                         src="/images/home/guide-spot-frog.webp"
@@ -966,8 +962,8 @@ export default function WhatIsInDreamHillPage() {
                       />
                     </div>
                     <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
-                      Nuôi dưỡng trí tò mò đầu đời qua đồng thoại sinh học, chuyện kể căn bếp ấm áp
-                      và bốn mùa quê hương gần gũi như{' '}
+                      Gần gũi nhất với các em nhỏ là đồng thoại loài vật, chuyện kể căn bếp và bốn
+                      mùa quê hương như{' '}
                       <InlineEditorialLink href="/books/lim-va-me-vacci" italic>
                         Lim và Vacci trong thế giới diệu kỳ
                       </InlineEditorialLink>
@@ -1001,12 +997,11 @@ export default function WhatIsInDreamHillPage() {
                       className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
                     >
                       <AgeMilestoneIcon kind="star" />
-                      <span>9–14 tuổi · Tò mò và khám phá</span>
+                      <span>9–14 tuổi</span>
                     </div>
                     <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
-                      Mở rộng chân trời ra bầu trời sao, lịch sử dân tộc, chiều sâu tiếng Việt,
-                      những biến chuyển đầu tiên của tuổi đang lớn và các cuộc phiêu lưu kinh điển
-                      qua{' '}
+                      Lứa tuổi bắt đầu tò mò về bầu trời sao, lịch sử, tiếng Việt, những thay đổi
+                      của tuổi dậy thì và truyện phiêu lưu kinh điển qua{' '}
                       <InlineEditorialLink href="/books/nhung-ngon-den-ben-kia-bau-troi" italic>
                         Những Ngọn Đèn Bên Kia Bầu Trời
                       </InlineEditorialLink>
@@ -1048,11 +1043,11 @@ export default function WhatIsInDreamHillPage() {
                       className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
                     >
                       <AgeMilestoneIcon kind="compass" />
-                      <span>14–18 tuổi · Suy tư và hình thành chính kiến</span>
+                      <span>14–18 tuổi</span>
                     </div>
                     <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
-                      Bước vào những cuộc đối thoại sâu sắc hơn về văn minh nhân loại, thế giới số,
-                      luật lệ xã hội, tư duy phản biện và triết học nhân sinh cùng{' '}
+                      Dành cho những câu hỏi sâu hơn về văn minh nhân loại, thế giới số, luật lệ xã
+                      hội, tư duy phản biện và triết học như{' '}
                       <InlineEditorialLink href="/books/1001-chuyen-de-nghi" italic>
                         1001 Chuyện Để Nghĩ
                       </InlineEditorialLink>
@@ -1090,7 +1085,7 @@ export default function WhatIsInDreamHillPage() {
                       className="inline-flex items-center gap-1.5 font-sans text-[12px] sm:text-[12.5px] font-semibold tracking-wide uppercase mb-1.5"
                     >
                       <AgeMilestoneIcon kind="hearth" />
-                      <span>Cha mẹ và người trưởng thành</span>
+                      <span>Cha mẹ và người lớn</span>
                     </div>
                     <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
                       Những trang văn chương kinh điển, huyền tích và khảo cứu văn hóa như{' '}
@@ -1105,15 +1100,14 @@ export default function WhatIsInDreamHillPage() {
                       <InlineEditorialLink href="/books/ba-ga-cung-thuyen" italic>
                         Ba Gã Cùng Thuyền
                       </InlineEditorialLink>{' '}
-                      luôn đủ chiều sâu để người lớn tìm thấy sự đồng điệu khi ngồi nghe cùng con
-                      hoặc tự giữ cho mình một khoảng tĩnh tại cuối ngày.
+                      rất hợp để người lớn ngồi nghe cùng con hoặc thư giãn trước giờ nghỉ.
                     </p>
                   </div>
                 </div>
               </section>
 
               {/* ============================================================
-                  SECTION III — MỘT NẾP ĐỌC – NGHE VĂN MINH MỖI BUỔI TỐI
+                  SECTION III — CÁCH NGHE VÀ ĐỌC MỖI BUỔI TỐI
                  ============================================================ */}
               <section
                 aria-labelledby="guide-sec-3"
@@ -1125,7 +1119,7 @@ export default function WhatIsInDreamHillPage() {
                     <SectionChapterHeader
                       roman="III"
                       id="guide-sec-3"
-                      title="Một nếp đọc – nghe văn minh mỗi buổi tối"
+                      title="Cách nghe và đọc mỗi buổi tối"
                       isNight={isNight}
                     />
                   </div>
@@ -1138,20 +1132,19 @@ export default function WhatIsInDreamHillPage() {
                   />
                 </div>
 
-                {/* Editorial Pull-Quote on Digital Civilization */}
+                {/* Editorial Pull-Quote on Anti-Addiction Ethos */}
                 <blockquote
                   style={{
                     borderLeft: `2px solid ${quoteRailColor}`,
                     color: 'var(--text-primary)'
                   }}
-                  className="my-4 pl-4 sm:pl-5 font-editorial italic text-[16px] sm:text-[17.5px] leading-[1.82]"
+                  className="my-4 pl-4 sm:pl-5 font-editorial italic text-[16px] sm:text-[17.2px] leading-[1.82]"
                 >
-                  Giữa thời đại số luôn tìm cách giữ ánh nhìn trên màn hình càng lâu càng tốt, Đồi
-                  Mơ được chăm chút theo hướng ngược lại — đặt sự an yên, quyền riêng tư và giấc ngủ
-                  lành của bạn đọc lên trước hết:
+                  Khác với những nền tảng muốn giữ người dùng ở lại màn hình càng lâu càng tốt, mọi
+                  chi tiết của Đồi Mơ đều hướng tới sự yên tĩnh, riêng tư và giấc ngủ đúng giờ:
                 </blockquote>
 
-                {/* 3 Civilized Evening Ritual Rows */}
+                {/* 3 Evening Ritual Rows */}
                 <div className="mt-5 divide-y" style={{ borderColor: 'var(--border-hairline)' }}>
                   <div className="py-4 flex items-start gap-3.5">
                     <span
@@ -1166,10 +1159,10 @@ export default function WhatIsInDreamHillPage() {
                       <RitualMedallionIcon kind="door" />
                     </span>
                     <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
-                      <strong>Mở cửa tự do, không quảng cáo, tôn trọng sự riêng tư:</strong> Bạn và
-                      gia đình bước thẳng vào nghe mà không cần tạo tài khoản, không bị quảng cáo
-                      cắt ngang và không bị theo dõi dữ liệu cá nhân; thiết bị vẫn tự nhớ vị trí
-                      đang nghe dở cùng danh sách <em>Đã lưu</em> cho buổi tối hôm sau.
+                      <strong>Không tài khoản, không quảng cáo, giữ trọn riêng tư:</strong> Bạn vào
+                      nghe ngay mà không cần đăng nhập, không bị quảng cáo cắt ngang và không bị thu
+                      thập dữ liệu cá nhân. Thiết bị vẫn tự nhớ đoạn đang nghe dở cùng danh sách{' '}
+                      <em>Đã lưu</em> cho lần mở sau.
                     </p>
                   </div>
 
@@ -1189,11 +1182,10 @@ export default function WhatIsInDreamHillPage() {
                       <RitualMedallionIcon kind="listen" />
                     </span>
                     <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
-                      <strong>Nghe khi màn hình đã khép, hoặc đọc chậm như sách in:</strong> Chỉ một
-                      chạm phát từ Không gian chung hay mục lục bộ sách là bạn có thể tắt màn hình
-                      điện thoại để lắng nghe trọn vẹn; khi muốn tự đọc chậm rãi, mỗi tập đều có
-                      trang chữ liền mạch kèm tranh minh họa khổ dọc (và chuyển đổi linh hoạt Việt –
-                      Anh ở các tập song ngữ).
+                      <strong>Nghe khi đã tắt màn hình, hoặc đọc chữ kèm tranh:</strong> Bấm phát từ
+                      Không gian chung hay mục lục bộ sách rồi khóa màn hình điện thoại để nghe trọn
+                      vẹn; khi muốn tự đọc, mỗi tập đều có trang chữ liền mạch kèm tranh minh họa (và
+                      nút chuyển Việt – Anh ở các tập song ngữ).
                     </p>
                   </div>
 
@@ -1213,11 +1205,11 @@ export default function WhatIsInDreamHillPage() {
                       <RitualMedallionIcon kind="moon" />
                     </span>
                     <p className="m-0 text-[15px] sm:text-[16.2px] leading-[1.86]">
-                      <strong>Nhịp nghỉ vừa vặn và “Hết tập dừng êm”:</strong> Bạn có thể chọn chất
-                      giọng đọc hợp tai, điều chỉnh tốc độ, hẹn giờ tắt hoặc chọn trước vài tập bỏ
-                      vào <em>Giỏ sách tối nay</em>. Mặc định mỗi câu chuyện luôn khép lại trọn vẹn
-                      và tự dừng êm ái trong sắc <em>Đêm ấm</em> dịu mắt — đủ đầy cho một nghi thức
-                      tinh thần đẹp đẽ trước khi chìm vào giấc ngủ.
+                      <strong>Chọn giọng đọc, hẹn giờ và “Hết tập dừng êm”:</strong> Bạn có thể đổi
+                      giọng đọc hợp tai, chỉnh tốc độ, hẹn giờ tắt hoặc chọn sẵn vài tập vào{' '}
+                      <em>Giỏ sách tối nay</em>. Mỗi câu chuyện đều khép lại trọn vẹn trong khoảng
+                      mười lăm đến hai mươi phút và mặc định tự dừng êm trên nền <em>Đêm ấm</em> dịu
+                      mắt để trả bạn về với giấc ngủ.
                     </p>
                   </div>
                 </div>

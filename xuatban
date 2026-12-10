@@ -58,6 +58,18 @@ case "$CMD" in
   nhac-viec|remind|todo)
     exec /usr/bin/python3 "$ROOT_DIR/scripts/check_reminders.py" "$@"
     ;;
+  ke-hoach|plan)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/daily_publishing_ops.py" plan "$@"
+    ;;
+  giao-ban|morning)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/daily_publishing_ops.py" morning "$@"
+    ;;
+  tong-ket-ngay|bao-cao-ngay|evening)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/daily_publishing_ops.py" evening "$@"
+    ;;
+  giam-sat-dem|monitor)
+    exec /usr/bin/python3 "$ROOT_DIR/scripts/daily_publishing_ops.py" monitor "$@"
+    ;;
   audit|kiem-toan)
     exec /usr/bin/python3 "$ROOT_DIR/scripts/audit_library.py" "$@"
     ;;
@@ -105,6 +117,9 @@ Các lệnh quản trị:
   ./xuatban nhac-viec                                Bản điểm việc cần nhớ + đối soát dữ liệu thật
   ./xuatban nhac-viec --add "Nội dung" --priority P0 Ghi thêm việc mới vào Sổ Nhắc Việc
   ./xuatban nhac-viec --done NV-01                   Đánh dấu một việc đã hoàn tất
+  ./xuatban ke-hoach [--days 11] [--kpi 10]          Lịch lên kệ cuốn chiếu >= 10 tập mới/ngày
+  ./xuatban giao-ban [--emit-orders]                 Giao ban sáng & phát Lệnh Chỉ Huy Đặt Hàng Xưởng
+  ./xuatban tong-ket-ngay [--save-report]            Tổng kết cuối ngày vs KPI & chốt việc ngày mai
   ./xuatban audit                                    Kiểm toán dung lượng, media mồ côi & liên kết tài liệu
   ./xuatban thumbs                                   Sinh/cập nhật bộ ảnh WebP nhẹ cho lưới Mobile & Mục lục
   ./xuatban r2-status                                Kiểm tra kết nối Cloudflare R2 & thống kê kho Media

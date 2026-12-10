@@ -4,6 +4,7 @@ import crypto from 'crypto';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 import {
   AudioTrack,
+  BilingualStoryPayload,
   Book,
   Episode,
   HydratedAudioTrack,
@@ -26,6 +27,8 @@ import { countWords } from './markdown';
 import { sanitizeKnowledgeMetadata } from './knowledge';
 import {
   AutoInterleaveIllustration,
+  sanitizeBilingualStoryPayload,
+  sanitizeEnglishEpisodeMarkdown,
   sanitizeEpisodeMarkdown,
   sanitizeSubmissionTextFields,
   stripOsEmojis
@@ -336,11 +339,16 @@ async function fetchDatabaseFromSupabase(): Promise<LibraryDatabase> {
       partId: r.part_id || null,
       episodeCode: r.episode_code || '01',
       title: r.title,
+      ...(r.title_en ? { titleEn: String(r.title_en) } : {}),
       summary: r.summary || '',
       categoryTag: r.category_tag || '',
       coverUrl: r.cover_url || '',
       contentMarkdown: r.content_markdown || '',
       wordCount: r.word_count || 0,
+      ...(r.is_bilingual ? { isBilingual: true } : {}),
+      ...(r.content_markdown_en ? { contentMarkdownEn: String(r.content_markdown_en) } : {}),
+      ...(r.word_count_en ? { wordCountEn: Number(r.word_count_en) } : {}),
+      ...(r.bilingual_payload ? { bilingualPayload: r.bilingual_payload as BilingualStoryPayload } : {}),
       isTextOnly: Boolean(r.is_text_only),
       sortOrder: r.sort_order || 0,
       status: r.status || 'draft',
@@ -1426,10 +1434,14 @@ export interface IngestEpisodeBundleInput {
   episodeCode: string;
   replacesEpisodeCode?: string;
   title: string;
+  titleEn?: string;
   summary?: string;
   categoryTag?: string;
   coverUrl?: string;
   contentMarkdown?: string;
+  isBilingual?: boolean;
+  contentMarkdownEn?: string;
+  bilingualPayload?: unknown;
   isTextOnly?: boolean;
   sortOrder?: number;
   knowledgeMeta?: KnowledgeMetadata;
@@ -1697,6 +1709,14 @@ function queueReplacedMediaUrls(
   });
 }
 
+const ALLOWED_SUBMISSION_VOICE_KEYS = new Set([
+  'female_my_duyen',
+  'male_thien_tam_duc',
+  'en_british_george',
+  'en_british_emma',
+  'en_american_bella'
+]);
+
 function normalizeVoiceKeyToken(raw: string): string {
   return slugifyVietnamese(raw || 'default').replace(/-/g, '_');
 }
@@ -1804,6 +1824,35 @@ export async function ingestEpisodeBundle(
     const incomingTracks = (input.audioTracks || []).filter(
       (t) => t.audioUrl && t.audioUrl.trim() && t.voiceKey && t.voiceKey.trim()
     );
+    if (strictExternal) {
+      for (const trk of incomingTracks) {
+        const normKey = normalizeVoiceKeyToken(trk.voiceKey);
+        if (!ALLOWED_SUBMISSION_VOICE_KEYS.has(normKey)) {
+          throw new Error(
+            `Mã giọng đọc '${trk.voiceKey}' bị từ chối theo CD_015 — Tiếng Việt chỉ chấp nhận male_thien_tam_duc (Thiền Tâm Đức) và female_my_duyen (Mỹ Duyên); Tiếng Anh song ngữ chỉ chấp nhận en_british_george, en_british_emma, en_american_bella.`
+          );
+        }
+      }
+    }
+
+    const cleanTitleEnInput = stripOsEmojis((input.titleEn || '').normalize('NFC')).text.trim();
+    const sanitizedEn = sanitizeEnglishEpisodeMarkdown(input.contentMarkdownEn || '', {
+      episodeTitleEn: cleanTitleEnInput,
+      illustrationUrlMap: input.illustrationUrlMap
+    });
+    const sanitizedBilingual = sanitizeBilingualStoryPayload(input.bilingualPayload, {
+      illustrationUrlMap: input.illustrationUrlMap
+    });
+    const cleanMarkdownEn = sanitizedEn.markdown;
+    const cleanedBilingualPayload = sanitizedBilingual.payload;
+    const cleanTitleEn = cleanTitleEnInput || cleanedBilingualPayload?.title_en || '';
+    const wordCountEn = cleanMarkdownEn
+      ? countWords(cleanMarkdownEn)
+      : cleanedBilingualPayload?.words_en || 0;
+    const hasIncomingBilingualData = Boolean(
+      input.isBilingual === true || cleanMarkdownEn || cleanedBilingualPayload
+    );
+
     const cleanedEpKnowledgeMeta = sanitizeKnowledgeMetadata(
       strictExternal ? stripLibraryCurationFlags(input.knowledgeMeta) : input.knowledgeMeta
     );
@@ -1929,7 +1978,13 @@ export async function ingestEpisodeBundle(
         autoInterleaveIllustrations: autoInterleave
       });
 
-      const warnings = [...preModerationWarnings, ...cleanedFields.warnings, ...sanitized.warnings];
+      const warnings = [
+        ...preModerationWarnings,
+        ...cleanedFields.warnings,
+        ...sanitized.warnings,
+        ...sanitizedEn.warnings,
+        ...sanitizedBilingual.warnings
+      ];
       const cleanMarkdown = sanitized.markdown;
       const wordCount = countWords(cleanMarkdown);
       if (wordCount > 30000) {
@@ -2066,6 +2121,16 @@ export async function ingestEpisodeBundle(
 
         const nextMarkdown = cleanMarkdown || existingEp.contentMarkdown;
         const nextWordCount = cleanMarkdown ? wordCount : existingEp.wordCount;
+        const nextTitleEn = cleanTitleEn || existingEp.titleEn || '';
+        const nextMarkdownEn = cleanMarkdownEn || existingEp.contentMarkdownEn || '';
+        const nextWordCountEn = cleanMarkdownEn
+          ? wordCountEn
+          : existingEp.wordCountEn || cleanedBilingualPayload?.words_en || 0;
+        const nextBilingualPayload = cleanedBilingualPayload ?? existingEp.bilingualPayload;
+        const nextIsBilingual =
+          input.isBilingual !== undefined
+            ? Boolean(input.isBilingual)
+            : Boolean(hasIncomingBilingualData || existingEp.isBilingual);
         warnings.push(
           `Bản cập nhật thành phẩm cho Tập ${cleanEpisodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
         );
@@ -2077,12 +2142,17 @@ export async function ingestEpisodeBundle(
           bookSlug: book.slug,
           episodeCode: cleanEpisodeCode,
           title: cleanTitle,
+          ...(nextTitleEn ? { titleEn: nextTitleEn } : {}),
           summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
           categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
           partId: partId ?? existingEp.partId,
           coverUrl: (input.coverUrl?.trim() ? input.coverUrl : existingEp.coverUrl).trim(),
           contentMarkdown: nextMarkdown,
           wordCount: nextWordCount,
+          ...(nextIsBilingual ? { isBilingual: true } : {}),
+          ...(nextMarkdownEn ? { contentMarkdownEn: nextMarkdownEn } : {}),
+          ...(nextWordCountEn > 0 ? { wordCountEn: nextWordCountEn } : {}),
+          ...(nextBilingualPayload ? { bilingualPayload: nextBilingualPayload } : {}),
           isTextOnly,
           ...(mergedKnowledgeMeta ? { knowledgeMeta: mergedKnowledgeMeta } : {}),
           audioTracks: finalTracks,
@@ -2125,17 +2195,33 @@ export async function ingestEpisodeBundle(
         warnings
       });
 
+      const nextTitleEnSb = cleanTitleEn || existingEp?.titleEn || '';
+      const nextMarkdownEnSb = cleanMarkdownEn || existingEp?.contentMarkdownEn || '';
+      const nextWordCountEnSb = cleanMarkdownEn
+        ? wordCountEn
+        : existingEp?.wordCountEn || cleanedBilingualPayload?.words_en || 0;
+      const nextBilingualPayloadSb = cleanedBilingualPayload ?? existingEp?.bilingualPayload;
+      const nextIsBilingualSb =
+        input.isBilingual !== undefined
+          ? Boolean(input.isBilingual)
+          : Boolean(hasIncomingBilingualData || existingEp?.isBilingual);
+
       const epPayload = {
         ...(existingEp ? { id: existingEp.id } : {}),
         book_id: book.id,
         part_id: partId ?? existingEp?.partId ?? null,
         episode_code: cleanEpisodeCode,
         title: cleanTitle,
+        ...(nextTitleEnSb ? { title_en: nextTitleEnSb } : {}),
         summary: (cleanedFields.summary || existingEp?.summary || '').normalize('NFC').trim(),
         category_tag: (cleanedFields.categoryTag || existingEp?.categoryTag || '').normalize('NFC').trim(),
         cover_url: (input.coverUrl?.trim() ? input.coverUrl : existingEp?.coverUrl ?? '').trim(),
         content_markdown: cleanMarkdown || existingEp?.contentMarkdown || '',
         word_count: cleanMarkdown ? wordCount : existingEp?.wordCount || 0,
+        ...(nextIsBilingualSb ? { is_bilingual: true } : {}),
+        ...(nextMarkdownEnSb ? { content_markdown_en: nextMarkdownEnSb } : {}),
+        ...(nextWordCountEnSb > 0 ? { word_count_en: nextWordCountEnSb } : {}),
+        ...(nextBilingualPayloadSb ? { bilingual_payload: nextBilingualPayloadSb } : {}),
         is_text_only: isTextOnly,
         sort_order:
           input.sortOrder ??
@@ -2222,11 +2308,18 @@ export async function ingestEpisodeBundle(
         partId: epData.part_id || null,
         episodeCode: epData.episode_code,
         title: epData.title,
+        ...(epData.title_en ? { titleEn: String(epData.title_en) } : {}),
         summary: epData.summary || '',
         categoryTag: epData.category_tag || '',
         coverUrl: epData.cover_url || '',
         contentMarkdown: epData.content_markdown || '',
         wordCount: epData.word_count || 0,
+        ...(epData.is_bilingual ? { isBilingual: true } : {}),
+        ...(epData.content_markdown_en ? { contentMarkdownEn: String(epData.content_markdown_en) } : {}),
+        ...(epData.word_count_en ? { wordCountEn: Number(epData.word_count_en) } : {}),
+        ...(epData.bilingual_payload
+          ? { bilingualPayload: epData.bilingual_payload as BilingualStoryPayload }
+          : {}),
         isTextOnly: Boolean(epData.is_text_only),
         sortOrder: epData.sort_order || 0,
         status: epData.status,
@@ -2343,7 +2436,13 @@ export async function ingestEpisodeBundle(
       autoInterleaveIllustrations: autoInterleave
     });
 
-    const warnings = [...preModerationWarnings, ...cleanedFields.warnings, ...sanitized.warnings];
+    const warnings = [
+      ...preModerationWarnings,
+      ...cleanedFields.warnings,
+      ...sanitized.warnings,
+      ...sanitizedEn.warnings,
+      ...sanitizedBilingual.warnings
+    ];
     const cleanMarkdown = sanitized.markdown;
     const wordCount = countWords(cleanMarkdown);
     if (wordCount > 30000) {
@@ -2466,6 +2565,16 @@ export async function ingestEpisodeBundle(
 
       const nextMarkdown = cleanMarkdown || existingEp.contentMarkdown;
       const nextWordCount = cleanMarkdown ? wordCount : existingEp.wordCount;
+      const nextTitleEn = cleanTitleEn || existingEp.titleEn || '';
+      const nextMarkdownEn = cleanMarkdownEn || existingEp.contentMarkdownEn || '';
+      const nextWordCountEn = cleanMarkdownEn
+        ? wordCountEn
+        : existingEp.wordCountEn || cleanedBilingualPayload?.words_en || 0;
+      const nextBilingualPayload = cleanedBilingualPayload ?? existingEp.bilingualPayload;
+      const nextIsBilingual =
+        input.isBilingual !== undefined
+          ? Boolean(input.isBilingual)
+          : Boolean(hasIncomingBilingualData || existingEp.isBilingual);
       warnings.push(
         `Bản cập nhật thành phẩm cho Tập ${cleanEpisodeCode} đã qua khử trùng và chờ duyệt trong /admin (tập đang phát ngoài web vẫn giữ nguyên).`
       );
@@ -2477,12 +2586,17 @@ export async function ingestEpisodeBundle(
         bookSlug: book.slug,
         episodeCode: cleanEpisodeCode,
         title: cleanTitle,
+        ...(nextTitleEn ? { titleEn: nextTitleEn } : {}),
         summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
         categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
         partId: partId ?? existingEp.partId,
         coverUrl: (input.coverUrl?.trim() ? input.coverUrl : existingEp.coverUrl).trim(),
         contentMarkdown: nextMarkdown,
         wordCount: nextWordCount,
+        ...(nextIsBilingual ? { isBilingual: true } : {}),
+        ...(nextMarkdownEn ? { contentMarkdownEn: nextMarkdownEn } : {}),
+        ...(nextWordCountEn > 0 ? { wordCountEn: nextWordCountEn } : {}),
+        ...(nextBilingualPayload ? { bilingualPayload: nextBilingualPayload } : {}),
         isTextOnly,
         ...(mergedKnowledgeMeta ? { knowledgeMeta: mergedKnowledgeMeta } : {}),
         audioTracks: finalTracks,
@@ -2545,16 +2659,31 @@ export async function ingestEpisodeBundle(
     if (existingEp && existingIdx !== -1) {
       const nextMarkdown = cleanMarkdown || existingEp.contentMarkdown;
       const nextWordCount = cleanMarkdown ? wordCount : existingEp.wordCount;
+      const nextTitleEn = cleanTitleEn || existingEp.titleEn || '';
+      const nextMarkdownEn = cleanMarkdownEn || existingEp.contentMarkdownEn || '';
+      const nextWordCountEn = cleanMarkdownEn
+        ? wordCountEn
+        : existingEp.wordCountEn || cleanedBilingualPayload?.words_en || 0;
+      const nextBilingualPayload = cleanedBilingualPayload ?? existingEp.bilingualPayload;
+      const nextIsBilingual =
+        input.isBilingual !== undefined
+          ? Boolean(input.isBilingual)
+          : Boolean(hasIncomingBilingualData || existingEp.isBilingual);
       epRecord = {
         ...existingEp,
         partId: partId ?? existingEp.partId,
         episodeCode: cleanEpisodeCode,
         title: cleanTitle,
+        ...(nextTitleEn ? { titleEn: nextTitleEn } : {}),
         summary: (cleanedFields.summary || existingEp.summary).normalize('NFC').trim(),
         categoryTag: (cleanedFields.categoryTag || existingEp.categoryTag).normalize('NFC').trim(),
         coverUrl: (input.coverUrl?.trim() ? input.coverUrl : existingEp.coverUrl).trim(),
         contentMarkdown: nextMarkdown,
         wordCount: nextWordCount,
+        ...(nextIsBilingual ? { isBilingual: true } : {}),
+        ...(nextMarkdownEn ? { contentMarkdownEn: nextMarkdownEn } : {}),
+        ...(nextWordCountEn > 0 ? { wordCountEn: nextWordCountEn } : {}),
+        ...(nextBilingualPayload ? { bilingualPayload: nextBilingualPayload } : {}),
         isTextOnly,
         sortOrder: input.sortOrder ?? existingEp.sortOrder,
         status: finalStatus,
@@ -2563,21 +2692,33 @@ export async function ingestEpisodeBundle(
         updatedAt: now,
         knowledgeMeta: mergedKnowledgeMeta
       };
+      if (!nextTitleEn) delete epRecord.titleEn;
+      if (!nextIsBilingual) delete epRecord.isBilingual;
+      if (!nextMarkdownEn) delete epRecord.contentMarkdownEn;
+      if (!nextWordCountEn) delete epRecord.wordCountEn;
+      if (!nextBilingualPayload) delete epRecord.bilingualPayload;
       if (!epRecord.knowledgeMeta) delete epRecord.knowledgeMeta;
       localDb.episodes[existingIdx] = epRecord;
     } else {
       const bookEps = localDb.episodes.filter((e) => e.bookId === book!.id);
+      const nextIsBilingual =
+        input.isBilingual !== undefined ? Boolean(input.isBilingual) : hasIncomingBilingualData;
       epRecord = {
         id: crypto.randomUUID(),
         bookId: book.id,
         partId,
         episodeCode: cleanEpisodeCode,
         title: cleanTitle,
+        ...(cleanTitleEn ? { titleEn: cleanTitleEn } : {}),
         summary: cleanedFields.summary,
         categoryTag: cleanedFields.categoryTag,
         coverUrl: (input.coverUrl || '').trim(),
         contentMarkdown: cleanMarkdown,
         wordCount,
+        ...(nextIsBilingual ? { isBilingual: true } : {}),
+        ...(cleanMarkdownEn ? { contentMarkdownEn: cleanMarkdownEn } : {}),
+        ...(wordCountEn > 0 ? { wordCountEn } : {}),
+        ...(cleanedBilingualPayload ? { bilingualPayload: cleanedBilingualPayload } : {}),
         isTextOnly,
         sortOrder: input.sortOrder ?? bookEps.length,
         status: finalStatus,
@@ -2707,7 +2848,8 @@ function isMediaUrlStillReferenced(db: LibraryDatabase, url: string): boolean {
     db.episodes.some(
       (e) =>
         e.coverUrl?.trim() === clean ||
-        (e.contentMarkdown && e.contentMarkdown.includes(clean))
+        (e.contentMarkdown && e.contentMarkdown.includes(clean)) ||
+        (e.contentMarkdownEn && e.contentMarkdownEn.includes(clean))
     )
   ) {
     return true;
@@ -2718,7 +2860,8 @@ function isMediaUrlStillReferenced(db: LibraryDatabase, url: string): boolean {
         r.coverUrl?.trim() === clean ||
         r.audioTracks.some((t) => t.audioUrl?.trim() === clean) ||
         r.illustrations.some((i) => i.imageUrl?.trim() === clean) ||
-        (r.contentMarkdown && r.contentMarkdown.includes(clean))
+        (r.contentMarkdown && r.contentMarkdown.includes(clean)) ||
+        (r.contentMarkdownEn && r.contentMarkdownEn.includes(clean))
     )
   ) {
     return true;
@@ -3091,12 +3234,21 @@ export async function approveDraftEpisodes(episodeIds: string[]): Promise<{
             .from('episodes')
             .update({
               title: rev.title,
+              ...(rev.titleEn !== undefined ? { title_en: rev.titleEn } : {}),
               summary: rev.summary,
               category_tag: rev.categoryTag,
               part_id: rev.partId,
               cover_url: rev.coverUrl,
               content_markdown: rev.contentMarkdown,
               word_count: rev.wordCount,
+              ...(rev.isBilingual !== undefined ? { is_bilingual: rev.isBilingual } : {}),
+              ...(rev.contentMarkdownEn !== undefined
+                ? { content_markdown_en: rev.contentMarkdownEn }
+                : {}),
+              ...(rev.wordCountEn !== undefined ? { word_count_en: rev.wordCountEn } : {}),
+              ...(rev.bilingualPayload !== undefined
+                ? { bilingual_payload: rev.bilingualPayload }
+                : {}),
               is_text_only: rev.isTextOnly,
               ...(rev.knowledgeMeta ? { knowledge_meta: rev.knowledgeMeta } : {}),
               status: 'published',
@@ -3216,12 +3368,17 @@ export async function approveDraftEpisodes(episodeIds: string[]): Promise<{
         localDb.episodes[idx] = {
           ...ep,
           title: rev.title,
+          ...(rev.titleEn ? { titleEn: rev.titleEn } : {}),
           summary: rev.summary,
           categoryTag: rev.categoryTag,
           partId: rev.partId,
           coverUrl: rev.coverUrl,
           contentMarkdown: rev.contentMarkdown,
           wordCount: rev.wordCount,
+          ...(rev.isBilingual ? { isBilingual: true } : {}),
+          ...(rev.contentMarkdownEn ? { contentMarkdownEn: rev.contentMarkdownEn } : {}),
+          ...(rev.wordCountEn ? { wordCountEn: rev.wordCountEn } : {}),
+          ...(rev.bilingualPayload ? { bilingualPayload: rev.bilingualPayload } : {}),
           isTextOnly: rev.isTextOnly,
           knowledgeMeta: rev.knowledgeMeta ?? ep.knowledgeMeta,
           status: 'published',

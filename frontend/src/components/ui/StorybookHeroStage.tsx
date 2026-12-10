@@ -159,7 +159,7 @@ export function StorybookHeroStage({
           </div>
         </section>
       ) : variant === 'bookplate-expanded' ? (
-        <section className={`relative ${paddingXClass} pt-3 pb-1.5 md:p-0`}>
+        <section className={`relative ${paddingXClass} pt-4 sm:pt-5 pb-1.5 md:p-0`}>
           {washBg && (
             <div
               aria-hidden="true"

@@ -35,19 +35,24 @@ Một gói thành phẩm hợp lệ đưa qua `./guibai --bundle "<path>"` hoặ
 
 ```text
 Goi_Thanh_Pham/
-├── manifest.json          # Khai báo bookSlug, episodeCode, title, summary, partTitle, sortOrder, replacesEpisodeCode (tùy chọn), replaceAudioTracks (tùy chọn), isTextOnly, voices[]
-├── story.md               # Toàn văn tập truyện (Unicode NFC, không có Kỷ vật / Ghi chú cuối tập)
+├── manifest.json          # Khai báo bookSlug, episodeCode, title, titleEn (tùy chọn), summary, partTitle, sortOrder, isBilingual (tùy chọn), storyEnFile (tùy chọn), storyBilingualFile (tùy chọn), replacesEpisodeCode (tùy chọn), replaceAudioTracks (tùy chọn), isTextOnly, audioTracks[]
+├── story.md               # Toàn văn tập truyện Tiếng Việt (Unicode NFC, không có Kỷ vật / Ghi chú cuối tập)
+├── story_en.md            # (Tùy chọn - Song Ngữ) Nguyên tác Tiếng Anh sạch thẻ [Picture:...], Unicode NFC, 0 OS emoji, 0 HTML độc hại
+├── story_bilingual.json   # (Tùy chọn - Song Ngữ) Mảng blocks[] cặp đoạn khớp 1-1 ([P01] <-> [Đ01], mọi paragraph có en & vi không rỗng)
 ├── cover.jpg              # (Tùy chọn) Ảnh bìa tập 3:4 (giữ chất lượng gốc tại xưởng <= 25MB; Thư viện tự nén bản Web)
 ├── illustrations/         # (Tùy chọn) Bộ tranh 3:4 đánh số thứ tự scene_01.jpg, scene_02.jpg...
-└── audio/                 # (Tùy chọn) Tệp đọc gắn voiceKey chuẩn
+└── audio/                 # (Tùy chọn) Tệp đọc gắn voiceKey chuẩn (Tiếng Việt & Tiếng Anh 48kHz)
 ```
 
-| Mã giọng chuẩn (`voiceKey`) | Tên hiển thị trên Giao diện Đọc | Ghi chú ánh xạ tự động |
+| Mã giọng chuẩn (`voiceKey`) | Tên hiển thị trên Giao diện Đọc | Ghi chú ánh xạ tự động (`CD_015`) |
 | :--- | :--- | :--- |
-| `female_my_duyen` | **Cô Mỹ Duyên** | Mặc định nếu giọng nữ Miền Nam hoặc `my_duyen`. |
-| `female_quynh_anh` | **Cô Quỳnh Anh** | Giọng nữ chuẩn khác (`quynh_anh`). |
-| `male_thien_tam_duc` | **Chú Thiên Tâm Đức** | Giọng nam (`thien_tam_duc`). |
-| `thien-minh` | **Bạn Thiên Minh** | Giọng kể bạn nhỏ / thiếu niên (`thien_minh`). |
+| `female_my_duyen` | **Cô Mỹ Duyên** | Giọng nữ chuẩn duy nhất cho Tiếng Việt (`my_duyen` · `VieNeu-TTS-v3-Turbo` `Apache-2.0`). |
+| `male_thien_tam_duc` | **Chú Thiên Tâm Đức** | Giọng nam chuẩn duy nhất cho Tiếng Việt (`thien_tam_duc` · preset gốc `Thiền Tâm Đức` · `Apache-2.0`). |
+| `en_british_george` | **English · British (George)** | Giọng Nam Anh–Anh bản xứ kinh điển cho văn học Anh (`Kokoro-82M` `Apache-2.0` / `CC0`). |
+| `en_british_emma` | **English · British (Emma)** | Giọng Nữ Anh–Anh ấm áp kể chuyện song ngữ (`Kokoro-82M` `Apache-2.0`). |
+| `en_american_bella` | **English · American (Bella)** | Giọng Nữ Anh–Mỹ ấm áp cho văn học Mỹ (`Kokoro-82M` `Apache-2.0` / `CC0`). |
+
+> **Lưu ý `CD_015`:** Tiếng Việt khóa cứng duy nhất 02 giọng `female_my_duyen` (**Mỹ Duyên**) và `male_thien_tam_duc` (**Thiền Tâm Đức**); ngừng sử dụng mọi giọng khác (`female_quynh_anh`, `thien-minh`...). Khi thu lại thay giọng cũ, bắt buộc nộp kèm `--replace-audio`.
 
 ---
 

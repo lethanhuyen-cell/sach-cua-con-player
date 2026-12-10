@@ -1,15 +1,28 @@
-import { BookPreset, CoverFocalPoint, VoiceProfile } from './types';
+import { BookPreset, CoverFocalPoint, StoryLanguageCode, VoiceProfile } from './types';
+
+export function detectVoiceLanguage(
+  vp: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'> | null | undefined
+): StoryLanguageCode {
+  if (!vp) return 'vi';
+  const key = (vp.voiceKey || '').normalize('NFC').toLowerCase().replace(/-/g, '_');
+  if (key.startsWith('en_')) return 'en';
+  const disp = (vp.displayName || '').normalize('NFC').trim().toLowerCase();
+  if (disp.startsWith('english')) return 'en';
+  return 'vi';
+}
 
 function detectVoiceGender(
   vp: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'>
 ): 'female' | 'male' | 'neutral' {
-  const key = (vp.voiceKey || '').normalize('NFC').toLowerCase();
+  const key = (vp.voiceKey || '').normalize('NFC').toLowerCase().replace(/-/g, '_');
   const text = `${vp.displayName || ''} ${vp.narratorName || ''} ${vp.notes || ''}`
     .normalize('NFC')
     .toLowerCase();
 
   if (
     key.startsWith('female') ||
+    key === 'en_american_bella' ||
+    key === 'en_british_emma' ||
     key.includes('_nu_') ||
     /\bnữ\b/.test(text) ||
     text.includes('giọng đọc nữ') ||
@@ -19,7 +32,8 @@ function detectVoiceGender(
   }
   if (
     key.startsWith('male') ||
-    key.includes('thien-minh') ||
+    key === 'en_british_george' ||
+    key.includes('thien_minh') ||
     key.includes('_nam_') ||
     /\bnam\b/.test(text) ||
     text.includes('giọng đọc nam') ||
@@ -37,20 +51,43 @@ export function formatReaderVoiceLabel(
   allVoices?: Pick<VoiceProfile, 'voiceKey' | 'displayName' | 'narratorName' | 'notes'>[]
 ): string {
   if (!vp) return 'Giọng đọc';
+  const key = (vp.voiceKey || '').normalize('NFC').toLowerCase().replace(/-/g, '_');
+  const lang = detectVoiceLanguage(vp);
+  if (lang === 'en') {
+    if (key === 'en_british_george') return 'English · British Classic (George)';
+    if (key === 'en_british_emma') return 'English · British Classic (Emma)';
+    if (key === 'en_american_bella') return 'English · American Warm (Bella)';
+    return (vp.displayName || '').trim() || 'English';
+  }
+
+  const hasEnglishSibling = Boolean(
+    allVoices && allVoices.some((item) => detectVoiceLanguage(item) === 'en')
+  );
+  if (hasEnglishSibling) {
+    if (key === 'male_thien_tam_duc') return 'Tiếng Việt · Chú Thiền Tâm Đức';
+    if (key === 'female_my_duyen') return 'Tiếng Việt · Cô Mỹ Duyên';
+    if (key === 'female_quynh_anh') return 'Tiếng Việt · Cô Quỳnh Anh';
+    const narrator = (vp.narratorName || '').trim();
+    if (narrator) return `Tiếng Việt · ${narrator}`;
+  }
+
   const gender = detectVoiceGender(vp);
   const baseLabel =
     gender === 'female' ? 'Giọng Nữ' : gender === 'male' ? 'Giọng Nam' : 'Giọng đọc';
 
+  let numberedLabel = baseLabel;
   if (allVoices && allVoices.length > 1) {
-    const sameGender = allVoices.filter((item) => detectVoiceGender(item) === gender);
-    if (sameGender.length > 1) {
-      const idx = sameGender.findIndex((item) => item.voiceKey === vp.voiceKey);
+    const sameLangSameGender = allVoices.filter(
+      (item) => detectVoiceLanguage(item) === 'vi' && detectVoiceGender(item) === gender
+    );
+    if (sameLangSameGender.length > 1) {
+      const idx = sameLangSameGender.findIndex((item) => item.voiceKey === vp.voiceKey);
       if (idx >= 0) {
-        return `${baseLabel} ${idx + 1}`;
+        numberedLabel = `${baseLabel} ${idx + 1}`;
       }
     }
   }
-  return baseLabel;
+  return hasEnglishSibling ? `Tiếng Việt · ${numberedLabel}` : numberedLabel;
 }
 
 export interface PresetStyle {

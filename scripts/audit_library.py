@@ -160,6 +160,9 @@ def check_db_integrity(db: dict, public_dir: Path) -> tuple[list[dict], list[dic
         md = ep.get("contentMarkdown") or ""
         for m in re.findall(r"/images/[^\s\"')\]]+", md):
             verify_url("markdown_image", eid, m)
+        md_en = ep.get("contentMarkdownEn") or ""
+        for m in re.findall(r"/images/[^\s\"')\]]+", md_en):
+            verify_url("markdown_en_image", eid, m)
 
     for tr in db.get("audioTracks", []):
         verify_url("audio_track", tr.get("id", ""), tr.get("audioUrl"))

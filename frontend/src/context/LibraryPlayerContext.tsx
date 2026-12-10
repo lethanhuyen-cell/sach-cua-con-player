@@ -1021,6 +1021,13 @@ export function LibraryPlayerProvider({
       if (seekSpec?.mode === 'seconds') {
         lastKnownTimeRef.current = seekSpec.seconds;
         setCurrentTime(seekSpec.seconds);
+      } else if (seekSpec?.mode === 'ratio' && seekSpec.fallbackDuration > 0) {
+        const estimatedPos = Math.max(
+          0,
+          Math.min(seekSpec.fallbackDuration - 0.5, seekSpec.ratio * seekSpec.fallbackDuration)
+        );
+        lastKnownTimeRef.current = estimatedPos;
+        setCurrentTime(estimatedPos);
       } else if (!seekSpec) {
         lastKnownTimeRef.current = 0;
         setCurrentTime(0);
@@ -1256,8 +1263,8 @@ export function LibraryPlayerProvider({
         autoNextRef.current = true;
         setAutoNext(true);
       } else if (!hasManualSleepChoiceRef.current) {
-        // Circadian Defaults: Bedtime (19:30–05:30) stops after 1 episode; Daytime auto-advances
-        if (isBedtimeHours()) {
+        // Bedtime-First & Anti-Addiction (Điều 1.1 GEMINI.md): defaultAutoNext=false always stops gently after 1 episode
+        if (isBedtimeHours() || !book.defaultAutoNext) {
           sleepTimerModeRef.current = 'end_of_episode';
           autoNextRef.current = false;
           setSleepTimerMode('end_of_episode');
@@ -1279,21 +1286,45 @@ export function LibraryPlayerProvider({
 
       const saved = progressMap[episode.id];
       let startSec = 0;
+      let crossVoiceRatio: number | null = null;
       if (saved && !saved.completed) {
-        const expectedDur = track.durationSeconds || saved.durationSeconds || 0;
-        const durationChangedDrastically =
-          saved.trackUpdatedAt !== track.updatedAt &&
-          expectedDur > 0 &&
-          (saved.positionSeconds >= expectedDur ||
-            Math.abs(expectedDur - saved.durationSeconds) / Math.max(1, saved.durationSeconds) >
-              0.1);
-        if (!durationChangedDrastically) {
-          startSec = Math.max(0, saved.positionSeconds - 3);
+        if (
+          saved.voiceKey &&
+          saved.voiceKey !== track.voiceProfile.voiceKey &&
+          saved.durationSeconds > 0
+        ) {
+          // Cross-language / cross-voice resume (e.g. VI <-> EN with ~8-25% natural duration difference): map by progress ratio
+          crossVoiceRatio = Math.max(
+            0,
+            Math.min(1, Math.max(0, saved.positionSeconds - 2) / saved.durationSeconds)
+          );
+        } else {
+          const expectedDur = track.durationSeconds || saved.durationSeconds || 0;
+          const durationChangedDrastically =
+            saved.trackUpdatedAt !== track.updatedAt &&
+            expectedDur > 0 &&
+            (saved.positionSeconds >= expectedDur ||
+              Math.abs(expectedDur - saved.durationSeconds) / Math.max(1, saved.durationSeconds) >
+                0.1);
+          if (!durationChangedDrastically) {
+            startSec = Math.max(0, saved.positionSeconds - 3);
+          }
         }
       }
 
-      if (jingleEnabledRef.current && startSec === 0) {
+      if (jingleEnabledRef.current && startSec === 0 && crossVoiceRatio === null) {
         startJingleBeforeTrack(track);
+      } else if (crossVoiceRatio !== null) {
+        startAudioSource(
+          track.audioUrl,
+          playbackRateRef.current,
+          {
+            mode: 'ratio',
+            ratio: crossVoiceRatio,
+            fallbackDuration: track.durationSeconds || saved?.durationSeconds || 0
+          },
+          true
+        );
       } else {
         startAudioSource(
           track.audioUrl,

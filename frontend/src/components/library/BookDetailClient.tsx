@@ -12,6 +12,7 @@ import {
 } from '@/lib/halls';
 import {
   BOOK_PRESETS,
+  detectVoiceLanguage,
   focalPointClass,
   formatReaderVoiceLabel,
   getEpisodeDurationLabel,
@@ -501,13 +502,13 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
         }
       />
 
-      <div className="px-3.5 md:px-6 pt-2.5 md:pt-3.5">
+      <div className="px-3.5 md:px-6 pt-3 md:pt-3.5">
         <SmartBackBar fallbackHref={`/halls/${hall.slug}`} fallbackLabel={`Về ${hall.title}`} />
       </div>
 
-      <div className="md:grid md:grid-cols-[244px_1fr] lg:grid-cols-[264px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">
+      <div className="md:grid md:grid-cols-[268px_1fr] lg:grid-cols-[288px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">
         {/* Editorial Book Showcase Stage (Centered Cover Hero on Mobile, Left Page on >= 768px) */}
-        <div className="md:sticky md:top-[68px]">
+        <div className="md:sticky md:top-[78px]">
           <StorybookHeroStage
             src={book.coverUrl}
             alt={book.title}
@@ -638,10 +639,11 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
             </button>
           </div>
 
-          {/* Row 2: Clean Male/Female Voice Selector + Collapsible Intro */}
+          {/* Row 2: Clean Male/Female Voice Selector (or Full-Width Bilingual Selector) + Collapsible Intro */}
           {(availableVoices.length > 0 || book.description || librarianNote) && (
             <div className="mt-2.5 flex flex-wrap items-center justify-center md:justify-start gap-2">
-              {availableVoices.length === 2 ? (
+              {availableVoices.length === 2 &&
+              !availableVoices.some((v) => detectVoiceLanguage(v) === 'en') ? (
                 <div
                   role="group"
                   aria-label="Chọn giọng đọc Nam hoặc Nữ"
@@ -677,21 +679,21 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                     );
                   })}
                 </div>
-              ) : availableVoices.length > 2 ? (
+              ) : availableVoices.length >= 2 ? (
                 <div
                   style={{
                     backgroundColor: 'var(--bg-surface)',
                     border: '1px solid var(--border-hairline)',
                     color: 'var(--text-primary)'
                   }}
-                  className="input-shell h-[32px] px-3 rounded-full inline-flex items-center gap-1 text-[11.5px] font-medium shrink-0"
+                  className="input-shell relative w-full h-[34px] pl-3 pr-7 rounded-[8px] flex items-center gap-1.5 text-[11.5px] font-medium"
                 >
-                  <MicIcon size={11} className="shrink-0" />
+                  <MicIcon size={12} className="shrink-0 opacity-80" />
                   <select
                     aria-label="Chọn giọng kể"
                     value={effectiveSelectedVoice}
                     onChange={(e) => selectVoicePreference(e.target.value)}
-                    className="bg-transparent outline-none cursor-pointer text-[11.5px] font-medium"
+                    className="w-full flex-1 min-w-0 appearance-none bg-transparent outline-none cursor-pointer text-[11.5px] font-medium truncate"
                   >
                     {availableVoices.map((vp) => (
                       <option key={vp.id} value={vp.voiceKey}>
@@ -699,6 +701,10 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
                       </option>
                     ))}
                   </select>
+                  <ChevronDownIcon
+                    size={13}
+                    className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 opacity-70"
+                  />
                 </div>
               ) : availableVoices.length === 1 ? (
                 <span

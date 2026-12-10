@@ -1,6 +1,12 @@
 import fs from 'fs';
 import path from 'path';
 import { countWords } from './markdown';
+import { BilingualAlignmentBlock, BilingualStoryPayload } from './types';
+
+const DANGEROUS_HTML_RE =
+  /<\s*\/?\s*(?:script|iframe|object|embed|form|style|link|meta|svg|math)\b|on[a-z]+\s*=|javascript\s*:/i;
+
+const GUTENBERG_PICTURE_ARTIFACT_RE = /\[\s*(?:Picture|Illustration)\s*[:\]]/i;
 
 export interface AutoInterleaveIllustration {
   imageUrl: string;
@@ -33,8 +39,8 @@ const CAPTION_LINE_RE =
 const MC_OUTRO_FLUFF_RE =
   /^(?:ch[àa]o\s+t[ạa]m\s+bi[ệe]t\s+(?:c[áa]c\s+b[éa]|qu[ýy]\s+v[ịi]|kh[áa]n\s+gi[ảa])|h[ẹe]n\s+g[ặa]p\s+l[ạa]i\s+(?:c[áa]c\s+b[éa]|qu[ýy]\s+v[ịi]|c[áa]c\s+b[ạa]n)\s+(?:trong|ở)\s+(?:s[ốo]|t[ậa]p)\s+(?:sau|ti[ếe]p\s+theo)|c[ảa]m\s+[ơo]n\s+(?:c[áa]c\s+b[éa]|qu[ýy]\s+th[íi]nh\s+gi[ảa])\s+[đd][ãa]\s+(?:ch[úu]\s+[ýy]\s+)?l[ắa]ng\s+nghe)/i;
 
-// Keep ❦ (\u2766) floral literary divider, strip OS pictographic emojis & variation selectors
-const OS_EMOJI_RE = /[\p{Extended_Pictographic}\uFE0F\u200D]/gu;
+// Keep ❦ (\u2766) floral literary divider, strip OS pictographic emojis, country flag Regional Indicators & variation selectors
+const OS_EMOJI_RE = /[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]/gu;
 
 export function stripOsEmojis(input: string): { text: string; removedCount: number } {
   if (!input) return { text: '', removedCount: 0 };
@@ -462,5 +468,339 @@ export function sanitizeEpisodeMarkdown(
     );
   }
 
+  const italicNorm = normalizeExcessiveEpisodeItalics(cleaned);
+  if (italicNorm.unwrappedCount > 0) {
+    cleaned = italicNorm.markdown;
+    warnings.push(
+      `Đã chuẩn hóa ${italicNorm.unwrappedCount} đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.`
+    );
+  }
+
   return { markdown: cleaned, warnings };
+}
+
+function isSingleOuterItalicWrapped(text: string): boolean {
+  const s = text.trim();
+  if (
+    s.length < 3 ||
+    !s.startsWith('*') ||
+    !s.endsWith('*') ||
+    s.startsWith('**') ||
+    s.endsWith('**')
+  ) {
+    return false;
+  }
+  const inner = s.slice(1, -1);
+  return !inner.includes('*') && inner.trim().length > 0;
+}
+
+function unwrapSingleOuterItalic(text: string): string {
+  return isSingleOuterItalicWrapped(text) ? text.trim().slice(1, -1).trim() : text;
+}
+
+/**
+ * Chống biến dạng phông chữ khi bản thảo bọc `*...*` toàn bộ hoặc >= 50% số đoạn của cả tập
+ * (ví dụ Tập 00 Lời Mở Quyển bọc nghiêng cả 8/8 đoạn khiến toàn trang bị đổi sang Lora Italic hoa mỹ).
+ * Giữ nguyên các trường hợp trích dẫn thư độc giả hoặc lời dẫn ngắn 1 đoạn trong tập dài (< 50%).
+ */
+export function normalizeExcessiveEpisodeItalics(markdown: string): {
+  markdown: string;
+  unwrappedCount: number;
+} {
+  if (!markdown || !markdown.includes('*')) {
+    return { markdown, unwrappedCount: 0 };
+  }
+  const chunks = markdown.split(/\n{2,}/);
+  let proseCount = 0;
+  let wrappedCount = 0;
+
+  for (const raw of chunks) {
+    const t = raw.trim();
+    if (
+      !t ||
+      t.startsWith('#') ||
+      t.startsWith('![') ||
+      t === '***' ||
+      t === '---' ||
+      t === '* * *'
+    ) {
+      continue;
+    }
+    proseCount += 1;
+    if (isSingleOuterItalicWrapped(t)) {
+      wrappedCount += 1;
+    }
+  }
+
+  if (proseCount < 2 || wrappedCount / proseCount < 0.5) {
+    return { markdown, unwrappedCount: 0 };
+  }
+
+  let unwrappedCount = 0;
+  const normalizedChunks = chunks.map((raw) => {
+    const t = raw.trim();
+    if (
+      t &&
+      !t.startsWith('#') &&
+      !t.startsWith('![') &&
+      t !== '***' &&
+      t !== '---' &&
+      t !== '* * *' &&
+      isSingleOuterItalicWrapped(t)
+    ) {
+      unwrappedCount += 1;
+      return unwrapSingleOuterItalic(t);
+    }
+    return raw;
+  });
+
+  return {
+    markdown: normalizedChunks.join('\n\n'),
+    unwrappedCount
+  };
+}
+
+export function findForbiddenOsEmoji(input: string): string | null {
+  if (!input) return null;
+  const matches = input.match(OS_EMOJI_RE);
+  if (!matches) return null;
+  for (const ch of matches) {
+    if (ch === '\u2766') continue;
+    return ch;
+  }
+  return null;
+}
+
+/**
+ * Khử trùng & kiểm định nguyên tác Tiếng Anh story_en.md (PRD Song Ngữ v1.0 Mục 3.1.3):
+ * - Chuẩn hóa Unicode NFC
+ * - Chặn cứng (throw -> HTTP 400) nếu có emoji hệ điều hành, thẻ HTML độc hại hoặc chuỗi rác [Picture: từ Gutenberg
+ * - Ánh xạ URL ảnh tương đối -> URL công khai
+ */
+export function sanitizeEnglishEpisodeMarkdown(
+  rawMarkdownEn: string,
+  opts: {
+    episodeTitleEn?: string;
+    illustrationUrlMap?: Record<string, string>;
+  } = {}
+): { markdown: string; warnings: string[] } {
+  const warnings: string[] = [];
+  const rawNormalized = (rawMarkdownEn || '')
+    .normalize('NFC')
+    .replace(/\r\n/g, '\n')
+    .replace(/\r/g, '\n')
+    .trim();
+
+  if (!rawNormalized) {
+    return { markdown: '', warnings };
+  }
+
+  const badEmoji = findForbiddenOsEmoji(rawNormalized);
+  if (badEmoji) {
+    throw new Error(
+      `[CHẶN KHỬ TRÙNG SONG NGỮ] story_en.md chứa emoji hệ điều hành bị cấm ('${badEmoji}') theo Điều 3.2 GEMINI.md.`
+    );
+  }
+  const htmlHit = DANGEROUS_HTML_RE.exec(rawNormalized);
+  if (htmlHit) {
+    throw new Error(
+      `[CHẶN KHỬ TRÙNG SONG NGỮ] story_en.md chứa thẻ HTML/mã nguy hiểm không hợp lệ ('${htmlHit[0]}').`
+    );
+  }
+  const picHit = GUTENBERG_PICTURE_ARTIFACT_RE.exec(rawNormalized);
+  if (picHit) {
+    throw new Error(
+      `[CHẶN KHỬ TRÙNG SONG NGỮ] story_en.md còn sót chuỗi rác Gutenberg ('${picHit[0]}').`
+    );
+  }
+
+  const fmResult = stripLeadingYamlFrontmatter(rawNormalized);
+  if (fmResult.stripped) {
+    warnings.push('Đã tự động gỡ bỏ khối YAML frontmatter ở đầu story_en.md.');
+  }
+
+  let cleaned = fmResult.text.replace(/\n{3,}/g, '\n\n').trim();
+  const urlMap = opts.illustrationUrlMap || {};
+  if (Object.keys(urlMap).length > 0) {
+    cleaned = cleaned.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_m, alt, rawUrl) => {
+      const nextUrl = rewriteImageUrl(String(rawUrl), urlMap);
+      return `![${String(alt).trim()}](${nextUrl})`;
+    });
+  }
+
+  const wc = countWords(cleaned);
+  if (wc > 30000) {
+    throw new Error(`Bản Tiếng Anh story_en.md vượt quá giới hạn 30.000 từ/tập (hiện tại: ${wc} từ).`);
+  }
+
+  const italicNormEn = normalizeExcessiveEpisodeItalics(cleaned);
+  if (italicNormEn.unwrappedCount > 0) {
+    cleaned = italicNormEn.markdown;
+    warnings.push(
+      `Đã chuẩn hóa ${italicNormEn.unwrappedCount} đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.`
+    );
+  }
+
+  return { markdown: cleaned, warnings };
+}
+
+/**
+ * Khử trùng & kiểm định cấu trúc story_bilingual.json khóa khớp 1–1 (PRD Song Ngữ v1.0 Mục 2.3 & 3.1.3):
+ * - Chuẩn hóa Unicode NFC toàn bộ trường chữ
+ * - Chặn cứng OS emoji, thẻ HTML độc hại, chuỗi rác [Picture: từ Gutenberg
+ * - Xác thực mảng blocks[] có ít nhất 1 phần tử paragraph và mọi paragraph đều có en & vi không rỗng
+ */
+export function sanitizeBilingualStoryPayload(
+  rawPayload: unknown,
+  opts: { illustrationUrlMap?: Record<string, string> } = {}
+): { payload: BilingualStoryPayload | undefined; warnings: string[] } {
+  const warnings: string[] = [];
+  if (rawPayload === undefined || rawPayload === null) {
+    return { payload: undefined, warnings };
+  }
+  if (typeof rawPayload !== 'object' || Array.isArray(rawPayload)) {
+    throw new Error('[CHẶN KHỬ TRÙNG SONG NGỮ] story_bilingual.json phải là đối tượng JSON hợp lệ.');
+  }
+
+  const obj = rawPayload as Record<string, unknown>;
+  if (!Array.isArray(obj.blocks) || obj.blocks.length === 0) {
+    throw new Error(
+      '[CHẶN KHỬ TRÙNG SONG NGỮ] story_bilingual.json bắt buộc có mảng blocks[] không rỗng.'
+    );
+  }
+
+  const urlMap = opts.illustrationUrlMap || {};
+  const cleanStr = (val: unknown, fieldLabel: string): string => {
+    const s = String(val ?? '')
+      .normalize('NFC')
+      .replace(/\r\n/g, '\n')
+      .replace(/\r/g, '\n')
+      .trim();
+    if (!s) return '';
+    const badEmoji = findForbiddenOsEmoji(s);
+    if (badEmoji) {
+      throw new Error(
+        `[CHẶN KHỬ TRÙNG SONG NGỮ] ${fieldLabel} trong story_bilingual.json chứa emoji hệ điều hành bị cấm ('${badEmoji}').`
+      );
+    }
+    const htmlHit = DANGEROUS_HTML_RE.exec(s);
+    if (htmlHit) {
+      throw new Error(
+        `[CHẶN KHỬ TRÙNG SONG NGỮ] ${fieldLabel} trong story_bilingual.json chứa thẻ HTML/mã nguy hiểm ('${htmlHit[0]}').`
+      );
+    }
+    const picHit = GUTENBERG_PICTURE_ARTIFACT_RE.exec(s);
+    if (picHit) {
+      throw new Error(
+        `[CHẶN KHỬ TRÙNG SONG NGỮ] ${fieldLabel} trong story_bilingual.json còn sót chuỗi rác Gutenberg ('${picHit[0]}').`
+      );
+    }
+    if (Object.keys(urlMap).length > 0 && s.includes('![')) {
+      return s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_m, alt, rawUrl) => {
+        const nextUrl = rewriteImageUrl(String(rawUrl), urlMap);
+        return `![${String(alt).trim()}](${nextUrl})`;
+      });
+    }
+    return s;
+  };
+
+  const cleanedBlocks: BilingualAlignmentBlock[] = [];
+  let paragraphCount = 0;
+
+  obj.blocks.forEach((rawBlk, idx) => {
+    if (!rawBlk || typeof rawBlk !== 'object') {
+      throw new Error(
+        `[CHẶN KHỬ TRÙNG SONG NGỮ] Phần tử blocks[${idx}] trong story_bilingual.json không hợp lệ.`
+      );
+    }
+    const b = rawBlk as Record<string, unknown>;
+    const rawType = String(b.type || 'paragraph').trim();
+    const blockType: BilingualAlignmentBlock['type'] =
+      rawType === 'break' ? 'break' : rawType === 'heading' ? 'heading' : 'paragraph';
+
+    if (blockType === 'break') {
+      cleanedBlocks.push({
+        type: 'break',
+        code_en: cleanStr(b.code_en || '***', `blocks[${idx}].code_en`) || '***',
+        code_vi: cleanStr(b.code_vi || '***', `blocks[${idx}].code_vi`) || '***',
+        en: cleanStr(b.en || '* * *', `blocks[${idx}].en`) || '* * *',
+        vi: cleanStr(b.vi || '* * *', `blocks[${idx}].vi`) || '* * *'
+      });
+      return;
+    }
+
+    const enText = cleanStr(b.en, `blocks[${idx}].en`);
+    const viText = cleanStr(b.vi, `blocks[${idx}].vi`);
+    if (!enText || !viText) {
+      throw new Error(
+        `[CHẶN KHỬ TRÙNG SONG NGỮ] Phần tử paragraph blocks[${idx}] trong story_bilingual.json bị rỗng nội dung en hoặc vi.`
+      );
+    }
+
+    paragraphCount += 1;
+    const cleanedItem: BilingualAlignmentBlock = {
+      type: blockType,
+      ...(typeof b.index === 'number' && Number.isFinite(b.index)
+        ? { index: Math.round(b.index) }
+        : { index: paragraphCount }),
+      ...(b.code_en ? { code_en: cleanStr(b.code_en, `blocks[${idx}].code_en`) } : {}),
+      ...(b.code_vi ? { code_vi: cleanStr(b.code_vi, `blocks[${idx}].code_vi`) } : {}),
+      en: enText,
+      vi: viText,
+      ...(typeof b.words_en === 'number' && Number.isFinite(b.words_en)
+        ? { words_en: Math.max(0, Math.round(b.words_en)) }
+        : {}),
+      ...(typeof b.words_vi === 'number' && Number.isFinite(b.words_vi)
+        ? { words_vi: Math.max(0, Math.round(b.words_vi)) }
+        : {})
+    };
+    cleanedBlocks.push(cleanedItem);
+  });
+
+  if (paragraphCount === 0) {
+    throw new Error(
+      '[CHẶN KHỬ TRÙNG SONG NGỮ] story_bilingual.json phải có ít nhất 1 cặp đoạn paragraph có en và vi không rỗng.'
+    );
+  }
+
+  if (paragraphCount >= 2) {
+    const viWrapped = cleanedBlocks.filter(
+      (b) => b.type === 'paragraph' && isSingleOuterItalicWrapped(b.vi)
+    ).length;
+    const enWrapped = cleanedBlocks.filter(
+      (b) => b.type === 'paragraph' && isSingleOuterItalicWrapped(b.en)
+    ).length;
+    const shouldUnwrapVi = viWrapped / paragraphCount >= 0.5;
+    const shouldUnwrapEn = enWrapped / paragraphCount >= 0.5;
+
+    if (shouldUnwrapVi || shouldUnwrapEn) {
+      for (const blk of cleanedBlocks) {
+        if (blk.type === 'paragraph') {
+          if (shouldUnwrapVi) blk.vi = unwrapSingleOuterItalic(blk.vi);
+          if (shouldUnwrapEn) blk.en = unwrapSingleOuterItalic(blk.en);
+        }
+      }
+      warnings.push(
+        'Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.'
+      );
+    }
+  }
+
+  const payload: BilingualStoryPayload = {
+    ...(obj.book_slug ? { book_slug: cleanStr(obj.book_slug, 'book_slug') } : {}),
+    ...(obj.episode_code ? { episode_code: cleanStr(obj.episode_code, 'episode_code') } : {}),
+    ...(obj.title_vi ? { title_vi: cleanStr(obj.title_vi, 'title_vi') } : {}),
+    ...(obj.title_en ? { title_en: cleanStr(obj.title_en, 'title_en') } : {}),
+    ...(typeof obj.words_vi === 'number' && Number.isFinite(obj.words_vi)
+      ? { words_vi: Math.max(0, Math.round(obj.words_vi)) }
+      : {}),
+    ...(typeof obj.words_en === 'number' && Number.isFinite(obj.words_en)
+      ? { words_en: Math.max(0, Math.round(obj.words_en)) }
+      : {}),
+    paragraph_count: paragraphCount,
+    ...(obj.cd014_status ? { cd014_status: cleanStr(obj.cd014_status, 'cd014_status') } : {}),
+    blocks: cleanedBlocks
+  };
+
+  return { payload, warnings };
 }

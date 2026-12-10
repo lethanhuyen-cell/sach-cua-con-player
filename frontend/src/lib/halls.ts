@@ -657,6 +657,11 @@ export function getClassicEditionBadge(
       : 'Đồi Mơ giới thiệu · Kinh điển Việt Nam';
   }
   if (shelf === 'world_classic') {
+    if (book.knowledgeMeta?.isBilingual) {
+      return season
+        ? `Đồi Mơ giới thiệu · Kinh điển Song ngữ · ${season}`
+        : 'Đồi Mơ giới thiệu · Kinh điển Song ngữ';
+    }
     return season
       ? `Đồi Mơ giới thiệu · Kinh điển Thế giới · ${season}`
       : 'Đồi Mơ giới thiệu · Kinh điển Thế giới';

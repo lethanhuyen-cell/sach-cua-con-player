@@ -137,14 +137,18 @@ const FORBIDDEN_TTS_LICENSES_RE =
 
 export interface EvaluatePublisherGateInput {
   title?: string;
+  titleEn?: string;
   summary?: string;
   partTitle?: string;
   categoryTag?: string;
   contentMarkdown?: string;
+  contentMarkdownEn?: string;
   rawMetadataStrings?: string[];
   approvalCheck?: {
     approvedDocx?: string;
     similarity?: number;
+    similarityVi?: number;
+    similarityEn?: number;
     threshold?: number;
   } | null;
 }
@@ -166,10 +170,12 @@ export function evaluatePublisherComplianceGate(
 
   const combinedTextParts = [
     input.title ? `[Tiêu đề] ${input.title}` : '',
+    input.titleEn ? `[Tiêu đề EN] ${input.titleEn}` : '',
     input.summary ? `[Tóm tắt] ${input.summary}` : '',
     input.partTitle ? `[Phần] ${input.partTitle}` : '',
     input.categoryTag ? `[Nhãn] ${input.categoryTag}` : '',
-    input.contentMarkdown || ''
+    input.contentMarkdown || '',
+    input.contentMarkdownEn || ''
   ].filter(Boolean);
 
   const combinedText = combinedTextParts.join('\n').normalize('NFC');
