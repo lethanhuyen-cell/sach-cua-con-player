@@ -881,10 +881,10 @@ export default function WhatIsInDreamHillPage() {
                 </div>
               </section>
 
-              {/* Delicate Whisper Butterfly Divider */}
+              {/* Delicate Wild Strawberry Blossom Watercolor Divider */}
               <div
                 aria-hidden="true"
-                className="my-8 flex items-center justify-center gap-3 select-none pointer-events-none"
+                className="my-7 flex items-center justify-center gap-3.5 select-none pointer-events-none"
               >
                 <span
                   style={{
@@ -893,10 +893,10 @@ export default function WhatIsInDreamHillPage() {
                   className="w-16 sm:w-24 h-[1px] opacity-35"
                 />
                 <img
-                  src="/images/home/about-spot-butterfly.webp"
+                  src="/images/home/guide-spot-blossom.webp"
                   alt=""
                   decoding="async"
-                  className="spot-watercolor w-[25px] sm:w-[28px] h-auto block -rotate-[8deg]"
+                  className="spot-watercolor h-[54px] sm:h-[62px] w-auto block"
                 />
                 <span
                   style={{
@@ -958,11 +958,11 @@ export default function WhatIsInDreamHillPage() {
                         <span>6–10 tuổi · Khởi mở tuổi thơ</span>
                       </div>
                       <img
-                        src="/images/home/about-spot-lim-vacci.webp"
+                        src="/images/home/guide-spot-frog.webp"
                         alt=""
                         aria-hidden="true"
                         decoding="async"
-                        className="spot-watercolor w-[74px] sm:w-[86px] h-auto block -mt-2 -mr-1 shrink-0 select-none pointer-events-none"
+                        className="spot-watercolor w-[78px] sm:w-[92px] h-auto block -mt-1.5 -mr-4 sm:-mr-5 shrink-0 select-none pointer-events-none"
                       />
                     </div>
                     <p className="m-0 text-[15px] sm:text-[16px] leading-[1.85]">
@@ -1120,12 +1120,23 @@ export default function WhatIsInDreamHillPage() {
                 style={{ borderTop: sectionBorder }}
                 className="mt-9 pt-8 scroll-mt-24"
               >
-                <SectionChapterHeader
-                  roman="III"
-                  id="guide-sec-3"
-                  title="Một nếp đọc – nghe văn minh mỗi buổi tối"
-                  isNight={isNight}
-                />
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0 flex-1">
+                    <SectionChapterHeader
+                      roman="III"
+                      id="guide-sec-3"
+                      title="Một nếp đọc – nghe văn minh mỗi buổi tối"
+                      isNight={isNight}
+                    />
+                  </div>
+                  <img
+                    src="/images/home/guide-spot-moon.webp"
+                    alt=""
+                    aria-hidden="true"
+                    decoding="async"
+                    className="spot-watercolor w-[34px] sm:w-[40px] h-auto block shrink-0 mt-0.5 select-none pointer-events-none"
+                  />
+                </div>
 
                 {/* Editorial Pull-Quote on Digital Civilization */}
                 <blockquote
