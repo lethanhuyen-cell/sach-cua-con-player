@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T05:08:44.128Z",
+  "exportedAt": "2026-12-10T05:08:45.965Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10772,7 +10772,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:27:03.776Z",
       "createdAt": "2026-12-09T17:27:03.776Z",
-      "updatedAt": "2026-12-09T19:50:00.139Z",
+      "updatedAt": "2026-12-10T05:08:45.955Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -12663,30 +12663,6 @@
       "updatedAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "c7eeb2dd-e038-4b22-b5d8-8a6b9b50c252",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 895,
-      "fileSizeBytes": 7453133,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T19:50:00.139Z"
-    },
-    {
-      "id": "02d1b3ab-4e84-4bbe-ab76-9a950b2f7990",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-en-british-emma",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_Emma_48kHz.mp3",
-      "durationSeconds": 600,
-      "fileSizeBytes": 5413632,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T19:50:00.139Z"
-    },
-    {
       "id": "eb66f625-5398-467b-9b43-263ee11068b9",
       "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
       "voiceProfileId": "vp-male-tam-duc",
@@ -12877,6 +12853,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-10T05:08:44.110Z"
+    },
+    {
+      "id": "858041bc-d89b-4f56-ad95-4ca6e2b8f645",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7453133,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T05:08:45.955Z"
+    },
+    {
+      "id": "686e5bb4-1813-4d21-a235-ae04c9295862",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 600,
+      "fileSizeBytes": 5413632,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-10T05:08:45.955Z"
     }
   ],
   "illustrations": [
@@ -15620,10 +15620,22 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-10T05:08:44.064Z"
+      "lastUsedAt": "2026-12-10T05:08:45.912Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "fbf982fb-bbfe-4439-b72c-f8ead2f399da",
+      "timestamp": "2026-12-10T05:08:45.955Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "01",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "821fb7a5-17b6-41b7-8a04-ce49f8189357",
       "timestamp": "2026-12-10T05:08:44.110Z",
@@ -15638,7 +15650,8 @@
         "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
-      ]
+      ],
+      "cloudSynced": false
     },
     {
       "id": "c5b92f8e-c74e-4674-a5d3-291969f762fb",
@@ -16282,18 +16295,6 @@
       "episodeCode": "COVER",
       "episodeId": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Tuyển Tập Truyện Ngắn Kinh Điển",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "b36e2065-de88-402d-a3af-741837b1c5e0",
-      "timestamp": "2026-12-08T11:04:27.039Z",
-      "source": "cli",
-      "bookSlug": "nhung-huyen-thoai-thuo-binh-minh",
-      "episodeCode": "COVER",
-      "episodeId": "0cd1dccf-028a-5f67-ac32-086b17071d4b",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Thần Thoại & Sử Thi Thế Giới",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
