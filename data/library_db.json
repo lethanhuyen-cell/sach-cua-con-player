@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-10T05:08:45.965Z",
+  "exportedAt": "2026-12-10T05:08:47.696Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11302,7 +11302,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:27:07.176Z",
       "createdAt": "2026-12-09T17:27:07.176Z",
-      "updatedAt": "2026-12-09T19:53:36.671Z",
+      "updatedAt": "2026-12-10T05:08:47.680Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -12663,30 +12663,6 @@
       "updatedAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "eb66f625-5398-467b-9b43-263ee11068b9",
-      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 955,
-      "fileSizeBytes": 8035867,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T19:53:36.671Z"
-    },
-    {
-      "id": "989689f4-3f30-4e9d-bc72-2e635849bff6",
-      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
-      "voiceProfileId": "vp-en-british-emma",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_Emma_48kHz.mp3",
-      "durationSeconds": 605,
-      "fileSizeBytes": 5434680,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T19:53:36.671Z"
-    },
-    {
       "id": "e049ade0-e96b-4219-88ea-66275024ea72",
       "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
       "voiceProfileId": "vp-female-my-duyen",
@@ -12877,6 +12853,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-10T05:08:45.955Z"
+    },
+    {
+      "id": "5d9cd6f7-c4b8-458c-b829-9d14b50f8841",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 955,
+      "fileSizeBytes": 8035867,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-10T05:08:47.680Z"
+    },
+    {
+      "id": "5f12c346-85ab-4979-9c7e-1a8b5e2bb1bf",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/02_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 605,
+      "fileSizeBytes": 5434680,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-10T05:08:47.680Z"
     }
   ],
   "illustrations": [
@@ -15620,10 +15620,22 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-10T05:08:45.912Z"
+      "lastUsedAt": "2026-12-10T05:08:47.627Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "547f84db-b451-4923-ac86-dd023b901a76",
+      "timestamp": "2026-12-10T05:08:47.680Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "02",
+      "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
+      "title": "Chương I (Đêm B) — Đơn Thuốc Lạ Đời Của Bác Sĩ Và Quyết Định Lên Thuyền Đi Nghỉ Dưỡng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "fbf982fb-bbfe-4439-b72c-f8ead2f399da",
       "timestamp": "2026-12-10T05:08:45.955Z",
@@ -15634,7 +15646,8 @@
       "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": false
     },
     {
       "id": "821fb7a5-17b6-41b7-8a04-ce49f8189357",
@@ -16283,18 +16296,6 @@
       "episodeCode": "COVER",
       "episodeId": "51a15f72-f294-5686-9630-fa9a9a342c00",
       "title": "Cập nhật bìa chuẩn Folio (CD_005): Hồ Sơ Những Bí Ẩn Chưa Khép Lại",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": []
-    },
-    {
-      "id": "63a9f08a-7f07-428a-9424-477d3eacfce1",
-      "timestamp": "2026-12-08T11:04:28.190Z",
-      "source": "cli",
-      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
-      "episodeCode": "COVER",
-      "episodeId": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
-      "title": "Cập nhật bìa chuẩn Folio (CD_005): Tuyển Tập Truyện Ngắn Kinh Điển",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": []
