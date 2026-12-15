@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:22:36.357Z",
+  "exportedAt": "2026-12-15T17:22:42.314Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8709,20 +8709,20 @@
     {
       "id": "ep-thd-08",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "08",
-      "title": "Khoai tây nghiền",
-      "summary": "Cái cằm lông trắng kem của Tiểu Hạt Dẻ đang tì thẳng lên miệng một chiếc bao tải vải bố thô. Từ lớp vải sần sùi ấy tỏa ra một mùi đất khô ngai ngái, mát và tối như mùi gầm sàn gỗ sau những…",
+      "title": "Tập 08. Tiếng còi tàu ca sớm dưới mái hiên xanh · ︎ Bánh mì nướng trứng bắp cải đường phố",
+      "summary": "Hồi còi tàu kéo neo báo hiệu sắp tới ca sáng vừa ngân dài một tiếng trầm đục ngoài cửa vịnh, làm đàn hải âu đậu trên trụ dây neo vỗ cánh bay vọt lên nền trời thu trong vắt.",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de/08/cover.jpg",
-      "contentMarkdown": "Cái cằm lông trắng kem của Tiểu Hạt Dẻ đang tì thẳng lên miệng một chiếc bao tải vải bố thô. Từ lớp vải sần sùi ấy tỏa ra một mùi đất khô ngai ngái, mát và tối như mùi gầm sàn gỗ sau những ngày nắng dài.\n\nBên trong bao tải là hàng chục củ khoai tây tròn lẳn vừa được chở về đặt sát bậu cửa gỗ của tiệm tạp hóa gia vị góc phố sông. Mỗi lần gió heo may tháng Chín từ mặt nước thổi lên, chiếc chuông gió bằng đồng treo dưới mái hiên lại ngân lên một tiếng leng keng mảnh. Còn bụi đất mịn trên vỏ khoai lại bay qua chóp mũi hồng của con mèo.\n\nTiểu Hạt Dẻ không định ăn khoai tây. Mũi mèo biết rất rõ những củ tròn cứng như đá cuội kia chẳng có chút mùi mỡ cá hay vị thịt nào. Nhưng cái bao vải bố đặt ngay vệt nắng chiều lại có độ lún vừa khít để kê cằm nghe ngóng tiếng bước chân dọc con phố cũ tường vàng.\n\nTừ sau quầy kệ gỗ xếp đầy hũ sành nước mắm nhĩ, đường mật mía nâu cùng tiêu đen và vỏ quế khô, Ông Lâm Chuông Đồng bước ra với chiếc chổi lông gà trên tay. Lũ mèo quanh phố đặt tên ấy vì trước cửa tiệm ông lúc nào cũng treo chiếc chuông gió đồng ngân thanh mỗi khi gió sông thổi qua báo khách ghé mua. Ông dừng lại nhìn cái đầu nâu hạt dẻ cùng vành tai trái hơi cụp đang nằm im trên miệng bao khoai, khóe mắt nhăn lại thành một nụ cười rất khẽ.\n\n— Lại ra đây gác bao khoai cho ta đấy à? — ông Lâm cúi xuống, mở nắp chiếc lọ sành dưới chân kệ, rắc một vốc nhỏ hạt mèo khô vào chiếc đĩa gốm đặt sẵn ở góc bậu cửa. — Cái nết tì cằm lên bao khoai đợi bếp đỏ lửa này giống hệt hồi bác Henri Bụng Bự còn đứng bếp nhà hàng đồ Âu bên sông.\n\nNghe tiếng hạt khô rơi lách cách xuống đĩa gốm, Tiểu Hạt Dẻ mới nhấc cằm dậy, vươn vai một nhịp rồi cúi xuống nhai từng viên hạt giòn rụm. Câu nói bâng quơ của ông Lâm trôi qua vành tai cụp cùng mùi quế hồi ấm trong tiệm, thoáng gợi lên trong đầu con mèo cảm giác quen thuộc như mùi khói bếp chiều tháng Chín cũ.\n\nĐúng lúc nó vừa liếm sạch viên hạt cuối cùng thì tiếng giày bước trên gạch vỉa hè dừng lại trước cửa tiệm. Đó là Bà Claire Tóc Bạc mới thuê căn nhà tường vàng cách tiệm ba căn, gọi vậy bởi búi tóc bạc trắng chải cao gọn ghẽ luôn thoảng mùi xà phòng oải hương dịu. Đi bên cạnh bà là đứa cháu trai mười hai tuổi mà Tiểu Hạt Dẻ quen gọi là Cậu bé Noah Tay Áo Xắn. Sở dĩ có tên ấy là vì cậu luôn xắn cao hai ống tay áo lên tận khuỷu mỗi khi vào bồn rửa gọt khoai.\n\n— Ông chọn giúp cháu ba củ khoai tây thật bở nhé — Noah nói, hai tay ôm chiếc túi giấy nâu. — Chiều nay cháu tự tay làm món khoai tây nghiền kiểu Âu cho bà, nhưng lần trước ở nhà cũ cháu làm cứ bị nhão ướt và dẻo quánh như hồ dán ấy ạ.\n\n— Muốn khoai bở tơi như tuyết thì trước hết phải chọn đúng củ lành lặn đã — ông Lâm vừa nói vừa chọn ba củ khoai tây vỏ vàng nâu khô ráo bỏ vào túi cho cậu bé. Ông chỉ sang một củ khoai để riêng trong rổ nhỏ có vệt vỏ ngả xanh và nhú mầm trắng. — Hai bà cháu nhớ đừng bao giờ dùng những củ đã mọc mầm hay có vệt vỏ chuyển màu xanh thế này. Trong mầm và vỏ xanh của khoai tây có chất đắng tự nhiên không tốt cho bụng dạ chút nào, dù nấu chín cũng không hết hẳn đâu.\n\nBà Claire mỉm cười cảm ơn ông Lâm rồi cùng Noah đi dọc bờ sông về căn nhà thuê có khung cửa gỗ màu xanh rêu.\n\nĐã chén xong bữa xế ở tiệm gia vị, cái bụng Tiểu Hạt Dẻ không còn đói. Nhưng trí tò mò về thứ gọi là *\"khoai dẻo như hồ dán\"* lại kéo bốn bàn chân nó bám theo gót giày của Noah. Con mèo đi men theo bóng râm dưới chân tường vàng, lách qua cổng gỗ đang mở rồi nhảy êm lên tấm thảm cói đan dày trải ngay bậu cửa nối giữa hiên gỗ và gian bếp sáng.\n\nChỗ tấm thảm cói này ấm sực nắng chiều, nằm thấp dưới luồng khói bếp mà lại nhìn xuyên qua khung cửa rộng thấy rõ chiếc nồi inox và mặt bàn gỗ bên trong. Noah ngoái lại thấy con mèo nâu đang nằm khoanh chân trên thảm hiên liền bật cười, định bước ra xoa đầu nó nhưng bà Claire đã nhắc nhẹ:\n\n— Để nó nằm sưởi nắng ngoài thảm hiên đi cháu. Vào chà xà phòng rửa sạch hai bàn tay rồi mình bắt đầu gọt khoai kẻo muộn bữa tối.\n\nĐứng bên bồn rửa, Noah xắn gọn hai ống tay áo lên khuỷu, chà kỹ xà phòng khắp hai bàn tay rồi cầm chiếc dao bào gọt sạch lớp vỏ vàng nâu của ba củ khoai tây. Bà Claire đứng sát bên cạnh, chỉ cho cậu bé dùng mũi dao khoét bỏ thật sạch mấy hõm mắt khoai nhỏ rồi rửa lại dưới vòi nước mát.\n\nTrên mặt thớt gỗ, bà Claire cắt đôi củ khoai trước để tạo mặt phẳng nằm vững không bị lăn trượt, rồi mới để Noah tự tay cắt khoai thành những khối vuông đều đặn cỡ hai đốt ngón tay.\n\nToàn bộ chỗ khoai trắng ngà được thả vào chiếc nồi inox. Noah định với tay lấy bình nước sôi trên kệ để đổ vào cho nhanh, nhưng bà Claire đã giữ nhẹ cổ tay cháu lại:\n\n— Khoai tây không giống rau xanh đâu Noah. Nếu cháu đổ nước đang sôi vào, lớp ngoài của miếng khoai sẽ chín nhũn ra trước khi hơi nóng kịp truyền vào tới ruột. Mình phải đổ nước lạnh ngập mặt khoai cùng nửa thìa nhỏ muối ngay từ đầu, để nước và khoai nóng lên cùng một nhịp.\n\nTừ tấm thảm cói ngoài bậu cửa, Tiểu Hạt Dẻ dựng đôi tai nghe tiếng nước lạnh rót vào nồi. Một nguyên tắc khá hợp lý: ngay cả khi nằm phơi nắng, con mèo cũng thích nắng ấm lên từ từ hơn là bị hắt một luồng hơi nóng rực vào mặt.\n\nNồi khoai đun sôi rồi được bà Claire hạ xuống lửa vừa nhỏ. Mười sáu phút trôi qua trong tiếng nước lục bục trầm đều và mùi tinh bột khoai chín bắt đầu tỏa ra bùi ấm, hiền lành như mùi bánh mì mới ủ. Bà Claire mở nắp nồi nghiêng ra xa mặt, dùng đầu chiếc nĩa bạc xiên thử qua miếng khoai lớn nhất ở giữa nồi. Mũi nĩa xuyên qua êm ru không còn chút lõi cứng nào bên trong.\n\nBà nhấc nồi chắt sạch nước luộc qua chiếc rổ thép. Noah đã cầm sẵn dụng cụ dằm khoai định đổ sữa tươi lạnh vào ngay, nhưng bà Claire lại trút chỗ khoai nóng trở lại chiếc nồi không, đặt lên bếp ở ngọn lửa nhỏ nhất.\n\n— Đây chính là chỗ lần trước cháu làm khoai bị ướt nhão đấy — bà Claire vừa lắc nhẹ chiếc nồi trên lửa nhỏ chừng một phút vừa chỉ cho Noah nhìn làn hơi nước trắng xóa đang bốc lên. — Luộc xong trong miếng khoai vẫn ngậm rất nhiều nước. Mình phải hơ khô trên lửa nhỏ một lát cho hơi nước thừa bay đi hết, tới khi mặt miếng khoai phủ một lớp phấn trắng bở tơi thì mới tắt bếp.\n\nDưới bậu cửa, Tiểu Hạt Dẻ vươn cổ hít thử làn hơi trắng vừa bay ra. Không còn mùi nước luộc nhạt nhẽo lúc nãy nữa, mà là mùi khoai chín khô ráo, thơm bùi như hạt dẻ nướng.\n\nBà Claire đặt nồi khoai nóng lên tấm lót gỗ. Noah cầm dụng cụ dằm khoai bằng tay ấn đều từng nhịp dứt khoát. Những khối khoai còn nóng bốc khói lập tức tơi vụn ra, mịn bông như một lớp tuyết ấm màu vàng nhạt.\n\n— Nhớ là phải dằm ngay lúc khoai còn nóng và chỉ ấn vừa đủ tơi thôi nhé — bà Claire vừa thả mấy viên bơ lạt mềm vào nồi vừa dặn cháu. — Nếu đợi khoai nguội mới dằm, hoặc dùng máy xay quay quá mạnh, các hạt tinh bột trong khoai sẽ vỡ tung ra, biến cả nồi khoai thành thứ hồ dán dẻo quánh ngay.\n\nKhi những viên bơ lạt đã tan chảy thấm vào lớp khoai tơi, Noah mới rót từ từ chén sữa tươi không đường đã được hâm ấm nhẹ cùng một nhúm muối nhỏ. Cậu bé dùng chiếc phới mềm đảo nhẹ theo một chiều. Chỉ sau vài vòng đảo êm, một mùi hương béo dịu của bơ lạt gặp sữa ấm và khoai bở lập tức tràn qua khung cửa gỗ.\n\nHai hàng ria bạc của Tiểu Hạt Dẻ khẽ nhích nhẹ. Mùi bơ sữa ấm nghe khá êm tai êm mũi vào buổi chiều tháng Chín, nhưng dạ dày loài mèo vốn chẳng ưa gì sữa bò. Con mèo chỉ thong thả duỗi dài hai chân trước trên tấm thảm cói, hoàn toàn hài lòng với bữa hạt mèo giòn rụm ông Lâm đã đãi ở tiệm gia vị lúc nãy.\n\nBà Claire múc khoai tây nghiền ra chiếc đĩa sâu lòng, rắc vài vụn lá mùi tây xanh lên mặt rồi chờ hai phút cho bớt nóng bỏng. Noah cầm chiếc thìa nhỏ xắn một miếng đưa lên miệng. Đôi mắt cậu bé sáng bừng lên ngay từ nhịp nhai đầu tiên:\n\n— Khác hẳn lần trước bà ơi! — Noah reo khẽ rồi xắn ngay thìa thứ hai. — Khoai bông tơi và mềm mượt như kem ấm, thơm mùi bơ lạt mà chẳng hề bị ướt nước hay dính quánh răng một chút nào.\n\nTrên tấm thảm cói ngoài hiên gỗ, Tiểu Hạt Dẻ khép hờ đôi mắt xanh xám, đưa lưỡi liếm lại chóp bàn chân trước. Nó lặng lẽ găm lại bí quyết của buổi chiều tháng Chín vào cuốn sổ tay mùi hương trong đầu. Muốn làm món khoai nghiền bông mịn thì trước hết phải chọn củ khoai lành lặn, gọt bỏ sạch vỏ cùng mắt khoai và tuyệt đối tránh xa những củ có mầm hay vệt vỏ xanh. Khoai cắt miếng vuông đều phải đem luộc ngay từ lúc nước còn lạnh với chút muối cho chín mềm đều từ ngoài vào tận ruột. Khi xiên đầu nĩa qua thấy mềm bở thì chắt hết nước, đặt nồi khoai trở lại trên ngọn lửa nhỏ nhất lắc nhẹ cho bay sạch hơi nước thừa tới khi mặt khoai ráo phấn. Lúc khoai còn đang nóng bốc khói mới dùng tay dằm tơi ra, trộn bơ lạt mềm rồi rót từ từ sữa tươi đã hâm ấm vào đảo nhẹ một chiều. Và tuyệt đối không được khuấy mạnh tay hay xay máy kẻo khoai hóa thành hồ dán.\n\nGió chiều từ mặt sông lại thổi dọc qua dãy tường vàng. Từ góc phố cách đó ba căn nhà, tiếng chuông gió bằng đồng trước cửa tiệm gia vị của Ông Lâm Chuông Đồng lại ngân lên một nhịp thanh mảnh, trong trẻo giữa nắng chiều dịu.",
-      "wordCount": 1992,
-      "isTextOnly": false,
+      "contentMarkdown": "# Tập 08. Tiếng còi tàu ca sớm dưới mái hiên xanh · ︎ Bánh mì nướng trứng bắp cải đường phố\n\nHồi còi tàu kéo neo báo hiệu sắp tới ca sáng vừa ngân dài một tiếng trầm đục ngoài cửa vịnh, làm đàn hải âu đậu trên trụ dây neo vỗ cánh bay vọt lên nền trời thu trong vắt.\n\nTrên bờ tường đá rêu cạnh gốc sồi già đối diện quán Mái Hiên Xanh, Tiểu Hạt Dẻ và Tất Lệch đang ngồi song song nhìn xuống lối bậc thang đá cuội dẫn từ cầu cảng lên dốc. Từng tốp thợ hàn vỏ tàu đeo găng da ở thắt lưng đang rảo bước thật nhanh. Nhiều người vừa đi vừa nhai vội chiếc bánh mì nguội khô khốc mua từ tối qua, chẳng dám xếp hàng chờ món nóng vì sợ trễ còi điểm danh đầu xưởng.\n\n— Hôm qua gói xôi lá chuối dưới ngõ đá nhà bà Cuộn Len đã kéo được cánh thợ dây neo quay lại rồi — Tất Lệch khẽ rung đôi ria xám bạc, hất cằm về phía quầy bếp gỗ mở thoáng dưới tấm bạt xanh sẫm. — Sáng nay cậu nhóc chân dài dưới quán Chảo Đồng Nhỏ cũng mò lên đây từ sớm kìa, xem chừng gói xôi đặt bên cửa sổ sau hôm qua đã làm cậu ta hết chịu ngồi yên một chỗ rồi đấy.\n\nTiểu Hạt Dẻ phóng ánh mắt xanh xám vào dưới hiên quán. Quả nhiên Mũi Dính Bột đang đứng cạnh chiếc chảo phẳng đáy rộng của chú Tổ Chim, chiếc tạp dề vải bố buộc gọn quanh hông. Từ sau hôm bác thợ máy than thiếu đồ ăn nóng cầm tay dưới quán bác Gầy Nhom, lại thêm gói xôi lá chuối ấm sực bên cửa sổ hậu sáng qua, cậu nhóc cứ trăn trở mãi. Hôm nay cậu đã xin phép lên phụ chú Tổ Chim làm thử món bánh sáng cầm tay nóng giòn cho cánh thợ hàn đi ngang con dốc.\n\nCó điều mẻ bánh thử đầu tiên đang nằm trên chiếc thớt gỗ trước mặt cậu bé lại trông chẳng giống một chiếc bánh kẹp gọn gàng chút nào.\n\nTrong cơn vội vã sợ toán thợ hàn đi qua mất, Mũi Dính Bột đã cầm dao thái bắp cải thành những cọng to bản dày cộp như ngón tay út rồi trút ào cả tô trứng rau tràn kín lòng chảo tròn lớn. Đến lúc cầm xẻng định lật cả tảng trứng khổng lồ ấy lên, miếng trứng nặng trịch liền gãy toác làm đôi ở giữa. Lớp trứng bên ngoài đã sẫm màu mà cọng bắp cải dày bên trong vẫn trơ sống hăng gắt, kẹp vào giữa hai lát bánh mì cứ xô lệch rơi lả tả ra khay.\n\n— Cọng bắp cải cứng quá làm miếng trứng không kết dính lại được chú ơi... — Mũi Dính Bột gãi nhẹ chóp mũi lấm tấm bụi bột mì, giọng xịu xuống đầy tiếc rẻ. — Cháu tưởng thái to cho giòn, ai dè nó vừa sống hăng vừa làm vỡ nát cả miếng trứng lúc lật.\n\nDưới mái tóc đen xoăn xù đón gió biển, chú Tổ Chim bật cười hiền hậu rồi vỗ lên vai cậu học trò nhỏ. Chú kéo chiếc rổ đựng bắp cải trắng và cà rốt đã rửa sạch để thật ráo nước lại gần:\n\n— Hồi tàu của chú cập vào những thành phố cảng sầm uất của Hàn Quốc vào mùa thu lạnh thế này, cảnh buổi sớm nhộn nhịp lắm. Dọc các con ngõ dẫn tới nhà máy và trường học đâu đâu cũng tỏa mùi bơ nướng từ những xe đẩy bán bánh mì kẹp trứng bắp cải đường phố.\n\nChú Tổ Chim cầm con dao bào sắc gọn đưa đường lưỡi lướt êm trên búp bắp cải trắng, tạo ra những sợi rau mỏng mảnh và tơi xốp như những sợi chỉ xanh trắng rơi xuống thớt:\n\n— Người bán hàng sáng ở Hàn Quốc phải phục vụ hàng trăm công nhân và học sinh vội vã kịp chuyến tàu điện. Thế mà chiếc bánh trao tay vẫn phải nóng hổi, đủ cả bánh mì, trứng tươi lẫn rau củ ngọt giòn. Kinh nghiệm đầu tiên của họ là bắp cải và khúc cà rốt nhỏ bắt buộc phải để thật khô ráo rồi bào thành sợi mảnh hết mức có thể. Sợi rau càng mảnh thì khi gặp hơi nóng trong chảo mới kịp chín mềm ngọt thanh, quyện dẻo vào trứng như tấm đệm êm chứ không chọc gãy miếng bánh.\n\nMũi Dính Bột chăm chú đón lấy dụng cụ bào sợi dưới sự canh chừng của chú Tổ Chim, kiên nhẫn bào nốt phần cà rốt cam tươi thành những sợi tơ mảnh đều tắp. Xong xuôi, cậu nhóc đập hai quả trứng gà tươi qua bát nhỏ kiểm tra vỏ rồi đánh tan trong tô lớn.\n\nTrước khi rắc nhúm muối nhỏ hay thả rau vào tô trứng, chú Tổ Chim đưa mắt nhìn lên bờ tường đá rêu nơi hai vị khách mèo đang ngồi ngay ngắn canh chừng con dốc. Chú múc riêng hai muỗng trứng gà nguyên chất, tráng chín đặc thành hai miếng tam giác vàng dịu trên mặt chảo sạch chưa chạm giọt bơ hay muối nào. Xong xuôi, chú gắp ra hai chiếc đĩa gốm trắng đặt ở góc bàn hiên cho nguội dần.\n\nQuay lại tô trứng chính, Mũi Dính Bột rắc nhúm muối nhỏ đánh đều rồi trút toàn bộ đám sợi bắp cải và cà rốt tơi mảnh vào tô. Cậu đảo kỹ cho lớp trứng vàng áo kín quanh từng sợi rau, sau đó ra bồn rửa sạch hai tay bằng xà phòng trước khi bước sang kiềng lửa.\n\n— Bây giờ cháu xoay gọn cán chảo vào phía trong bếp, hạ lửa nhỏ rồi thả nửa miếng bơ lạt vào trước nhé — chú Tổ Chim chỉ dẫn rành mạch từng bước một. — Mình luôn nướng bốn lát bánh mì mềm hơi dày trên mặt bơ chảy lửa nhỏ chừng hơn một phút mỗi mặt. Vỏ bánh vừa lên sắc vàng ruộm, dậy mùi bơ thơm và cứng cáp giữ dáng là mình gắp ngay ra đĩa sạch riêng. Nhớ là đĩa đựng bánh mì chín tuyệt đối không để chạm vào chiếc tô vừa trộn trứng sống ban nãy.\n\nMùi bơ lạt thấm vào vỏ bánh mì nướng xém dịu vừa bốc lên dưới tấm bạt xanh đã làm chiếc mũi hồng của Tiểu Hạt Dẻ phập phồng tán thưởng. Không còn mùi khét gắt như chảo dầu cũ, hương lúa mì nướng bơ bay thẳng ra bậc đá khiến hai anh thợ hàn đi đầu đoàn dưới chân dốc bắt đầu ngoái cổ nhìn lên.\n\nKhi mặt chảo phẳng đáy rộng được châm thêm một muỗng dầu ăn trên lửa vừa nhỏ, chú Tổ Chim cầm chiếc xẻng dẹt bản rộng sạch sẽ lên. Chú chỉ cho Mũi Dính Bột mẹo giữ khuôn chống vỡ bánh mà người mới tập làm nào cũng làm được ngay:\n\n— Thay vì đổ tràn một tảng lớn khắp chảo rồi loay hoay không lật nổi, vừa rót trứng bắp cải xuống là cháu dùng cạnh xẻng dẹt gom gọn lại ngay. Cháu chia luôn thành hai ô vuông nhỏ vừa khít bằng đúng lát bánh mì nướng lúc nãy nhé!\n\nMũi Dính Bột mở to mắt làm theo. Chỉ vài nhịp gạt bằng cạnh xẻng dẹt lúc trứng còn mềm, hai khối vuông trứng bắp cải dày dặn điểm sắc cam cà rốt đã thành hình ngay ngắn trên mặt chảo êm. Chú Tổ Chim lấy chiếc nắp vung đậy kín mặt chảo lại cho hơi nóng om đều:\n\n— Đậy nắp ủ hơi gần hai phút mỗi mặt thế này giúp sợi bắp cải tận lõi giữa chín trong ngọt dịu mà không bị hăng sống. Giờ mặt dưới đã vàng chắc và mặt trên se lại rồi, cháu luồn xẻng dẹt lật từng ô vuông xem dễ gấp mấy lần nào!\n\nLưỡi xẻng thép mỏng lướt xoạt một đường êm ru dưới lớp vỏ trứng xém vàng đang tỏa hương bơ thơm bùi.\n\nChỉ một cú luồn cổ tay gọn ghẽ, Mũi Dính Bột đã lật úp trọn vẹn từng miếng đệm trứng rau vuông vức vàng tươi mà không rơi vãi một sợi bắp cải nào. Cậu nhóc đậy nắp ủ tiếp mặt còn lại cho chín đều, rồi dùng cạnh xẻng ấn vào giữa tâm miếng trứng thấy chắc đàn hồi. Kiểm tra kẽ rau đã chín ráo không còn chút dịch trứng sống nào, cậu mới thở phào mừng rỡ.\n\n— Giờ đến bước lắp ghép làm nên hương vị không thể nhầm lẫn của bánh mì đường phố Hàn Quốc đây — chú Tổ Chim đặt mỗi miếng trứng bắp cải đang bốc khói nóng hổi lên một lát bánh mì nướng bơ. Chú hướng dẫn Mũi Dính Bột rắc nửa muỗng nhỏ đường cát trắng trực tiếp lên mặt trứng ấm, rồi rưới một đường tương cà chua dịu cùng nửa muỗng xốt kem trứng đóng chai đã tiệt trùng an toàn. — Chút hạt đường nhỏ gặp hơi nóng của trứng sẽ tan ra, nối vị chua dịu của tương cà với vị béo của bơ và vị ngọt mát của bắp cải thành một khối hài hòa. Và cháu nhớ kỹ quy tắc an toàn là chỉ dùng loại xốt kem trứng thương mại đóng chai đã tiệt trùng còn hạn mới, tuyệt đối không tự đánh xốt từ trứng sống cho khách ăn nhé.\n\nHai lát bánh mì nướng vàng giòn còn lại được úp khít lên trên. Đợi một lát cho hơi nóng dịu bớt và nhân bánh đứng dáng, chú Tổ Chim mới cầm dao bánh mì cắt đôi gọn gàng. Chú bọc nửa dưới mỗi chiếc bánh vào tờ giấy nến sạch sẽ, vừa vặn tầm cầm một bàn tay.\n\n— Quán mới có bánh mì kẹp trứng rau nướng bơ nóng hổi gói giấy mang đi kịp giờ vào xưởng đây các anh ơi! — lần đầu tiên sau bao ngày lầm lì rụt rè, Mũi Dính Bột mạnh dạn bước ra bậc thềm đá cất giọng gọi vang khi toán thợ hàn vừa leo tới ngang dốc.\n\nMùi bơ nướng quyện trứng bắp cải ấm sực giữa gió thu lạnh khiến cả bốn người thợ hàn dừng sững lại. Trước khi trao từng gói giấy nến ấm nóng chắc nịch, cậu phụ bếp nhỏ còn chu đáo hỏi xem có anh nào dị ứng bột lúa mì, trứng gà, sữa bò trong bơ hay đậu nành trong xốt không. Bác tổ trưởng thợ hàn lắc đầu cười, đón chiếc bánh cắn ngay một miếng lớn kêu rộp giòn tan:\n\n— Vỏ bánh mì thì giòn thơm mùi bơ, bên trong miếng trứng dày cộp đầy bắp cải ngọt giòn mọng nước chứ không khô khốc toàn bột như bánh đóng hộp ngoài bến Bắc. Cầm gọn một tay thế này vừa đi xuống cầu tàu vừa ăn sáng thì tiện hết chỗ chê rồi cậu nhỏ ơi!\n\nNhìn bốn người thợ hàn tươi cười vẫy tay rảo bước xuống bến kịp đúng hồi còi vào ca, Mũi Dính Bột đứng dưới mái bạt xanh cười toe toét tới mức đôi mắt nheo tít lại.\n\nỞ hai góc hiên đá yên tĩnh, hai chiếc đĩa gốm trắng đựng hai miếng trứng tráng nguyên chất hình tam giác ấm dịu cũng vừa được chú Tổ Chim đặt xuống cho Tiểu Hạt Dẻ và Tất Lệch. Hai con mèo khoan thai thưởng thức bữa sáng mềm thơm của mình giữa tiếng bàn bạc hào hứng của hai chú cháu bên trong quầy gỗ. Ăn sạch miếng trứng tráng ấm bụng, Tiểu Hạt Dẻ liếm gọn mép trắng rồi ngước đôi mắt xanh xám nhìn lên đỉnh Con Dốc Đá. Nơi Tiệm Bánh Gác Thượng lộng gió vịnh trên kia, khung cửa kính của chị Bánh Bao cũng đã mở rộng đón nắng thu từ lúc nào.",
+      "wordCount": 2037,
+      "isTextOnly": true,
       "sortOrder": 8,
       "status": "published",
       "publishedAt": "2026-11-05T13:00:00.000Z",
       "createdAt": "2026-11-05T13:00:00.000Z",
-      "updatedAt": "2026-11-27T14:55:00.000Z",
+      "updatedAt": "2026-12-15T17:22:42.299Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -12638,18 +12638,6 @@
   ],
   "audioTracks": [
     {
-      "id": "trk-thd-08-male",
-      "episodeId": "ep-thd-08",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de/08_THD_008_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 635,
-      "fileSizeBytes": 5554450,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-11-27T13:22:03.000Z"
-    },
-    {
       "id": "trk-thd-09-male",
       "episodeId": "ep-thd-09",
       "voiceProfileId": "vp-male-tam-duc",
@@ -16564,6 +16552,10 @@
     {
       "url": "/audio/tieu-hat-de-thich-an-vung/07_male_thien_tam_duc_48khz.mp3",
       "scheduledDeleteAfter": "2026-12-17T17:22:36.357Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de/08_THD_008_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:22:42.314Z"
     }
   ],
   "studioBindings": [
@@ -16682,7 +16674,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:22:36.286Z"
+      "lastUsedAt": "2026-12-15T17:22:42.244Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16948,6 +16940,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "9c6af3e8-38f7-4755-a125-98052595a2ff",
+      "timestamp": "2026-12-15T17:22:42.299Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "08",
+      "episodeId": "ep-thd-08",
+      "title": "Tập 08. Tiếng còi tàu ca sớm dưới mái hiên xanh · ︎ Bánh mì nướng trứng bắp cải đường phố",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "961dfc06-9ae3-4ed1-8143-e3f6d55718b3",
       "timestamp": "2026-12-15T17:22:36.341Z",
       "source": "cli",
@@ -16960,7 +16967,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "c8110b30-b068-4e68-8b33-5d7b3f43b88f",
@@ -17606,19 +17614,6 @@
       "episodeCode": "24",
       "episodeId": "b29f0196-b550-413e-b4c5-ed6fb1821804",
       "title": "Tập 24: Người thợ cày dưới luống đất mềm",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "06f828e9-8e70-4438-91ac-f832111d9d6c",
-      "timestamp": "2026-12-15T12:22:27.228Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "23",
-      "episodeId": "0d98a6c7-750f-4241-88ba-a95b8056aa79",
-      "title": "Tập 23: Chiếc áo choàng đỏ trên búp hồng",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
