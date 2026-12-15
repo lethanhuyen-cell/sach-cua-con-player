@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T15:53:39.929Z",
+  "exportedAt": "2026-12-15T16:02:48.754Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12231,6 +12231,36 @@
         "readingSeason": "Mùa I",
         "librarianNote": "Kiệt tác viễn tưởng khoa học năm 1870 của Jules Verne (1828–1905) — Đồi Mơ chuyển ngữ mới từ nguyên tác tiếng Pháp, giữ trọn vẻ đẹp kỳ vĩ của sinh học đại dương và trí tưởng tượng khoa học."
       }
+    },
+    {
+      "id": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
+      "bookId": "3cf9b185-8f89-5053-b77e-0dfc5a0e650b",
+      "partId": "mot-ngay-trong-the-gioi-nghe-nghiep-part-01",
+      "episodeCode": "01",
+      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa — Lắng Nghe Cả Những Bệnh Nhân Chưa Biết Kể Đau Ở Đâu",
+      "summary": "Sự kết hợp giữa chẩn đoán khoa học chuẩn xác, tính kỷ luật và trái tim kiên nhẫn",
+      "categoryTag": "Phần 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Một Ca Trực Của Bác Sĩ Nhi Khoa — Lắng Nghe Cả Những Bệnh Nhân Chưa Biết Kể Đau Ở Đâu\n\nĐúng 2 giờ 15 phút sáng tại khu nội trú nhi, đèn hành lang đã hạ dịu nhẹ để giữ yên giấc ngủ cho dãy buồng bệnh. Trước khi lại gần chiếc giường nhỏ ở góc phòng, nữ bác sĩ trực đêm không đặt ống nghe lên ngực bệnh nhi ngay. Cô ủ mặt kim loại tròn vào lòng bàn tay vài giây cho bớt lạnh. Mặt kim loại buốt chạm bất ngờ vào ngực trẻ đang sốt dễ làm bé giật mình khóc, xóa mất tiếng thở thật cần nghe.\n\nỞ các phòng khám người lớn, người bệnh thường tự chỉ rõ vị trí đau. Nhưng trước mặt bác sĩ nhi khoa đêm nay là em bé chưa biết gọi tên cảm giác trong cơ thể. Khi bệnh nhân chưa biết kể đau ở đâu, thầy thuốc dựa vào bằng chứng nào để hiểu cơ thể bé lên tiếng? Câu trả lời mở ra qua từng giờ của ca trực, bắt đầu từ 7 giờ sáng hôm trước.\n\nBuổi giao ban đầu ngày tại khoa nhi diễn ra gọn gàng quanh bảng theo dõi lưu viện. Kíp trực đêm bàn giao nhịp thở, sắc da và mức đáp ứng của từng bệnh nhi cho kíp trực ngày. Ngoài sảnh đón tiếp, những gia đình đầu tiên đã bế con ngồi chờ dưới nắng sớm.\n\nNhịp bệnh nơi phòng cấp cứu nhi mang đặc thù rất riêng. Dữ liệu theo dõi 799 trẻ em đến khám tại một khoa cấp cứu nhi ghi nhận 429 bé trai chiếm 53,7% và 370 bé gái chiếm 46,3%.\n\nĐộ tuổi trung bình của các bệnh nhi ấy là 4,97 tuổi, với các bệnh đường hô hấp chiếm tới 78,7% tổng số ca bệnh. Nhóm trẻ từ 3 đến 8 tuổi chiếm 45,3% tổng số lượt đến khám.\n\nThế nhưng, tỷ lệ ca nguy kịch lại tập trung cao nhất ở trẻ sơ sinh với 21,4%. Trong khi đó, tỷ lệ nguy kịch ở nhóm 8 đến 15 tuổi chỉ là 2,1% và ở nhóm 3 đến 8 tuổi là 0,6%.\n\nSự chênh lệch ấy khiến bác sĩ nhi khoa không bao giờ chủ quan trước một em bé nằm gọn trên tay mẹ. Ở trẻ nhỏ, bệnh sử thường đi qua lời kể gián tiếp của người chăm sóc vì trẻ còn quá bé hoặc đang sợ hãi. Các chỉ số sinh tồn cũng khó diễn giải hơn người lớn do huyết áp thiếu độ nhạy sớm, còn nhịp tim và nhịp thở biến thiên theo tuổi. Hơn nữa, cơ thể trẻ nhỏ có thể âm thầm tự bù trừ trước khi chuyển nặng đột ngột.\n\nVì vậy, cuộc khám đầu tiên của bác sĩ nhi bắt đầu từ khoảng cách vài bước chân trước khi chạm tới máy đo. Vào năm 2000, Viện Hàn lâm Nhi khoa Hoa Kỳ đã chuẩn hóa bước quan sát này thành công cụ Tam giác Đánh giá Nhi khoa. Về sau, Hiệp hội Bác sĩ Cấp cứu Hoa Kỳ và Hội Tim mạch Hoa Kỳ đều đưa quy tắc ấy vào chương trình hồi sức nhi khoa.\n\nKhoảng 9 giờ sáng, một người mẹ bế con nhỏ bước vào phòng phân loại với nét mặt lo âu. Khi bé vẫn nép yên trên tay mẹ, bác sĩ và điều dưỡng đã hoàn tất Tam giác Đánh giá Nhi khoa. Công cụ đánh giá tổng quát này chỉ dùng manh mối nhìn và nghe, không cần bất kỳ thiết bị nào và chỉ mất vài giây.\n\nCạnh thứ nhất là toàn trạng chung của trẻ, được đọc qua 5 dấu hiệu gắn với độ tuổi và giai đoạn phát triển. Bác sĩ quan sát trương lực cơ, sự tương tác với người chăm sóc, khả năng được dỗ nín, ánh nhìn và độ mạnh của tiếng khóc.\n\nCạnh thứ hai là công hô hấp, phản ánh mức độ trẻ phải gắng sức để đưa dưỡng khí ra vào phổi. Người khám lắng nghe từ xa những âm thanh đường thở bất thường như tiếng thở rít, thở rên hay khò khè. Đôi mắt đồng thời quan sát tư thế bất thường, dấu hiệu rút lõm lồng ngực và cánh mũi phập phồng khi hít vào.\n\nCạnh thứ ba là tuần hoàn qua da và niêm mạc. Khi cơ thể mất máu, mất dịch hoặc thay đổi trương lực tĩnh mạch, cơ chế bù trừ dồn máu về tim và não. Lượng máu ra vùng da ngoại vi giảm xuống, nên sắc da nhợt nhạt, tím tái hoặc nổi vân lốm đốm giúp nhận ra sớm dấu hiệu của sốc.\n\nChỉ một cạnh bất thường cũng báo hiệu đứa trẻ chưa ổn định và cần can thiệp ngay. Tổ hợp các cạnh bị ảnh hưởng giúp nhân viên y tế xếp tình trạng của trẻ vào 1 trong 5 nhóm sinh lý bệnh. Năm nhóm ấy gồm suy hô hấp, suy thở nặng, sốc, rối loạn thần kinh trung ương hoặc chuyển hóa, và suy tim phổi. Điều từng được xem là linh cảm chủ quan nay trở thành ngôn ngữ chung rõ ràng giữa điều dưỡng và bác sĩ khi bàn giao ca.\n\nGiá trị của vài giây quan sát ấy đã được kiểm chứng giữa bệnh viện đông đúc. Tại một bệnh viện giảng dạy ở Hạt Los Angeles tiếp nhận khoảng 23.000 lượt bệnh nhi mỗi năm, nhóm bác sĩ Timothy Horeczko theo dõi từ năm 2005 đến năm 2006. Từ 12.005 lượt trẻ được điều dưỡng phân loại bằng tam giác ban đầu, nhóm chuyên môn đối chiếu sâu hồ sơ của 528 trẻ em.\n\nNhững bé được nhận định ổn định ngay vòng tam giác đầu tiên có khả năng thực sự ổn định ở bước khám sau cao gấp gần 10 lần. Còn trong dữ liệu theo dõi 799 trẻ em tại khoa cấp cứu nhi, thời gian chờ trung bình ghi nhận ở nhóm trẻ phân loại bậc 2 là 3,80 phút.\n\n***\n\nSau vài giây đứng từ xa để đọc trọn ba cạnh tam giác, bác sĩ kéo ghế ngồi ngang tầm mắt đứa trẻ và trò chuyện dịu giọng với người mẹ. Khi bé bớt căng thẳng và tựa đầu yên trên vai mẹ, bước đo đếm thực thể bắt đầu theo hướng dẫn Xử trí Lồng ghép Bệnh Trẻ em của Tổ chức Y tế Thế giới.\n\nTrên toàn cầu, viêm phổi hiện vẫn là nguyên nhân truyền nhiễm gây tử vong hàng đầu ở trẻ nhỏ. Tại các quốc gia thu nhập thấp và trung bình, nguy cơ bệnh trở nặng thường gắn với tuổi còn nhỏ, suy dinh dưỡng, thiếu máu và không khí ô nhiễm. Trước căn bệnh ấy, thầy thuốc không đoán nhịp thở bằng cảm tính mà đếm chuẩn xác theo mốc tuổi.\n\nVới trẻ từ 2 đến dưới 12 tháng tuổi, nhịp thở từ 50 lần mỗi phút trở lên là thở nhanh, và từ 70 lần trở lên là thở rất nhanh.\n\nSang nhóm từ 12 đến 59 tháng tuổi trong diện sàng lọc, ngưỡng thở nhanh là từ 40 lần mỗi phút trở lên, còn ngưỡng thở rất nhanh là từ 60 lần trở lên.\n\nBác sĩ đếm nhịp thở kết hợp quan sát trực tiếp thành ngực của trẻ. Một em bé ho dưới 14 ngày hoặc khó thở kèm thành ngực rút lõm nhìn thấy rõ, dù có hay không có thở nhanh theo tuổi, là biểu hiện của viêm phổi rút lõm lồng ngực. Cạnh đó, điều dưỡng kẹp đầu dò không xâm lấn lên ngón tay bé để đo độ bão hòa oxy máu động mạch trong không khí phòng. Khi chỉ số này xuống dưới 90%, đó là ngưỡng thiếu oxy máu cần hỗ trợ kịp thời.\n\nSong song với nhịp thở, bác sĩ rà soát các dấu hiệu nguy hiểm toàn thân theo Tổ chức Y tế Thế giới. Cô kiểm tra xem trẻ có li bì, mất ý thức, co giật, nôn ra mọi thứ, hoặc không thể uống hay bú mẹ. Các biểu hiện suy hô hấp nặng gồm thở rên, phập phồng cánh mũi hoặc gật đầu cũng được dò tìm kỹ.\n\nCông việc theo dõi viêm phổi nhi khoa còn nối dài sau buổi khám đầu tiên. Tại khoa khám ngoại trú nhi của Bệnh viện Trung ương Kamuzu và Bệnh viện Quận Bwaila ở Lilongwe thuộc Malawi, nhiều bệnh nhi đã được sàng lọc. Các nhà nghiên cứu từ Đại học Washington và Dự án Đại học Bắc Carolina theo dõi nhóm trẻ từ 2 đến 59 tháng tuổi mắc viêm phổi rút lõm lồng ngực tại đây.\n\nTừ năm 2016 đến năm 2018, đoàn hệ quan sát thu nhận 922 bệnh nhi điều trị theo hướng dẫn chuẩn tại địa phương. Trong đoàn hệ ấy có 298 trẻ mang ít nhất một bệnh đồng mắc và 331 trẻ có ít nhất một dấu hiệu nguy hiểm, gồm cả những trẻ mang cả hai yếu tố.\n\nCác bệnh nhi trong đoàn hệ quan sát được nhân viên nghiên cứu theo dõi qua lịch hẹn khám trực tiếp vào ngày thứ 2 khi nằm viện, ngày thứ 6 và ngày thứ 14. Tới ngày thứ 30, nhân viên liên lạc qua điện thoại, và nếu trẻ vắng hẹn hoặc không gọi được điện thoại ngày thứ 30 thì nhân viên sẽ đến tận nhà.\n\nĐối chiếu với nhóm trẻ trong thử nghiệm lâm sàng song song không mang các bệnh đồng mắc chọn lọc hay dấu hiệu nguy hiểm, dữ liệu cho thấy điểm đáng lưu ý. Ở những trẻ không có dấu hiệu nguy hiểm lúc thu nhận và chưa thất bại điều trị ngày thứ 6, nhóm suy dinh dưỡng cấp tính vừa hoặc nặng vẫn có 15,6% chưa khỏi hẳn vào ngày thứ 14. Việc theo dõi sát hơn cho trẻ viêm phổi rút lõm lồng ngực có bệnh đồng mắc dù không có dấu hiệu nguy hiểm vì thế có thể mang lại lợi ích.\n\nBuổi chiều, hành lang khu nội trú và phòng hồi tỉnh sau phẫu thuật chuyển sang một trăn trở khác. Nhiều bệnh nhi còn quá nhỏ hoặc suy giảm nhận thức nên thiếu kỹ năng ngôn ngữ để tự kể mức độ đau. Khó khăn khi đánh giá rất dễ khiến cơn đau của trẻ chưa được giảm đau thỏa đáng.\n\nĐể đọc cơn đau không lời ấy, thầy thuốc dùng thang quan sát hành vi do nhóm nghiên cứu của Merkel tại Đại học Michigan công bố năm 1997. Công cụ này lượng hóa cơn đau qua 5 nhóm hành vi gồm nét mặt, cử động đôi chân, mức độ hoạt động, tiếng khóc và khả năng được dỗ dành.\n\nMỗi nhóm được chấm từ 0 đến 2 điểm, cộng thành tổng điểm từ 0 đến 10 trong lâm sàng. Theo hướng dẫn của Đại học Michigan, người khám quan sát hoặc tương tác với trẻ từ 1 đến 5 phút, cả lúc nghỉ ngơi lẫn trong chăm sóc thường ngày. Đôi khi bác sĩ chạm nhẹ và đổi tư thế trẻ để xem cơn đau khi vận động và kiểm tra độ căng cứng cơ thể.\n\nNăm 1997, nhóm Merkel theo dõi 89 trẻ từ 2 tháng đến 7 tuổi tại phòng hồi tỉnh sau phẫu thuật. Thang điểm này cho độ thống nhất cao giữa những người chấm độc lập và giảm rõ rệt sau khi trẻ dùng thuốc giảm đau. Đến năm 2002, nhóm Voepel-Lewis kiểm chứng công cụ này trên trẻ suy giảm nhận thức, và năm 2006 nhóm Malviya giới thiệu bản hiệu chỉnh nâng cao độ tin cậy đánh giá đau cho nhóm trẻ ấy.\n\nDẫu có thang đo chuẩn, bác sĩ nhi khoa vẫn luôn lắng nghe người thân bên giường bệnh. Cha mẹ thường hiểu rõ phản ứng riêng của con mình khi đau để bổ sung manh mối cho thầy thuốc. Khi xem xét 8 thang đánh giá hành vi nhi khoa năm 2009, Ronald Blount và Kristin Loiselle nhận thấy cả phần cảm xúc lẫn cảm giác của cơn đau dường như đều được đánh giá qua mỗi thang đo. Hai tác giả khuyến nghị hướng tìm hiểu tiếp theo nên dùng đánh giá hành vi để chú trọng cách trẻ ứng phó, hành vi của người lớn và bản thân cơn đau.\n\n***\n\nĐêm xuống trên khu bệnh phòng, tiếng bước chân ngoài hành lang nhường chỗ cho nhịp máy theo dõi đều đặn. Đeo trên cổ bác sĩ trực đêm suốt nhiều giờ là chiếc ống nghe giản dị, vật dụng nối ca trực hôm nay với hơn hai thế kỷ lịch sử y học.\n\nTại Paris năm 1778, bà Necker, một nhà văn và nhà từ thiện, đã sáng lập Bệnh viện Necker. Đến năm 1816, bác sĩ Pháp René Laennec quê ở Quimper vùng Brittany trở thành trưởng khoa tại bệnh viện này và mô tả chiếc ống nghe đầu tiên. Ông dùng ống nghe trong thực hành hằng ngày và đối chiếu dấu hiệu lâm sàng với kết quả giải phẫu bệnh lý sau khi người bệnh qua đời.\n\nNăm 1819, René Laennec xuất bản cuốn chuyên khảo kinh điển tổng hợp những phát hiện ấy. Hơn 300 sinh viên nước ngoài đã tìm đến học tập cùng ông. Trong đó có 3 bác sĩ gắn bó với xứ Wales là Charles James Blasius Williams, Thomas Davies và Thomas Prestwood Lucas đưa ống nghe tới Vương quốc Anh. Sang thế kỷ XXI, Bệnh viện Necker tại Paris là bệnh viện lớn với hơn 800 giường bệnh, cung cấp chăm sóc chuyên khoa cho trẻ em và một số người lớn.\n\nKhác với phim ảnh nơi một người đơn độc đoán bệnh trong chớp mắt, ca trực nhi khoa thực tế dựa vào đào tạo bền bỉ và phối hợp tập thể. Tại Rwanda từ năm 2010 đến năm 2013, khóa đào tạo Cấp cứu, Phân loại, Đánh giá, Điều trị và Chăm sóc Nhập viện nhi khoa nâng cao được triển khai rộng rãi.\n\nKhi phân tích kết quả kiểm tra trước và sau khóa học của 374 nhân viên y tế, điểm kiến thức trung bình đã tăng thêm 22,8 trên thang 100 điểm. Học viên thông thạo song ngữ Pháp và Anh đạt mức tăng kiến thức cao hơn 7,3 điểm so với nhóm chỉ dùng tiếng Pháp. Những người học tập trung bên ngoài cơ sở y tế thường ngày cũng vượt qua bài thi kỹ năng thực hành với tỷ lệ cao hơn. Đằng sau sự vững vàng trong đêm trực là quá trình học tập liên tục để chăm sóc trẻ sơ sinh và trẻ nhỏ bệnh nặng.\n\nCàng về khuya, đôi chân bác sĩ thấm mỏi sau nhiều lượt đi buồng, nhưng giọng giải thích cho gia đình càng điềm tĩnh. Trước đứa trẻ sốt cao thở nhanh, cha mẹ dễ rối bời lo lắng. Bác sĩ vừa điều chỉnh y lệnh, vừa làm điểm tựa bình tĩnh để người nhà phối hợp cùng điều dưỡng suốt đêm.\n\nĐồng hồ điểm 2 giờ 15 phút sáng. Tại buồng bệnh cuối hành lang, em bé nhập viện ban sáng vì sốt và thở nhanh đã ngủ yên, thành ngực hết rút lõm. Ủ ấm mặt kim loại ống nghe trong lòng bàn tay rồi đặt lên ngực áo bé, bác sĩ nghe tiếng phổi rì rào êm đều, bàn tay nhỏ thả lỏng trên ngực mẹ.\n\nĐến 6 giờ 30 phút sáng hôm sau, nắng sớm trải vàng dịu trước sân bệnh viện. Nữ bác sĩ ghi nhận xét ổn định vào hồ sơ, trao sổ trực cho đồng nghiệp ca mới rồi cất ống nghe vào túi áo. Cách thầy thuốc lắng nghe bệnh nhân chưa biết nói đã sáng rõ trọn vẹn. Đó là vài giây quan sát ba cạnh tam giác từ xa trước khi chạm tay và từng phút đếm nhịp thở theo tháng tuổi. Đó còn là đôi mắt đọc cơn đau qua năm nhóm hành vi và bàn tay ủ ấm ống nghe giữa đêm khuya. Ca trực 24 giờ khép lại bình yên khi thành phố ngoài kia vừa đón một ngày mới.",
+      "wordCount": 2742,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-15T16:02:48.739Z",
+      "createdAt": "2026-12-15T16:02:48.739Z",
+      "updatedAt": "2026-12-15T16:02:48.739Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "III",
+        "primaryLine": "III.4",
+        "secondaryLines": [
+          "IV.4"
+        ],
+        "audienceBand": "mature_12_18",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "chan-dung-nghe-nghiep"
+      }
     }
   ],
   "audioTracks": [
@@ -13649,6 +13679,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-15T15:53:39.905Z"
+    },
+    {
+      "id": "6ba80839-e1f8-4efa-aa83-0b5b1e572975",
+      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mot-ngay-trong-the-gioi-nghe-nghiep/01_TGNN_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 997,
+      "fileSizeBytes": 8492023,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-15T16:02:48.739Z"
     }
   ],
   "illustrations": [
@@ -16262,7 +16304,7 @@
       "tokenHash": "f5b87e8325a2bde4a4e580cd1982c88338aeac988c5a782f4e669141d7cdbde3",
       "tokenPreview": "dms_mot-ngay...1852",
       "createdAt": "2026-12-07T08:07:22.976Z",
-      "lastUsedAt": "2026-12-08T08:49:26.470Z"
+      "lastUsedAt": "2026-12-15T16:02:48.671Z"
     },
     {
       "id": "8066e626-f36d-410a-ae78-95bb80eefd7c",
@@ -16465,6 +16507,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "787aa583-9b98-44d5-83cd-f8e5d2c179a6",
+      "timestamp": "2026-12-15T16:02:48.739Z",
+      "source": "cli",
+      "bookSlug": "mot-ngay-trong-the-gioi-nghe-nghiep",
+      "episodeCode": "01",
+      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
+      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa — Lắng Nghe Cả Những Bệnh Nhân Chưa Biết Kể Đau Ở Đâu",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
       "id": "3d30a75f-b836-4169-85a7-bd45dfec5f6e",
       "timestamp": "2026-12-15T15:53:39.905Z",
       "source": "cli",
@@ -16474,7 +16528,8 @@
       "title": "Đêm 01: Tảng Đá Ngầm Biết Bơi — Chấn Động Hàng Hải Năm 1866 Và Bức Thư Gửi Giáo Sư Aronnax",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "e57a7bde-0a8a-4e95-a1e0-3d3770d222c4",
@@ -17111,21 +17166,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": false
-    },
-    {
-      "id": "e5895dfc-fed1-418a-a4b4-7db9ddcd46ec",
-      "timestamp": "2026-12-10T00:46:52.918Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "05",
-      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
-      "title": "Trống Đồng Đông Sơn & Kỹ Thuật Đúc Khuôn Sáp Mất Đất Việt",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [
-        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": false
     }
