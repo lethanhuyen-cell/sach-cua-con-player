@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:24:47.939Z",
+  "exportedAt": "2026-12-15T17:24:53.964Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7434,6 +7434,15 @@
       "coverUrl": "",
       "sortOrder": 4,
       "createdAt": "2026-12-15T17:24:18.932Z"
+    },
+    {
+      "id": "4a822b04-1fec-4e1e-a6ca-5255b5eef45f",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Sáu · Đêm mất điện và ngày biển mở",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 5,
+      "createdAt": "2026-12-15T17:24:53.948Z"
     }
   ],
   "episodes": [
@@ -12813,6 +12822,25 @@
       "createdAt": "2026-12-15T17:24:47.924Z",
       "updatedAt": "2026-12-15T17:24:47.924Z",
       "deletedAt": null
+    },
+    {
+      "id": "7c592f5f-2dbc-48ac-859b-ee75bf11c564",
+      "bookId": "book-tieu-hat-de",
+      "partId": "4a822b04-1fec-4e1e-a6ca-5255b5eef45f",
+      "episodeCode": "31",
+      "title": "Tập 31. Ánh củi hồng và kẻ lạ co dưới gầm hiên · ︎ Cháo gà gừng ấm bụng",
+      "summary": "Tiếng sét xé ngang bầu trời đêm vừa dứt, cả thị trấn cảng lập tức chìm nghỉm vào một màn tối đen kịt giữa tiếng gió bão mùa đông gào rít qua những mái ngói ướt đẫm mưa lạnh.",
+      "categoryTag": "",
+      "coverUrl": "",
+      "contentMarkdown": "# Tập 31. Ánh củi hồng và kẻ lạ co dưới gầm hiên · ︎ Cháo gà gừng ấm bụng\n\nTiếng sét xé ngang bầu trời đêm vừa dứt, cả thị trấn cảng lập tức chìm nghỉm vào một màn tối đen kịt giữa tiếng gió bão mùa đông gào rít qua những mái ngói ướt đẫm mưa lạnh.\n\nTừ trên bệ cửa sổ Căn Bếp Cửa Sổ Kính, Tiểu Hạt Dẻ cùng Tất Lệch áp mũi vào mặt kính mờ hơi nước nhìn ra phía bến Bắc. Dãy biển đèn xanh trắng chói lóa thường ngày của Trạm Đồ Hộp Tốc Hành đã tắt phụt không còn một tia sáng. Mất điện giữa đêm bão lớn, toàn bộ dàn tủ hâm tự động và lò vi sóng công nghiệp ngoài bến mới hóa thành những khối sắt lạnh buốt. Đội thợ sửa đường dây và các chú tuần tra cầu tàu đành đứng co ro trong mưa gió mà chẳng có nổi một ngụm nước nóng cầm hơi.\n\nTrong khi đó, bên trong căn bếp nhỏ của bà Cuộn Len, ánh lửa từ lò củi truyền thống lại bùng lên hồng rực. Ngọn lửa hắt làn ánh sáng cam ấm dịu qua khung cửa sổ kính như một ngọn hải đăng nhỏ giữa con ngõ đá tối tăm.\n\n— Bếp củi nhà mình không sợ cúp điện đâu bà ơi! — Kẹp Nơ vừa thắp thêm hai cây nến sáp ong đặt trên kệ gỗ cao vừa quay sang đón Mũi Dính Bột và chú Tổ Chim đội áo mưa ôm hai bó củi thông khô bước vào hiên sau. — Các chú thợ điện đang dầm mưa nối dây ngoài đầu dốc lạnh tím cả môi rồi, mình nấu ngay một nồi cháo gà gừng thật lớn mang ra trạm gác tiếp sức cho mọi người bà nhé!\n\n— Đêm rét căm căm thế này, không món gì hồi sức nhanh và dễ nuốt ấm bụng bằng bát cháo gà gừng nóng hổi đâu các cháu ạ — bà Cuộn Len quấn gọn chiếc khăn len quanh vai, nở nụ cười ấm áp dưới ánh nến sáp ong dịu mắt. — Hai đứa ra chậu nước ấm chà xà phòng rửa sạch tay trước đi đã, rồi bà chỉ cho tỷ lệ pha gạo để nồi cháo sánh mượt như kem mà hạt gạo không bị nát bấy.\n\nDưới ánh lửa củi bập bùng, Kẹp Nơ mở nắp hũ gạo định đong toàn bộ bằng gạo tẻ trắng như lúc nấu cơm chiều. Bà Cuộn Len bước tới, dùng chiếc chén sứ nhỏ đong bốn phần gạo tẻ rồi múc thêm đúng một phần gạo nếp cái hạt tròn đục pha lẫn vào nhau:\n\n— Nấu cháo gà theo lối bếp nhà Á Đông, mình pha một phần gạo nếp đi cùng bốn phần gạo tẻ cháu ạ. Hạt gạo tẻ giữ cho cháo thanh nhẹ, còn nắm gạo nếp giúp dòng nước cháo có độ sánh dẻo tự nhiên. Nhờ thế nước cháo ôm lấy từng hạt gạo nở bung như cánh hoa nhài mà chẳng cần pha một giọt bột năng nào. Cháu nhớ chỉ vo gạo thật khẽ một hai nước cho sạch bụi chứ đừng chà xát mạnh quá làm trôi mất lớp cám ngọt tự nhiên ngoài vỏ hạt gạo nhé.\n\nSang chiếc bàn sơ chế đặt xa ánh nến, chú Tổ Chim phụ bà rửa sạch phần gà ta dự trữ trên thớt sống riêng. Chú thả nguyên khối đùi và ức gà vào nồi gang lớn chứa lượng nước lạnh rộng rãi gấp tám chín lần phần gạo. Khi nồi nước trên bếp củi bắt đầu sôi lăn tăn, bà Cuộn Len cầm muôi hớt sạch lớp bọt xám đầu tiên nổi lên mặt nước để nước dùng giữ được sắc trong vắt và vị ngọt thanh. Xong xuôi, bà đem rửa sạch toàn bộ dao thớt sống bằng nước nóng và xà phòng.\n\nNgay khi phần ức gà nạc vừa chín mềm thấu tâm, bà Cuộn Len gắp riêng ra đĩa sạch. Trước khi bất kỳ lát gừng hay hạt muối nào chạm vào nồi, bà xé một phần thịt ức gà trắng mềm chưa nêm gia vị đặt vào hai chiếc bát sứ nhỏ cho hai con mèo. Bà còn múc kèm một muôi nhỏ cháo gạo trắng tinh khiết từ chiếc quánh con nấu không muối bên cạnh rồi để nguội ấm dần.\n\nTrút phần gạo nếp pha gạo tẻ đã để ráo vào nồi nước luộc gà đang sôi êm, Mũi Dính Bột cầm chiếc muôi gỗ dài định khuấy liên tục không nghỉ từ đầu tới cuối như lúc khuấy súp khoai.\n\n— Giai đoạn đầu cháu chưa cần khuấy liên hồi thế đâu — bà Cuộn Len ôn tồn chỉ dẫn, khéo léo rút bớt một thanh củi để ngọn lửa hạ xuống mức sôi riu riu đều đặn. — Lúc hạt gạo mới thả vào, cháu chỉ đảo đều một lượt cho gạo khỏi dính đáy rồi kê hờ chiếc nắp vung gỗ để cháo sôi êm ba mươi phút không trào bọt. Chỉ tới mười phút cuối khi hạt gạo đã bung nở sánh đặc lại, cháu mới cần cầm muôi đảo sát đáy nồi để lớp nhựa gạo nếp không bén khê dưới sức nóng than củi.\n\nTrong lúc mùi gạo mới quyện nước luộc gà ngọt đằm hương đồng lúa bắt đầu quyện ấm khắp gian bếp nhỏ, đôi tai nhọn của Tiểu Hạt Dẻ chợt giật khẽ. Giữa tiếng mưa quất rào rào ngoài hẻm đá nối thông sang dãy kho Bắc tối om, con mèo nghe thấy một tiếng kêu khàn đặc yếu ớt. Tiếng kêu phát ra từ dưới tấm mái tôn hiên phụ vừa bị gió bão giật sập một góc gần bờ tường ranh giới.\n\nTiểu Hạt Dẻ vội chạm mũi vào vai Tất Lệch:\n\n— Ngoài bờ tường kho Bắc có tiếng mèo bị kẹt dưới đống ván sập kìa, tôi với cậu ra xem thử đi! — Tất Lệch gật đầu, đôi mắt lục nhạt sáng lên trong bóng tối khi cùng Tiểu Hạt Dẻ luồn qua cửa hông có mái che chạy dọc theo gờ hiên khô ráo.\n\nSát chân bức tường đá giáp dãy kho lạnh tắt điện của Trạm Đồ Hộp, một tấm ván bảng hiệu bị gió quật đổ đè chéo qua gầm hiên thấp. Nằm co quắp run bần bật bên trong hốc gạch ướt sũng nước mưa lạnh buốt chính là gã mèo xám cụt một mẩu tai. Đó là kẻ cầm đầu đám mèo hoang kho Bắc từng bao vây rình cướp kho bột của tiệm bánh mấy tuần trước. Đêm nay Trạm Đồ Hộp khóa chặt cửa sắt bỏ đi tránh bão, thùng rác thép đóng băng kín mít, còn gã mèo tai khấc lại bị mảnh ván rơi kẹt cứng một bên chân sau. Bộ lông xám xơ xác ướt bết dính sát vào đôi sườn gầy trơ xương đang phập phồng thoi thóp vì đói và lạnh cóng.\n\nTrông thấy Tiểu Hạt Dẻ và Tất Lệch bước tới, gã mèo tai khấc theo bản năng định nhe răng gầm gừ phòng thủ. Thế nhưng cổ họng khản lạnh của nó chỉ bật ra một hơi thở run rẩy rồi gục cằm xuống nền đá ướt.\n\nChẳng chần chừ lấy nửa nhịp thở, Tiểu Hạt Dẻ quay đầu chạy vụt về bậc cửa bếp sau, kêu vang hai tiếng gọi cầu cứu rồi cào vào ống quần của chú Tổ Chim và Kẹp Nơ.\n\n— Ôi chú ơi, Tiểu Hạt Dẻ đang gọi mình ra phía gầm hiên giáp tường kho Bắc kìa! — Kẹp Nơ cầm chiếc đèn bão soi theo bóng con mèo lông nâu hạt dẻ.\n\nChú Tổ Chim cùng Mũi Dính Bột vội vàng khoác áo mưa lao ra, hợp sức nâng bổng tấm ván gỗ nặng trịch để giải thoát cho con mèo hoang đang cóng lạnh. Chú Tổ Chim dùng chiếc khăn bông khô lớn quấn quanh người gã mèo xám ướt sũng rồi đặt nó vào chiếc thùng gỗ lót vải khô kê dưới mái hiên sau kín gió. Cả ba chú cháu giữ khoảng cách an toàn cho con vật đỡ hoảng sợ và vào rửa sạch tay xà phòng ngay sau khi chạm vào mèo lạ. Tiểu Hạt Dẻ và Tất Lệch chậm rãi bước lại gần chiếc thùng gỗ. Bằng chiếc mũi mềm ấm, Tiểu Hạt Dẻ đẩy thẳng phần bát sứ đựng thịt ức gà xé mộc thấm chút nước cháo gạo trắng tinh khiết còn ấm nóng của mình sát tới trước mũi kẻ cựu thù.\n\n— Ăn đi cho lại sức, dưới mái hiên bếp lửa này không ai đuổi cậu ra mưa bão đâu — Tất Lệch gừ trầm một tiếng ngắn gọn rồi ngồi lùi sang nửa bước để gã mèo lạ yên tâm cúi đầu ăn.\n\nGã mèo tai khấc ngước đôi mắt vàng đục sững sờ nhìn Tiểu Hạt Dẻ trong ba nhịp thở. Ngay sau đó, cơn đói lả giữa đêm đông khiến nó vùi đầu ăn ngấu nghiến từng sợi thịt gà luộc ấm mềm và húp cạn sạch giọt nước cháo trắng cuối cùng. Hơi ấm từ thức ăn tươi thật sự truyền dần qua lồng ngực làm đôi tai cụt khấc hết run lập cập.\n\nBên trong bếp củi, nồi cháo gà của bà Cuộn Len cũng vừa đạt tới độ chín sánh tròn vị khi từng hạt gạo nở bung mềm mượt trong làn nước cháo trắng ngà óng ánh. Bà Cuộn Len nêm chút muối tinh và giọt nước mắm nhạt vừa vặn, rút bớt lửa than rồi cùng lũ trẻ múc cháo nóng ra những chiếc bình giữ nhiệt lớn. Trên mặt mỗi bát cháo gửi đội thợ điện, Kẹp Nơ xếp những sợi thịt gà ta xé mềm ngọt rồi rắc nhúm gừng già thái chỉ mảnh như tơ cùng chút hành lá ngay lúc cháo còn bốc khói nghi ngút. Hơi nóng từ bát cháo đánh thức trọn vẹn làn tinh dầu gừng cay ấm thơm nồng mà không làm gừng bị đắng vì đun lâu. Cô bé cũng ghi nhớ kỹ lời bà dặn rằng cháo có nước mắm làm từ cá biển nên cần báo rõ cho người dị ứng cá. Gừng già giúp làm ấm bụng ngày lạnh rất quý, nhưng cháo nấu cho em bé dưới một tuổi thì tuyệt đối không nêm mật ong hay gia vị mặn.\n\nKhi những bát cháo gà gừng bốc khói thơm lừng được trao tận tay đội thợ sửa điện dưới mái trạm gác đúng lúc đường dây cao thế vừa nối thông trở lại, tiếng reo cảm kích vang dậy át cả tiếng gió cuối đêm. Dưới mái hiên sau ấm ánh than hồng, khi mưa bão ngớt hạt lúc rạng sáng, gã mèo tai khấc kho Bắc đã đứng dậy vững vàng trên bốn chân. Trước khi phóng vọt qua bờ tường đá trở về lãnh địa của mình, nó ngoái đầu nhìn Tiểu Hạt Dẻ thật sâu giữa làn sương muối trong vắt vừa hé rạng trên bến cảng.",
+      "wordCount": 1874,
+      "isTextOnly": true,
+      "sortOrder": 31,
+      "status": "published",
+      "publishedAt": "2026-12-15T17:24:53.948Z",
+      "createdAt": "2026-12-15T17:24:53.948Z",
+      "updatedAt": "2026-12-15T17:24:53.948Z",
+      "deletedAt": null
     }
   ],
   "audioTracks": [
@@ -16741,7 +16769,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:24:47.861Z"
+      "lastUsedAt": "2026-12-15T17:24:53.892Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -17007,6 +17035,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "830c59e1-00bd-4f51-a095-a2a3b545a95e",
+      "timestamp": "2026-12-15T17:24:53.948Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "31",
+      "episodeId": "7c592f5f-2dbc-48ac-859b-ee75bf11c564",
+      "title": "Tập 31. Ánh củi hồng và kẻ lạ co dưới gầm hiên · ︎ Cháo gà gừng ấm bụng",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "769c988c-7c36-46ff-ba16-9f7373ee02d8",
       "timestamp": "2026-12-15T17:24:47.924Z",
       "source": "cli",
@@ -17019,7 +17062,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "ef4f70e4-9dc9-4fec-af49-9c3f8cf167f8",
@@ -17735,19 +17779,6 @@
       "episodeCode": "30",
       "episodeId": "460c8f1c-c8c8-4f9f-b1af-899a62005cc7",
       "title": "Tập 30: Bướm mắt công — Đôi cánh đốm mắt và chiếc vòi hút mật",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "605c2536-eef7-4ee0-bd58-6c2ab3026f9d",
-      "timestamp": "2026-12-15T15:23:26.600Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "29",
-      "episodeId": "e7f74b6f-ddaf-4386-bed1-077a94006d64",
-      "title": "Tập 29: Dâu tây rừng — Những hạt nhỏ ngoài đôi má đỏ",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
