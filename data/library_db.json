@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T12:23:09.899Z",
+  "exportedAt": "2026-12-15T12:27:49.532Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11862,6 +11862,36 @@
       "createdAt": "2026-12-15T12:23:09.877Z",
       "updatedAt": "2026-12-15T12:23:09.877Z",
       "deletedAt": null
+    },
+    {
+      "id": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
+      "bookId": "74b4a8ea-89b5-573f-8be0-8ab4e219e7ec",
+      "partId": "binh-tinh-xoay-xo-giua-doi-thuc-part-01",
+      "episodeCode": "01",
+      "title": "Ba Phút Đầu Khi Có Khói Trong Tòa Nhà — Vì Sao Phải Cúi Thấp, Dùng Khăn Ẩm Và Đi Cầu Thang Bộ?",
+      "summary": "Hiểu quy luật khói độc bốc lên cao để thoát hiểm bình tĩnh, chính xác",
+      "categoryTag": "Phần 1",
+      "coverUrl": "",
+      "contentMarkdown": "# Những Phút Đầu Khi Có Khói Trong Tòa Nhà — Cúi Thấp, Dùng Khăn Thấm Nước Và Đi Cầu Thang Bộ\n\nHoàng hôn hạ chậm ngoài ô cửa kính căn hộ trên cao, để lại vệt sáng vàng dịu của đèn bàn trên mặt gỗ. Trong phòng yên tĩnh cuối ngày, tấm khăn bông sạch treo cạnh bồn rửa tay vẫn giữ hơi ẩm mát. Trên trần trắng phẳng, đầu báo khói tròn nhỏ nháy chấm đèn báo hiệu trong nhịp canh gác thầm lặng. Ngoài hành lang, cánh cửa thép dày khép gọn, ngăn khu căn hộ với buồng cầu thang bộ yên ắng.\n\nVẻ bình yên mỗi tối dễ khiến người ta tin mọi góc quen luôn vận hành êm ả như nếp cũ. Thế nhưng nếu còi báo khói bất chợt vang lên, những phút đầu trước khi lửa bùng khắp phòng lại mang tính quyết định. Khi chưa thấy ánh lửa mà không khí sát trần đã mờ đục, cách di chuyển thuận vật lý quý hơn bước chạy vội.\n\nTrong sinh hoạt thường ngày, quy tắc thoát nạn khi có hỏa hoạn gắn với chuỗi thao tác giản dị và mạch lạc. Người phát hiện cháy báo ngay cho người xung quanh, dùng khăn thấm nước che mặt, che người, rồi đi khom hoặc bò thấp. Dọc hành lang dẫn ra cầu thang bộ, mỗi cánh cửa đi qua cần đóng lại để tránh lửa lan rộng. Ở đó, dùng khăn thấm nước che mặt, che người là thao tác che chắn khi đám cháy lan đến. Riêng tư thế cúi thấp và lựa chọn cầu thang bộ lại tựa trên những quy luật vật lý rõ ràng.\n\n***\n\nMuốn hiểu vì sao những phút đầu gấp gáp đến thế, cần nhìn vào sự đổi thay của ngôi nhà hiện đại. Qua nhiều thập kỷ, môi trường cháy tại khu vực nhà ở đã biến chuyển đều đặn. Theo phân tích của Stephen Kerber, nhà ở ngày nay rộng hơn, bố cục khác trước, vật liệu xây dựng đổi mới và chất cháy tổng hợp tăng lên.\n\nNhiều thí nghiệm đã so sánh tác động khi thay đổi lượng chất cháy trong nhà ở. Kết quả cho thấy đám cháy phòng khách hiện đại chuyển sang bùng phát toàn phòng dưới 5 phút, trong khi trước đây khoảng 30 phút. Các thí nghiệm khác chứng minh thời gian chịu đựng của lớp ốp tường, cửa sổ và cửa thông phòng đều giảm theo thời gian.\n\nVì lửa hiện đại lan nhanh hơn xưa, thiết bị cảnh báo sớm trên trần mở ra thời gian thoát hiểm quý giá. Số liệu của Hiệp hội Phòng cháy Chữa cháy Quốc gia Hoa Kỳ giai đoạn 2014 đến 2018 ghi nhận trung bình mỗi năm tại Hoa Kỳ có 353.100 vụ cháy nhà ở. Hệ quả là 2.620 người tử vong mỗi năm.\n\nTrong các vụ cháy nhà được đánh giá giai đoạn đó, thiết bị báo khói vang lên ở khoảng một nửa, tức 54% số vụ. Cứ năm ca tử vong vì cháy nhà thì ba trường hợp rơi vào nơi thiếu thiết bị cảnh báo hoạt động. Cụ thể, 41% xảy ra ở nhà không lắp thiết bị báo khói và 16% ở nhà có thiết bị không hoạt động.\n\nGiữa đời sống thường nhật, hai dạng cảm biến khói phổ biến chia nhau canh gác từng kiểu công trình. Thiết bị báo khói độc lập thường gắn tại nhà riêng lẻ và chỉ phát còi tại chỗ khi nhận thấy khói. Ngược lại, đầu báo khói thường lắp ở tòa nhà nhiều căn hộ, nối với hệ thống rộng hơn và hay báo thẳng cho lực lượng chữa cháy.\n\nHiệp hội Phòng cháy Chữa cháy Quốc gia Hoa Kỳ khuyên lắp cảm biến trong từng phòng ngủ, ngoài mỗi khu vực ngủ và trên mọi tầng. Thiết bị dùng pin rời ngắn hạn hoặc pin liền có tuổi thọ khoảng 10 năm dành cho người hạn chế vận động khó tự thay pin. Do pin dài hạn vẫn có thể kém nhạy vì thiếu bảo dưỡng, dù dùng loại nào gia đình cũng cần bấm nút kiểm tra ít nhất 1 lần mỗi tháng.\n\nKhi tiếng còi vang lên, mối nguy cấp thời nhất thường ẩn trong làn khói đang lan ra. Trong các vụ cháy, hít phải khói là một nguyên nhân trọng yếu gây tử vong cấp tính. Giữa làn khói ấy, khí hydrogen cyanide là tác nhân then chốt gây nhiễm độc toàn thân nhanh chóng.\n\nCùng lúc, khói cháy có thể làm giảm tầm nhìn rất nhanh dọc lối thoát hiểm. Đi kèm khói còn có khí carbon monoxide, chất khí nguy hiểm không màu, không mùi, có thể gây tử vong khi phơi nhiễm kéo dài. Bởi vậy, ngay khi chuông báo khí carbon monoxide vang lên, cần ra ngay nơi thoáng khí ngoài trời hoặc đứng gần cửa sổ, cửa ra vào mở rồi gọi lực lượng chữa cháy.\n\nMay mắn là luồng khói mang nhiệt không tràn hỗn loạn mà phân tầng theo trật tự rõ rệt. Năm 1991, nhóm Richard Peacock, Sanford Davis và Vytenis Babrauskas tại Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ trình bày năm bộ dữ liệu thực nghiệm cho mô hình cháy hai vùng. Trong thí nghiệm của Cooper trên 2 hoặc 3 phòng thông cửa mở, nguồn khói nhân tạo sát trần buồng đốt giúp quan sát lớp khí nóng hạ dần khi khói lấp đầy phòng. Các dãy cặp nhiệt điện và quang kế đặt thẳng đứng đã theo dõi sát sự phát triển của những lớp khí nóng phân tầng ấy.\n\nVì lớp khói nóng hình thành trên cao rồi hạ dần xuống, khoảng không gần sàn giữ độ thoáng lâu hơn. Trong đám cháy, người thoát nạn thường cần giữ cơ thể thấp dưới lớp khói đang hạ xuống để rời tòa nhà an toàn. Khi đám cháy lan đến trên đường di chuyển, đi khom hoặc bò thấp kết hợp dùng khăn thấm nước che mặt, che người giúp che chắn cơ thể. Còn nếu lửa bén vào quần áo, cần nằm ngay xuống đất tại nơi mình đứng rồi lăn qua lăn lại.\n\nGiữa đi khom và bò, các phép đo chuyển động chỉ ra khác biệt lớn về tốc độ lẫn sức bền. Ở điều kiện bình thường không khẩn cấp, vận tốc đi bộ thẳng lưng đạt khoảng 1,32 đến 1,34 m/s. Khi có khói, tầm nhìn chi phối mạnh bước chân, nhất là ở điều kiện cực đoan khi tầm nhìn dưới 3 m.\n\nCác dữ liệu trước đây trong môi trường tầm nhìn thấp ghi nhận tốc độ đi bộ giảm từ 2,03 m/s xuống 1,74 m/s. Vận tốc lùi về 1,28 m/s khi tầm nhìn dưới 1 m, và chậm hơn 0,62 m/s khi tầm nhìn gần bằng không.\n\nNếu chuyển sang tư thế bò, nhiều phép đo ghi nhận tốc độ giảm từ 36,8% đến 66,7%, chỉ còn 0,5 đến 0,87 m/s. Tư thế bò còn tốn năng lượng chuyển hóa cao hơn đi bộ thẳng từ 73% đến 375%, dễ gây mệt mỏi trên đường dài.\n\nNgược lại, đi khom giữ đầu thấp dưới khói mà mắt vẫn dễ nhận diện tình huống phía trước khi tầm nhìn kém. Khi không gập lưng quá sâu, đi khom chỉ làm tốc độ giảm từ 4,66% đến 11%. Ngay cả khi đi dưới khoảng cao thấp thường nhỏ hơn 1,2 m và gập người hơn 70% dáng đứng thẳng, tốc độ giảm tối đa cũng chỉ là 24%.\n\nSự linh hoạt ấy được đo thực địa năm 2024 bởi nhóm Jingjing Yan tại tòa nhà 4 tầng thuộc Đại học Nottingham ở Ninh Ba. Nhóm dùng hệ thống định vị quán tính hỗ trợ thị giác trong nhà để theo dõi 20 tình nguyện viên trên hành lang tầng 4 dài 92,75 m. Mỗi người đeo kính truyền sáng 10% mô phỏng tầm nhìn kém và hạ 30% chiều cao sang dáng đi khom ở đoạn cuối, rồi đo xuống cầu thang cùng ngày.\n\nKết quả tại Ninh Ba cho thấy đổi hướng giữa hành lang ngang và cầu thang đứng làm tốc độ giảm khoảng 43,90%. Tư thế cơ thể tạo ra hơn 17% khác biệt tốc độ, còn giới tính chỉ chiếm dưới 10%.\n\nSo với đi bình thường, tình huống khẩn cấp làm tốc độ đi ngang tăng từ 53,92% đến 60%, còn xuống cầu thang tăng khoảng 48,28% đến 50%. Phép đo cầu thang không dùng tư thế cúi khom vì nguy cơ vấp ngã khi gập người xuống bậc dốc khá cao. Chi tiết ấy nhắc người thoát nạn đi khom qua hành lang có khói, rồi đứng thẳng bước xuống vững vàng trong buồng thang.\n\nTừ hành lang tới nút giao tầng, sai lầm dễ gặp lúc vội vã là chạy ngay ra thang máy khi nghe chuông báo cháy chung cư. Trong cháy nhà cao tầng, sơ tán bằng thang máy thông thường gặp nhiều trở ngại nếu thiếu biện pháp chống khói chuyên biệt. Những giải pháp ấy gồm lắp thông gió tạo áp cho cabin, thông gió tạo áp cho giếng thang máy, kèm buồng đệm và màn khí ngăn khói.\n\nHơn nữa, các giếng trục đứng trong nhà cao tầng có thể làm mở rộng vùng cháy do hiệu ứng ống khói. Trong mô phỏng số 12 điều kiện cháy mùa đông kết hợp hiệu ứng ống khói và lực đẩy nổi nhiệt học, thời gian và chiều cao không thứ nguyên của lớp khói liên hệ theo hàm mũ. Vì thang máy thông thường không phải lối thoát mặc định, buồng cầu thang bộ có ngăn khói và tạo áp được thiết kế làm vùng trú ẩn an toàn dẫn xuống đất.\n\nSức che chở ấy hiện rõ khi so sánh hai cách thông gió trên tòa nhà gồm tầng hầm, tầng trệt và 9 tầng lầu. Nếu buồng thang chỉ thông gió tự nhiên, bên trong có thể chạm ngưỡng chết người với nhiệt độ vượt 180 °C và nồng độ carbon monoxide trên 0,24%. Ngược lại, khi bật tạo áp cơ học từ tầng trên, nhiệt độ giữ dưới ngưỡng chịu đựng 60 °C và thời gian thoát hiểm an toàn tăng từ 75% đến 110%.\n\nThế nhưng màn gió sạch ấy phụ thuộc trực tiếp vào thói quen khép cửa ngăn cháy. Năm 2023, nhóm kỹ sư Khoa Kỹ thuật thuộc Đại học Macquarie ở Sydney mô phỏng sơ tán trong 300 giây cho tòa nhà cao trên 25 m. Họ thử mở từ 2 đến 10 cửa vào giếng thang, đồng thời lưu ý hệ thống tăng áp chỉ giữ khói ngoài cầu thang bộ chứ không ngăn khói tràn đầy hành lang tầng cháy.\n\nỞ kịch bản chuẩn mở 2 cửa đồng thời tại tầng khảo sát và tầng trệt, dòng khí sạch qua khung cửa đạt trên 1,2 m/s và 1,3 m/s, đáp ứng chuẩn 1 m/s. Mô phỏng xác định vận tốc gió trung bình tối thiểu qua cửa để ngăn khói lọt vào phải trên 0,7 m/s.\n\nTuy nhiên, khi mở 4 cửa cùng lúc, lưu lượng khí sụt hơn 40% so với mở 2 cửa, kéo tốc độ gió trung bình xuống dưới chuẩn yêu cầu. Hễ mở đồng thời hơn 4 cánh cửa vào giếng thang, khói bắt đầu rò rỉ vào lòng cầu thang bộ. Tòa nhà càng cao thì mở cửa càng tác động mạnh, làm hiệu suất tạo áp giảm tới 50% ở nhà 15 tầng, nên đóng cửa sau lưng luôn rất cần thiết.\n\nKhi ra nơi thoáng khí hoặc cần gọi ứng cứu, sự bình tĩnh suy nghĩ kỹ và tìm hỗ trợ sẽ nối dài chuỗi an toàn. Tại Việt Nam, đầu số gọi ngay khi có cháy là 114 của cơ quan phòng cháy, chữa cháy, cứu hộ, cứu nạn, hoặc 112 tìm kiếm cứu nạn toàn quốc. Mỗi người cũng cần nhớ 111 của Tổng đài quốc gia bảo vệ trẻ em, 113 gọi công an hoặc cảnh sát và 115 gọi cấp cứu y tế. Khi bị mắc kẹt trong đám cháy ở tầng dưới, có thể ra ban công tầng thấp và báo cho người xung quanh.\n\nTrong chuẩn bị thường ngày, gia đình có thể sắm tủ thuốc y tế và bình chữa cháy xách tay để khống chế đám cháy nhỏ khu trú. Hệ thống đầu phun nước chữa cháy nhà ở lắp đúng chuẩn cũng giúp giảm đáng kể nhiệt, lửa và khói. Đặc biệt, kế hoạch thoát nạn luôn cần tính tới nhịp bước của người cao tuổi và người khuyết tật vận động.\n\nỞ buổi diễn tập tại cơ sở chăm sóc hỗ trợ sinh hoạt 6 tầng, nhóm Kuligowski đo tốc độ xuống thang trung bình của người cao tuổi và người khuyết tật vận động đạt 0,07 đến 0,91 m/s. Người cao tuổi không khuyết tật vận động đi ở mức trung bình 0,29 m/s, còn khi có lính cứu hỏa hỗ trợ thì người khuyết tật vận động đi trung bình 0,14 m/s.\n\nTrong khảo sát của nhóm McClure trên người dùng xe lăn bị tổn thương tủy sống, 84,8% tin mình thoát được khi cháy nhà nhưng mới 64,3% có kế hoạch thực tế. Khoảng cách ấy nhắc gia đình chuẩn bị bốn yếu tố gồm báo tin sớm, nhận diện lối ra tiếp cận được, xét khả năng dùng lối đi và bố trí người hỗ trợ.\n\n***\n\nTrở lại gian phòng ấm ánh đèn bàn cuối ngày, câu hỏi về những phút đầu khi tòa nhà có khói đã có lời giải trọn vẹn. Giữa ngôi nhà hiện đại nơi cháy phòng khách có thể bùng phát toàn phòng dưới 5 phút, sự điềm tĩnh tựa trên phản xạ thuận vật lý. Dưới lớp khói nóng đang hạ dần, khăn thấm nước che mặt, che người cùng dáng đi khom giúp giữ nhịp bước linh hoạt hơn bò, trước khi đứng thẳng xuống thang vững vàng.\n\nViệc bỏ qua thang máy thông thường, chọn cầu thang bộ và khép cửa ngăn cháy sau lưng giúp bảo toàn màn gió sạch tạo áp. Cùng đầu số 114 hay 112 và kế hoạch chu đáo cho người thân đi chậm hơn, mỗi hiểu biết thực chứng đều nối liền với bình an đời thực.\n\nMỗi người có thể nuôi dưỡng phản xạ ấy nhẹ nhàng mà không chút âu lo trước giờ nghỉ. Vào tòa nhà mới, chỉ mất vài giây quan sát biển cầu thang bộ và đầu báo khói trên trần. Tại nhà, thói quen bấm kiểm tra thiết bị báo khói mỗi tháng 1 lần và khép cửa ngăn cháy hành lang sẽ âm thầm chở che mọi thành viên.\n\nNgoài cửa kính, khu phố chìm sâu vào đêm tĩnh lặng dưới ánh đèn đường dịu nhẹ. Ngoài hành lang, cánh cửa thép dày vẫn khép gọn đúng vị trí, và chấm đèn nhỏ trên trần nháy đều, trả căn phòng về giấc ngủ êm đềm.",
+      "wordCount": 2542,
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "published",
+      "publishedAt": "2026-12-15T12:27:49.518Z",
+      "createdAt": "2026-12-15T12:27:49.518Z",
+      "updatedAt": "2026-12-15T12:27:49.518Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "V",
+        "primaryLine": "V.3",
+        "secondaryLines": [
+          "IV.4"
+        ],
+        "audienceBand": "core_9_15",
+        "listeningRhythm": "curious_evening",
+        "cognitiveDensity": "balanced",
+        "narrativeForm": "giai-ma-doi-thuong"
+      }
     }
   ],
   "audioTracks": [
@@ -13136,6 +13166,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-15T12:18:22.473Z"
+    },
+    {
+      "id": "867a7b41-02df-4672-8538-272ad3f873ec",
+      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/binh-tinh-xoay-xo-giua-doi-thuc/01_BTXX_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 948,
+      "fileSizeBytes": 8012148,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-15T12:27:49.518Z"
     }
   ],
   "illustrations": [
@@ -15803,7 +15845,7 @@
       "tokenHash": "e985904b05a0994b60514d3df012bac982ce75a3d00af706a8c0d30adbf78358",
       "tokenPreview": "dms_binh-tin...d92c",
       "createdAt": "2026-12-07T08:07:23.672Z",
-      "lastUsedAt": "2026-12-08T09:03:14.836Z"
+      "lastUsedAt": "2026-12-15T12:27:49.458Z"
     },
     {
       "id": "e8138b49-5a35-4d98-89c6-2e5f99c70933",
@@ -15952,6 +15994,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "709859a4-ba6c-4500-8f43-4d44b00d9dbf",
+      "timestamp": "2026-12-15T12:27:49.518Z",
+      "source": "cli",
+      "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
+      "episodeCode": "01",
+      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
+      "title": "Ba Phút Đầu Khi Có Khói Trong Tòa Nhà — Vì Sao Phải Cúi Thấp, Dùng Khăn Ẩm Và Đi Cầu Thang Bộ?",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
       "id": "e8629e6f-089c-47d5-a333-e4fa87d1155e",
       "timestamp": "2026-12-15T12:23:09.877Z",
       "source": "cli",
@@ -15961,7 +16015,8 @@
       "title": "Tập 30: Đôi cánh đốm mắt và chiếc vòi hút mật",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "4130d9a1-7d26-45e4-bd9b-588777672325",
@@ -16605,22 +16660,6 @@
       "episodeCode": "01",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "title": "Thám Tử Thời Gian — Cách Khoa Học Đọc Lại Quá Khứ Không Chữ Viết",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động gỡ bỏ khối YAML frontmatter / metadata nội bộ ở đầu bản thảo.",
-        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": false
-    },
-    {
-      "id": "f411ce80-703d-4784-87b9-9ba8cd7815e9",
-      "timestamp": "2026-12-09T18:11:11.979Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "01",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "title": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
