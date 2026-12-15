@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:22:59.121Z",
+  "exportedAt": "2026-12-15T17:23:05.049Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7407,6 +7407,15 @@
       "coverUrl": "",
       "sortOrder": 1,
       "createdAt": "2026-12-15T17:22:23.943Z"
+    },
+    {
+      "id": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Ba · Gió lạnh về ngang ngõ đá",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 2,
+      "createdAt": "2026-12-15T17:23:05.034Z"
     }
   ],
   "episodes": [
@@ -8914,20 +8923,20 @@
     {
       "id": "ep-thd-12",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "12",
-      "title": "Súp khoai tây sữa",
-      "summary": "Cơn mưa bụi gió mùa tháng Mười Một ở Xóm Vườn bên đồng lúa gõ lộp độp lên tàu lá chuối và rặng tre ngoài vườn, phủ mờ hơi ẩm mát lạnh lên mặt kính cửa sổ.",
+      "title": "Tập 12. Mẻ lưới cuối trước ngày gió chướng · ︎ Chả cá thì là áp chảo",
+      "summary": "Màn sương mù buổi sớm vừa vén khỏi mặt vịnh thì đoàn thuyền gỗ đánh cá gần bờ đã hối hả hạ buồm cập sát cầu cảng trước Căn Bếp Nhà Gỗ. Mùi muối biển mằn mặn quyện hơi cá tươi mới rời lưới bay sát mặt ván gỗ cầu...",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de/12/cover.jpg",
-      "contentMarkdown": "Cơn mưa bụi gió mùa tháng Mười Một ở Xóm Vườn bên đồng lúa gõ lộp độp lên tàu lá chuối và rặng tre ngoài vườn, phủ mờ hơi ẩm mát lạnh lên mặt kính cửa sổ.\n\nDưới nền gạch bông của ngôi nhà vườn mái ngói, bốn đệm thịt của Tiểu Hạt Dẻ vừa lách qua cửa phụ còn ẩm nước mưa liền tìm tới chiếc đệm vải bông dày trên tấm chiếu cói góc phòng ăn. Con mèo bước lên mặt đệm vải bông ấm ánh đèn vàng, xoay tròn hai vòng cho lông bụng gom đủ hơi ấm rồi mới nằm khoanh chân lại.\n\nBên kia quầy bếp sáng đèn là ba bố con quen thuộc từ bữa trứng khuấy bơ tuần trước: Chú Tom Áo Kẻ, Cậu bé Leo Quai Xám mười hai tuổi và Cô bé Mina Bím Đôi chín tuổi. Hạt Dẻ gọi vậy bởi mỗi lúc chăm vườn hay đứng bếp chú Tom luôn mặc chiếc áo sơ mi vải đũi kẻ ca-rô rêu nâu xắn gọn tay. Cạnh bàn ăn, chiếc ba lô vải quai xám đi học quen thuộc của Leo vẫn móc gọn trên lưng ghế gỗ. Còn Mina có biệt danh ấy vì sáng nào bố Tom cũng tết cho cô bé hai bím tóc nhỏ cân đối lắc lư theo bước chân. Tối nay chẳng có tiếng chuông đồng hồ giục đạp xe đi học sớm, ngoài vườn chỉ có tiếng mưa bụi gõ êm qua rặng tre Xóm Vườn.\n\n— Tối mưa gió mùa se lạnh thế này mà có vị khách lông nâu ghé chơi là căn phòng ấm hẳn lên đấy. Bố Tom mỉm cười khi thấy chiếc tai trái hơi cụp của Tiểu Hạt Dẻ nhô lên khỏi mép đệm vải bông.\n\nMina đang đứng bên bàn ăn liền chạy tới, cúi xuống gãi nhẹ dọc sống lưng con mèo rồi áp bàn tay nhỏ vào phần lông gáy dày ấm của nó. Tiểu Hạt Dẻ mở hé đôi mắt xanh xám, tì nhẹ đỉnh đầu vào cổ tay Mina kèm một tiếng rừ trầm ngắn trước khi cô bé đứng dậy chạy ngay vào bồn rửa chà xà phòng rửa sạch hai bàn tay.\n\n— Để bố lấy đồ ăn tối cho khách trước rồi bố con mình mới nấu súp khoai tây sữa nhé — bố Tom mở cánh tủ chạn gỗ thấp ở góc tường. Chú lấy ra một chiếc đĩa gốm nhỏ có lớp men rạn màu xanh rêu rất cũ. Bố mở hộp pate chuyên dụng dành cho mèo, múc một phần ấm thơm mùi cá biển đặt lên chiếc đĩa gốm xanh rêu rồi mang lại đặt ở góc nền gạch sạch sát mép chiếu cói.\n\nKhi chiếc đĩa gốm men rạn màu xanh rêu vừa đặt xuống trước mũi, Tiểu Hạt Dẻ bỗng dừng lại một nhịp chưa ăn ngay. Con mèo cúi thấp đầu, hít nhẹ đường viền gốm trơn mát có những vết rạn nhỏ li ti như mạng tơ dưới ánh đèn.\n\nTrong một thoáng rất ngắn, mùi mưa bụi ngoài vườn tre và sắc men xanh rêu cũ kỹ ấy làm sống dậy trong đầu nó hình ảnh một buổi sáng mưa ven sông từ lâu lắm rồi. Hồi ấy nó còn là con mèo nhỏ ướt sũng trượt mái ngói sau hiên nhà hàng đồ Âu Chảo Đồng Nhỏ rơi thẳng vào giỏ thảo mộc. Chính bàn tay ấm áp của Bác Henri Bụng Bự cũng từng đặt trước mũi nó một chiếc đĩa gốm men rạn màu xanh rêu y hệt thế này, bên trên là hai mẩu cá trắng hấp không muối còn bốc khói.\n\nTiếng dao chạm thớt gỗ cộc một nhịp của Leo bên quầy bếp kéo Tiểu Hạt Dẻ trở lại căn phòng ăn ấm áp nơi xóm vườn. Con mèo khẽ chớp mắt, rồi thong thả cúi xuống thưởng thức phần pate cá biển của mình.\n\nBên mặt bàn gỗ, Leo đã rửa sạch tay bằng xà phòng và gọt sạch vỏ lẫn mắt sâu của ba củ khoai tây vàng lành lặn. Cậu bé đang cắt những nửa củ khoai đã bổ đôi thành từng miếng vuông nhỏ đều đặn chỉ cỡ một đốt ngón tay.\n\n— Sao nấu súp mà mình lại phải thái khoai nhỏ thế này hả bố? — Mina vừa nhón chân nhìn lên mặt thớt của anh trai vừa hỏi. — Lát nữa đằng nào mình chẳng xay nhuyễn ra?\n\n— Tối nay anh em mình không dùng máy xay cầm tay đâu Mina — bố Tom đặt chiếc nồi đáy dày lên bếp ở mức lửa nhỏ, thả một viên bơ lạt vào cho tan chảy êm ái. — Thứ nhất là đưa máy xay có lưỡi dao sắt quay tít vào nồi súp đang sôi nóng rất dễ bắn bỏng tay. Thứ hai là nếu xay khoai tây bằng máy tốc độ cao, các hạt tinh bột trong khoai bị đánh vỡ nát sẽ làm bát súp dẻo quánh lại như hồ dán chứ không còn độ sánh bùi tự nhiên nữa. Mình thái khoai nhỏ đều để ninh cho thật nhanh mềm, rồi chỉ cần dùng dụng cụ dằm khoai bằng tay dằm ngay trong nồi lúc nóng là súp mịn mượt như nhung rồi.\n\nĐợi viên bơ lạt tan chảy tỏa mùi thơm dịu dưới đáy nồi, Leo trút phần hành tây trắng băm vào đảo êm trên lửa nhỏ suốt hai phút cho tới khi hành trong veo và dậy mùi ngọt dịu chứ không cháy vàng. Kế đó cậu bé trút toàn bộ những miếng khoai tây vuông nhỏ cùng nửa thìa nhỏ muối tinh vào nồi, đảo đều thêm hơn một phút cho lớp bơ ấm áo bóng quanh từng miếng khoai.\n\nĂn xong đĩa pate mèo, Tiểu Hạt Dẻ ngồi thẳng lưng trên chiếc đệm vải bông, đưa lưỡi liếm sạch mép ria rồi nhìn theo làn khói mỏng đang bay lên từ miệng nồi.\n\nBố Tom chế nước lọc vào ngập mặt khoai trong nồi, đậy nắp lại đun sôi rồi hạ ngay về mức lửa nhỏ. Mười bốn phút trôi qua êm đềm giữa tiếng nước sôi lục bục rất khẽ và tiếng mưa bụi rì rào ngoài cửa kính. Khi mở nắp nồi nghiêng ra xa mặt, Leo dùng đầu chiếc nĩa bạc chạm nhẹ vào một miếng khoai: miếng khoai lập tức bở tơi ra không còn chút lõi cứng nào.\n\nBố Tom vặn ngọn lửa xuống mức nhỏ nhất. Leo cầm chiếc dụng cụ dằm khoai bằng tay ấn đều đặn xuống lòng nồi. Vì những miếng khoai đã được thái nhỏ và ninh chín bở từ đầu nên chỉ cần hơn một phút ấn tay êm ái là đủ. Toàn bộ phần khoai tây đã tan nhuyễn vào làn nước ấm, tạo thành một nền súp đặc sánh màu vàng kem điểm vài hạt khoai mềm li ti.\n\n— Bây giờ mới tới lượt sữa tươi đây — bố Tom cầm ca sữa tươi không đường đưa cho Leo rót từ từ vào nồi. Tay kia vẫn dùng chiếc muôi gỗ khuấy đều một chiều trên ngọn lửa nhỏ nhất. — Khi đã đổ sữa tươi vào súp, con nhớ chỉ đun lửa thật nhỏ thêm hai ba phút cho nồi súp nóng già đều thôi. Tuyệt đối không đun sôi sùng sục kẻo sữa bị tách váng và mất vị béo ngọt.\n\nMột làn hương thơm ấm sực của sữa tươi quyện bơ lạt và khoai tây bở lan tỏa khắp phòng ăn, xua dịu hẳn cái se lạnh đêm mưa gió mùa ngoài cửa kính.\n\nTắt bếp và để nồi súp nghỉ hai phút cho dịu bớt hơi nóng bỏng, bố Tom múc súp ra ba chiếc bát sứ sâu lòng đặt lên bàn gỗ. Mina cầm chiếc thìa sứ múc một muỗng súp màu kem vàng nhạt, thổi nhẹ hai hơi rồi đưa lên miệng nếm thử. Cô bé nheo mắt lại vì thích thú, rồi múc liền muỗng thứ hai:\n\n— Súp sánh mịn mà ấm hết cả cổ họng anh Leo ơi! Khoai tây tan mềm như kem sữa, thơm mùi bơ với hành tây ngọt dịu mà chẳng hề bị đặc quánh hay vón cục một chút nào!\n\nLeo cũng múc một thìa lớn nếm thử rồi gật đầu hài lòng nhìn bố.\n\nỞ góc phòng ăn, bên cạnh chiếc đĩa gốm men rạn màu xanh rêu đã sạch bóng, Tiểu Hạt Dẻ nằm cuộn tròn trên chiếc đệm vải bông ấm áp, cằm gối lên hai bàn chân trước. Trong tiếng thìa chạm bát sứ lách cách dịu dàng, con mèo lặng lẽ găm lại cách người ta nấu nồi súp đêm mưa vào cuốn sổ tay mùi hương trong đầu. Khoai tây vàng chọn củ lành lặn không mầm không vỏ xanh, gọt sạch vỏ rồi thái thành những miếng vuông nhỏ đều nhau cỡ một đốt ngón tay. Đun chảy viên bơ lạt trên lửa nhỏ, cho hành tây băm vào xào êm tới khi hành trong ngọt rồi mới trút khoai tây và chút muối vào đảo cho thấm bơ. Chế nước vào đậy nắp ninh lửa nhỏ tới khi chạm đầu nĩa thấy miếng khoai đã bở tơi hoàn toàn. Lúc ấy không được dùng máy xay tốc độ cao mà chỉ cần hạ lửa nhỏ nhất, lấy dụng cụ dằm tay ấn nhuyễn khoai ngay trong nồi nước nóng cho thành nền súp sánh mịn tự nhiên. Sau cùng rót từ từ sữa tươi không đường vào khuấy đều trên ngọn lửa thật nhỏ cho súp nóng già mà không để sôi bùng tách váng.\n\nNgoài khung cửa kính, mưa bụi tháng Mười Một vẫn rì rào trên tàu lá chuối và rặng tre Xóm Vườn bên đồng lúa. Nhưng bên trong gian phòng ăn ấm ánh đèn vàng, ba làn khói trắng thơm mùi sữa ấm vẫn lặng lẽ bay lên từ ba chiếc bát sâu lòng giữa bàn ăn.",
-      "wordCount": 1677,
-      "isTextOnly": false,
+      "contentMarkdown": "# Tập 12. Mẻ lưới cuối trước ngày gió chướng · ︎ Chả cá thì là áp chảo\n\nMàn sương mù buổi sớm vừa vén khỏi mặt vịnh thì đoàn thuyền gỗ đánh cá gần bờ đã hối hả hạ buồm cập sát cầu cảng trước Căn Bếp Nhà Gỗ. Mùi muối biển mằn mặn quyện hơi cá tươi mới rời lưới bay sát mặt ván gỗ cầu tàu. Bốn đệm thịt dưới bàn chân trắng của Tiểu Hạt Dẻ nảy lên theo nhịp bước rộn ràng hơn mọi ngày.\n\nCon mèo phóng gọn lên trụ cột dây neo thấp sát hiên gỗ rợp bóng thảo mộc của bác Tay Gấu. Đôi mắt xanh xám hướng ra phía mũi thuyền, nơi các bác ngư dân đang chuyền tay nhau những sọt mây đầy ắp cá chẽm và cá thu bạc loáng nắng thu. Tiếng trò chuyện trầm khàn ngoài cầu tàu vọng rõ vào hiên bếp. Đây là chuyến lưới lớn cuối cùng của mùa thu trước khi đợt gió chướng lạnh buốt kéo về làm biển động suốt mấy tuần tới.\n\nThấy thuyền cá vừa về bến, ở đầu dốc phía Bắc, chiếc xe giao hàng của Trạm Đồ Hộp Tốc Hành cũng lập tức mở loa rao bán những túi chả cá viên đông lạnh chiên sẵn giá rẻ. Thế nhưng khi luồng gió tạt ngang từ đầu dốc xuống cầu cảng, chiếc mũi hồng nhạy bén của Tiểu Hạt Dẻ liền nhăn lại. Thứ mùi bột pha hương liệu cá nồng hắc quyện lẫn mùi dầu chiên cũ khiến nó cụp đôi tai xuống.\n\nBên trong gian bếp gỗ mở rộng cửa nhìn ra bến thuyền, Kính Tròn và Kẹp Nơ đang đứng chụm đầu bên chiếc bàn sơ chế lớn của bác Tay Gấu. Hai cô bé vừa mới làm lành với nhau trên gác thượng hồi sáng.\n\n— Bố ơi, hôm nay thuyền về nhiều cá chẽm trắng chắc thịt quá! — Kính Tròn chỉnh chiếc kính gọng tròn trên sống mũi, ngước nhìn vóc dáng cao lớn vững chãi của bố với ánh mắt sáng rực. — Bố dạy tụi con làm món chả cá thì là áp chảo thật thơm nhé. Lát nữa con với chị mang một hộp chả cá nóng hổi lên tận quán Chảo Đồng Nhỏ rủ anh phụ bếp bên ấy làm hòa hẳn luôn, khỏi cần gửi quà giấu tên qua bậc cửa nữa.\n\nKẹp Nơ đứng bên cạnh hơi ửng hồng hai má nhưng cũng gật đầu dứt khoát. Có điều ngay ở đĩa cá thử tay đầu tiên mà hai cô bé vừa tự áp trên chiếc chảo nhỏ lúc bác Tay Gấu còn ngoài bến thuyền, mọi chuyện lại trật hẳn khỏi mong đợi.\n\nSợ cá bị khô và muốn miếng cá thấm đẫm mùi rau thơm, hai cô bé đã gắp thẳng những miếng cá còn đẫm nước ướp xếp chật kín mặt chảo khi chảo chưa kịp nóng già. Hai đứa lại trút luôn cả rổ rau thì là tươi vào đảo chung ngay từ lúc mới bật lửa. Chẳng bao lâu sau, đáy chảo trào ra một lớp nước đục sôi lục bục làm miếng cá không tài nào lên màu vàng. Từng miếng cá dính bết rồi vỡ nát thành mảnh trắng bệch, trong khi đám lá thì là đã chuyển màu thâm đen và bốc mùi hăng đắng.\n\n— Sao miếng cá không vàng săn lại mà cứ chảy nước ra nát vụn, còn rau thì là thì đen nhẻm thế này hả bố? — Kính Tròn tiu nghỉu nhìn chiếc chảo thử trên kiềng bếp.\n\nBác Tay Gấu đặt sọt cá tươi vừa chọn ngoài thuyền xuống kệ đá. Bác rửa sạch đôi bàn tay lớn dưới vòi nước với xà phòng rồi cất giọng trầm ấm vang rền như tiếng sóng vỗ mạn gỗ.\n\n— Cá biển tươi chứa nhiều nước ngọt tự nhiên bên trong thớ thịt lắm hai đứa ạ. Khi các con để nguyên miếng cá ướt sũng xếp chật cứng lên mặt chảo chưa đủ nóng, nhiệt độ đáy chảo tụt sập xuống ngay lập tức. Miếng cá không được áp xém để khóa mặt ngoài nên biến thành cá luộc trong chính vũng nước ướp của nó, lật đũa một cái là vỡ nát ngay.\n\nBác Tay Gấu lấy tấm thớt và con dao sắc dành riêng cho cá sống, chọn ra dải phi-lê cá chẽm dày trắng phau vừa mới lọc từ con cá tươi mắt còn trong vắt ngoài thuyền. Bác hướng dẫn hai cô bé dùng khăn giấy bếp sạch thấm thật khô bề mặt dải cá trước tiên, rồi đặt đầu ngón tay to lớn vuốt chậm ngược chiều thớ thịt từ đuôi lên đầu cá.\n\n— Làm món cá cho trẻ nhỏ hay người lớn ăn đều phải rà xương cẩn thận như người thủy thủ dò đá ngầm vậy. Vuốt ngược chiều thớ thịt thế này, đầu ngón tay sẽ nhận ra ngay những mũi xương dăm ẩn bên trong. Khi ấy mình dùng chiếc nhíp sạch kẹp rút theo đúng chiều nghiêng của xương để không làm rách nát miếng cá.\n\nTrước khi cắt phần cá chính thành những miếng chữ nhật dày đều nhau cỡ hai ngón tay khép lại, bác Tay Gấu cắt riêng một miếng phi-lê cá trắng nạc ở phần thăn dày nhất. Miếng cá đã được rà sạch bóng không còn nửa sợi xương dăm, đặt ngay ngắn sang chiếc đĩa sứ trắng dành riêng cho Tiểu Hạt Dẻ. Xong khâu cá sống, bác đem ngay dao thớt sống vào bồn chà rửa sạch và nhắc hai cô bé cùng rửa lại tay bằng xà phòng thật kỹ để không dính nhiễm sang rổ rau tươi.\n\nTrên chiếc chảo nhỏ sạch chưa chạm dầu hay gia vị, bác Tay Gấu áp chín kỹ hai mặt miếng cá thăn mộc mạc của mèo trên lửa vừa. Đợi tới khi thớ cá chuyển trắng đục và dậy mùi biển thanh lành, bác gắp ra đĩa sứ đặt ở góc hiên gỗ thoáng mát chờ nguội bớt.\n\nQuay lại tô cá của cả nhà, bác Tay Gấu bày ra bát nước cốt nghệ tươi vàng óng cùng chút riềng non và gừng tươi giã vắt lấy nước thơm. Bên cạnh là hai muỗng nước mắm ngon, một muỗng nhỏ đường cát vàng cùng một muỗng dầu ăn.\n\n— Ở những bến sông và cửa biển phương Nam mà tàu của bố từng neo đậu mỗi dịp thu về, người dân chài không bao giờ dùng bột hóa học để át mùi cá. Vị ấm nồng của củ nghệ vàng và củ riềng non khi quyện cùng lá thì là sẽ khử sạch mùi tanh tự nhiên của cá biển. Thứ gia vị vườn nhà ấy còn giúp ấm bụng trong những ngày gió mùa chuyển lạnh. Mình vắt lấy nước cốt riềng nghệ trộn thêm chút dầu ăn rồi ướp chừng mười lăm phút trong ngăn mát. Làm vậy miếng cá vừa thấm sắc vàng tươi, vừa không bị xác riềng cháy khét khi gặp chảo gang nóng.\n\nTrong lúc chờ mẻ cá thấm đượm gia vị trong ngăn mát, Kẹp Nơ và Kính Tròn tỉ mỉ nhặt bỏ gốc già của bó rau thì là xanh mướt vừa hái sau vườn. Hai chị em rửa sạch rau dưới vòi nước rồi vẩy thật ráo trên rổ thưa trước khi cắt thành những khúc dài chừng hai đốt ngón tay.\n\nKhi khay cá ướp vàng nghệ được lấy ra khỏi ngăn mát, Kính Tròn đã nhớ bài học ban nãy nên chủ động trải khăn giấy thực phẩm sạch ra đĩa. Cô bé gắp từng miếng cá đặt lên và thấm mặt trên cho ráo hết phần nước ướp đọng thừa.\n\n— Thấm ráo mặt ngoài thế này vừa không bị bắn dầu nóng bỏng tay, vừa giúp mặt cá chạm chảo là se giòn ngay phải không bố!\n\n— Đúng thế đấy con gái, chảo gang đáy dày cũng phải làm nóng đều chừng ba phút rồi mới láng dầu mỏng — bác Tay Gấu đeo đôi găng vải dày chịu nhiệt, đợi hơi nóng từ lòng chảo gang tỏa đều rồi láng một lớp dầu mỏng khắp mặt chảo. — Bây giờ hai đứa nhìn cách bố xếp cá nhé. Giữa mỗi miếng cá phải chừa một khe thoáng rộng bằng ngón tay để hơi nước thoát hết lên trên. Chảo nhỏ thì mình kiên nhẫn chia làm hai mẻ chứ không tham xếp chồng kín mặt chảo.\n\nTừng miếng chả cá ướp đẫm thì là xanh mướt lần lượt được đặt nhẹ xuống lớp dầu mỏng vừa nóng tới độ.\n\nTiếng cá chạm mặt chảo gang nóng đều vang lên giòn êm mà không bắn tung tóe. Từ trụ dây neo ngoài hiên, Tiểu Hạt Dẻ vươn chiếc mũi hồng đón làn hương nghệ tươi và nước mắm ngon gặp lửa nóng bốc lên thơm nức cả đoạn cầu gỗ. Suốt lượt lửa áp mặt đầu tiên, hai cô bé khoanh tay đứng canh theo lời bác dặn, nhất quyết không cầm đũa chọc đảo liên tục. Hai đứa kiên nhẫn đợi tới khi vành dưới miếng cá tự chuyển sang sắc vàng xém giòn và tách khỏi đáy chảo gang.\n\nChỉ một nhịp xẻng mỏng lật êm của bác Tay Gấu, mặt cá vàng ruộm óng ả hiện ra nguyên vẹn vuông vức không một vết vỡ. Mặt cá còn lại được áp tiếp trên lửa êm cho tới khi bác dùng mũi đũa chạm vào phần dày nhất. Thấy thớ thịt cá đã chuyển trắng đục hoàn toàn và tách thành từng lớp vân ẩm mọng ngọt lành, bác Tay Gấu mới hạ lửa xuống mức nhỏ vừa.\n\n— Giờ mới đến lượt bó rau thì là khô ráo của hai chị em vào chảo đây! Rau thì là mảnh mai chứa đầy tinh dầu thơm nên chỉ cần thả vào đảo chừng ba bốn mươi nhịp đếm cuối cùng, vừa thấy lá rau dịu xuống ôm lấy miếng cá vàng là tắt bếp ngay.\n\nNắm rau thì là xanh mướt cùng vài cọng hành lá vừa trút vào chảo gang ấm liền bùng lên làn hương thảo mộc thanh nồng không thể trộn lẫn. Sắc lá xanh biếc tươi tắn vẫn giữ nguyên, quấn quýt quanh những miếng chả cá vàng nghệ xém cạnh. Thấy cọng hành lá lướt qua miệng chảo, Tiểu Hạt Dẻ liếc xéo đôi mắt xanh xám giữ khoảng cách an toàn ngoài hiên gió rồi thong thả cúi xuống thưởng thức đĩa cá chẽm áp chảo mộc của riêng mình. Thớ cá biển cuối thu chắc ngọt, trắng tinh không một gợn xương tan mềm nơi đầu lưỡi làm chiếc đuôi nâu của con mèo phe phẩy khoan khoái.\n\nTrong bếp, bác Tay Gấu đeo găng vải dày đặt chiếc chảo gang lên tấm lót gỗ giữa bàn, dặn hai cô bé đừng chạm tay trần vào quai gang còn giữ nhiệt rất lâu. Trong lúc Kẹp Nơ xếp thêm mấy múi cà chua chín đỏ vào ngăn phụ của hộp giữ nhiệt để ăn kèm cho thanh vị và dễ thấm chất bổ sau bữa cá, bác Tay Gấu cài nắp hộp giúp hai đứa rồi nhắc nhỏ:\n\n— Đem chả cá biển đi mời bạn hay chia cho khách ngoài bến, hai đứa nhớ hỏi trước xem có ai kiêng hay dị ứng hải sản với nước mắm không nhé. Mình cũng đừng rắc lạc rang chung vào hộp khi chưa hỏi kỹ bạn có hợp đậu phộng hay không.\n\nNắng trưa hửng dịu trên dãy phố đá khi Kẹp Nơ và Kính Tròn sóng bước đi lên Phố Kênh, hai tay nâng chiếc hộp giữ nhiệt đựng chả cá thì là nóng hổi hướng thẳng về cửa chính quán Chảo Đồng Nhỏ. Ở lại bến thuyền, bác Tay Gấu chọn riêng bốn khúc cá thu biển dày thịt nhất từ mẻ lưới cuối thu, bọc giấy sạch để chiều sang biếu bà Cuộn Len. Trên trụ cột dây neo ấm nắng cạnh hiên gỗ, Tiểu Hạt Dẻ lim dim đôi mắt xanh xám, thong thả liếm sạch bàn chân trắng giữa làn gió biển đầu trưa mát rượi.",
+      "wordCount": 2058,
+      "isTextOnly": true,
       "sortOrder": 12,
       "status": "published",
       "publishedAt": "2026-11-07T13:00:00.000Z",
       "createdAt": "2026-11-07T13:00:00.000Z",
-      "updatedAt": "2026-11-27T14:55:00.000Z",
+      "updatedAt": "2026-12-15T17:23:05.034Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -12637,18 +12646,6 @@
     }
   ],
   "audioTracks": [
-    {
-      "id": "trk-thd-12-male",
-      "episodeId": "ep-thd-12",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de/12_THD_012_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 531,
-      "fileSizeBytes": 4688676,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-11-27T13:27:39.000Z"
-    },
     {
       "id": "trk-thd-13-male",
       "episodeId": "ep-thd-13",
@@ -16532,6 +16529,10 @@
     {
       "url": "/audio/tieu-hat-de/11_THD_011_Thien_Tam_Duc_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-17T17:22:59.121Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de/12_THD_012_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:23:05.049Z"
     }
   ],
   "studioBindings": [
@@ -16650,7 +16651,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:22:59.053Z"
+      "lastUsedAt": "2026-12-15T17:23:04.981Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16916,6 +16917,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "9cadeb4e-8423-4d25-b2da-e8b18876c51c",
+      "timestamp": "2026-12-15T17:23:05.034Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "12",
+      "episodeId": "ep-thd-12",
+      "title": "Tập 12. Mẻ lưới cuối trước ngày gió chướng · ︎ Chả cá thì là áp chảo",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "9eb61d0a-747a-4660-873b-408a90c0b623",
       "timestamp": "2026-12-15T17:22:59.105Z",
       "source": "cli",
@@ -16928,7 +16944,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "8afa903d-4419-4a66-8255-b936fba4d47e",
@@ -17586,19 +17603,6 @@
       "episodeCode": "28",
       "episodeId": "055c74fe-d180-4c81-bbc2-2391477b2fe9",
       "title": "Tập 28: Bốn đôi mắt và sợi tơ bảo hiểm",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "0f8aac6a-44ab-4e10-b377-a8efe3acdcfe",
-      "timestamp": "2026-12-15T12:22:51.762Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "27",
-      "episodeId": "8ff32d53-cc60-4557-957f-ff2ab99b1c92",
-      "title": "Tập 27: Hiệp sĩ gỗ mục dưới rễ sồi",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
