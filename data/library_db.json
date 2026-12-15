@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:27:19.975Z",
+  "exportedAt": "2026-12-15T17:27:25.867Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7470,6 +7470,15 @@
       "coverUrl": "",
       "sortOrder": 8,
       "createdAt": "2026-12-15T17:26:50.096Z"
+    },
+    {
+      "id": "448cb226-2be3-411a-96a8-da9ee82a66d1",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Mười · Những ngày đếm ngược bên cầu gỗ",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 9,
+      "createdAt": "2026-12-15T17:27:25.850Z"
     }
   ],
   "episodes": [
@@ -13343,6 +13352,25 @@
       "createdAt": "2026-12-15T17:27:19.958Z",
       "updatedAt": "2026-12-15T17:27:19.958Z",
       "deletedAt": null
+    },
+    {
+      "id": "fa2667ac-ae6d-47ce-8eab-02913ec3b55d",
+      "bookId": "book-tieu-hat-de",
+      "partId": "448cb226-2be3-411a-96a8-da9ee82a66d1",
+      "episodeCode": "57",
+      "title": "Tập 57. Khói nướng chiều nắng ngoài sân cầu cảng · ︎ Sườn nướng BBQ mềm mọng",
+      "summary": "Nắng đầu hạ tràn xuống mặt vịnh biển một màu xanh lam trong sáng, kéo theo tiếng ve sầu đầu mùa ngân vang trên những vòm bàng già dọc lối đá dẫn xuống cầu cảng.",
+      "categoryTag": "",
+      "coverUrl": "",
+      "contentMarkdown": "# Tập 57. Khói nướng chiều nắng ngoài sân cầu cảng · ︎ Sườn nướng BBQ mềm mọng\n\nNắng đầu hạ tràn xuống mặt vịnh biển một màu xanh lam trong sáng, kéo theo tiếng ve sầu đầu mùa ngân vang trên những vòm bàng già dọc lối đá dẫn xuống cầu cảng.\n\nTừ trên bệ lan can gỗ rợp bóng mái hiên của Căn Bếp Nhà Gỗ Ven Cầu Cảng, Tiểu Hạt Dẻ và Tất Lệch ngồi lặng lẽ hướng mắt về bậc cửa. Cả hai đều thấy dáng ngồi trầm lặng khác thường của cô bé Kính Tròn kể từ sau tối hôm nghe đọc lá thư tàu gia vị. Cô bé ngồi xếp bằng trên bậc thềm gỗ, chậm rãi chải bộ lông trắng kem mềm mượt cho chú chó nhỏ Mũi Ướt, ánh mắt sau gọng kính tròn cứ đăm đăm dõi ra vệt chân trời ngoài cửa vịnh.\n\nThấy con gái cùng hai bạn Mũi Dính Bột và Kẹp Nơ vừa xuống chơi đều ngồi im lìm bên hiên, bác Tay Gấu bước rộng ra sân. Bác buộc gọn chiếc tạp dề vải dày rồi cất giọng hào sảng ấm áp như tiếng sóng vỗ mạn tàu:\n\n— Tàu gia vị còn tận cuối mùa hạ mới quay về cơ mà! Ba phụ bếp nhỏ của đội nhất sơ khảo mau ra bồn chà xà phòng rửa sạch tay, phụ bác làm một bữa sườn nướng BBQ mềm mọng kiểu thủy thủ viễn dương ngoài sân hiên để đón mùa hạ nào!\n\nGiọng nói rộn rã của bác Tay Gấu làm cả ba đứa trẻ mỉm cười đứng dậy, xắn cao tay áo bước vào bàn sơ chế thoáng gió. Trước khi đụng tới gia vị ướp sườn hay tỏi của món người ăn, bác Tay Gấu lọc riêng ba phần thịt thăn lợn nạc hoàn toàn không xương, không mỡ và không một hạt muối nào. Bác đem phần thịt mộc ấy hấp chín mềm bằng nước lọc tinh khiết bên bếp phụ. Những miếng thịt ấm ngọt được bày ra ba chiếc đĩa sứ riêng, đặt trên kệ cao cho Tiểu Hạt Dẻ, Tất Lệch và dưới bậc gỗ mát cho chú chó Mũi Ướt.\n\nQuay sang dải sườn non thăn nhiều thịt đặt trên tấm thớt riêng dành cho thịt sống, bác Tay Gấu cắt sườn thành năm cụm nhỏ, mỗi cụm hai dẻ sườn vừa vặn tay cầm. Bác hướng dẫn lũ trẻ dùng đầu ngón tay vuốt kiểm tra thật kỹ hai đầu vết cắt dưới vòi nước mát để gạt sạch mọi mảnh xương vụn nhỏ nhất rồi lấy khăn giấy thấm thật khô.\n\nKhi Kính Tròn chuẩn bị rắc hỗn hợp gia vị khô gồm chút muối, đường nâu và bột ớt ngọt không cay lên mặt sườn ngay, bác Tay Gấu lật ngửa mặt lõm sát xương của cụm sườn lên. Bác chỉ cho ba đứa trẻ thấy một lớp màng trắng mỏng dai đang bám chặt dọc mặt dưới các dẻ xương:\n\n— Muốn miếng sườn nướng BBQ mềm tới mức cắn nhẹ là thịt tuột êm khỏi xương, người đầu bếp không bao giờ quên bóc bỏ tấm màng bạc mặt dưới này đi. Tấm màng này dai như lớp áo mưa mỏng, nếu để nguyên nó sẽ chắn không cho gia vị thấm từ mặt dưới lên và giữ cứng làm cụm sườn co quắp lại khi gặp nóng.\n\nBác Tay Gấu dùng phần cán tròn cùn của chiếc thìa lách dưới mép màng bạc ở đầu dẻ sườn. Tiếp đó bác chỉ cho Mũi Dính Bột mẹo nhà nghề là dùng miếng khăn giấy bếp khô ráo kẹp chặt vào mép màng trơn rồi kéo bóc một đường dứt khoát. Toàn bộ tấm màng dai tuột ra nguyên mảng gọn gàng khiến cả ba đứa trẻ đều mở tròn mắt thích thú. Tiếp đó các em xoa đều lớp gia vị khô thơm dịu lên khắp hai mặt sườn rồi đem rửa sạch tay cùng tấm thớt sống bằng xà phòng.\n\nNgoài sân hiên bác Tay Gấu đã đặt sẵn chiếc chảo gang phẳng. Thấy vậy, Mũi Dính Bột định gắp các cụm sườn sống vừa ướp đặt thẳng lên chảo gang rồi quét bát xốt BBQ đỏ sẫm có tương cà, mật ong và đường nâu lên nướng lửa lớn luôn.\n\n— Ấy, nướng sườn theo kiểu vội vàng ấy là mặt ngoài cháy đen thành than đắng trong khi gân thịt bên trong vẫn dai cứng không nhai nổi đâu cháu ơi! — bác Tay Gấu lắc đầu bật cười. — Cái khéo của món sườn BBQ trứ danh nằm ở hai giai đoạn tách bạch. Giai đoạn đầu mình xếp sườn vào nồi đáy dày rồi rót lưng bát nước ấm pha chút nước ép táo ngọt dọc theo thành nồi. Sau đó mình đậy kín nắp vung và hạ lửa nhỏ liu riu om suốt bốn mươi lăm phút để làm mềm thớ gân trước.\n\nBác Tay Gấu vừa giảng vừa rót nhẹ dòng nước táo ấm dọc thành nồi để không làm trôi lớp gia vị khô trên lưng sườn rồi đậy khít vung nồi lại.\n\nSuốt quãng thời gian nồi sườn sôi rì rầm tỏa hương táo ngọt dịu khắp sân nhà gỗ, Kẹp Nơ và Kính Tròn khuấy sẵn bát nền xốt BBQ không cay. Bát xốt hòa quyện tương cà với chút đường nâu, một muỗng mật ong cùng xì dầu, vài giọt giấm táo dịu và tỏi băm. Khi bác Tay Gấu mở nắp nồi om ra, phần thịt sườn đã chín mềm tụt nhẹ lộ đầu xương trắng, xiên thử chiếc tăm tre vào giữa dẻ sườn thấy êm ru như chạm vào miếng bơ mềm.\n\n— Giờ bác chắt vài muỗng nước ngọt om sườn dưới đáy nồi hòa vào bát xốt đun sánh mướt ba phút. Tiếp đó mình sang giai đoạn hai áp chảo gang lửa vừa nhỏ và quét ba lớp xốt mỏng nối tiếp chừng năm phút cho mặt sườn lên áo bóng gương nhé. — bác Tay Gấu gắp nhẹ các cụm sườn ra đĩa rồi bắt tay vào chặng hoàn thiện.\n\nTrên mặt chảo gang láng mỏng dầu ở ngọn lửa vừa nhỏ, bác dùng chiếc cọ mềm quét từng lớp xốt BBQ thật mỏng lên hai mặt cụm sườn. Đợi lớp trước vừa se bóng bám chặt bác mới lật mặt quét tiếp lớp sau, giúp từng cụm sườn khoác lớp áo đỏ nâu bóng loáng hơi xém thơm rìa cạnh mà không hề cháy đen một vệt đường nào.\n\nLàn khói mỏng thơm nồng mùi táo ngọt quyện mật ong nướng bay qua giàn hiên gỗ ra tận cầu tàu, khiến mấy bác thủy thủ đang buộc dây neo bên kia bến cũng ngẩng lên hít hà.\n\n— Hóa ra nướng sườn kiểu đi biển không phải là đốt lửa thật to cho cháy xèo xèo, mà là kiên nhẫn dỗ cho thớ thịt mềm từ trong nồi kín trước. — Mũi Dính Bột gật gù ngắm những cụm sườn bóng loáng vừa gắp ra đĩa sứ rộng. — Bảo sao sườn nướng quầy hộp ngoài kia cứ khô cứng, còn sườn nhà bác nhìn đã thấy mọng mềm.\n\nBác Tay Gấu đặt sẵn một chiếc hộp có nắp đậy kín lên góc bàn ăn rồi ân cần căn dặn lũ trẻ hai quy tắc an toàn bắt buộc:\n\n— Lớp xốt đường cô đặc mới rời chảo còn giữ nhiệt rất gắt nên cả bọn để đĩa sườn nghỉ năm phút cho dịu bớt sức nóng khỏi bỏng tay và môi đã nhé. Còn điều sống còn này nữa: xương sườn lợn sau khi nấu chín rất giòn, khi cắn vỡ sẽ tước thành những mảnh nhọn sắc như dăm tre. Các cháu tuyệt đối không bao giờ cho chó hay mèo gặm xương nấu chín, ăn xong dẻ nào phải bỏ ngay xương vào chiếc hộp đậy kín nắp này!\n\nCầm dẻ sườn nướng BBQ ấm thơm cắn một miếng thấy thớ thịt mềm mọng ngọt đằm tuột sạch khỏi xương, ăn kèm bắp ngọt luộc và xà lách mát rượi, nụ cười tươi tắn đã trở lại trên gương mặt của Kính Tròn.\n\n— Nước xốt sườn hôm nay có nước tương nấu từ đậu nành với lúa mì nên khi mời khách tụi mình nhớ hỏi thăm trước nhé — Kính Tròn vừa xếp mấy dẻ sườn để dành đã dịu nóng vào hộp sứ đem cất tủ mát vừa nói với hai bạn. — Món này cũng có quết mật ong nên mình không mời các em bé dưới một tuổi dùng đâu.\n\nDưới bóng hiên chiều gió biển lồng lộng, Mũi Ướt ăn sạch đĩa thịt thăn hấp mộc không xương của mình rồi bước lại đặt hai chân trước lên thanh gác ghế gỗ của Kính Tròn. Ngón tay cô bé gãi êm sau vành tai màu mật ong ấm mượt của chú chó nhỏ. Trên bệ lan can gỗ thoáng gió, Tiểu Hạt Dẻ và Tất Lệch thong thả lim dim ngắm nắng chiều nhảy múa trên những gợn sóng xanh ngoài cầu tàu.",
+      "wordCount": 1538,
+      "isTextOnly": true,
+      "sortOrder": 57,
+      "status": "published",
+      "publishedAt": "2026-12-15T17:27:25.850Z",
+      "createdAt": "2026-12-15T17:27:25.850Z",
+      "updatedAt": "2026-12-15T17:27:25.850Z",
+      "deletedAt": null
     }
   ],
   "audioTracks": [
@@ -17271,7 +17299,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:27:19.897Z"
+      "lastUsedAt": "2026-12-15T17:27:25.769Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -17537,6 +17565,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "d8bd4677-ab82-458f-90f1-2f62b617e4c1",
+      "timestamp": "2026-12-15T17:27:25.850Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "57",
+      "episodeId": "fa2667ac-ae6d-47ce-8eab-02913ec3b55d",
+      "title": "Tập 57. Khói nướng chiều nắng ngoài sân cầu cảng · ︎ Sườn nướng BBQ mềm mọng",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "46354b15-124d-4e89-8fac-02177df91ba0",
       "timestamp": "2026-12-15T17:27:19.958Z",
       "source": "cli",
@@ -17549,7 +17592,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "427cb6f7-7fec-489f-ab49-7cc9020381d6",
@@ -18312,22 +18356,6 @@
       "episodeCode": "08",
       "episodeId": "ep-thd-08",
       "title": "Tập 08. Tiếng còi tàu ca sớm dưới mái hiên xanh · ︎ Bánh mì nướng trứng bắp cải đường phố",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "961dfc06-9ae3-4ed1-8143-e3f6d55718b3",
-      "timestamp": "2026-12-15T17:22:36.341Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "07",
-      "episodeId": "ep-thd-07",
-      "title": "Tập 07. Gói lá chuối xanh đặt bên cửa sổ hậu · ︎ Xôi đậu xanh mỡ gà",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
