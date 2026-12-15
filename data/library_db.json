@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:19:58.534Z",
+  "exportedAt": "2026-12-15T17:21:54.199Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7389,6 +7389,15 @@
       "coverUrl": "",
       "sortOrder": 13,
       "createdAt": "2026-12-15T12:22:15.910Z"
+    },
+    {
+      "id": "b8578378-a839-4565-a4d1-44cd77c238a2",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Một · Ngọn lửa êm",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-15T17:21:54.184Z"
     }
   ],
   "episodes": [
@@ -8275,20 +8284,20 @@
     {
       "id": "ep-thd-00",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "b8578378-a839-4565-a4d1-44cd77c238a2",
       "episodeCode": "00",
-      "title": "Lời mở đầu: Xuất xứ của Tiểu Hạt Dẻ",
-      "summary": "Trước khi trở thành con mèo sành ăn bậc nhất của thị trấn cảng, Tiểu Hạt Dẻ từng là một con mèo nhỏ chưa có tên.",
+      "title": "Lời mở đầu. Chiếc sọt mây sau hiên quán nhỏ · ︎ Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
+      "summary": "Trước khi trở thành nhân chứng lặng lẽ cho bốn mùa biến động lớn nhất của những căn bếp bên bờ vịnh, Tiểu Hạt Dẻ từng là một con mèo nhỏ chưa có tên.",
       "categoryTag": "Khúc dạo đầu · Khởi nguồn",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/cover.jpg",
-      "contentMarkdown": "# Lời mở đầu: Xuất xứ của Tiểu Hạt Dẻ\n\nTrước khi trở thành con mèo sành ăn bậc nhất của thị trấn cảng, Tiểu Hạt Dẻ từng là một con mèo nhỏ chưa có tên.\n\nNó chào đời vào một mùa thu nhiều gió sau dãy nhà kho gỗ thông sát bến tàu, nơi những cuộn dây thừng luôn đẫm mùi muối biển và tiếng chim hải âu chẳng mấy khi ngớt. Lúc gần hai tháng tuổi, gia tài của nó chỉ có bộ lông nâu sẫm, mảng yếm trắng trước ngực cùng bốn bàn chân trắng tròn, còn đôi mắt xanh xám khi ấy luôn ngước nhìn thế giới từ độ cao chưa đầy một gang tay.\n\nĐêm cuối tháng Mười năm ấy, một cơn mưa lạnh từ ngoài khơi quất thẳng vào cầu cảng, gió lùa qua khe ván kho làm bộ lông ẩm mưa của con mèo nhỏ run lên và cái bụng rỗng co lại vì đói. Quanh bến thuyền tối om chẳng còn sót lấy một mẩu cá vụn nào, nên nó đành thu hết can đảm lách qua những vũng nước mưa loang ánh đèn vàng, lần theo sợi hương ấm duy nhất chưa bị gió biển thổi tắt.\n\nĐó là mùi bơ lạt đang tan chậm trên lửa nhỏ, quyện cùng mùi củi khô ấm áp và tiếng chảo đồng khẽ reo rất êm, tất cả lùa ra từ khe cửa sau của quán ăn Chảo Đồng Nhỏ bên Phố Kênh.\n\nMuốn tránh dòng nước lạnh chảy xiết dưới rãnh đá, con mèo nhỏ bám móng vuốt vào ống thoát nước rồi rướn mình nhảy sang gờ mái hiên thấp. Có điều phiến đá ướt mưa lại trơn hơn nó tưởng, nên bàn chân sau trượt hẫng một nhịp, kéo cả thân hình nhỏ xíu rơi thẳng xuống chiếc sọt mây đặt sát vách gỗ bên dưới.\n\nMay sao chiếc sọt ấy không đựng vỏ chai hay sắt vụn mà đầy ắp những hạt dẻ rang còn âm ấm, lót trên mấy bó lá hương thảo khô tỏa mùi thơm dịu. Cú ngã chỉ làm chóp tai trái của nó gập nhẹ về phía trước, để lại một nếp gấp nhỏ không bao giờ duỗi thẳng lại nữa.\n\nNó còn đang luống cuống rũ đám lá khô khỏi ria thì cánh cửa gỗ sồi nặng trịch mở ra, đổ một luồng sáng vàng ấm sực tràn xuống bậc thềm ướt lạnh.\n\nTrên ngưỡng cửa là một bác đầu bếp cao lớn, vòng bụng tròn căng sau lớp tạp dề vải trắng tinh tươm. Dưới chân bác, con mèo nhỏ ướt sũng vẫn cố xù lông lưng lên ra vẻ dữ tợn, dù giữa hai tai đang kẹt nguyên nửa mảnh vỏ hạt dẻ nâu bóng. Bác đầu bếp không bật cười trêu chọc, cũng chẳng vung khăn xua đuổi.\n\nBác chỉ lặng lẽ quay vào bếp một lát rồi trở ra, cúi xuống nhẹ tay gỡ mảnh vỏ hạt dẻ khỏi chỏm lông ướt. Ngay trước chóp mũi se lạnh của con mèo đói là chiếc đĩa sứ men xanh rêu đựng hai thớ cá chẽm biển vừa hấp chín trắng ngần, phả hơi ấm mỏng, đã được gỡ sạch xương và không rắc lấy một hạt muối nào.\n\n— Ăn cho ấm bụng đã, Tiểu Hạt Dẻ — giọng bác trầm và êm như tiếng nước sôi lăn tăn trong nồi đồng. — Ngoài vịnh đêm nay gió lớn lắm.\n\nHơi ấm từ hai thớ cá phả lên chóp mũi hồng làm hàng ria ướt mưa dịu hẳn cơn run. Khi chạm đầu lưỡi, từng thớ cá chẽm săn gọn mà tơi mềm chứ không hề bở xác, tứa ra vị ngọt thanh tự nhiên của cá biển vừa chín tới, để lại hậu vị béo dịu lan dần xuống cái bụng trống rồi sưởi ấm cả bốn đệm thịt.\n\nĐêm hôm ấy, con mèo hoang bến tàu vừa có một cái tên, vừa có tấm khăn vải lanh trắng gấp tư đặt cạnh ghế bành góc bếp. Cũng từ đêm đó, nó tự đặt cho mình lẽ sống đầu tiên: đã là mèo được mời ăn đàng hoàng trên đĩa sứ xanh rêu thì không bao giờ bới thùng rác, càng không hạ mình kêu gào xin xỏ.\n\nSuốt gần ba năm sống bên người thầy đầu tiên là bác Bụng Tròn, chiếc ghế bành ấy đã thành lớp học không lời của Tiểu Hạt Dẻ.\n\nVốn rất quý mảng lông yếm trắng muốt mỗi sáng tốn bao công sức mới chải phẳng, nó chẳng đời nào nhảy lên mặt bàn sơ chế hay chạm chân vào thớt, càng luôn giữ khoảng cách an toàn trước những chiếc chảo bắn dầu. Mọi chuyện bếp núc đều được nó thu nhận lặng lẽ bằng đôi tai thính và chiếc mũi hồng sát sàn.\n\nChỉ cần nằm yên trên nệm ghế hít luồng hơi trôi ngang sàn đá, Tiểu Hạt Dẻ đã biết viên bơ trên bếp đang sủi tăm êm dịu hay sắp quá lửa. Chiếc mũi ấy phân biệt rành rọt mùi hương thảo tươi mới cắt với mùi hoa hồi, vỏ quế, hạt thì là hay ớt ngọt theo những chuyến tàu buôn cập cảng.\n\nCũng từ những buổi chiều vắng khách ấy, trò ăn vụng đầy kiêu hãnh của nó thành hình.\n\nTất nhiên, theo cách hiểu riêng của Tiểu Hạt Dẻ, ăn vụng đâu phải là rình rập lấy trộm đồ ăn của người khác. Cứ mỗi lần bác Bụng Tròn nấu thử món mới, ở rìa thấp nhất của kệ làm nguội lại xuất hiện một chiếc đĩa men nhỏ đựng phần ăn chín kỹ chưa hề nêm muối hay hành tỏi, hôm thì mẩu tôm biển hấp giòn ngọt, hôm lại là dải thịt thăn mềm hay khoanh trứng ấm. Và lạ lùng thay, đúng lúc ấy bác Bụng Tròn bao giờ cũng quay lưng đi, chăm chú lau một chiếc chảo đồng vốn đã bóng loáng từ đời nào.\n\nTiểu Hạt Dẻ chỉ việc phóng êm xuống sàn không một tiếng động, ăn gọn miếng ngon còn ấm nóng rồi nhảy tót về ghế bành chải ria với vẻ mặt thản nhiên như chưa hề rời chỗ. Suốt ba năm trời, cả bác Bụng Tròn lẫn con mèo lông nâu chưa một ai chịu vạch trần trò chơi ngầm ấy.\n\nMọi chuyện chỉ đổi khác vào một buổi sáng cuối thu năm thứ ba, khi sương mù giăng trắng những cột buồm ngoài cảng.\n\nBác Bụng Tròn xếp áo khoác dày vào túi da cũ để lên tàu đi một chuyến biển xa chưa hẹn ngày về. Trước lúc ra bến, bác gấp tư tấm khăn vải lanh trắng đượm mùi bơ lạt và vỏ quế đặt lên chiếc rương gỗ trên căn gác xép sát vách quán ăn, gãi khẽ dưới cằm ấm của Tiểu Hạt Dẻ, rồi trao chùm chìa khóa đồng cho người bạn cũ mà nó gọi là bác Gầy Nhom.\n\nNgày đầu nhìn bác đầu bếp mới cao gầy, gương mặt góc cạnh nghiêm nghị và ít nói, Tiểu Hạt Dẻ liền chọn cách giữ khoảng cách. Nó ngậm tấm khăn lanh dọn hẳn lên căn gác xép có ô cửa sổ tròn nhìn ra vịnh biển, và trong bụng con mèo khi ấy, những cuộc nếm thử thế là khép lại.\n\nPhải đến sáng thứ Bảy tuần thứ hai trên gác xép, suy nghĩ ấy mới lung lay bởi một làn hương bơ quen đến giật mình.\n\nMen theo gờ đá đáp xuống bậc thềm sau quán Chảo Đồng Nhỏ, Tiểu Hạt Dẻ bắt gặp Mũi Dính Bột đang luống cuống trước bếp. Cậu nhóc thường đạp xe sang quán tập sự ấy vẫn hay hấp tấp trước núm lửa, và cậu bé vừa lỡ tay vặn lửa lớn làm viên bơ trong chiếc chảo đồng réo lên gay gắt, sủi bọt xô nhau tới tận mép.\n\n— Hạ lửa xuống ngay, cháu — bác Gầy Nhom bước tới, cổ tay nhấc hẳn cán chảo đồng rời mặt bếp một nhịp để ghìm nhiệt. — Bơ lạt gặp lửa hung là cháy đắng ngay. Phải giữ mặt bơ sủi tăm êm như mặt nước ngoài kênh lúc rạng sáng thì hương sữa mới còn nguyên.\n\nChỉ sau một nhịp nhấc chảo dứt khoát ấy, tiếng réo gay gắt lập tức lắng xuống thành tiếng sôi lăn tăn rất khẽ, mặt bơ vàng dịu trở nên trong sáng và mượt mà, tỏa luồng hương sữa ấm lan sát sàn đá chẳng lệch nửa nhịp so với ngọn lửa năm xưa của bác Bụng Tròn. Lúc Tiểu Hạt Dẻ còn sững lại ngoài ngưỡng cửa, bác Gầy Nhom bước ra hiên vắt khăn khô. Bác không nói một lời vỗ về nào, chỉ dùng mũi giày vải đẩy chiếc đĩa sứ xanh rêu từ gầm ghế bành ra sát thềm đá, rồi lập tức quay lưng vào trong, tỉ mỉ xếp lại dãy lọ gia vị vốn đã thẳng hàng tăm tắp.\n\nTrên mặt đĩa xanh rêu là hai thớ cá chẽm hấp trắng ngần còn phả hơi ấm, săn thịt mà mềm tơi, sạch xương và không vương nửa sợi hành.\n\nTiểu Hạt Dẻ phải cố lắm mới kìm được chóp đuôi nâu đang chực vẫy lên, ung dung bước tới thưởng thức hai thớ cá ấm vừa miệng, ngọt mềm từ đầu lưỡi xuống tận bụng. Thì ra bác Bụng Tròn đâu có bỏ quên nó; bác đã gửi lại cả ngọn lửa kiên nhẫn lẫn trò chơi quay lưng kín đáo ấy cho bác Gầy Nhom.\n\nBữa sáng hôm đó đã mở toang cánh cửa gác xép của Tiểu Hạt Dẻ ra khắp thị trấn cảng.\n\nPhóng lên bờ tường đá ngập nắng trên Con Dốc Đá, nó gặp Tất Lệch đang nằm duỗi dài đón gió vịnh. Con mèo mướp xám rắn rỏi ấy có ba bàn chân trắng ngắn ngang mắt cá, riêng chân sau bên trái lại trắng cao tới tận gối.\n\n— Nhìn bộ ria bóng mượt kia thì cậu đã chịu rời gác xép rồi đấy hả? — Tất Lệch mở hé mắt lục nhạt, điềm tĩnh trêu một câu.\n\n— Tôi chỉ bắt đầu đi dạo rộng hơn một chút thôi — Tiểu Hạt Dẻ bình thản ngồi xuống cách bạn một khoảng đuôi.\n\nTừ đỉnh dốc đá nhìn xuống những mái nhà nối dài ra mặt vịnh, chiếc mũi của Tiểu Hạt Dẻ nhận ra một điều đáng mừng: ngoài quán Chảo Đồng Nhỏ dưới Phố Kênh, thị trấn cảng này còn bốn gian bếp tài hoa khác vẫn đỏ lửa mỗi ngày.\n\nNgay đối diện bờ tường đá là tấm mái hiên vải bạt kẻ xanh sẫm của quán bếp Á Mái Hiên Xanh, nơi chú Tổ Chim với mái tóc đen hơi bù xù trong gió sớm vừa nhấc vỉ lọc nồi nước dùng tảo biển nghi ngút khói. Thấy đôi bạn mèo trên tường đá, chú mỉm cười xé dải thăn gà luộc chín trắng mềm không muối đặt lên phiến đá gốc sồi cho cả hai chia nhau.\n\nNgước lên tầng cao nhất cuối dốc có ban công sắt rèn lộng gió là Tiệm Bánh Gác Thượng của chị Bánh Bao. Khoác chiếc tạp dề xanh sẫm và từng sang học bác Bụng Tròn nhào mẻ bột đầu tiên, sáng nào chị cũng ướp thơm cả góc trời bằng mùi sữa ấm, bơ nướng và đường nâu.\n\nMen qua mảnh vườn ngát hương thảo và húng quế xuống sát Cầu Cảng là căn bếp nhà gỗ ấm mùi sả gừng của bác Tay Gấu, nơi bác thường đón cá biển tươi từ thuyền sớm rồi về nấu ăn cùng cô bé Kính Tròn. Mỗi lần hai bố con vào bếp, cô bé có cặp kính sáng ấy lại hỏi cho ra ngọn ngành từng làn hương gia vị.\n\nVà dưới con phố đá cuội dọc bờ kênh êm ả, sau ô kính rộng nhìn ra bến thuyền nhỏ là Căn Bếp Cửa Sổ Kính ấm đèn vàng, nơi bà Cuộn Len điềm đạm sống cùng cô bé Kẹp Nơ chu đáo.\n\nXế chiều hôm ấy, cơn mưa tháng Mười đầu mùa chợt gõ nhịp xuống Phố Kênh làm Tiểu Hạt Dẻ rảo chân vào trú dưới mái hiên sát Căn Bếp Cửa Sổ Kính. Qua cánh cửa gỗ khép hờ tỏa hương trà gừng nướng ấm áp, tiếng Kẹp Nơ thở dài tiếc bát trứng hấp bị rỗ mặt vang ra rất rõ, nối ngay sau đó là giọng bà Cuộn Len ôn tồn bảo Kẹp Nơ lấy chiếc tô gốm hoa lam cùng cái rây lưới mảnh xuống bàn.\n\nNghe tiếng vỏ trứng gà tươi khẽ gõ tách vào thành sứ giữa chiều mưa lạnh, đôi tai nâu của Tiểu Hạt Dẻ liền vểnh cao. Những cuộc ghé thăm lặng lẽ qua năm gian bếp thị trấn cảng bắt đầu từ chính chiều mưa hôm đó.",
-      "wordCount": 2171,
-      "isTextOnly": false,
+      "contentMarkdown": "# Lời mở đầu. Chiếc sọt mây sau hiên quán nhỏ · ︎ Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp\n\nTrước khi trở thành nhân chứng lặng lẽ cho bốn mùa biến động lớn nhất của những căn bếp bên bờ vịnh, Tiểu Hạt Dẻ từng là một con mèo nhỏ chưa có tên.\n\nNó chào đời vào một mùa thu nhiều gió sau dãy nhà kho gỗ thông sát bến tàu, nơi những cuộn dây thừng luôn đẫm mùi muối biển và tiếng chim hải âu chẳng mấy khi ngớt. Lúc gần hai tháng tuổi, gia tài của nó chỉ có bộ lông nâu sẫm, mảng yếm trắng trước ngực cùng bốn bàn chân trắng tròn. Đôi mắt xanh xám khi ấy luôn ngước nhìn thế giới từ độ cao chưa đầy một gang tay.\n\nMột đêm mưa lạnh cuối thu năm ấy, từng đợt gió buốt từ ngoài khơi quất thẳng vào cầu cảng. Gió lùa qua khe ván kho làm bộ lông ẩm mưa của con mèo nhỏ run lên và cái bụng rỗng co lại vì đói. Quanh bến thuyền tối om chẳng còn sót lấy một mẩu cá vụn nào, nên nó đành thu hết can đảm lách qua những vũng nước mưa loang ánh đèn vàng, lần theo sợi hương ấm duy nhất chưa bị gió biển thổi tắt.\n\nĐó là mùi bơ lạt đang tan chậm trên lửa nhỏ, quyện cùng mùi củi khô ấm áp và tiếng chảo đồng khẽ reo rất êm. Thứ hương sữa béo ngậy chuyển dần sang mùi hạt dẻ rang dìu dịu ấy là dấu ấn riêng của những quán ăn nhỏ kiểu Pháp cổ điển, lùa ra từ khe cửa sau của quán Chảo Đồng Nhỏ bên Phố Kênh.\n\nMuốn tránh dòng nước lạnh chảy xiết dưới rãnh đá, con mèo nhỏ bám móng vuốt vào ống thoát nước rồi rướn mình nhảy sang gờ mái hiên thấp. Có điều phiến đá ướt mưa lại trơn hơn nó tưởng, nên bàn chân sau trượt hẫng một nhịp, kéo cả thân hình nhỏ xíu rơi thẳng xuống chiếc sọt mây đặt sát vách gỗ bên dưới.\n\nMay sao chiếc sọt ấy không đựng vỏ chai hay sắt vụn mà đầy ắp những hạt dẻ rang còn âm ấm, lót trên mấy bó lá hương thảo khô tỏa mùi thơm dịu. Cú ngã chỉ làm chóp tai trái của nó gập nhẹ về phía trước, để lại một nếp gấp nhỏ không bao giờ duỗi thẳng lại nữa.\n\nNó còn đang luống cuống rũ đám lá khô khỏi ria thì cánh cửa gỗ sồi nặng trịch mở ra, đổ một luồng sáng vàng ấm sực tràn xuống bậc thềm ướt lạnh.\n\nTrên ngưỡng cửa là một bác đầu bếp tầm thước đầm chắc, vòng bụng tròn căng đẩy phồng lớp tạp dề vải trắng tinh tươm và bộ ria mép bạc dày uốn cong trên khuôn mặt hồng hào hơi lửa. Dưới chân bác, con mèo nhỏ ướt sũng vẫn cố xù lông lưng lên ra vẻ dữ tợn, dù giữa hai tai đang kẹt nguyên nửa mảnh vỏ hạt dẻ nâu bóng. Bác đầu bếp không bật cười trêu chọc, cũng chẳng vung khăn xua đuổi.\n\nBác chỉ lặng lẽ quay vào bếp một lát rồi trở ra, khuỵu gối cúi thấp chiếc bụng tròn ấm áp xuống sát sàn đá, bàn tay dày ấm gỡ mảnh vỏ hạt dẻ khỏi chỏm lông ướt. Ngay trước chóp mũi se lạnh của con mèo đói là chiếc đĩa sứ men xanh rêu đựng hai thớ cá chẽm biển hấp chín. Cá vừa chín trên làn hơi nước sôi dịu, phả khói mỏng, đã gỡ sạch xương và không rắc một hạt muối nào.\n\n— Ăn cho ấm bụng đã, Tiểu Hạt Dẻ — giọng bác trầm và êm như tiếng nước sôi lăn tăn trong nồi đồng. — Ngoài vịnh đêm nay gió lớn lắm.\n\nHơi ấm từ hai thớ cá phả lên chóp mũi hồng làm hàng ria ướt mưa dịu hẳn cơn run. Khi chạm đầu lưỡi, từng thớ cá chẽm săn gọn mà tơi mềm chứ không hề khô xác như mẩu cá nướng cháy ngoài bến tàu. Thịt cá tứa ra vị ngọt thanh nguyên bản khi vừa chín tới bằng hơi nước êm, để lại hậu vị béo dịu lan xuống cái bụng trống rồi sưởi ấm cả bốn đệm thịt.\n\nĐêm hôm ấy, con mèo hoang bến tàu vừa có một cái tên, vừa có tấm khăn vải lanh trắng gấp tư đặt cạnh ghế bành góc bếp. Cũng từ đêm đó, nó tự đặt cho mình lẽ sống đầu tiên: đã là mèo được mời ăn đàng hoàng trên đĩa sứ xanh rêu thì không bao giờ bới thùng rác, càng không hạ mình kêu gào xin xỏ.\n\nSuốt gần ba năm sống bên người thầy đầu tiên là bác Bụng Tròn, chiếc ghế bành ấy đã thành lớp học ẩm thực không lời của Tiểu Hạt Dẻ. Qua những câu chuyện bác kể cho khách quen những chiều mưa vắng, con mèo biết bộ chảo đồng đỏ dày nặng treo trên tường kia theo chân bác từ thời thanh niên học nghề ở những thương cảng nước Pháp xa xôi. Người đầu bếp kiểu Pháp quý chiếc chảo đồng hơn cả đồng hồ bỏ túi, bởi đáy đồng truyền hơi lửa đều khắp lòng chảo mà không để góc nào cháy khét. Khi thắng bơ lạt trên lửa êm, họ kiên nhẫn lắng nghe lớp bọt sữa trắng lắng xuống tới đúng khoảnh khắc mặt bơ dậy mùi thơm bùi như hạt dẻ nướng rồi nhấc chảo ngay tức khắc.\n\nVốn quý mảng lông yếm trắng muốt mỗi sáng tốn bao công sức mới chải phẳng, Tiểu Hạt Dẻ chẳng đời nào nhảy lên mặt bàn sơ chế hay đứng gần chảo bắn dầu. Chỉ cần nằm yên hít luồng hơi trôi ngang sàn đá, chiếc mũi hồng của nó đã nhận ra mẻ nước dùng ninh xương thật trên lửa liu riu. Nó cũng phân biệt được ngay viên bơ lạt nào đang sủi tăm êm dịu hay sắp quá lửa. Con mèo cũng thuộc làu trò chơi ngầm đầy kiêu hãnh giữa hai thầy trò suốt ba năm qua. Mỗi lần nấu món mới, bác Bụng Tròn lại đặt chiếc đĩa men nhỏ đựng phần thịt cá chín mộc không muối không hành ở kệ thấp. Xong xuôi, bác cố tình quay lưng lau chiếc chảo đồng vốn đã bóng loáng để nhường trọn khoảng riêng tư cho nó thưởng thức.\n\nTiểu Hạt Dẻ cứ ngỡ những buổi chiều êm đềm ấy sẽ kéo dài mãi mãi, cho tới một đêm muộn cuối thu năm thứ ba.\n\nĐêm đó khách đã về hết, cửa trước cài then gỗ, cả gian bếp chỉ còn ngọn đèn dầu nhỏ cháy leo lét cạnh kiềng lò. Tiểu Hạt Dẻ đang nằm lim dim trên ghế bành chợt mở bừng mắt vì một âm thanh lạ lẫm chưa từng có trong suốt ba năm qua.\n\nTiếng kim loại va vào gốm sứ vang lên lạch cạch từng hồi ngắn giữa khoảng tối tĩnh mịch cạnh bếp lò.\n\nBên kiềng bếp, bác Bụng Tròn đang cầm cán chiếc chảo đồng sâu lòng bằng bàn tay phải để nghiêng trút mẻ nước dùng trong vắt ra thố sứ. Thế nhưng cổ tay phải của bác tự dưng rung bần bật, không sao ghìm lại được. Với một người bếp trưởng cả đời tự hào vì cú nghiêng cổ tay rưới xốt bơ chuẩn tới từng giọt, cơn run tuổi già ấy chẳng khác nào một vết nứt lặng thầm. Vành chảo đồng va liên hồi vào miệng thố sứ, làm một vệt nước dùng nóng sánh tràn ra ngoài, nhỏ xuống nền đá lạnh. Bác Bụng Tròn đứng sững rất lâu dưới bóng đèn mờ rồi vội đặt chiếc chảo nặng xuống mặt bàn gỗ. Bàn tay trái của bác nắm ghìm thật chặt lấy cổ tay phải đang run rẩy, giấu sâu dưới vạt tạp dề trắng. Trong gian bếp tĩnh mịch chỉ nghe một tiếng thở dài rất khẽ nén sâu trong lồng ngực người bếp trưởng già.\n\nHai ngày sau đêm ấy, khi sương mù giăng trắng những cột buồm ngoài cảng, bác Bụng Tròn xếp áo khoác dày vào túi da cũ để lên tàu đi một chuyến biển xa về phương Bắc chưa hẹn ngày về. Không một ai trong thị trấn biết chuyện chiếc chảo đồng rung lên trong đêm vắng ngoài con mèo nhỏ trên ghế bành. Trước lúc ra bến, bác gấp tư tấm khăn vải lanh trắng đượm mùi bơ lạt và vỏ quế đặt lên chiếc rương gỗ trên căn gác xép sát vách quán ăn. Bác gãi dưới cằm ấm của Tiểu Hạt Dẻ, rồi trao chùm chìa khóa đồng cho người bạn đồng môn cao lêu nghêu từng học chung trường bếp Pháp năm xưa mà con mèo gọi là bác Gầy Nhom.\n\nSự vắng mặt của bác Bụng Tròn kéo theo một cơn gió lạnh ập xuống Phố Kênh nhanh hơn cả Tiểu Hạt Dẻ tưởng.\n\nChỉ hơn một tuần sau ngày con tàu rời vịnh, ở ngay đầu cầu cảng mới phía Bắc mọc lên một dãy nhà lắp ghép mái tôn sáng choang gắn biển đèn chói mắt. Từ dãy quầy ấy, một thứ mùi lạ hoắc theo gió thổi thốc dọc bờ kênh. Mùi vỏ hộp thiếc lạnh tanh quyện với mùi dầu công nghiệp chiên đi chiên lại khét nồng và thứ bột xốt đóng gói mặn chát từ sáng tới tối. Đám thủy thủ tàu hàng vội chuyến bắt đầu ghé vào Trạm Đồ Hộp Tốc Hành lấy những khay thiếc hâm điện chóng vánh. Chẳng mấy ai còn rẽ vào con phố đá cuội để chờ một chảo súp ninh tươi từ xương và rau củ thật.\n\nCòn tại quán Chảo Đồng Nhỏ, bác Gầy Nhom với khuôn mặt góc cạnh nghiêm nghị và kiệm lời lại chẳng biết vỗ vai cười nói hồ hởi như người bạn đồng môn. Khách quen đẩy cửa bước vào, ngó thấy vòng bụng tròn phúc hậu năm xưa đã biến mất mà thay bằng bóng dáng khẳng khiu im lìm sau quầy bếp, liền thì thầm so sánh rồi quay gót bỏ đi. Còn Tiểu Hạt Dẻ cũng ngậm tấm khăn lanh dọn hẳn lên căn gác xép có ô cửa sổ tròn nhìn ra vịnh biển, lòng đinh ninh rằng thời hoàng kim của căn bếp dưới nhà thế là hết.\n\nMột buổi sáng lặng gió ít ngày sau đó, tiếng gậy gõ cộc cộc xuống bậc đá trước cửa quán làm Tiểu Hạt Dẻ thò đầu qua gờ mái ngói nhìn xuống.\n\nPhía ngoài hiên, bốn chiếc bàn ăn phủ khăn trắng phẳng phiu vẫn trống trơn không một bóng khách. Người quản lý dãy nhà đá mặc áo khoác dạ xám cầm sổ bìa cứng, chỉ đầu gậy bịt đồng vào tờ giấy niêm hạn trên khung cửa gỗ quán Chảo Đồng Nhỏ:\n\n— Ông bếp trưởng cũ đi rồi, quán của ông vắng lạnh thế này thì giữ mặt bằng lớn ven kênh làm gì nữa — giọng người quản lý dãy nhà đá vang lên khô khốc. — Chủ nhà cho ông đúng hạn bốn mùa, tới Ngày Hội Bàn Ăn Cảng Biển cuối mùa hạ sang năm. Nếu tới ngày đó quán này và mấy tiệm bếp cũ quanh kênh không vực dậy được để thắng lượng khách ngoài trạm đồ hộp bến mới thì đừng trách. Chúng tôi sẽ thu hồi cả dãy nhà đá này, đập thông làm kho chứa thùng thiếc cho họ!\n\nTiếng bước chân giày da xa dần trên đường đá cuội để lại một khoảng lặng nặng trĩu. Qua khe cửa hậu bên dưới gác xép, Tiểu Hạt Dẻ thấy bác Gầy Nhom đứng im bên quầy gỗ, hai bàn tay xương xẩu nắm chặt mép tạp dề trắng không nói nửa lời. Cạnh bếp lửa, cậu cháu trai Mũi Dính Bột đỏ bừng hai vành tai vì uất ức và luống cuống. Trong cơn nôn nóng muốn đun nhanh mẻ bơ để chứng minh bếp thủ công cũng làm nhanh chẳng kém đồ hộp hâm sẵn, cậu nhóc lỡ tay vặn lửa lớn. Viên bơ lạt trong chảo đồng réo lên gay gắt, lớp cặn sữa dưới đáy xô bọt sẫm màu suýt cháy khét tới tận mép.\n\n— Hạ lửa xuống ngay, cháu! — giọng bác Gầy Nhom vang lên căng và sắc hơn hẳn ngày thường. Cổ tay dài khẳng khiu của bác nhấc bổng cán chảo đồng rời mặt bếp rồi nghiêng đáy chảo cho hơi nóng dịu xuống, giữ lớp cặn sữa khỏi cháy. — Bơ lạt chứa dòng sữa mỏng manh bên trong, đun lửa lớn vội vàng chỉ biến nó thành mỡ khét đắng nghét như chảo dầu cũ ngoài bến mới thôi. Dù trong quán hôm nay không còn một vị khách nào, mặt bơ trên bếp Chảo Đồng Nhỏ vẫn phải sủi tăm êm như nước ngoài kênh lúc rạng sáng cho bác!\n\nChỉ sau một nhịp nhấc chảo dứt khoát và cú vặn nhỏ ngọn lửa xuống liu riu ấy, tiếng réo gay gắt lập tức lắng thành tiếng sôi lăn tăn rất khẽ. Lớp bọt trắng mỏng lắng êm xuống đáy chảo đồng, trả lại mặt bơ vàng trong mượt mà tỏa hương sữa quyện mùi hạt dẻ nướng lan sát sàn đá. Từng nhịp lửa ấy chuẩn xác không lệch nửa phân so với ngọn lửa kiểu Pháp năm xưa của bác Bụng Tròn.\n\nTiểu Hạt Dẻ men theo gờ đá đáp xuống bậc thềm sau quán, còn đang sững người trước làn hương bơ ấm không hề đổi khác ấy thì bác Gầy Nhom bước ra hiên vắt khăn khô. Gương mặt góc cạnh vẫn nghiêm nghị, bác không nói một câu vỗ về nào, nhưng mũi đôi giày vải bệt màu xám nâu khẽ đẩy chiếc đĩa sứ men xanh rêu từ gầm ghế bành ra sát thềm đá. Rồi hệt như người bạn già đã khuất bóng ngoài khơi xa, bác lập tức quay lưng bước vào trong, tỉ mỉ xếp lại dãy lọ gia vị vốn đã thẳng hàng tăm tắp.\n\nTrên mặt đĩa xanh rêu là hai thớ cá chẽm biển hấp hơi nước dịu trắng ngần còn phả khói ấm, săn thịt mà mềm tơi, gỡ sạch từng dăm xương nhỏ và không vương nửa sợi hành.\n\nTiểu Hạt Dẻ bước tới ăn trọn hai thớ cá ngọt mềm ấm sực xuống tận bụng, sống lưng nâu bất giác thẳng hẳn lên. Bác Bụng Tròn không hề bỏ rơi quán ăn này. Bác đã gửi lại cả ngọn lửa kiên nhẫn của những căn bếp cảng nước Pháp lẫn lòng tự trọng ấy cho người bạn gầy gò đang một mình chống chọi giữa phố vắng. Dãy phố bếp thủ công này chỉ còn thời hạn bốn mùa trước nguy cơ biến thành kho chứa những thùng thiếc lạnh ngắt. Đã là con mèo được mời ăn trên đĩa sứ xanh rêu, nó cũng không thể nằm khoanh chân trên gác xép làm ngơ.\n\nTrưa hôm đó, phóng lên bờ tường đá rêu trên Con Dốc Đá để nhìn toàn cảnh bến cảng, Tiểu Hạt Dẻ bắt gặp Tất Lệch đang ngồi nheo đôi mắt lục nhạt nhìn về phía mái tôn sáng loáng ở cầu cảng mới.\n\n— Cậu ngửi thấy mùi mỡ cháy với vỏ hộp thiếc đằng bến Bắc kia chưa? — con mèo mướp xám hất cằm, giọng trầm xuống khác hẳn vẻ bông đùa mọi khi. — Đám mèo hoang bên dãy kho Bắc đang kéo nhau ăn đồ hộp thừa mặn chát ở đó đông lắm. Sáng nay gã mèo xám sẫm tai khấc bên ấy đã lảng vảng tới tận chân cầu đá dò xét mấy bếp dưới kênh rồi đấy.\n\nTiểu Hạt Dẻ nhìn xuống năm mái bếp thủ công vẫn đang nhả những làn khói mỏng thơm mùi củi gỗ và thảo mộc tươi giữa thị trấn cảng. Ngay dưới dốc là mái bạt Mái Hiên Xanh mang hồn bếp đi biển phương Đông của chú Tổ Chim. Cao hơn phía trên là giàn hoa giấy Tiệm Bánh Gác Thượng kiểu Âu của chị Bánh Bao và mái Nhà Gỗ Ven Cầu Cảng đậm hương hải sản vùng biển Bắc của bố con bác Tay Gấu cùng Kính Tròn. Nối dọc bờ nước dưới chân đồi là dãy mái đá ven Phố Kênh. Nơi ấy có quán Chảo Đồng Nhỏ mang kỹ nghệ nước Pháp và khung Cửa Sổ Kính lưu giữ món hấp gia đình Á Đông ấm đèn của bà cháu bà Cuộn Len. Năm căn bếp giữ năm dòng văn hóa ẩm thực tài hoa nhưng vẫn đang khép cửa mạnh ai nấy lo, chưa hề biết cơn sóng ngầm đang bủa vây lấy mình.\n\nXế chiều hôm ấy, cơn mưa thu lạnh đầu mùa bất chợt trút xuống Phố Kênh. Tiểu Hạt Dẻ vừa rảo chân men theo mái hiên đá đi ngang qua trước cửa quán Chảo Đồng Nhỏ thì nghe tiếng tranh cãi trẻ con bật lên gay gắt át cả tiếng mưa rơi.\n\nDưới mái hiên quán vắng, cô bé Kẹp Nơ cầm chiếc ô vải đứng sững trước mặt Mũi Dính Bột. Cô bé vừa hỏi thăm chuyện tờ giấy niêm hạn bốn mùa trên cửa gỗ và ngỏ ý mang món hấp nóng bên bếp bà sang biếu hai bác cháu. Nào ngờ câu hỏi ấy chạm đúng nỗi tự ái đang căng như dây đàn của cậu nhóc tập sự. Mũi Dính Bột đỏ mặt gắt lên bảo chuyện của Chảo Đồng Nhỏ không mượn ai thương hại. Cậu còn chê mấy món hấp cách thủy bên nhà cô bé chậm rì, nhạt nhẽo, chẳng giữ nổi chân một người thủy thủ nào. Kẹp Nơ mím chặt môi, quay phắt chiếc ô chạy thẳng về phía Căn Bếp Cửa Sổ Kính trong màn mưa xối xả.\n\nTiểu Hạt Dẻ khẽ rung đôi tai nâu đọng bụi mưa, rảo nhanh bốn bàn chân trắng bám theo bóng chiếc ô nhỏ vừa khuất sau khung kính sáng đèn vàng. Bốn mùa sóng gió của năm nền văn hóa bếp nơi thị trấn cảng đã thực sự bắt đầu từ chính chiều mưa hôm đó.",
+      "wordCount": 3097,
+      "isTextOnly": true,
       "sortOrder": 0,
       "status": "published",
       "publishedAt": "2026-11-27T14:55:00.000Z",
       "createdAt": "2026-11-01T12:30:00.000Z",
-      "updatedAt": "2026-12-10T11:37:14.394Z",
+      "updatedAt": "2026-12-15T17:21:54.184Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -13784,18 +13793,6 @@
       "updatedAt": "2026-12-10T11:05:47.665Z"
     },
     {
-      "id": "56eaba60-3d55-4327-b788-3030cc6a6988",
-      "episodeId": "ep-thd-00",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de-thich-an-vung/00_male_thien_tam_duc_48khz_3fd51f8b.mp3",
-      "durationSeconds": 731,
-      "fileSizeBytes": 6130239,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T11:37:14.394Z"
-    },
-    {
       "id": "e37af8e5-6278-43db-8792-f9dc39a3d313",
       "episodeId": "ep-thd-01",
       "voiceProfileId": "vp-male-tam-duc",
@@ -16610,6 +16607,10 @@
     {
       "url": "/audio/tieu-hat-de/07_THD_007_Thien_Tam_Duc_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-12T11:39:26.441Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de-thich-an-vung/00_male_thien_tam_duc_48khz_3fd51f8b.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:21:54.199Z"
     }
   ],
   "studioBindings": [
@@ -16728,7 +16729,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-10T11:39:26.327Z"
+      "lastUsedAt": "2026-12-15T17:21:54.107Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16994,6 +16995,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "43aab401-5033-49df-a381-eda275a98cd8",
+      "timestamp": "2026-12-15T17:21:54.184Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "00",
+      "episodeId": "ep-thd-00",
+      "title": "Lời mở đầu. Chiếc sọt mây sau hiên quán nhỏ · ︎ Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "50041be7-3b0a-41ee-95cc-42f7a6b850b6",
       "timestamp": "2026-12-15T17:19:58.506Z",
       "source": "cli",
@@ -17003,7 +17019,8 @@
       "title": "Thần Trụ Trời, Sơn Tinh – Thủy Tinh & Ký Ức Trị Thủy Muôn Đời Của Cư Dân Lúa Nước",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "77979b97-1ef8-441b-bdb1-344e722df1fc",
@@ -17627,19 +17644,6 @@
       "episodeCode": "04",
       "episodeId": "ep-thd-04",
       "title": "Tập 04: Canh cà chua trứng vân mây",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "9ebacecd-05a0-4965-a0e2-00316e8538fa",
-      "timestamp": "2026-12-10T11:38:30.843Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "03",
-      "episodeId": "ep-thd-03",
-      "title": "Tập 03: Trứng khuấy bơ mềm mịn",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
