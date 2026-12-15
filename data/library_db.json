@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:23:38.298Z",
+  "exportedAt": "2026-12-15T17:23:44.343Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7416,6 +7416,15 @@
       "coverUrl": "",
       "sortOrder": 2,
       "createdAt": "2026-12-15T17:23:05.034Z"
+    },
+    {
+      "id": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Bốn · Ngày bão khóa vịnh",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 3,
+      "createdAt": "2026-12-15T17:23:44.327Z"
     }
   ],
   "episodes": [
@@ -9294,20 +9303,20 @@
     {
       "id": "ep-thd-19",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "19",
-      "title": "Quesadilla phô mai",
-      "summary": "Một sợi dây màu vàng trắng mềm dẻo đang được kéo căng ra giữa hai miếng bánh nướng hình tam giác, dài tới hơn một gang tay mà vẫn lơ lửng trong không khí chứ nhất định không chịu đứt.",
+      "title": "Tập 19. Căn hầm củ mở cửa giữa ngày biển động · ︎ Súp khoai tây sữa ấm",
+      "summary": "Sau đêm ba hồi chuông đồng từ đỉnh hải đăng gióng vang báo bão, buổi sáng đầu đông mở ra bằng những đợt sóng bạc đầu đập ầm ầm vào bờ kè đá ngoài vịnh biển.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de/19/cover.jpg",
-      "contentMarkdown": "Một sợi dây màu vàng trắng mềm dẻo đang được kéo căng ra giữa hai miếng bánh nướng hình tam giác, dài tới hơn một gang tay mà vẫn lơ lửng trong không khí chứ nhất định không chịu đứt.\n\nNgồi sóng đôi trên bậc gỗ thấp dưới khung cửa sổ căn nhà hiên gỗ ngay ngã tư rợp giàn hoa giấy nối phố cổ ra biển, cả Tiểu Hạt Dẻ lẫn Mướp Cụt cùng nghiêng đầu sang trái y hệt nhau. Chiếc đuôi mướp xám bẩm sinh ngắn cụt chỉ còn một mẩu của cậu bạn đường phố vẫn ngoắc nhanh như mọi lần đánh hơi thấy món ngon.\n\n— Cái gì thế kia? — Mướp Cụt mở to đôi mắt xanh lá, mẩu đuôi cụt ngoắc nhẹ một cái trên mặt bậc gỗ ấm nắng trưa. — Dây câu cá thì không có mùi sữa nướng, mà sợi mì thì làm gì có chuyện kéo dài mãi từ đĩa lên tận miệng thế được?\n\n— Không phải dây câu đâu — Tiểu Hạt Dẻ khẽ nhích chiếc tai trái hơi cụp, chóp mũi hồng hít nhẹ luồng hơi ấm vừa bay qua bậu cửa. — Đó là thứ phô mai khi gặp chảo nóng đấy. Nhưng nhìn cái kiểu kéo sợi của nó cũng kỳ lạ thật.\n\nBên trong khung cửa sổ màu gạch nung là căn bếp tràn nắng trưa của hai chú cháu mới dọn về đầu Dốc Phố: Chú Diego Chảo Gang và Cô bé Maya Mũ Cói. Chú Diego chỉ tin dùng đúng chiếc chảo gang đen nặng tay giữ nhiệt đều để áp chảo vỏ bánh giòn rụm không cần dầu. Còn cô bé mười hai tuổi luôn đội chiếc mũ cói rộng vành che nắng ngõ hoa giấy mỗi lúc ra vườn hái bắp nếp. Miếng bánh tam giác kéo sợi vừa rồi là chiếc bánh mẫu chú Diego nướng trước để Maya tự tay làm chiếc thứ hai.\n\nThấy hai cái đầu mèo một nâu hạt dẻ một mướp xám đang nhô lên sát song cửa sổ gỗ, bốn con mắt dán chặt vào sợi phô mai kéo dài trên tay mình, cô bé Maya bật cười khúc khích:\n\n— Chú Diego nhìn kìa, Hạt Dẻ với Mướp Cụt đang tròn mắt xem sợi phô mai của món bánh Quesadilla kìa!\n\n— Trong tiếng quê mình ở Mexico, Queso nghĩa là phô mai, còn Quesadilla chính là chiếc bánh vỏ mỏng kẹp đầy phô mai nướng trên chảo nóng — chú Diego mỉm cười. Chú chỉ tay về phía chiếc hộp thiếc đựng hạt mèo khô đặt sẵn trên kệ cửa. — Cháu mang phần hạt mèo ra chiếc đĩa gốm dưới gốc hoa giấy ngoài hiên cho hai vị khách đi tuần buổi trưa đi. Sau đó nhớ quay vào vòi nước chà xà phòng rửa sạch hai bàn tay trước khi làm chiếc bánh của cháu nhé.\n\nMaya vui vẻ bưng chiếc đĩa gốm có hai vốc hạt mèo khô thơm mùi cá biển bước ra hiên, đặt xuống góc bậc thềm gạch mát dưới bóng giàn hoa giấy cách khung cửa sổ hai bước chân. Cô bé khẽ cúi xuống vỗ nhẹ lên lưng Tiểu Hạt Dẻ và Mướp Cụt một cái rồi mới chạy vào bồn rửa chà bọt xà phòng trắng xóa khắp hai bàn tay và lau thật khô.\n\nHai con mèo nhảy êm xuống bậc thềm gạch, cúi đầu nhai từng viên hạt giòn rụm dưới bóng nắng trưa. Ăn xong, chúng lại nhảy phóc lên bậc gỗ thấp dưới bậu cửa sổ để xem cô bé mười hai tuổi làm cách nào mà nhốt được những sợi dây co giãn kia vào trong hai lớp bánh mỏng.\n\nTrên mặt bàn gỗ sạch, Maya lấy ra một chiếc vỏ bánh tortilla bột mì tròn mỏng to bằng chiếc đĩa ăn cơm. Bên cạnh là chiếc bát sứ đựng đầy phô mai mozzarella bào nhỏ màu trắng ngà. Đặt kế bên còn có chén hạt bắp ngọt luộc chín vàng và nhúm ớt chuông đỏ thái hạt lựu được chú Diego đảo sơ trên chảo nóng cho bay hết hơi nước.\n\n— Trước khi rải nhân lên bánh, cháu nhớ kiểm tra xem hạt bắp ngọt với ớt chuông đã được thấm thật khô ráo chưa nhé — chú Diego nhắc khi Maya cầm tờ giấy thấm bếp ấn nhẹ lên chén hạt bắp. — Nếu rau củ còn đọng nước ướt, lúc nướng trên chảo hơi nước chảy ra sẽ làm vỏ bánh bị ỉu mềm chứ không giòn rụm được.\n\nMaya gật đầu, định rải hạt bắp và ớt chuông kín khắp cả mặt chiếc vỏ bánh tròn rồi mới rắc phô mai lên trên và lấy một chiếc vỏ bánh tròn khác úp chồng lên. Nhưng chú Diego đã xua tay cười:\n\n— Đừng làm bánh hai tấm chồng lên nhau thế, lúc lật trên chảo nóng cả nhân lẫn phô mai dễ rơi tung tóe lắm. Cháu chỉ rải nhân lên đúng một bên nửa hình mặt trăng khuyết của lá bánh thôi, lát nữa mình gập đôi nửa kia sang là gọn gàng nhất. Mà nhớ quy tắc lớp keo phô mai nhé: phải có một lớp phô mai ở dưới cùng, tới hạt bắp với ớt chuông ở giữa, rồi lại phủ thêm một lớp phô mai nữa lên trên cùng.\n\nTừ trên bậc gỗ cửa sổ, Tiểu Hạt Dẻ vểnh tai nghe chữ *\"lớp keo\"*. Thì ra thứ sợi dài ngoằng lúc nãy được dùng làm hồ dán để dính chặt hai mặt vỏ bánh lại với nhau.\n\nMaya làm đúng như lời chú dặn. Cô bé rắc một nửa bát con phô mai mozzarella bào sợi lên một bên nửa hình bán nguyệt của lá bánh tròn. Cẩn thận chừa lại một đường viền nhỏ quanh mép bánh để lát nữa phô mai tan chảy không bị tràn ra đáy chảo. Tiếp đó cô bé rải đều những hạt bắp ngọt vàng tươi và ớt chuông đỏ lên trên lớp phô mai thứ nhất. Sau đó phủ nốt nửa bát phô mai bào còn lại lên trên mặt nhân trước khi gập đôi lá bánh lại thành hình nửa vầng trăng khuyết.\n\nChú Diego đặt chiếc chảo gang đen đáy phẳng nặng tay có mặt chảo trơn bóng và khô ráo lên bếp ở mức lửa nhỏ, không hề đổ một giọt dầu mỡ nào.\n\n— Vì trong phô mai đã có sẵn chất béo tự nhiên rồi nên mình chỉ cần áp chảo khô trên lửa nhỏ thế này thôi — chú Diego giải thích khi Maya nhẹ tay đặt chiếc bánh bán nguyệt vào lòng chảo ấm. — Lửa nhỏ giúp chiếc vỏ bánh bên ngoài chín vàng giòn từ từ, vừa kịp lúc hơi nóng truyền vào giữa làm các sợi đạm trong phô mai mozzarella mềm ra và nối lại với nhau thành mạng kéo sợi. Nếu vặn lửa lớn quá, vỏ bánh ngoài cháy đen mà phô mai bên trong vẫn còn lạnh cứng.\n\nMột mùi bột mì nướng khô thơm nức quyện với mùi phô mai chảy béo ngậy và mùi bắp ngọt ấm áp lập tức tỏa ra từ chiếc chảo phẳng. Hai cái mũi mèo ngoài bậu cửa sổ khẽ nhích nhẹ: mùi bánh nướng khô nghe rất êm, nhưng độ béo mặn đậm đặc của phô mai bò thì hai con mèo chỉ xin phép đứng ngoài thưởng lãm bằng mắt.\n\nSau hai phút trên lửa nhỏ, mặt bánh phía dưới đã điểm những đốm vàng nâu giòn rụm và lớp phô mai ở mép bánh bắt đầu sủi nhẹ, chảy mềm ra ôm chặt lấy những hạt bắp vàng. Dưới sự quan sát của chú Diego, Maya cầm chiếc phới dẹt bản rộng ấn nhẹ lên lưng bánh cho lớp phô mai bên trong dính khít hai mặt vỏ bánh lại với nhau. Sau đó cô bé gọn gàng lật chiếc bánh hình bán nguyệt sang mặt kia.\n\nÁp chảo lửa nhỏ thêm hai phút nữa cho mặt còn lại vàng giòn đều và toàn bộ phần phô mai ở tận giữa ruột bánh tan chảy nóng hổi hoàn toàn. Chú Diego mới tắt bếp, nhấc chiếc bánh Quesadilla ra chiếc thớt gỗ sạch.\n\nĐợi đúng một phút cho vỏ bánh dịu bớt hơi nóng bỏng tay, chú Diego dùng con dao lớn ấn dứt khoát hai đường, chia chiếc bánh hình nửa vầng trăng thành ba miếng hình tam giác đều nhau.\n\nMaya cầm một miếng bánh tam giác ấm nóng nhấc nhẹ lên khỏi mặt thớt. Ngay lập tức, từ giữa hai lớp vỏ bánh nướng giòn, hàng chục sợi phô mai vàng trắng mềm mượt lại kéo dài ra theo tay cô bé. Những sợi dẻo ấy ôm chặt lấy các hạt bắp vàng và mẩu ớt chuông đỏ bên trong. Maya thổi nhẹ rồi cắn một miếng. Tiếng vỏ bánh áp chảo khô kêu rộp giòn tan vang lên rõ mồn một:\n\n— Vỏ bánh giòn rụm mà khô ráo sạch tay chú Diego ơi! — Maya thích thú nhai rồi kéo nhẹ sợi phô mai mềm dẻo. — Bên trong phô mai mozzarella tan chảy béo ngậy kéo sợi dài ơi là dài, quyện với hạt bắp ngọt giòn sần sật và ớt chuông thơm dịu, chẳng bị rơi một hạt nhân nào ra ngoài cả!\n\nNgoài bậc gỗ cửa sổ, Mướp Cụt nhìn sợi phô mai vừa co lại vào trong miếng bánh trên tay cô bé, khẽ gật đầu tâm đắc với Tiểu Hạt Dẻ:\n\n— Công nhận thứ keo dán bằng sữa bò này của con người dính chắc thật.\n\nTiểu Hạt Dẻ khép hờ đôi mắt xanh xám, đưa lưỡi liếm lại bàn chân trước dưới nắng trưa. Nó lặng lẽ găm lại cách người ta làm chiếc bánh nửa vầng trăng có lớp keo kéo sợi vào cuốn sổ tay mùi hương trong đầu. Muốn làm món bánh Quesadilla phô mai giòn rụm không bị ỉu thì hạt bắp ngọt luộc chín và ớt chuông thái hạt lựu nhỏ xào sơ phải được thấm thật khô ráo trước khi kẹp vào bánh. Trải lá bánh tortilla tròn ra đĩa sạch, chỉ rải nhân lên một bên nửa hình bán nguyệt của lá bánh và chừa đường viền nhỏ quanh mép để phô mai chảy ra không tràn xuống chảo. Phải rắc một lớp phô mai mozzarella bào ở dưới cùng, rải bắp ngọt với ớt chuông ở giữa rồi phủ thêm lớp phô mai lên trên để làm keo dính hai mặt khi gập đôi lại. Sau đó đặt chiếc bánh nửa vầng trăng lên chảo gang đen khô ráo không dầu ở lửa nhỏ, áp chảo mỗi mặt chừng hai phút cho vỏ điểm vàng nâu và phô mai tan chảy hẳn mới dùng phới ấn nhẹ. Cuối cùng lật mặt rồi lấy ra cắt thành ba miếng tam giác.\n\nMột cơn gió trưa từ phía biển thổi qua ngõ hoa giấy, cuốn theo một cánh hoa giấy khô màu hồng thẫm lăn tròn lộc cộc trên bậc thềm gạch mát. Mướp Cụt lập tức bật dậy phóng theo cánh hoa khô, còn Tiểu Hạt Dẻ cũng nhảy êm khỏi bậc gỗ cửa sổ, nối gót người bạn đường phố về phía bóng râm dưới giàn hoa cuối ngõ.",
-      "wordCount": 1903,
-      "isTextOnly": false,
+      "contentMarkdown": "# Tập 19. Căn hầm củ mở cửa giữa ngày biển động · ︎ Súp khoai tây sữa ấm\n\nSau đêm ba hồi chuông đồng từ đỉnh hải đăng gióng vang báo bão, buổi sáng đầu đông mở ra bằng những đợt sóng bạc đầu đập ầm ầm vào bờ kè đá ngoài vịnh biển.\n\nTừ ô cửa sổ tròn trên căn gác xép nhìn xuống, Tiểu Hạt Dẻ không còn thấy một cánh buồm đánh cá hay chuyến phà chở rau tươi nào ngoài luồng nước xám đục. Toàn bộ tàu thuyền đều đã neo chặt vào trụ sắt tránh gió bấc, còn mặt đường đá dọc Phố Kênh loang loáng nước mưa lạnh buốt. Từ phía đầu cầu Bắc vọng lại tiếng mấy chú thợ gia cố kè đá đang đứng co ro dưới mái hiên than phiền với nhau. Họ bảo Trạm Đồ Hộp Tốc Hành vừa lấy cớ bão biển đứt đường tiếp tế để tăng giá mọi hộp súp hâm sẵn lên gấp rưỡi, khiến cả toán thợ đành quay đi với chiếc bụng đói.\n\nTiểu Hạt Dẻ rùng bộ lông nâu hạt dẻ rồi men theo cầu thang gỗ kín gió bước xuống gian bếp ấm của quán Chảo Đồng Nhỏ.\n\nDưới sàn bếp sáng nay, cánh cửa gỗ dẫn xuống hầm trữ củ khô vừa được bác Gầy Nhom mở hé. Mũi Dính Bột khệ nệ bê lên một sọt gỗ đầy những củ khoai tây vàng ruột bở phủ lớp đất khô sạch sẽ được bác dự trữ từ cuối mùa thu, nhưng gương mặt cậu nhóc vẫn đầy vẻ lo âu.\n\n— Ngoài bến mới người ta tăng giá súp hộp lên cao ngất rồi bác ơi — cậu nhóc đặt sọt khoai xuống cạnh kệ gỗ. — Sáng nay trời rét căm căm thế này, các chú thợ đắp bao cát chắn sóng ngoài cầu kênh chỉ mong có bát súp nóng cầm hơi. Nhưng làm súp kem kiểu nhà hàng Pháp vừa tốn kem béo đắt tiền, vừa phải quay máy xay lưỡi dao từng mẻ nhỏ thì làm sao nấu kịp nồi lớn giá rẻ giúp mọi người hả bác?\n\nBác Gầy Nhom khép nắp hầm củ lại, tấm lưng cao gầy thẳng tắp cúi xuống chọn ra những củ khoai tây chắc nịch không một mầm nhỏ hay vệt vỏ xanh.\n\n— Ai bảo với cháu súp khoai tây truyền thống của nước Pháp sinh ra từ những bình kem đắt đỏ nào? Hơn hai trăm năm trước ở nước Pháp, mùa đông mất mùa từng làm lúa mì khan hiếm. Khi ấy chính những nồi súp khoai tây dằm tay nấu cùng chút sữa ấm giản dị đã cứu ấm bao xóm thợ nghèo qua mùa tuyết giá đấy cháu ạ. Hôm nay quán mình nấu một nồi lớn bán đúng giá gốc ngày thường để ai ghé vào cũng có bát súp nóng ấm bụng.\n\nĐôi mắt nâu của Mũi Dính Bột lập tức sáng bừng lên. Hai bác cháu ra bồn chà xà phòng rửa sạch tay rồi gọt sạch vỏ và khoét kỹ từng mắt khoai. Vì củ khoai tây sống vừa tròn vừa cứng rất dễ trượt dao, bác Gầy Nhom trực tiếp dùng dao lớn cắt đôi từng củ khoai để tạo mặt phẳng nằm úp vững chãi trên thớt. Sau đó bác mới hướng dẫn cậu cháu thái thành những khối vuông nhỏ đều nhau cỡ đốt ngón tay cho khoai mau chín bở.\n\nTrước khi bắc chiếc nồi đáy dày lớn lên bếp, bác Gầy Nhom đặt một chiếc quánh con sang bếp phụ. Bác luộc chín kỹ một dải thịt ức gà nạc dự trữ trong tủ mát cùng hai miếng khoai tây nhỏ trong nước lọc tinh sạch không muối không bơ để lát nữa dằm ấm trên đĩa sứ xanh rêu cho Tiểu Hạt Dẻ.\n\nỞ chiếc nồi chính, thấy Mũi Dính Bột định vặn lửa lớn đun bơ sôi réo để xào hành tây cho nhanh vàng, bác Gầy Nhom đặt tay hạ ngay núm bếp xuống mức lửa nhỏ êm.\n\n— Nấu súp khoai tây trắng mịn mà cháu thúc lửa làm hành tây cháy nâu là cả nồi súp sẽ xỉn màu và hăng đắng ngay. Mình chỉ đun tan miếng bơ lạt trên lửa nhỏ, đảo hành tây băm chừng hai phút cho sợi hành chuyển trong rồi chế nước ấm ngập khoai ninh lửa nhỏ mười lăm phút là vừa đẹp.\n\nLàn hơi hành tây gặp bơ ấm vừa bay lên khiến Tiểu Hạt Dẻ đang ngồi trên chiếc ghế bành góc phòng liền nhăn chóp mũi hồng. Con mèo xoay người lùi sát vào mép tựa ghế gần cửa sổ, nhưng đôi tai vẫn nghe rõ tiếng những viên khoai tây vuông nhỏ được trút vào đảo cùng nhúm muối tinh cho lớp bơ thơm áo đều bên ngoài.\n\nBác Gầy Nhom chế nước ấm ngập mặt khoai, đậy nắp đun sôi rồi hạ xuống ngọn lửa nhỏ ninh êm ả. Chẳng bao lâu sau, hương khoai tây bở chín quyện bơ lạt bắt đầu tỏa ra dày ấm, xua tan hẳn cái lạnh ẩm của cơn bão biển đang rít ngoài song cửa kính.\n\nThấy miếng khoai trong nồi vừa chạm đầu nĩa đã tơi mềm thấu tận lõi, Mũi Dính Bột toan với tay lên kệ lấy chiếc máy xay cầm tay có lưỡi dao sắc định cắm thẳng vào nồi nước đang nóng bỏng. Bác Gầy Nhom lắc đầu ngăn lại, trao cho cậu chiếc dụng cụ dằm khoai bằng tay cán dài chắc chắn.\n\n— Đưa máy xay lưỡi dao xoay tốc độ cao vào nồi súp đang nóng rực vừa nguy hiểm vì dễ bắn súp bỏng mặt, vừa đánh vỡ nát tinh bột làm nồi súp hóa thành hồ keo dính quánh đấy. Cháu tắt tạm ngọn lửa đi rồi dùng bàn dằm tay ấn đều ngay trong nồi nước ninh ấm này xem.\n\nMũi Dính Bột tắt bếp, giữ chắc quai nồi bằng khăn dày rồi ấn đều dụng cụ dằm tay xuống lớp khoai chín bở. Chẳng tốn bao nhiêu sức, những khối khoai vuông nhỏ tự tan nhuyễn hòa vào làn nước ninh ngọt dịu thành một nền súp đặc sánh mượt mà. Trong làn súp mịn vẫn điểm xuyết vài hạt khoai mềm tơi nhỏ xíu rất vui miệng mà không hề bị quánh keo.\n\n— Bây giờ cháu rót từ từ ca sữa tươi không đường vào nồi và bật lại mức lửa nhỏ nhất nhé — bác Gầy Nhom đứng sát bên cạnh canh chừng mặt nồi. — Quy tắc cuối cùng là sau khi đã hòa sữa tươi, mình chỉ khuấy đều tay hai ba phút cho nồi súp nóng thấu bốc khói êm chứ tuyệt đối không bao giờ đun sôi sùng sục! Đun sôi bùng lên là sữa tươi bị tách váng lợn cợn mất hẳn độ béo mượt ngay.\n\nDưới nhịp khuấy êm trên ngọn lửa nhỏ nhất của cậu phụ bếp, cả nồi súp chuyển sang sắc kem vàng nhạt mịn như lụa ấm, tỏa hương bơ sữa quyện khoai tây bùi ngọt ra tận thềm hiên mưa gió.\n\nMũi Dính Bột cầm viên phấn trắng viết mấy nét chữ ngay ngắn lên tấm bảng gỗ treo sau ô kính cửa chính, miệng đọc to đầy hào hứng:\n\n— Súp khoai tây sữa nóng hổi bán đúng giá ngày thường đây ạ!\n\nTừ góc ghế bành nhìn lên, Tiểu Hạt Dẻ chỉ thấy những vệt phấn trắng nổi bật trên nền gỗ sẫm. Chỉ một lát sau, năm chú thợ gia cố kè đá khoác áo mưa ướt sũng đã đẩy cửa bước vào trong tiếng chuông đồng ngân vang. Bác Gầy Nhom dọn kèm rổ bánh mì khô dự trữ và múc từng bát súp sâu lòng bốc khói đặt lên bàn, ân cần hỏi khách:\n\n— Trong nhóm mình có chú nào dị ứng đạm sữa bò hay không quen uống sữa tươi không? Bếp tôi có nấu riêng một nồi khoai dằm dầu ô-liu với nước dùng gà thanh cho người kiêng sữa để ai cũng ăn no giữ ấm được suốt ca trực ngoài gió biển.\n\n— Bát súp đặc mịn thơm mùi khoai thật với sữa ấm thế này húp tới đâu tỉnh người tới đó, quý gấp mười lần mấy hộp súp loãng toẹt lại còn tăng giá cắt cổ ngoài bến Bắc ông chủ ơi! — bác đội trưởng đội kè đá xoa hai bàn tay ấm sực quanh thành bát sứ, gật gù cảm kích.\n\nDưới góc sàn khô ráo cạnh ghế bành, Tiểu Hạt Dẻ khoan thai ăn sạch phần ức gà luộc xé mềm trộn chút khoai tây chín bở ấm dịu không muối không sữa trên chiếc đĩa sứ xanh rêu. Vừa lúc con mèo chải xong hàng ria trắng khi chiều mưa bão sập tối sớm, Kẹp Nơ trùm áo mưa ướt đẫm vội vã đẩy cửa bước vào. Cô bé lo lắng báo tin bà Cuộn Len bị nhiễm lạnh phát sốt bên nhà, trong khi nồi thịt kho dự trữ ngày bão vẫn còn dang dở chưa ai canh bếp. Nhìn Mũi Dính Bột lập tức khoác tấm áo vải dầu dày bác Gầy Nhom trao cho để sang phụ bạn, Tiểu Hạt Dẻ khẽ duỗi bốn bàn chân trắng rồi lặng lẽ bước ra hiên đá chuẩn bị đi cùng cậu nhóc.",
+      "wordCount": 1584,
+      "isTextOnly": true,
       "sortOrder": 19,
       "status": "published",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "createdAt": "2026-11-10T13:00:00.000Z",
-      "updatedAt": "2026-11-27T14:55:00.000Z",
+      "updatedAt": "2026-12-15T17:23:44.327Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -12646,18 +12655,6 @@
     }
   ],
   "audioTracks": [
-    {
-      "id": "trk-thd-19-male",
-      "episodeId": "ep-thd-19",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de/19_THD_019_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 631,
-      "fileSizeBytes": 5631568,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-11-27T14:14:14.000Z"
-    },
     {
       "id": "trk-thd-20-male",
       "episodeId": "ep-thd-20",
@@ -16485,6 +16482,10 @@
     {
       "url": "/audio/tieu-hat-de/18_THD_018_Thien_Tam_Duc_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-17T17:23:38.297Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de/19_THD_019_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:23:44.343Z"
     }
   ],
   "studioBindings": [
@@ -16603,7 +16604,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:23:38.228Z"
+      "lastUsedAt": "2026-12-15T17:23:44.274Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16869,6 +16870,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "8fd253e5-7ea5-4640-8910-0ee7b3e7794f",
+      "timestamp": "2026-12-15T17:23:44.327Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "19",
+      "episodeId": "ep-thd-19",
+      "title": "Tập 19. Căn hầm củ mở cửa giữa ngày biển động · ︎ Súp khoai tây sữa ấm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "63744a3e-fb62-451c-93a4-cae37276b80a",
       "timestamp": "2026-12-15T17:23:38.282Z",
       "source": "cli",
@@ -16881,7 +16897,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "2ab28e9b-9401-4abe-9656-a7d0faa5dea4",
@@ -17560,19 +17577,6 @@
       "episodeCode": "02",
       "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
       "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "02df2d8c-68de-4f2a-a8ea-970a1e1248b8",
-      "timestamp": "2026-12-15T14:49:45.964Z",
-      "source": "cli",
-      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
-      "episodeCode": "01",
-      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
-      "title": "Điều Gì Làm Nên Một Tình Bạn Khiến Ta Thấy Nhẹ Nhõm Khi Ở Cạnh Nhau?",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
