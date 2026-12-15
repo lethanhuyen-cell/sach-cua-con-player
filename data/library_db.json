@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:22:18.177Z",
+  "exportedAt": "2026-12-15T17:22:23.959Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7398,6 +7398,15 @@
       "coverUrl": "",
       "sortOrder": 0,
       "createdAt": "2026-12-15T17:21:54.184Z"
+    },
+    {
+      "id": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Hai · Ca sáng bến tàu",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-15T17:22:23.943Z"
     }
   ],
   "episodes": [
@@ -8544,20 +8553,20 @@
     {
       "id": "ep-thd-05",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "05",
-      "title": "Tập 05: Trứng đúc rau củ vườn",
-      "summary": "Giọng nói rành rọt của Kính Tròn vang lên cùng làn gió biển mằn mặn thổi lay mấy khóm húng quế ngoài hiên gỗ, khi cô bé vừa bưng chiếc giỏ mây đầy ắp từ Khu Vườn Thảo Mộc bước lên bậc thềm nắng trưa.",
+      "title": "Tập 05. Làn hương gừng nướng lúc sương chưa tan · ︎ Phở gà ta nước trong",
+      "summary": "Trời còn chưa rạng hẳn trên mặt vịnh, những ngọn đèn bão ngoài đầu cầu tàu vẫn còn lấp loáng trong màn sương thu lành lạnh. Trên căn gác xép, Tiểu Hạt Dẻ đã thức giấc vì tiếng bước chân ủng cao su nện rầm rập dọc...",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de/05/cover.jpg",
-      "contentMarkdown": "# Tập 05: Trứng đúc rau củ vườn\n\n— Bữa trưa thứ Bảy của hai bố con mình thống nhất thế này bố nhé. Rau củ mới hái ngoài vườn cùng nấm trong tủ mát hôm nay đều góp mặt chung trong một chiếc chảo thôi.\n\nGiọng nói rành rọt của Kính Tròn vang lên cùng làn gió biển mằn mặn thổi lay mấy khóm húng quế ngoài hiên gỗ, khi cô bé vừa bưng chiếc giỏ mây đầy ắp từ Khu Vườn Thảo Mộc bước lên bậc thềm nắng trưa.\n\nNằm duỗi trên băng ghế gỗ kê sát cửa sổ nhà bác Tay Gấu, Tiểu Hạt Dẻ mở hé đôi mắt xanh xám. Mặt ván gỗ sồi được nắng biển sưởi ấm dưới bốn đệm thịt, quyện hương lá hương thảo ngai ngái ấm áp cùng tiếng hải âu ngoài cột buồm và tiếng dao thớt lách cách trong bếp. Đó quả là một chỗ nghỉ trưa khó lòng chê trách, bởi hễ thấy hai bố con đặt giỏ rau vườn lên bàn sơ chế là con mèo biết sắp có một mẻ bánh thơm lành.\n\n— Đã mở hội nấu nướng thì phải mời một người khách thật sành ăn chứ con gái.\n\nBác Tay Gấu bước ra từ kệ lọ thủy tinh nắp gỗ, bàn tay lớn chậm rãi phủi nhẹ chiếc tạp dề vải thô.\n\n— Con đã chọn sẵn giám khảo từ lúc bước qua hiên rồi bố ạ — cô bé chỉ tay về phía băng ghế ngập nắng.\n\nTrên băng ghế, Tiểu Hạt Dẻ thu gọn hai chân trắng dưới yếm lông trắng muốt, ngẩng cao cằm giữ vẻ mặt bình thản như chỉ tình cờ ghé ngang xem hướng gió cầu cảng. Thực ra ngay từ lúc giỏ mây chạm bàn, chiếc mũi hồng của nó đã kín đáo đánh hơi xem có con tôm biển nào lẫn dưới đám lá xanh không; Kính Tròn bước tới gãi nhẹ dưới cằm mèo làm cổ họng nó ngân tiếng rừ trầm êm ái rồi cô bé ra bồn rửa xà phòng sạch hai tay.\n\n— Hạt Dẻ chịu ngồi xem món bánh trứng đúc Frittata rồi bố ạ — cô bé vừa lau khô tay bằng khăn vải vừa khoe.\n\n— Những năm bố còn theo tàu qua vùng Địa Trung Hải, các đầu bếp người Ý rất chuộng món Frittata này — bác Tay Gấu mỉm cười trầm ấm, đặt khay trứng gà lên bàn. — Bao nhiêu rau củ tươi đều đúc chung thành một ổ bánh vàng ấm. Chỉ cần người nấu biết rút bớt nước ẩn trong rau và nấm từ trước là bánh sẽ ngon.\n\nTừ băng ghế, Tiểu Hạt Dẻ ngắm nửa quả ớt chuông đỏ mọng cạnh củ cà rốt cam tươi, kế bên có chén hạt đậu Hà Lan luộc chín, mấy tai nấm mỡ trắng tròn và bốn quả trứng gà vỏ nâu. Kính Tròn đập từng quả trứng ra bát con để kiểm tra vỏ rồi mới trút vào tô lớn, rửa sạch tay xong mới cầm phới lồng đánh đều.\n\nTrước khi pha sữa, phô mai hay gia vị vào tô lớn, bác Tay Gấu đẩy một chiếc chén sứ nhỏ lại gần con gái. Kính Tròn hiểu ý, múc riêng hai muỗng trứng đánh nguyên chất pha vài giọt nước lọc sang chén sứ, tỉ mỉ bóc lớp vỏ lụa mỏng của ba hạt đậu Hà Lan xanh luộc mềm rồi thả điểm vào chén trứng riêng của con mèo. Xong phần khách quý, cô bé mới pha sữa tươi, nhúm muối nhỏ và chút tiêu xay vào tô chính làm chóp đuôi Tiểu Hạt Dẻ gõ hai nhịp hài lòng.\n\nBên thớt sạch, bác Tay Gấu cầm dao thái củ cà rốt cứng thành những lát mỏng để con gái cắt hạt lựu nhỏ cỡ hạt bắp non cho mau chín, tiếp theo là nửa quả ớt chuông đỏ cũng được thái vuông vắn đều tay. Tới phần nấm mỡ, cô bé rút hai tờ khăn giấy sạch thấm ẩm thay vì đem xả dưới vòi nước:\n\n— Con nhớ lời bố dặn rồi, thân nấm mỡ xốp như miếng bọt biển nên chỉ lau sạch bụi bằng khăn ẩm thôi. Đem ngâm rửa dưới vòi là nấm hút đầy nước, lát đúc bánh sẽ bị ướt đáy ngay.\n\n— Con nhớ kỹ lắm — bác Tay Gấu gật đầu, nhìn con gái thái nấm thành từng lát mỏng đều đặn. — Chảo bánh hôm nay có trứng, chút phô mai ngậy tự nhiên để bớt muối cùng nhiều rau củ nên rất hợp làm bữa trưa đủ chất. Ớt chuông tươi ăn kèm rau xanh còn giúp cơ thể hấp thu chất sắt từ bữa ăn tốt hơn nữa đấy. Khi ăn buổi tối mình giảm bớt phô mai cho nhẹ bụng, còn mời bạn thì nhớ hỏi trước xem ai dị ứng trứng hay đạm sữa bò để bỏ hẳn sữa và phô mai ra con nhé.\n\n— Nhưng bố này, sách ở thư viện viết rằng món Frittata thường được đút vào lò nướng cho chín mặt trên — cô bé nghiêng đầu nhìn chiếc chảo trên kệ. — Bếp nhà mình chỉ dùng chảo trên kiềng lửa thì mặt bánh chín bằng cách nào bố?\n\n— Câu trả lời nằm ở chiếc nắp kính đậy khít này đây con — bác Tay Gấu đặt chiếc chảo chống dính lên bếp lửa vừa, xoay gọn cán chảo vào trong. — Khi mình hạ lửa thật nhỏ và đậy kín nắp, hơi nóng sẽ quẩn đều dưới vòm kính, làm chín mặt bánh chẳng kém lò nướng đâu. Nhưng trước lúc đổ trứng, hai bố con mình phải xào cho rau và nấm bốc hơi hết nước thừa đã.\n\nTừ băng ghế, Tiểu Hạt Dẻ vểnh tai nghe tiếng động trên mặt chảo. Bác Tay Gấu rót một làn dầu ăn mỏng, trút cà rốt vào đảo trước một lúc cho mềm cạnh rồi mới cho ớt chuông đỏ và nấm mỡ vào xào tiếp. Tiếng hơi nước thoát ra lúc đầu reo lách tách rộn rã, sau dịu dần rồi lắng êm hẳn khi từng lát nấm se mặt, ráo khô và dậy lên mùi thơm ngọt của rau củ áp chảo.\n\n— Nếu trộn rau sống đổ thẳng vào trứng, gặp nóng rau mới tiết nước ra — bác Tay Gấu vừa giải thích vừa dàn phẳng lớp rau củ khắp đáy chảo. — Lúc ấy đáy bánh sẽ nhão ướt mà phần giữa lại rất lâu chín.\n\nTrước khi đúc ổ bánh lớn, bác Tay Gấu bắc chiếc chảo nhỏ riêng lên kiềng lửa êm bên cạnh, trút chén trứng điểm ba hạt đậu Hà Lan xanh bóc vỏ vào áp chín kỹ hai mặt thành chiếc bánh trứng tròn cỡ lòng bàn tay rồi gắp ngay ra đĩa sứ trắng để nguội trên kệ mát.\n\nQuay lại chảo chính, bác vặn bếp xuống ngọn lửa nhỏ nhất để Kính Tròn rưới tô trứng sữa phủ đều khắp lớp rau củ ráo nước, nghiêng nhẹ cho trứng len kín kẽ rau rồi rắc một lớp phô mai bào lên mặt, trước khi đậy khít chiếc nắp kính trong suốt và xoay nút hẹn giờ cạnh bếp.\n\nMột lát sau, Tiểu Hạt Dẻ đã đặt hai chân trắng lên bệ cửa sổ để ngóng sang. Dưới vòm kính mờ hơi trắng, lớp trứng vàng dần phồng đều ôm lấy rau củ và phô mai chảy sánh, tỏa làn hương rau củ vườn ngọt dịu quyện mùi trứng chín lan trong nắng trưa cầu cảng làm đôi mi mèo trĩu xuống. Vòm nắp kính tròn khẽ gợi lên dáng lò đá ven bờ biển xa nơi những ổ bánh vàng ấm tỏa hương thảo mộc theo gió khơi.\n\nReng.\n\nTiếng chuông hẹn giờ vang lên trong trẻo làm đôi tai mèo dựng thẳng, trả lại căn bếp nhà gỗ ven Cầu Cảng ngập nắng trưa.\n\nBác Tay Gấu đứng chếch sang bên, mở nghiêng nắp kính ra xa để hơi nước không nhỏ giọt xuống mặt bánh. Kính Tròn kiễng chân nhìn vào lòng chảo, mắt sáng lên khi thấy mặt trứng phồng mịn óng ánh sắc phô mai điểm những hạt rau củ tươi tắn.\n\n— Mặt bánh chín ráo và phồng đều chẳng khác gì nướng trong lò thật bố ơi — cô bé vui vẻ nói làm bác Tay Gấu mỉm cười ấm áp.\n\nBác cầm que tăm gỗ sạch xiên vào chính giữa chỗ bánh dày nhất; đầu tăm rút lên khô ráo hoàn toàn, chứng tỏ ổ trứng đã chín đặc từ đáy lên mặt. Bác tắt bếp chờ bánh dịu nóng ít phút, rồi dùng phới dẹt trượt ổ bánh vàng óng phả hơi trắng ra đĩa lớn và cắt thành sáu miếng tam giác gọn gàng.\n\nLúc này chiếc bánh trứng tròn cỡ lòng bàn tay của mèo cũng vừa nguội ấm, được bác Tay Gấu bưng đĩa sứ trắng đặt ra bậc hiên gỗ râm mát cạnh luống húng quế ngay sau khung cửa sổ.\n\nHương trứng đúc thuần khiết điểm đậu Hà Lan bùi ngọt vừa chạm ria, Tiểu Hạt Dẻ đã đứng dậy rời băng ghế gỗ, nhảy êm qua bậu cửa ra hiên. Chiếc bánh nhỏ còn ấm vừa miệng, lớp ngoài se nhẹ mà bên trong mềm ẩm, mỗi lần nhai trúng hạt đậu Hà Lan bóc vỏ chín bùi lại tứa ra chút vị ngọt mát, để lại hậu vị êm dịu giữa gió biển mát rượi dưới bóng lá.\n\nBên bàn ăn, Kính Tròn thổi nguội miếng bánh tam giác rồi cắn một miếng nhỏ, đôi mắt sáng bừng:\n\n— Viền bánh sém nhẹ thơm bùi mà ruột trứng bên trong chắc mềm chứ không khô, quyện vị ngọt của cà rốt và ớt chuông bố ạ — cô bé nhìn đáy bánh khô ráo trên đĩa. — Không bị nhão ướt một chút nào. Để con xem Hạt Dẻ đâu rồi... Ơ kìa, cậu ấy ra hiên từ lúc nào mất rồi bố?\n\nHai bố con ngoái nhìn qua ô cửa sổ mở rộng rồi nhìn nhau bật cười; ngoài bậc hiên râm mát cạnh luống húng quế xanh, chỉ còn bóng lưng tròn màu hạt dẻ nằm lim dim đón gió biển bên đĩa sứ sạch trơn.",
-      "wordCount": 1736,
-      "isTextOnly": false,
+      "contentMarkdown": "# Tập 05. Làn hương gừng nướng lúc sương chưa tan · ︎ Phở gà ta nước trong\n\nTrời còn chưa rạng hẳn trên mặt vịnh, những ngọn đèn bão ngoài đầu cầu tàu vẫn còn lấp loáng trong màn sương thu lành lạnh. Trên căn gác xép, Tiểu Hạt Dẻ đã thức giấc vì tiếng bước chân ủng cao su nện rầm rập dọc bờ kênh.\n\nĐó là đoàn thợ đóng tàu và thợ máy ca sớm đang kéo nhau đi về phía cầu cảng mới phía Bắc. Nhìn xuống từ gờ mái ngói ẩm sương, con mèo thấy tấm biển đèn chói lòa của Trạm Đồ Hộp Tốc Hành đã bật sáng từ lúc nào. Từ dãy quầy ấy phả ra luồng hơi nồng gắt của những ly súp giấy pha bột gia vị mặn chát bằng vòi nước sôi công nghiệp.\n\nThế nhưng giữa luồng gió lạnh làm chóp mũi hồng se lại, đôi tai nâu của Tiểu Hạt Dẻ chợt bắt được tiếng lách tách rất êm. Một làn hương hoàn toàn khác lạ đang bay ra từ con ngõ đá nhỏ dẫn vào Căn Bếp Cửa Sổ Kính.\n\nĐó không phải mùi bơ sữa châu Âu, cũng chẳng phải mùi dầu chiên gắt cổ. Lẫn trong sương thu là mùi vỏ gừng già và hành tím nướng sém trên lửa hồng, quyện cùng hương thơm ấm sực của cánh hoa hồi và thảo quả vừa chạm chảo nóng.\n\nTiểu Hạt Dẻ rảo nhanh bốn bàn chân trắng men theo gờ tường đá khô ráo rẽ vào khoảng sân nhỏ rợp chậu dương xỉ của nhà bà Cuộn Len. Qua khung cửa kính sáng ánh đèn vàng ấm cúng, con mèo lách nhẹ qua khe cửa gỗ mở hé đón gió sớm rồi nhảy gọn lên chiếc ghế mây bọc nệm kẻ sọc quen thuộc.\n\nBên kiềng bếp sáng nay, Kẹp Nơ đã dậy sớm buộc gọn mái tóc thẳng bằng chiếc kẹp nơ màu đỏ đất nung để phụ bà chuẩn bị nồi phở gà ta đầu tiên mở bán điểm tâm buổi sớm. Nghe tiếng bước chân thợ cảng đi lướt qua đầu ngõ đá ngoài kia mỗi lúc một đông, cô bé không giấu nổi vẻ sốt ruột:\n\n— Ngoài trạm đồ hộp bến mới người ta xả nước sôi vào cốc bột gia vị chưa đầy nửa phút là giao xong một suất ăn sáng rồi bà ạ. Nồi xương gà của bà cháu mình ninh từ lúc trời còn tối mà cứ mở vung để lửa liu riu thế này thì bao giờ mới kịp gọi khách? Hay để cháu đậy chặt nắp vung vặn lửa to hết cỡ lên mười phút cho nước ra hết chất ngọt nhé!\n\nBàn tay Kẹp Nơ vừa nhấc chiếc vung nồi định úp kín miệng chiếc nồi sâu lòng thì bàn tay tròn ấm của bà Cuộn Len đã khẽ chạm vào cổ tay cháu ngăn lại:\n\n— Cháu mà đậy kín vung đun sôi cuộn sùng sục lên một chặp là bao nhiêu bọt cặn với mỡ gà bị đánh tung vào nhau ngay. Lúc ấy cả nồi nước phở sẽ đục ngầu như nước vo gạo và nồng mùi mỡ ngấy đấy cháu ạ.\n\nBà Cuộn Len múc nhẹ một muôi nước đang điểm những hạt tăm nhỏ lăn tăn trong vắt như sương thu soi dưới ánh đèn bếp cho cháu gái nhìn rõ:\n\n— Hồi bà còn bé ở quê ngoại vùng biển phương Nam, những gánh phở sáng đầu bến không bao giờ thắng khách bằng sự vội vàng đâu. Người thợ bến tàu uống cốc súp pha bột mặn chát ngoài kia chỉ ấm miệng được năm phút đầu, rồi suốt cả buổi sáng đứng hàn sắt ngoài gió biển cổ họng sẽ khát cháy khô rát. Còn một bát phở gà ta nấu tử tế bằng nước xương trong vắt với thảo mộc nướng tự nhiên sẽ nuôi ấm cái bụng từ sáng tới tận trưa mà người vẫn nhẹ nhõm khoan khoái.\n\nTrên chiếc ghế mây cạnh cửa sổ, Tiểu Hạt Dẻ khép hờ đôi mắt xanh xám hít một hơi thật sâu, hoàn toàn đồng tình với lời nhận xét của bà Cuộn Len. Con mèo đã từng ngửi thấy đám mèo hoang kho Bắc uống vũng súp hộp đổ thừa ngoài rãnh đá xong phải chạy đi tìm nước mưa uống sùng sục suốt cả buổi chiều.\n\nThấy đôi vai cháu gái đã thả lỏng xuống, bà Cuộn Len mới chỉ lại từng bước từ đầu để Kẹp Nơ nắm trọn cái cốt lõi làm nên một nồi nước dùng phở gà trong vắt mà ngọt hậu tận xương:\n\n— Bước then chốt đầu tiên nằm ngay từ lúc rửa và chần gà khi nãy. Gà ta tươi và xương ức chà sạch muối hạt xong, mình đặt vào nồi nước lạnh đun sôi bùng chừng hai phút cho lớp bọt xám đục thoát hết ra. Sau đó mình đổ bỏ hẳn nước đầu ấy đi rồi rửa lại gà bằng nước ấm. Nếu cháu tiếc công bỏ thẳng gà sống vào ninh ngay thì hớt bọt mỏi tay nước vẫn tanh và đục. Còn nếu đem gà vừa chần nóng dội vào nước lạnh ngắt thì thớ thịt co cứng lại, không tiết được vị ngọt ra nước dùng nữa.\n\nKẹp Nơ khẽ gật đầu nhẩm lại rồi đưa mắt liếc sang chiếc quánh thép nhỏ bên bếp phụ. Ở đó, bà Cuộn Len đã lọc riêng một dải thịt thăn ức gà nạc trắng hồng luộc trong nước lọc tinh khiết, chưa chạm muối hay nhánh hành nướng nào để dành cho vị khách mèo.\n\nBên bàn sơ chế sạch sẽ, bà Cuộn Len cầm chiếc kẹp gắp nhánh gừng già và mấy củ hành tím để nguyên vỏ vừa nướng sém thơm lừng trên lửa nhỏ đưa cho Kẹp Nơ xem cách xử lý:\n\n— Bước thứ hai làm nên linh hồn của phở quê nhà chính là lửa nướng thảo mộc. Gừng già và hành tím phải để nguyên vỏ nướng cho sém thơm tới tận lõi để vị cay hăng hóa thành vị ngọt ấm. Nhưng nướng xong, cháu phải cạo và rửa thật sạch lớp tàn vỏ cháy đen bên ngoài rồi mới đập giập thả vào nồi nước mát cùng gà, muối hạt và viên đường phèn nhỏ. Nếu để nguyên lớp than đen ấy thả vào nồi, nước phở sẽ bị xỉn màu và ám mùi khét ngay.\n\n— Thế còn túi vải nhỏ đựng cánh hoa hồi, quả thảo quả đập giập với nhúm hạt mùi khô mà bà cháu mình vừa rang thơm trên chảo khô không dầu thì sao bà chưa thả vào nồi ngay từ đầu ạ? — Kẹp Nơ nâng chiếc túi vải thưa thơm ngát lên hỏi nhỏ.\n\n— Tinh dầu trong hoa hồi và thảo quả mạnh lắm cháu ạ — bà Cuộn Len giảng giải rõ ràng trong lúc dùng chiếc muôi lưới mắt mịn hớt nhẹ vài gợn bọt mỏng cuối cùng vừa trồi lên quanh mép nồi đang sôi tăm êm ả. — Mình ninh gà với gừng hành nướng trên lửa tăm mở vung khoảng hai mươi lăm phút trước cho phần thịt đùi và ức gà vừa chín thấu mềm mọng thì vớt thịt gà ra trước. Lúc chỉ còn lại phần khung xương trong nồi, mình mới thả túi hoa hồi, thảo quả và hạt mùi rang vào ninh tiếp hai mươi phút cuối rồi nhấc túi gia vị ra ngay. Làm đúng nhịp ấy, nước phở mới dậy hương thơm thanh dịu thoang thoảng chứ không bị nồng hắc hay đắng chát như mùi thuốc sắc.\n\nBà Cuộn Len dùng đầu đũa xiên thử vào phần đùi gà dày nhất, thấy nước rỉ ra đã trong vắt không còn sắc hồng nào. Bà liền vớt nửa con gà ta da vàng bóng ra, thả qua thau nước đun sôi để nguội sạch sẽ đặt sẵn trên bàn. Làn nước mát sạch giúp miếng gà dịu nhiệt, giữ cho lớp da gà căng bóng vàng tươi không bị gió thu làm thâm khô trong lúc chờ thái miếng trên tấm thớt gỗ dành riêng cho đồ chín.\n\nTừ lúc chiếc túi vải thảo mộc được thả xuống nồi xương ninh mở vung cho chặng lửa cuối, một làn hương sâu lắng bắt đầu lan khắp Căn Bếp Cửa Sổ Kính. Làn hơi nước trong vắt quyện hương gừng nướng ngọt dịu cùng mùi hạt mùi và thảo quả ấm nồng. Hương phở trôi qua khe cửa sổ, tràn ra ngõ đá rồi theo gió bay thẳng ra lối đi dọc bờ Phố Kênh.\n\nTừ trên ghế mây nhìn qua ô kính trong, Tiểu Hạt Dẻ trông thấy ba bác thợ đóng tàu lớn tuổi mặc áo vải bạt xanh đang rảo bước về phía bến Bắc chợt khựng hẳn chân lại ngay đầu ngõ đá. Một bác thợ già có chòm râu muối tiêu hít một hơi thật sâu giữa màn sương lạnh rồi quay sang hai người bạn đồng nghiệp gật gù. Cả ba cùng rẽ ngoặt, bước thẳng vào khoảng sân lát đá có hai chiếc bàn gỗ sạch sẽ dưới mái hiên nhà bà Cuộn Len.\n\n— Bà chủ ơi, mùi gừng nướng với hạt mùi thơm đúng kiểu gánh phở quê nhà ngày xưa quá, cho tụi tôi mở hàng ba bát nóng trước khi xuống xưởng đóng tàu nhé! — tiếng người thợ già vang lên sang sảng ngoài sân làm hai má Kẹp Nơ hồng bừng lên vì mừng rỡ.\n\nTrong bếp, đôi tay bà Cuộn Len và cô cháu gái phối hợp nhịp nhàng không một động tác thừa. Trên nồi nước sôi riêng biệt bên cạnh, Kẹp Nơ cho từng vắt bánh phở gạo tươi bản vừa vào vợt trụng nhanh qua nước sôi. Chỉ vài nhịp nhấc tay, sợi phở đã mềm tơi nóng hổi mà không nát nhũn, được cô bé vẩy ráo rồi trút ra ba chiếc tô sứ lớn. Những lát thịt gà ta da vàng óng thịt trắng mềm ngọt được xếp đều lên mặt bánh phở trắng ngần, điểm thêm nhúm lá chanh thái chỉ mảnh như sợi tóc, chút hành lá và rau mùi xanh mướt.\n\nNgay nhịp cuối cùng trước khi múc nước chan, bà Cuộn Len mới rưới một muỗng nhỏ nước mắm ngon vào nồi nước dùng đang sôi tăm:\n\n— Nước mắm nêm vào nước phở luôn phải chờ tới phút cuối cùng trước khi múc ra tô để dậy mùi thơm dịu nhất; nếu đổ nước mắm vào đun sôi lâu từ đầu, nước phở sẽ bị chua hậu vị đấy cháu.\n\nDòng nước dùng trong vắt không một gợn đục được chan ngập ba chiếc tô sứ nóng hổi, điểm vài ánh mỡ gà vàng nhạt mỏng tang như tơ lụa. Kẹp Nơ bưng khay phở kèm đĩa chanh tươi và bình nước lọc ấm ra sân mời khách:\n\n— Bánh phở nhà cháu tráng từ gạo tẻ nguyên chất không pha bột mì nên nhẹ bụng lắm ạ, còn lọ tương đậu nành cháu để riêng trên bàn cho ai hợp dùng thêm. Ăn phở nóng xong các bác uống chén nước ấm cho dịu cổ đã nhé, chờ lát nữa hẵng pha trà đặc kẻo cồn ruột ạ.\n\nNgoài hiên đá, tiếng gật gù khoan khoái của ba bác thợ đóng tàu khi húp muỗng nước phở trong ngọt thanh đầu tiên giữa sương thu lạnh vang vọng vào tận trong bếp. Cùng lúc ấy, dưới sàn gỗ khô ráo cạnh ghế mây, Kẹp Nơ cũng đặt xuống chiếc đĩa gốm men ngọc đựng những sợi thịt thăn ức gà luộc nước lọc trắng mềm mọng đã nguội ấm cho Tiểu Hạt Dẻ.\n\nCon mèo nhảy xuống thong thả thưởng thức từng sợi thịt gà ta săn mềm ngọt thanh tự nhiên không vương chút hành hay gia vị nào. Ăn xong phần điểm tâm tinh tươm của mình, Tiểu Hạt Dẻ phóng lên bậu cửa sổ nhìn ba bác thợ đóng tàu vẫy tay hẹn sáng mai sẽ rủ thêm anh em tổ máy ghé ăn phở sớm. Hơi ấm của buổi điểm tâm đầu tiên đã nhen lên ở cuối ngõ đá. Thế nhưng cách đó vài mái nhà, trước ngưỡng cửa gỗ vừa mở chốt của quán Chảo Đồng Nhỏ, cậu nhóc Mũi Dính Bột lại đang đứng tần ngần bên chiếc cốc sứ không tên từ tối qua.",
+      "wordCount": 2102,
+      "isTextOnly": true,
       "sortOrder": 5,
       "status": "published",
       "publishedAt": "2026-11-26T08:55:00.000Z",
       "createdAt": "2026-11-03T13:00:00.000Z",
-      "updatedAt": "2026-12-10T11:39:00.930Z",
+      "updatedAt": "2026-12-15T17:22:23.943Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -13793,18 +13802,6 @@
       "updatedAt": "2026-12-10T11:05:47.665Z"
     },
     {
-      "id": "0f97c3f9-2e35-4543-a7f0-6666dbd6dc40",
-      "episodeId": "ep-thd-05",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de-thich-an-vung/05_male_thien_tam_duc_48khz.mp3",
-      "durationSeconds": 585,
-      "fileSizeBytes": 4930349,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T11:39:00.930Z"
-    },
-    {
       "id": "964c228e-4187-4ebc-8025-c2793dd19a1b",
       "episodeId": "ep-thd-06",
       "voiceProfileId": "vp-male-tam-duc",
@@ -16579,6 +16576,10 @@
     {
       "url": "/audio/tieu-hat-de-thich-an-vung/04_male_thien_tam_duc_48khz.mp3",
       "scheduledDeleteAfter": "2026-12-17T17:22:18.177Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de-thich-an-vung/05_male_thien_tam_duc_48khz.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:22:23.959Z"
     }
   ],
   "studioBindings": [
@@ -16697,7 +16698,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:22:18.092Z"
+      "lastUsedAt": "2026-12-15T17:22:23.890Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16963,6 +16964,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "a2b28d81-8fb5-4b42-948d-728adda2b6ec",
+      "timestamp": "2026-12-15T17:22:23.943Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "05",
+      "episodeId": "ep-thd-05",
+      "title": "Tập 05. Làn hương gừng nướng lúc sương chưa tan · ︎ Phở gà ta nước trong",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "f1f3778d-a853-4e04-95a4-20ba1425cd38",
       "timestamp": "2026-12-15T17:22:18.162Z",
       "source": "cli",
@@ -16975,7 +16991,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "9ed0ecf5-fbd4-4d8f-921c-7385f31a47f8",
@@ -17612,19 +17629,6 @@
       "episodeCode": "21",
       "episodeId": "e2137044-bcac-4bad-87da-da09468a4d31",
       "title": "Tập 21: Tấm lưới sương giữa hai cành táo",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "c8d50ce1-d78d-423c-9383-d216ddbc6c84",
-      "timestamp": "2026-12-15T12:18:22.473Z",
-      "source": "cli",
-      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
-      "episodeCode": "01",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
