@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:23:50.264Z",
+  "exportedAt": "2026-12-15T17:23:56.216Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9405,20 +9405,20 @@
     {
       "id": "ep-thd-21",
       "bookId": "book-tieu-hat-de",
-      "partId": null,
+      "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "21",
-      "title": "Sütlaç",
-      "summary": "Từ trong chiếc túi vải thô màu mộc đặt trên mặt bàn gỗ bên hiên sông, một mùi hương gạo mới dịu hiền và khô sạch như mùi nắng trên cánh đồng vừa gặt đang tỏa ra nhè nhẹ.",
+      "title": "Tập 21. Ánh đèn trực đêm trên ngọn hải đăng · ︎ Miến gà nấm hương măng khô",
+      "summary": "Sang ngày thứ ba cơn bão mùa đông khóa chặt cửa vịnh, mưa đã ngớt thành từng đợt bụi nước lạnh buốt nhưng gió bấc vẫn thổi hun hút qua các bậc thang đá cuội dẫn lên Con Dốc Đá.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de/21/cover.jpg",
-      "contentMarkdown": "Từ trong chiếc túi vải thô màu mộc đặt trên mặt bàn gỗ bên hiên sông, một mùi hương gạo mới dịu hiền và khô sạch như mùi nắng trên cánh đồng vừa gặt đang tỏa ra nhè nhẹ.\n\nNằm trên chiếc ghế mây dài kê dưới mái hiên gỗ nối liền giữa nhà Bà Mai Trà Gừng và căn nhà tường vàng sát vách, Tiểu Hạt Dẻ mở hé đôi mắt xanh xám. Bốn đệm thịt của con mèo đang đặt trên những thanh mây đan bóng nước thời gian, mát rượi gió chiều từ dòng sông êm ả mà vẫn đón được vệt nắng vàng ấm chiếu xiên qua giàn sử quân tử.\n\nCăn nhà cổ sát vách bếp trà gừng nướng của bà Mai vừa đón hai bà cháu từ phương xa dọn về ở dài hạn. Đó là Bà Leyla Khăn Biếc luôn choàng vai hoặc quấn tóc gọn bằng chiếc khăn lụa xanh biếc mỗi chiều ngồi khuấy chè bên hiên sông. Sống cùng bà là Cậu bé Deniz Muôi Gỗ mười hai tuổi, người luôn giữ chiếc muôi gỗ cán dài làm báu vật khuấy đáy nồi sữa không bén khét. Chiều nay, Cô bé Ly Nơ Xanh vẫn buộc cao tóc bằng sợi nơ xanh dịu quen thuộc, mang sang biếu hàng xóm túi gạo tẻ hạt tròn dẻo thơm.\n\nĐi theo chân Ly sang hiên nhà bên cạnh dĩ nhiên còn có Tiểu Hạt Dẻ. Và trong tay kia của cô bé cũng không thiếu một chiếc đĩa sứ nhỏ đựng phần cá sông hấp trắng hoàn toàn không muối không gia vị mà bà ngoại đã cẩn thận gỡ sạch xương gửi kèm cho vị khách bốn chân.\n\n— Bà ngoại cháu dặn giống gạo hạt tròn này nấu cơm rất dẻo và thơm, bà gửi sang để bà và bạn Deniz nấu thử ạ. Ly vừa đặt túi gạo vải thô lên bàn gỗ cho bà Leyla vừa cúi xuống đặt chiếc đĩa cá hấp nhạt xuống góc sàn gạch sạch ngay dưới chân chiếc ghế mây dài cho Tiểu Hạt Dẻ.\n\n— Cảm ơn hai bà cháu Ly nhiều lắm — bà Leyla mỉm cười hiền hậu, mở miệng túi vải nhìn những hạt gạo trắng tròn bóng bẩy rồi quay sang cháu trai. — Deniz nhìn xem, hạt gạo tròn nhiều nhựa tinh bột thế này mà đem nấu món chè bánh gạo sữa Sütlaç của Thổ Nhĩ Kỳ quê mình để mời Ly cùng ăn chiều nay thì hợp không gì bằng!\n\nDeniz reo lên vui vẻ. Cậu bé bước lại gần chiếc ghế mây dài, cúi xuống gãi nhẹ dưới cằm Tiểu Hạt Dẻ một cái để làm quen rồi cùng Ly bước ngay vào bồn rửa bên hiên. Hai đứa chà bọt xà phòng trắng xóa hai bàn tay dưới vòi nước sạch và lau thật khô trước khi vào bếp.\n\nDưới chân ghế mây, Tiểu Hạt Dẻ cúi mũi hít kỹ miếng cá sông hấp trắng phau trên chiếc đĩa sứ. Thịt cá ngọt mát, thơm mùi nước sông trong lành mà chẳng dính một hạt muối nào. Con mèo thong thả ăn hết phần cá của mình, liếm sạch mép ria rồi lại nhảy phóc lên mặt ghế mây dài. Đó là vị trí cao vừa tầm mắt nhìn xuyên qua khung cửa gỗ rộng vào thẳng chiếc bếp sáng đèn của bà Leyla.\n\nTrên mặt bàn bếp, ngoài chiếc bát con đong khoảng một phần ba bát gạo trắng hạt tròn của Ly mang sang, bà Leyla đã bày ra một bình lớn sữa tươi không đường. Bà còn đặt thêm ba thìa canh đường cát trắng, chén nhỏ đựng một thìa bột bắp mịn, lọ hương vani và lọ thủy tinh nhỏ đựng thứ bột nâu đỏ tỏa mùi thơm ấm áp của vỏ quế khô.\n\n— Cháu cứ tưởng nấu chè gạo sữa là mình đổ luôn cả gạo sống với sữa tươi vào nồi đun cùng một lúc chứ ạ? — Ly tò mò hỏi khi thấy Deniz chỉ vo nhẹ chỗ gạo một lần với nước sạch rồi trút gạo vào chiếc nồi đáy dày cùng một ca nước lọc trong vắt.\n\n— Nếu cháu đổ sữa tươi vào nấu gạo sống ngay từ đầu thì chưa kịp đợi hạt gạo nở mềm, sữa dưới đáy nồi đã cạn đặc và cháy khét đen mất rồi. Bà Leyla mỉm cười giải thích khi bật bếp đun nồi gạo với nước lọc. — Sữa tươi rất giàu đạm và đường tự nhiên nên dễ bén đáy nồi hơn nước lọc nhiều. Mình chỉ vo gạo thật nhẹ một lần cho sạch bụi cám mà vẫn giữ được lớp phấn tinh bột quanh hạt gạo, rồi đem luộc gạo với nước lọc trên lửa nhỏ khoảng mười đến mười hai phút trước.\n\nTừ trên chiếc ghế mây ngoài hiên, Tiểu Hạt Dẻ dựng chiếc tai trái hơi cụp lên nghe tiếng nước trong nồi bắt đầu sôi lục bục rất khẽ. Bà Leyla hạ ngọn lửa xuống mức nhỏ và đậy hé chiếc nắp nồi.\n\nMười một phút trôi qua trong làn hơi nước thơm mùi gạo mới bay tỏa khắp gian bếp nhỏ bên sông. Khi bà Leyla mở nắp nồi ra, những hạt gạo tròn đã hút cạn gần hết phần nước lọc, nở bung ra mềm mại và trắng muốt như những cánh hoa nhỏ.\n\n— Khi hạt gạo đã chín mềm bằng nước lọc thế này rồi, mình mới mời sữa tươi vào cuộc — bà Leyla cầm bình sữa tươi không đường đổ từ từ vào nồi gạo nóng.\n\nDòng sữa trắng ngà tràn vào ôm lấy những hạt gạo mềm đang bốc khói. Bà Leyla giữ ngọn lửa ở mức nhỏ, không đậy nắp nồi nữa mà trao cho Deniz và Ly chiếc muôi gỗ cán dài.\n\n— Trong mười phút ninh gạo với sữa tươi này, hai đứa thay nhau dùng chiếc muôi gỗ khuấy nhẹ sát dưới đáy nồi cứ mỗi một hai phút một lần nhé — bà Leyla dặn hai đứa trẻ. — Khuấy nhẹ tay thôi để hạt gạo không bị nát vụn, vừa giúp tinh bột từ hạt gạo tiết ra hòa quyện làm sữa sánh dần lại, vừa giữ cho đáy nồi không bao giờ bị bén sữa.\n\nDeniz và Ly đứng cạnh nhau bên bếp, kiên nhẫn thay phiên đưa chiếc muôi gỗ lướt từng vòng tròn thật êm dưới đáy chiếc nồi dày. Mùi gạo tẻ dẻo quê nhà của Ly gặp hơi sữa tươi nóng của bà Leyla bỗng hòa làm một, tỏa ra một làn hương thơm béo dịu, ngọt ngào và ấm áp đến lạ lùng.\n\nKhi hạt gạo đã mềm tan như kem trong làn sữa sôi lăn tăn thật hiền, Deniz hòa tan thìa bột bắp với hai thìa sữa nguội trong chén rồi rót vào nồi cùng ba thìa đường cát trắng.\n\n— Mình chỉ pha thêm đúng một thìa nhỏ tinh bột bắp thế này thôi để nối kết phần sữa với nhựa gạo thành một lớp kem lụa thật mượt. Bà Leyla vừa nhìn Ly khuấy đều tay trên lửa nhỏ thêm gần ba phút nữa vừa gật đầu hài lòng. — Đợi tới khi hạt gạo lơ lửng đều trong lớp sữa sánh mà không còn bị chìm lắng xuống đáy nồi nữa là món Sütlaç của chúng ta đã đạt.\n\nBà Leyla vặn tắt bếp, nhỏ vào nồi vài giọt hương vani dịu rồi múc chè gạo sữa ra bốn chiếc bát sứ trắng nhỏ đặt trên khay gỗ. Tiếng chiếc muôi gỗ chạm nhẹ vào vành bát sứ nghe lanh canh rất khẽ giữa gian bếp chiều yên tĩnh. Từ chiếc ghế mây dài ngoài hiên, Tiểu Hạt Dẻ nhổm nửa thân trước dậy, hai bàn chân trước tì lên tay vịn mây đan cói. Nó nhìn qua ô cửa gỗ thấp thấy bốn mặt bát sứ trắng ngà đang bốc lên những sợi khói mảnh như tơ trắng. Bà Leyla chưa vội rắc gia vị ngay khi chè còn bốc khói nghi ngút. Bà kiên nhẫn đợi mấy phút cho mặt sữa trong bát dịu bớt hơi nóng và tự kết lại thành một lớp màng kem mỏng mịn màng, phẳng phiu như mặt hồ lúc lặng gió. Khi lớp màng sữa đã đủ độ se giữ hạt bột khô nằm nổi mà không bị chìm hay vón ướt, bà mới cầm lọ thủy tinh nhỏ rắc một lớp bụi bột quế nâu đỏ thật mỏng lên mặt từng chiếc bát.\n\nBụi bột quế vừa chạm vào mặt chè gạo sữa còn ấm nóng lập tức dậy lên một làn hương thơm trầm ấm, ngọt dịu và xa xăm. Làn hương ấy theo gió chiều bay qua khung cửa gỗ, lướt thẳng qua chóp mũi hồng của Tiểu Hạt Dẻ trên chiếc ghế mây dài. Khác với mùi tiêu đen hay mùi ớt bột làm con mèo phải hắt hơi lùi lại, mùi vỏ quế khô quyện trong hơi sữa ấm và hương gạo mới lại êm dịu như mùi gỗ mít phơi nắng sau cơn mưa rào. Tiểu Hạt Dẻ khẽ cụp hai bàn chân trước vào dưới đám lông ngực màu kem, đặt cằm lên thanh mây mát dịu.\n\nTrong tiếng nước sông vỗ nhẹ vào bờ kè đá bên dưới và hơi ấm dịu dàng của buổi chiều muộn, hai mi mắt của Tiểu Hạt Dẻ từ từ khép hờ lại, trượt êm vào một giấc mơ tỉnh táo đầy sắc màu.\n\nKhoảng hiên gỗ bên sông lùi dần vào màn sương chiều, nhường chỗ cho một khu chợ đêm rực rỡ ánh đèn lồng màu hổ phách nằm bên bờ một eo biển rộng mênh mông. Dưới bốn đệm thịt của Tiểu Hạt Dẻ lúc này là một tấm thảm dệt bằng len dày màu đỏ thẫm ấm sực. Xung quanh nó, những chiếc bát sứ trắng xếp thành vòng tròn đang tỏa ra làn khói thơm ngát mùi gạo mới và vỏ quế khô. Mỗi hạt bụi bột quế rơi xuống mặt bát sữa trắng lại hóa thành một đốm sao nhỏ lấp lánh, còn gió từ mặt eo biển thổi vào thì mát rượi và êm đềm như một khúc hát ru cổ xưa. Những chiếc thuyền gỗ neo dưới bến nước xa xa cũng khẽ chao nhịp theo làn hương sữa ấm đang trôi là là trên mặt đá lát đường...\n\n— Thơm mùi quế ấm quá bà Leyla ơi!\n\nTiếng reo khẽ của cô bé Ly bên chiếc bàn gỗ ngoài hiên kéo đôi mắt xanh xám của Tiểu Hạt Dẻ mở choàng trở lại.\n\nKhông có khu chợ đêm hay tấm thảm đỏ nào bên bờ eo biển cả. Chỉ có chiếc khay gỗ đựng bốn chiếc bát sứ trắng mịn điểm lớp bụi quế nâu ấm vừa được bà Leyla và Deniz bưng ra đặt trên chiếc bàn gỗ dưới giàn sử quân tử.\n\nLy cầm chiếc thìa sứ nhỏ, múc một muỗng Sütlaç ấm dịu có cả lớp kem sữa sánh mượt, những hạt gạo tròn mềm mại và một chút bụi bột quế thơm đưa lên miệng nếm thử. Cô bé dừng lại một nhịp, đôi mắt ánh lên niềm vui thích thú thật sự:\n\n— Ngon và lạ quá Deniz ơi! — Ly mỉm cười, múc ngay muỗng thứ hai. — Hạt gạo của bà ngoại mềm tan ra như kem mà vẫn còn nguyên dáng hạt tròn dẻo bùi, lớp sữa thì sánh mịn ngọt thanh chứ không hề bị đặc cứng. Lại thêm mùi bột quế với vani thơm ấm ở đầu mũi làm món chè gạo quen thuộc hóa ra một hương vị mới hẳn!\n\nDeniz cũng múc một thìa đầy, gật gù cười tươi:\n\n— Nhờ gạo mới của nhà Ly dẻo thơm nên nồi Sütlaç chiều nay sánh mượt chẳng kém gì ở quê mình cả!\n\nTrên chiếc ghế mây dài nối giữa hai mái hiên, Tiểu Hạt Dẻ nằm duỗi thẳng bốn chân, chiếc đuôi nâu khẽ vắt qua thành ghế. Dù chỉ thích mùi cá sông hấp nhạt hơn mùi sữa bò với bột quế, con mèo vẫn lặng lẽ găm lại cách nấu nồi chè gạo sữa kết nối hai căn nhà bên sông vào cuốn sổ tay mùi hương trong đầu. Muốn nấu món Sütlaç sánh mượt không bao giờ bị khét đáy thì trước hết phải chọn giống gạo trắng hạt tròn dẻo, chỉ vo thật nhẹ một lần với nước để giữ lại lớp phấn tinh bột quanh hạt gạo. Tuyệt đối không được đổ sữa tươi vào nấu gạo sống ngay từ đầu mà phải luộc gạo với nước lọc trong chiếc nồi đáy dày trên lửa nhỏ cho tới khi hạt gạo nở mềm và hút cạn gần hết nước trước. Khi ấy người ta mới đổ sữa tươi không đường vào nồi gạo chín mềm, giữ lửa nhỏ không đậy nắp. Cứ mỗi một hai phút, người nấu lại dùng muôi gỗ khuấy nhẹ sát đáy nồi cho gạo tiết nhựa hòa vào sữa mà không bị bén. Sau đó người nấu hòa tan một thìa nhỏ tinh bột bắp với chút sữa nguội rồi trút vào nồi cùng đường cát trắng. Nồi chè chỉ cần khuấy đều trên lửa nhỏ thêm vài phút tới khi hạt gạo lơ lửng trong lớp sữa sánh mịn như kem lụa. Cuối cùng tắt bếp thêm chút hương vani, múc ra bát sứ đợi dịu bớt hơi nóng rồi mới rắc một lớp bụi bột quế nâu thơm thật mỏng lên trên mặt.\n\nNgoài mặt sông chiều muộn, những gợn sóng nhỏ lấp lánh ánh hoàng hôn cuối ngày. Trên mặt bàn gỗ dưới hiên nhà, bốn chiếc bát sứ trắng điểm sắc nâu ấm của bụi bột quế vẫn lặng lẽ tỏa làn hương dịu dàng, nối liền hai gian bếp cạnh nhau bên dòng sông yên ả.",
-      "wordCount": 2340,
-      "isTextOnly": false,
+      "contentMarkdown": "# Tập 21. Ánh đèn trực đêm trên ngọn hải đăng · ︎ Miến gà nấm hương măng khô\n\nSang ngày thứ ba cơn bão mùa đông khóa chặt cửa vịnh, mưa đã ngớt thành từng đợt bụi nước lạnh buốt nhưng gió bấc vẫn thổi hun hút qua các bậc thang đá cuội dẫn lên Con Dốc Đá.\n\nLách mình dưới dải hiên gỗ khô ráo của quán Mái Hiên Xanh đã hạ thấp tấm bạt chắn gió hai bên sườn, Tiểu Hạt Dẻ chạm mũi chào Tất Lệch đang ngồi thu bốn chân trên chiếc đôn gỗ góc trong cùng. Con mèo mướp xám hướng đôi tai nhọn về phía lối mòn dẫn từ ngọn hải đăng xuống dốc.\n\n— Bốn bác gác đèn biển vừa trực trắng đêm giữ luồng sáng báo đá ngầm chuẩn bị đổi ca xuống dốc rồi đấy — Tất Lệch rì rầm trò chuyện. — Khổ nỗi lò tráng bánh phở và bún gạo tươi bên kia đầm nước mặn bị ngập đường từ hôm qua không giao hàng sang được, còn ngoài trạm bến Bắc thì toàn mì gói công nghiệp mặn chát dầu chiên.\n\nBên trong quầy bếp ấm hơi lửa, Mũi Dính Bột vừa tranh thủ chạy lên phụ chú Tổ Chim buổi sáng cũng đang nhìn chiếc rổ đựng bánh tươi trống trơn với vẻ thất vọng.\n\n— Hết sạch bánh phở với bún tươi rồi thì trưa nay mình lấy món sợi gì nóng hổi đãi các bác trực hải đăng bây giờ hả chú?\n\nChú Tổ Chim không hề nao núng, đưa tay mở cánh tủ gỗ cao đóng khít trên vách bếp khô ráo, nơi cất giữ kho đồ khô mùa đông của những căn bếp Á Đông biết lo xa. Chú lấy xuống một bó sợi khô màu xám trong óng ánh buộc lạt gọn gàng, một túi măng lưỡi lợn phơi khô vàng sậm thơm mùi nắng rừng và một hũ thủy tinh đựng nấm hương khô.\n\n— Khi biển động đứt nguồn đồ tươi mới thấy hết giá trị của chạn đồ khô quê nhà cháu ạ. Hôm nay hai chú cháu mình nấu một nồi miến dong gà ta măng khô nấm hương thật ngọt trong để đón đội trực hải đăng xuống ca!\n\nMừng rỡ đón lấy bó miến dong khô cắt khúc vừa tầm gắp đũa, Mũi Dính Bột nhớ cách trụng mì khô thường ngày liền cầm ngay ấm nước vừa đun sôi sùng sục định chế ngập vào thau miến khô ngâm cho mau mềm. Tay kia cậu nhóc cũng toan xé luôn nắm măng khô mới ngâm sơ để thả thẳng vào nồi nước gà.\n\n— Dừng ấm nước sôi lại ngay cháu ơi! — chú Tổ Chim bật cười đón lấy chiếc ấm nóng đặt sang một bên. — Sợi miến làm từ củ dong riềng mỏng manh chứ không giống mì ống bột mì của châu Âu đâu. Cháu mà dội nước sôi nóng già vào ngâm trước là sợi miến trương phình bết nhũn thành một tảng hồ đục ngầu, lát nữa chan nước dùng vào là đứt vụn không tài nào gắp nổi.\n\nChú Tổ Chim mở vòi nước sạch mát dịu vừa tay xả ngập thau miến dong khô:\n\n— Nguyên tắc thứ nhất để sợi miến dong trong sáng và dai giòn sần sật là chỉ ngâm bằng nước mát chừng mười phút cho sợi miến uống nước mềm dịu trở lại. Xong rồi mình vớt ngay ra rổ để thật ráo nước, chờ tới sát lúc ăn mới trụng.\n\nChỉ sang chiếc nồi nhỏ đang đun những miếng măng khô đã được chú ngâm mềm từ đêm qua trên ngọn lửa vừa, chú Tổ Chim mở hẳn chiếc nắp vung ra khỏi miệng nồi:\n\n— Còn với măng khô phơi nắng, dù mình đã ngâm nước sạch cho nở mềm rồi nhưng bên trong thớ măng vẫn giữ vị ngái đắng và chất hăng tự nhiên của măng rừng. Cháu bắt buộc phải luộc sôi mở toang nắp vung suốt mười phút rồi đổ bỏ nước luộc, xả sạch bằng nước ấm tới hai lần cho nước trong hẳn và măng mềm mướt. Sau đó mình mới xé sợi nhỏ đem xào sơ với chút dầu và muối tinh cho măng thấm vị trước khi vào nồi nước dùng.\n\nTừ trên đôn gỗ góc hiên, Tiểu Hạt Dẻ chăm chú nhìn làn hơi ngái của măng khô bay thoát hết lên cao qua miệng nồi mở vung. Chẳng bao lâu sau, không gian trong bếp đã nhường chỗ cho mùi hương trầm ấm dễ chịu của những tai nấm hương khô vừa được rửa sạch bụi ngoài rồi ngâm nở mềm trong bát nước ấm. Đúng như cách bà Cuộn Len vẫn làm dưới phố, chú Tổ Chim cắt bỏ chân nấm cứng rồi cẩn thận gạn lấy phần nước ngâm nấm trong vắt ở phía trên, bỏ lại lớp cặn cát lắng dưới đáy bát.\n\nỞ chiếc nồi sâu lòng chính giữa kiềng lửa, nửa con gà ta chắc thịt dự trữ trong tủ mát trước hôm bão đã được chà sạch và chần bỏ nước đầu. Chú thả gà vào ninh trên lửa tăm êm ả cùng nhánh gừng già nướng đập dập. Ngay từ đầu trước khi thả muối hay gừng vào nồi lớn, chú Tổ Chim đã lọc riêng một phần thịt ức gà nạc trắng hồng luộc chín kỹ trong chiếc quánh nước lọc tinh sạch riêng biệt. Chú xé thịt thành những sợi nhỏ mềm mọng, chia đều ra hai chiếc đĩa gốm trắng chờ nguội bớt cho Tiểu Hạt Dẻ và Tất Lệch.\n\nKhi xiên đũa kiểm tra phần đùi gà trong nồi lớn thấy đã chín thấu mềm ngọt không còn sắc hồng, chú Tổ Chim vớt gà ra chiếc thớt riêng dành cho đồ chín để xé miếng vừa ăn. Tiếp đó chú châm phần nước ngâm nấm hương đã gạn trong vào nồi nước luộc gà, thả thêm nấm hương cắt đôi cùng đĩa măng khô đã xào thơm vào đun sôi êm một chặp cho các vị quyện tròn vào nhau.\n\n— Nước ngọt từ xương gà quyện với nước nấm hương và gừng già tạo ra vị ngọt sâu ấm sực tận cổ họng mà nước canh vẫn trong vắt không một gợn đục đấy cháu xem.\n\nĐúng lúc ấy, từ trên con dốc mù sương gió bấc, bốn bác nhân viên gác hải đăng trong bộ áo khoác dạ dày đẫm hơi muối biển vừa bước xuống tới trước hiên quán. Ngửi thấy mùi gừng già quyện nấm hương và nước gà nóng hổi bốc lên giữa trưa đông lạnh buốt, cả bốn người đều sững lại rồi thở phào mừng rỡ bước thẳng vào bàn gỗ dưới tấm bạt kín gió.\n\n— Tưởng hôm nay đứt bún phở tươi phải nhai lương khô với nước lọc rồi, ai dè lên tới ngang dốc lại gặp được nồi miến gà măng khô thơm ấm thế này chú đầu bếp ơi! — bác trưởng trạm hải đăng xoa hai bàn tay tê cóng bên thành bàn.\n\nBên quầy bếp, Mũi Dính Bột thực hành chuẩn xác kỹ thuật trụng miến cuối cùng mà chú Tổ Chim vừa truyền dạy. Cậu nhóc cho từng vắt miến dong đã ngâm nước mát để ráo vào chiếc vợt lưới sâu, nhúng xuống nồi nước dùng đang sôi và đếm đúng mười hai nhịp. Vừa thấy sợi miến chuyển sang sắc trong bóng mềm dẻo, cậu nhấc vọt vợt lên vẩy ráo, trút ra bốn chiếc tô sứ nóng rồi trộn ngay nửa muỗng nhỏ mỡ gà vàng óng vào đảo đều.\n\nLớp mỡ gà mỏng tang lập tức bao quanh từng sợi miến dong, khóa cho sợi miến tơi bóng mượt mà không dính bết hay hút trương nước dùng. Phía trên mặt tô được bày đầy đặn những miếng thịt gà ta trắng mềm, sợi măng khô vàng giòn sần sật, tai nấm hương nâu mọng rồi chan ngập làn nước dùng nóng bốc khói nghi ngút.\n\nChú Tổ Chim bưng khay bốn tô miến nóng ra bàn, vui vẻ mời các bác gác đèn dùng ngay lúc còn nóng:\n\n— Sợi miến dong quê nhà làm hoàn toàn từ tinh bột củ dong riềng, không có bột lúa mì cũng chẳng vướng món nào dễ gây dị ứng nên các bác ăn thoải mái. Bát miến măng gà vừa ấm lâu vừa nhẹ bụng, giúp các bác về trạm nghỉ ca dễ chợp mắt sau đêm thức trắng canh bão. Phần nước dùng dư trong nồi cháu sẽ cất kín ngăn mát trước hai tiếng để chiều đun sôi kỹ lại đón ca trực sau.\n\nỞ góc hiên khuất gió bên trong tấm bạt, hai chiếc đĩa gốm đựng thịt ức gà luộc nước lọc ấm mềm cũng được đặt xuống cho Tiểu Hạt Dẻ và Tất Lệch. Hai con mèo khoan thai thưởng thức bữa trưa thanh ngọt giữa tiếng húp nước miến nóng khoan khoái của những người giữ đèn biển, trong khi làn bụi mưa ngoài Con Dốc Đá vẫn bay mờ mịt dưới chân vòm hiên xanh.",
+      "wordCount": 1543,
+      "isTextOnly": true,
       "sortOrder": 21,
       "status": "published",
       "publishedAt": "2026-11-25T14:00:00.000Z",
       "createdAt": "2026-11-25T14:00:00.000Z",
-      "updatedAt": "2026-11-27T14:55:00.000Z",
+      "updatedAt": "2026-12-15T17:23:56.200Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -12655,18 +12655,6 @@
     }
   ],
   "audioTracks": [
-    {
-      "id": "trk-thd-21-male",
-      "episodeId": "ep-thd-21",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieu-hat-de/21_THD_021_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 769,
-      "fileSizeBytes": 6807532,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-11-27T14:28:46.000Z"
-    },
     {
       "id": "trk-thd-22-male",
       "episodeId": "ep-thd-22",
@@ -16478,6 +16466,10 @@
     {
       "url": "/audio/tieu-hat-de/20_THD_020_Thien_Tam_Duc_48kHz.mp3",
       "scheduledDeleteAfter": "2026-12-17T17:23:50.264Z"
+    },
+    {
+      "url": "/audio/tieu-hat-de/21_THD_021_Thien_Tam_Duc_48kHz.mp3",
+      "scheduledDeleteAfter": "2026-12-17T17:23:56.215Z"
     }
   ],
   "studioBindings": [
@@ -16596,7 +16588,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:23:50.195Z"
+      "lastUsedAt": "2026-12-15T17:23:56.147Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16862,6 +16854,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "d95351fc-30ac-4779-baa8-860832b54d31",
+      "timestamp": "2026-12-15T17:23:56.200Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "21",
+      "episodeId": "ep-thd-21",
+      "title": "Tập 21. Ánh đèn trực đêm trên ngọn hải đăng · ︎ Miến gà nấm hương măng khô",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "a8f70b2e-8bf9-4472-a45d-1cff590f2ef7",
       "timestamp": "2026-12-15T17:23:50.248Z",
       "source": "cli",
@@ -16874,7 +16881,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "8fd253e5-7ea5-4640-8910-0ee7b3e7794f",
@@ -17559,19 +17567,6 @@
       "episodeCode": "01",
       "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
       "title": "Một Trận Bóng Đá Không Có Đường Biên Và Trọng Tài Sẽ Kết Thúc Thế Nào?",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "c176c0dd-1380-43f3-889a-f7bac4ee970c",
-      "timestamp": "2026-12-15T15:06:17.466Z",
-      "source": "cli",
-      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
-      "episodeCode": "01",
-      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
-      "title": "Gió Lạnh Đầu Mùa (Thạch Lam) — Chiếc Áo Bông Cũ Và Hơi Ấm Tình Thương Trẻ Nhỏ Xóm Chợ",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
