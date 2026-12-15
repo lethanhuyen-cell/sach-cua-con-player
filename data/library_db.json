@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:24:07.355Z",
+  "exportedAt": "2026-12-15T17:24:13.243Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12671,6 +12671,25 @@
       "createdAt": "2026-12-15T17:24:07.340Z",
       "updatedAt": "2026-12-15T17:24:07.340Z",
       "deletedAt": null
+    },
+    {
+      "id": "896702f9-cc50-42b5-9d7b-9dfbf37439e2",
+      "bookId": "book-tieu-hat-de",
+      "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
+      "episodeCode": "24",
+      "title": "Tập 24. Đêm canh kho bột của hai con mèo bến cảng · ︎ Bánh mì bơ tỏi bỏ lò",
+      "summary": "Ngày thứ sáu của trận bão đầu đông, sóng ngoài cửa vịnh vẫn dựng cao trắng xóa. Chiếc tàu buôn chở những bao bột mì mới cho các tiệm bánh trong thị trấn tiếp tục phải thả neo chờ ngoài đảo chắn gió, chưa thể cập...",
+      "categoryTag": "",
+      "coverUrl": "",
+      "contentMarkdown": "# Tập 24. Đêm canh kho bột của hai con mèo bến cảng · ︎ Bánh mì bơ tỏi bỏ lò\n\nNgày thứ sáu của trận bão đầu đông, sóng ngoài cửa vịnh vẫn dựng cao trắng xóa. Chiếc tàu buôn chở những bao bột mì mới cho các tiệm bánh trong thị trấn tiếp tục phải thả neo chờ ngoài đảo chắn gió, chưa thể cập cảng.\n\nTrên Tiệm Bánh Gác Thượng đã đóng khít các khung cửa kính chắn gió bấc, Tiểu Hạt Dẻ ngồi trên bệ gỗ cạnh chậu hương thảo nhìn vào gian phòng ấm hơi lò nướng. Bên bàn gỗ dài, Mũi Dính Bột và Kính Tròn đang nhìn một rổ đầy những ổ bánh mì dài nướng từ hôm qua. Vì độ ẩm mưa bão ngoài trời quá cao nên lớp vỏ bánh giòn tan hôm trước nay đã hút ẩm mềm dai, trong khi góc kho gỗ phía sau chỉ còn lại đúng một bao bột mì trắng dự trữ cuối cùng.\n\n— Các chú đội tuần tra đê chắn sóng vừa nhắn chiều nay ghé mua quà xế nóng giòn ăn lấy sức, mà bột mới chưa về kịp, rổ bánh mì hôm qua lại bị ỉu vỏ hết rồi chị ơi! — Kính Tròn chạm ngón tay lên vỏ ổ bánh mì hơi mềm, giọng đầy tiếc rẻ. — Chẳng lẽ mình đành bỏ phí cả rổ bánh này sao ạ?\n\nChị Bánh Bao trong chiếc tạp dề yếm màu xanh sẫm mỉm cười lắc đầu, hai gò má tròn ửng hồng hơi ấm khi chị đặt lên bàn một bát bơ lạt vàng nhạt đã lấy khỏi tủ mát từ trước. Cạnh bát bơ là mấy tép tỏi ta chắc mẩy và một nắm lá mùi tây xanh tươi vừa hái từ chậu hiên kính.\n\n— Trong những căn bếp gia đình ven biển châu Âu mỗi mùa bão tuyết tàu bột về trễ, không bao giờ người thợ bánh vứt bỏ ổ bánh mì hôm trước chỉ vì vỏ hơi mềm đâu hai em ạ. Chính thớ ruột bánh đã đứng dáng của bánh mì qua một ngày lại là nền tảng hợp nhất để làm món bánh mì bơ tỏi bỏ lò giòn rụm, ngay cả bánh mới ra lò còn nóng mềm cũng không làm ngon bằng.\n\nTrước khi chạm tới củ tỏi nào trên bàn, chị Bánh Bao đã chu đáo dọn riêng một chiếc đĩa sứ trắng ra góc hiên kính thoáng gió phía đầu hướng gió. Trên đĩa là phần thịt ức gà nạc hấp chín kỹ xé tơi không muối không gia vị dành cho Tiểu Hạt Dẻ. Chị cũng mở hé ô thông gió trên cao để lát nữa mùi tỏi nướng không quẩn xuống chỗ con mèo ngồi.\n\nRửa sạch tay xà phòng xong xuôi, Mũi Dính Bột nhanh nhảu cầm bát bơ lạt định đặt vào chiếc quánh nhỏ bắc lên bếp đun cho bơ chảy lỏng thành nước vàng như dầu ăn. Tay kia cậu nhóc kéo sẵn chiếc khay nhôm phẳng kín bưng để chuẩn bị xếp bánh lên phết nước bơ tỏi.\n\n— Khoan đun chảy bơ thành nước lỏng cậu phụ bếp ơi! — chị Bánh Bao kịp thời đón lấy bát bơ lạt đặt lại xuống bàn gỗ và dùng đầu muỗng gỗ ấn một vết lún êm như kem vào khối bơ. — Đó là cái bẫy làm biết bao mẻ bánh mì bơ tỏi ở nhà bị ỉu nhũn như bánh ngâm nước đấy. Nếu em đun bơ chảy lỏng thành nước rồi quết lên ruột bánh mì xốp, dòng bơ lỏng sẽ chui tuột xuống tụ hết ở đáy lát bánh làm ruột bánh bết ướt. Bơ làm bánh mì bơ tỏi bắt buộc phải là bơ để mềm tự nhiên ở nhiệt độ phòng, dẻo mịn như kem phết để khi vào lò nóng suốt mười phút làm nóng trước nó mới tan từ từ thấm đều khắp mặt bánh.\n\nChị Bánh Bao bật lò nướng làm nóng trước ở mức nhiệt cao ổn định, đặt sẵn một chiếc khay trống ở rãnh dưới cùng để hứng vụn rơi. Sau đó chị trao con dao răng cưa dài cho Mũi Dính Bột và đứng sát bên cạnh hướng dẫn.\n\n— Cắt bánh mì em nhớ đưa lưỡi dao răng cưa kéo qua kéo lại theo đường xéo thành từng lát dày khoảng một đốt ngón tay nhé. Đừng ấn đè mạnh từ trên xuống làm bẹp dúm hết các lỗ khí xốp trong ruột bánh.\n\nTrong lúc những lát bánh mì xéo dày đều đặn giữ nguyên thớ ruột xốp bông được cắt ra thớt gỗ khô, chị Bánh Bao trực tiếp băm ba tép tỏi ta thật nhuyễn mịn đều tắp. Bên cạnh chị, Kính Tròn dùng khăn giấy bếp thấm thật khô từng chiếc lá mùi tây đã rửa sạch trước khi thái nhỏ li ti.\n\nKhi mùi tỏi tươi băm nhuyễn bắt đầu tỏa ra trên bàn gỗ, Tiểu Hạt Dẻ ngoài khung cửa hiên kính lập tức nhăn tít chiếc mũi hồng. Con mèo nheo mắt lùi hẳn ra đầu bệ gỗ đón gió sạch bên ngoài, nơi Tất Lệch cũng vừa nhảy từ mái ngói bên cạnh sang ngồi kề bên để canh chừng rãnh hẻm dẫn lên kho sau tiệm bánh.\n\nBên trong tiệm, Kính Tròn dùng chiếc phới mềm tán nhuyễn phần bơ lạt mềm mịn trong bát sứ, trộn quyện cùng tỏi băm nhuyễn, lá mùi tây khô ráo và một nhúm rất nhỏ muối mịn. Hỗn hợp kem bơ vàng dịu điểm những chấm lá xanh mướt phân bố đều tăm tắp. Hai đứa trẻ cầm dao phết bơ lưỡi cùn dàn một lớp kem bơ tỏi mỏng đều ra tới tận sát mép vỏ của từng lát bánh mì mà không đè bẹp ruột bánh, cũng không để đọng cục tỏi lớn nào dễ cháy.\n\nThấy chị Bánh Bao lấy ra chiếc vỉ lưới kim loại có các thanh nan thoáng thay vì đặt bánh lên khay nhôm phẳng, Mũi Dính Bột thích thú hỏi ngay:\n\n— Mình xếp lát bánh trực tiếp lên vỉ lưới thế này là để hơi nóng trong lò luồn xuống nướng giòn cả mặt đáy bánh không bị hấp hơi ẩm phải không chị?\n\n— Đúng chuẩn nghề bánh rồi đấy! — chị Bánh Bao đeo đôi găng vải dày khô ráo, đẩy chiếc vỉ lưới xếp các lát bánh mì chừa khe thoáng đều nhau vào rãnh giữa của khoang lò đã nóng đều. — Nhưng nướng bánh mì có tỏi băm nhuyễn thì từ phút thứ bảy trở đi người đứng bếp không được rời mắt khỏi ô kính cửa lò đâu nhé. Hạt tỏi chỉ cách nhau ba mươi nhịp đếm giữa màu vàng thơm ngọt và màu nâu đen đắng nghét không tốt cho sức khỏe.\n\nHai đứa trẻ cùng cúi nhìn qua ô kính sáng rực của lò nướng. Dưới luồng khí nóng bao bọc bốn phía quanh vỉ lưới, lớp kem bơ mềm bắt đầu sôi lăn tăn êm ái. Hơi bơ ấm thấm sâu vào từng lỗ khí xốp của ruột bánh mì hôm trước, trong khi toàn bộ hơi ẩm dư từ ngày mưa bị đẩy bay sạch khỏi lớp vỏ ngoài.\n\nChẳng mấy chốc, vành vỏ bánh vừa chuyển sang sắc vàng ruộm giòn đanh và những hạt tỏi mịn trên mặt chỉ vừa ngả vàng sáng thơm nức, chưa một chấm nào sẫm nâu. Chị Bánh Bao lập tức tắt lò, nhắc hai đứa trẻ lùi xa cửa lò tránh luồng khí nóng phả vào mặt rồi đeo đôi găng dày nhấc vỉ lưới ra đặt lên giá gỗ chịu nhiệt nghỉ một lát cho vỏ bánh đanh lại.\n\nKhi bẻ đôi một lát bánh mì bơ tỏi vừa dịu bớt hơi nóng gắt, một tiếng rốp giòn tan vang lên chẳng khác nào bánh mới ra lò buổi sớm. Lớp vỏ ngoài giòn rụm ôm lấy phần ruột bánh bên trong mềm xốp thấm đẫm vị bơ sữa béo ngậy và hương tỏi mùi tây thơm ấm mà đáy bánh khô ráo hoàn toàn. Trong lúc xếp bánh vào túi giấy nến ấm để trao cho đội tuần tra đê biển, chị Bánh Bao cẩn thận nhắc hai em nhỏ:\n\n— Lúc giao bánh cho các chú ngoài đê, hai đứa nhớ báo rõ bánh có bột lúa mì và bơ sữa bò phòng khi có người dị ứng nhé. Và nhớ hứng đĩa sạch dưới tay khi ăn, tuyệt đối đừng để rơi nửa mẩu vụn bánh mì bơ tỏi nào xuống sàn gỗ vì củ tỏi rất độc đối với loài mèo và loài chó.\n\nMẻ bánh nóng vừa gói xong ngoài quầy trước cũng là lúc hoàng hôn bão xám sập xuống con hẻm nhỏ phía sau kho gỗ của tiệm bánh. Ngoài hiên sau, đôi tai của Tiểu Hạt Dẻ và Tất Lệch chợt cùng giật phắt về phía khe cửa thông gió kho bột.\n\nTiếng móng sắc cào sột soạt trên gờ gỗ rồi nghiến ken két vào khung lưới sắt vang lên đầy lén lút giữa chiều giông.\n\nGã mèo đực tai khấc từ bãi kho Bắc đang đói khát vì mưa bão cuốn sạch mọi bãi rác quanh trạm đồ hộp đã dẫn theo hai con mèo hoang gầy nhẳng trèo lên gờ mái tôn thấp phía sau tiệm. Gã dùng móng vuốt cào bật chốt lưới thông gió, toan chui vào xé rách bao bột mì dự trữ cuối cùng của chị Bánh Bao.\n\nKhông chần chừ nửa nhịp thở, Tất Lệch tung mình phóng vọt lên bệ thông gió gầm trầm chặn mũi con mèo hoang đi đầu. Cùng lúc ấy, Tiểu Hạt Dẻ vừa ăn xong đĩa ức gà hấp mộc đầy sức lực liền bật nhảy lên thanh xà gỗ cao hơn nửa thước rồi đáp thẳng xuống chắn kín lối hở trước mặt gã mèo tai khấc. Đôi mắt xanh xám quắc sáng giữa bóng chiều cùng tiếng khè đanh gọn của hai con mèo bến cảng khiến đám mèo xâm nhập chùn chân rối loạn. Nghe tiếng bước chân chị Bánh Bao và Mũi Dính Bột cầm đèn bão mở cửa kho sau kiểm tra và cài thêm chốt sắt kiên cố, cả ba bóng mèo hoang đành vội vã phóng xuống rãnh đá tháo chạy về phía bến Bắc.\n\nBao bột mì cuối cùng của tiệm bánh đã được giữ nguyên vẹn. Tối hôm ấy dưới mái hiên chắn gió, chị Bánh Bao cùng các đầu bếp trong phố bàn nhau sáng mai sẽ góp chung lương thực dự trữ của năm căn bếp để vượt qua đợt rét giữa đông. Trên bậc gỗ khô ấm trước cửa kho đã gài chốt vững chãi, Tiểu Hạt Dẻ và Tất Lệch lặng lẽ ngồi sóng đôi, ung dung chải mượt bộ lông sau buổi chiều giữ trọn hương bánh cho con dốc nhỏ.",
+      "wordCount": 1842,
+      "isTextOnly": true,
+      "sortOrder": 24,
+      "status": "published",
+      "publishedAt": "2026-12-15T17:24:13.228Z",
+      "createdAt": "2026-12-15T17:24:13.228Z",
+      "updatedAt": "2026-12-15T17:24:13.228Z",
+      "deletedAt": null
     }
   ],
   "audioTracks": [
@@ -16599,7 +16618,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:24:07.285Z"
+      "lastUsedAt": "2026-12-15T17:24:13.175Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -16865,6 +16884,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "78d544a5-71f1-4e11-a5e4-016562c22446",
+      "timestamp": "2026-12-15T17:24:13.228Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "24",
+      "episodeId": "896702f9-cc50-42b5-9d7b-9dfbf37439e2",
+      "title": "Tập 24. Đêm canh kho bột của hai con mèo bến cảng · ︎ Bánh mì bơ tỏi bỏ lò",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "e40cfd8a-738e-4a6b-9f62-6b60ea214e64",
       "timestamp": "2026-12-15T17:24:07.340Z",
       "source": "cli",
@@ -16877,7 +16911,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "ffc9120e-1f78-4793-97c4-beacdf468529",
@@ -17572,19 +17607,6 @@
       "episodeCode": "23",
       "episodeId": "0d98a6c7-750f-4241-88ba-a95b8056aa79",
       "title": "Tập 23: Bọ rùa bảy chấm — Chiếc áo choàng đỏ trên búp hồng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "8d903eb9-32b7-4f6d-83e0-f1093616d384",
-      "timestamp": "2026-12-15T15:22:38.413Z",
-      "source": "cli",
-      "bookSlug": "lim-va-me-vacci",
-      "episodeCode": "22",
-      "episodeId": "32481132-023f-4366-a5e3-3b8e988f3664",
-      "title": "Tập 22: Ốc sên vườn — Cánh cửa xoắn dưới tán lá ẩm",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
