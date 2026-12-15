@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:25:22.549Z",
+  "exportedAt": "2026-12-15T17:25:28.159Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7443,6 +7443,15 @@
       "coverUrl": "",
       "sortOrder": 5,
       "createdAt": "2026-12-15T17:24:53.948Z"
+    },
+    {
+      "id": "d8cd6bbd-72af-45d0-a2ac-3d0f29d2a201",
+      "bookId": "book-tieu-hat-de",
+      "title": "Hồi Bảy · Vị khách nhỏ từ tàu phương Bắc",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 6,
+      "createdAt": "2026-12-15T17:25:28.143Z"
     }
   ],
   "episodes": [
@@ -12936,6 +12945,25 @@
       "createdAt": "2026-12-15T17:25:22.533Z",
       "updatedAt": "2026-12-15T17:25:22.533Z",
       "deletedAt": null
+    },
+    {
+      "id": "de9299ed-0a55-4aab-b699-6f14ac6ab6e2",
+      "bookId": "book-tieu-hat-de",
+      "partId": "d8cd6bbd-72af-45d0-a2ac-3d0f29d2a201",
+      "episodeCode": "37",
+      "title": "Tập 37. Chiếc khăn mùi quế và chú chó nhỏ bến tàu · ︎ Cá hồi áp chảo bơ chanh",
+      "summary": "Nắng xuân đầu mùa rải một lớp ánh bạc dịu hiền lên những đầu sóng nhỏ nơi cầu cảng gỗ. Ngoài đầu bến, con tàu buôn cánh buồm nâu vừa thả neo sau hồi còi trầm vang lúc rạng sáng.",
+      "categoryTag": "",
+      "coverUrl": "",
+      "contentMarkdown": "# Tập 37. Chiếc khăn mùi quế và chú chó nhỏ bến tàu · ︎ Cá hồi áp chảo bơ chanh\n\nNắng xuân đầu mùa rải một lớp ánh bạc dịu hiền lên những đầu sóng nhỏ nơi cầu cảng gỗ. Ngoài đầu bến, con tàu buôn cánh buồm nâu vừa thả neo sau hồi còi trầm vang lúc rạng sáng.\n\nTừ trên đầu trụ gỗ buộc dây neo trước hiên Căn Bếp Nhà Gỗ Ven Cầu Cảng, Tiểu Hạt Dẻ nheo đôi mắt xanh xám nhìn ra cầu tàu. Vị thuyền trưởng tàu gia vị đang sải bước tiến về phía bác Tay Gấu và cô bé Kính Tròn với chiếc giỏ mây buộc dây gai trên tay. Đi sát bên gót giày ống của vị khách là một bóng nhỏ bốn chân cao chừng ba tấc làm bộ ria của Tiểu Hạt Dẻ dựng đứng lên cảnh giác.\n\nĐó là một chú chó nhỏ có bộ lông trắng kem mềm xù và đôi tai cụp màu vàng mật ong đung đưa theo từng nhịp bước. Chiếc mũi tròn đen bóng ướt rượt của chú cứ hếch lên đánh hơi gió biển không ngừng.\n\n— Tàu của tôi phải nhổ neo xuôi xuống vùng biển xích đạo nắng gắt bốn tháng tới mới quay lại, sợ chú chó nhỏ trên boong không chịu nổi nắng hầm — vị thuyền trưởng tàu gia vị bắt chặt bàn tay vạm vỡ của bác Tay Gấu rồi trao chiếc giỏ mây thơm ngát sang cho hai bố con. — Trước khi rời bến phương Bắc tháng trước, tôi có gặp một bác đầu bếp già đeo tạp dề vải lanh. Bác ấy đang dưỡng cổ tay phải và dạy lũ trẻ mồ côi miền cảng lạnh nấu súp khoai. Bác gửi giỏ vỏ quế cùng thảo quả này về cho năm căn bếp Phố Kênh, lại nhắn nhà gỗ trông giúp chú chó nhỏ tới cuối mùa hạ bác sẽ theo tàu tôi trở về.\n\nTim Tiểu Hạt Dẻ đập thình thịch trong lồng ngực nhỏ. Ngay khi Kính Tròn vừa mở nắp giỏ mây, tấm khăn vải lanh gấp tư bọc quanh bó vỏ quế nâu trầm liền tỏa hương dìu dịu. Mùi vỏ quế ấm áp quyện hơi bơ thắng hạt dẻ thân thuộc của bác Bụng Tròn khiến chóp mũi hồng của con mèo khẽ rung lên.\n\nDưới chân bậc thềm gỗ, chú chó nhỏ lông trắng kem ngước đôi mắt nâu tròn trong trẻo nhìn lên trụ cột. Chiếc mũi đen bóng hít hai nhịp ngắn rồi chiếc đuôi bông mềm phe phẩy chào làm quen. Tiểu Hạt Dẻ nhảy êm xuống bậc hiên ngang tầm mắt và đặt tên ngay trong ý nghĩ của mình cho người bạn mới là Mũi Ướt.\n\n— Trên chiếc khăn trong giỏ có mùi bàn tay của người từng ủ ấm tôi hồi bé đấy, từ hôm nay cậu cứ ở yên nơi hiên gỗ này với chúng tôi — Tiểu Hạt Dẻ cụng chóp mũi vào chiếc mũi ướt mát lạnh của người bạn mới.\n\n— Tôi đi theo con tàu gỗ qua bao nhiêu bến lạnh rồi, nhưng chưa nơi nào có mùi cá tươi và mùi cỏ xuân dễ chịu như bến cảng này đâu cậu ạ — Mũi Ướt gật đôi tai màu mật ong đáp lời Tiểu Hạt Dẻ, rồi ngoan ngoãn ngồi gọn bên tấm thảm hiên mà không hề sủa ồn một tiếng nào.\n\nĐể thết đãi vị thuyền trưởng bữa trưa đầu xuân trước giờ nhổ neo và mừng tin người thầy cũ, bác Tay Gấu cùng Kính Tròn rủ nhau vào bếp. Hai bố con chọn tảng cá hồi tươi vừa nhập bến lúc rạng sáng để làm món cá hồi áp chảo bơ chanh thảo mộc theo lối bếp cảng Bắc Âu.\n\nSau khi hai bố con chà rửa sạch tay bằng xà phòng, bác Tay Gấu đặt cá lên tấm thớt riêng dành cho cá sống. Bác cắt riêng phần thịt thăn cá hồi không da dày dặn và rút sạch không còn một sợi xương dăm nào. Hai phần thịt cá mộc hoàn toàn không muối, không bơ và không chanh được đặt vào xửng thép hấp chín kỹ bằng nước lọc tinh khiết. Khi thịt cá chín hồng thơm dịu, bác bày ra hai chiếc đĩa riêng biệt chờ nguội bớt cho Tiểu Hạt Dẻ và Mũi Ướt.\n\nVới bốn miếng phi lê cá hồi còn nguyên lớp da ánh bạc của bàn ăn gia đình, bác Tay Gấu hướng dẫn Kính Tròn dùng đầu ngón tay vuốt ngược chiều thớ thịt cam hồng. Cách vuốt ấy giúp cô bé phát hiện từng đầu xương dăm còn ẩn dưới mặt thịt. Cô bé dùng chiếc nhíp sạch rút hết xương, lấy khăn giấy bếp thấm thật khô cả mặt thịt lẫn mặt da rồi cùng bố đem thớt dao sống đi rửa xà phòng.\n\n— Da cá hồi muốn áp chảo giòn rụm như bánh quy mỏng thì bề mặt da phải khô ráo và chỉ rắc chút muối mịn sát lúc đặt cá vào chảo. Nếu con rắc muối ướp từ sớm mười phút trước, hạt muối sẽ kéo nước ẩm trong thịt cá rịn ướt đẫm mặt da ngay!\n\nBên nồi nước sôi nhỏ, Kính Tròn thả những nhánh bông cải xanh non vào chần nhanh vừa chuyển sắc xanh biếc giòn ngọt rồi vớt ngay ra đĩa thoáng. Trên bếp chính, chiếc chảo gang đáy dày đã làm nóng đều trên lửa vừa cùng một muỗng dầu ăn chịu nhiệt. Kính Tròn toan đặt mặt thịt cam hồng của miếng cá úp xuống đáy chảo trước, tay kia cầm sẵn viên bơ lạt và nhánh hương thảo định thả luôn vào đun từ đầu.\n\n— Khoan thả bơ sớm và nhớ xoay mặt da cá đặt xuống đáy chảo trước con gái nhé! — bác Tay Gấu kịp thời giữ cổ tay cô bé lại. — Lớp da cá cùng màng mỡ mỏng dưới da chính là tấm lá chắn bảo vệ thớ thịt cá hồi mềm mỏng khỏi sức nóng trực tiếp của gang. Vừa chạm chảo nóng là tấm da cá sẽ co rút cong vồng lưng lên ngay, nếu con không giữ êm thì phần giữa miếng da bị hổng khỏi đáy chảo sẽ mềm ỉu xìu.\n\nBác Tay Gấu cầm miếng cá đặt mặt da hướng xuống đáy chảo theo chiều nghiêng ra xa người để tránh giọt dầu bắn. Ngay sau đó, bác dùng chiếc xẻng lật cá bản mỏng có khe ấn êm vừa phải lên lưng từng miếng cá suốt mười lăm nhịp đếm đầu tiên. Tiếng dầu reo xèo êm đều ngân lên không ngớt, giữ cho mặt da cá nằm phẳng lì sát mặt gang nóng.\n\n— Giờ mình cứ giữ yên lửa vừa chừng bốn năm phút không lật qua lật lại con nhé — bác Tay Gấu chỉ vào mép cá đang chuyển màu. — Bao giờ sườn cá chín hồng đục quá nửa chiều dày, mình mới lật sang mặt thịt áp thêm chưa đầy một phút rồi tắt bếp ngay.\n\nTừ trên bệ cửa sổ nhìn nghiêng vào lòng chảo, Tiểu Hạt Dẻ và Mũi Ướt chăm chú dõi theo dải màu hồng phấn đục chín thơm dâng dần từ sát mặt da lên quá nửa chiều dày miếng cá. Phần viền da bên dưới lúc này đã ngả màu vàng nâu giòn rụm và tự tróc khỏi mặt chảo gang. Bác Tay Gấu liền dùng xẻng mỏng lật miếng cá sang mặt thịt, áp thêm vài nhịp thở ngắn cho tâm cá vừa chín mọng an toàn rồi tắt hẳn ngọn lửa bếp.\n\n— Bây giờ mới tới lượt viên bơ lạt, nhánh lá hương thảo tươi đã thấm khô và dòng nước cốt chanh vàng vào cuộc đây! — bác Tay Gấu thả viên bơ mát cùng nhánh hương thảo vào góc chiếc chảo gang vừa tắt lửa.\n\nNhiệt dư êm ái làm viên bơ tan chảy, sủi lớp bọt tăm trắng mịn thơm ngát mùi thảo mộc mà không hề cháy khét đen. Bác vắt cốt chanh tươi vào làn bơ nóng rồi đeo găng vải dày hơi nghiêng lòng chảo, dùng thìa múc sốt bơ chanh vàng óng rưới đều bốn năm lượt lên từng miếng cá. Khi gắp cá bày ra đĩa sứ nóng, bác xoay mặt da giòn rụm hướng lên trên để hơi ẩm dưới đáy đĩa không làm ỉu lớp vỏ giòn.\n\nTrước lúc mời khách cầm nĩa, Kính Tròn ân cần hỏi thăm xem chú thuyền trưởng có kiêng cá biển hay bơ sữa không. Vị khách mỉm cười lắc đầu rồi xắn ngay miếng cá hồi có lớp da giòn tan quyện thớ thịt cam hồng mềm mọng thấm sốt bơ chanh thanh mát. Ăn kèm nhánh bông cải xanh giòn ngọt, vị thuyền trưởng gật gù khen hương vị tròn đầy chẳng kém những quán cảng lâu năm vùng biển Bắc. Đợi phần cá trên khay dự phòng dịu bớt hơi nóng, bác Tay Gấu đậy nắp hộp sứ thật kín rồi trao cho Kính Tròn đem cất ngay vào tủ mát.\n\nNgoài hiên gỗ chan hòa nắng xuân ấm áp, Tiểu Hạt Dẻ ngồi trên bệ gỗ cao còn chú chó nhỏ Mũi Ướt đứng dưới bậc thềm thấp. Đôi bạn bốn chân thong thả ăn sạch hai đĩa thịt thăn cá hồi hấp mộc ngọt béo dành riêng cho mình. Ngoài cầu tàu, con tàu buôn kéo hồi còi trầm chào tạm biệt trước khi căng buồm ra khơi, hẹn ngày cuối hạ quay về. Gió biển chiều thổi qua hiên gỗ mang theo hương vỏ quế trầm dịu từ chiếc giỏ mây, trong khi Tiểu Hạt Dẻ khoanh tròn trên bệ gỗ nhìn người bạn mới gác cằm thiu thiu ngủ bên vạt nắng thềm nhà.",
+      "wordCount": 1658,
+      "isTextOnly": true,
+      "sortOrder": 37,
+      "status": "published",
+      "publishedAt": "2026-12-15T17:25:28.143Z",
+      "createdAt": "2026-12-15T17:25:28.143Z",
+      "updatedAt": "2026-12-15T17:25:28.143Z",
+      "deletedAt": null
     }
   ],
   "audioTracks": [
@@ -16864,7 +16892,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:25:22.475Z"
+      "lastUsedAt": "2026-12-15T17:25:28.087Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -17130,6 +17158,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "34a682b9-2fe3-416e-927f-8545ec57b32d",
+      "timestamp": "2026-12-15T17:25:28.143Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "37",
+      "episodeId": "de9299ed-0a55-4aab-b699-6f14ac6ab6e2",
+      "title": "Tập 37. Chiếc khăn mùi quế và chú chó nhỏ bến tàu · ︎ Cá hồi áp chảo bơ chanh",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "824716de-770e-44b0-8d52-f3f1c8ad44c4",
       "timestamp": "2026-12-15T17:25:22.533Z",
       "source": "cli",
@@ -17142,7 +17185,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "2bf2efc9-e66d-4f76-bafc-be3981be3c98",
@@ -17876,19 +17920,6 @@
       "episodeCode": "01",
       "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
       "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa — Lắng Nghe Cả Những Bệnh Nhân Chưa Biết Kể Đau Ở Đâu",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3d30a75f-b836-4169-85a7-bd45dfec5f6e",
-      "timestamp": "2026-12-15T15:53:39.905Z",
-      "source": "cli",
-      "bookSlug": "hai-van-dam-duoi-day-bien",
-      "episodeCode": "01",
-      "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
-      "title": "Đêm 01: Tảng Đá Ngầm Biết Bơi — Chấn Động Hàng Hải Năm 1866 Và Bức Thư Gửi Giáo Sư Aronnax",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
