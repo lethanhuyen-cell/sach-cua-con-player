@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T12:18:22.493Z",
+  "exportedAt": "2026-12-15T12:22:15.932Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7380,6 +7380,15 @@
       "coverUrl": "",
       "sortOrder": 10,
       "createdAt": "2026-12-09T20:23:27.719Z"
+    },
+    {
+      "id": "03bdb992-5dce-4010-8b81-f9fa86e1f163",
+      "bookId": "book-lim-vacci",
+      "title": "Cuốn 2: Thế Giới Tí Hon Dưới Kính Lúp Đồng",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 13,
+      "createdAt": "2026-12-15T12:22:15.910Z"
     }
   ],
   "episodes": [
@@ -11663,6 +11672,25 @@
         "cognitiveDensity": "gentle",
         "narrativeForm": "du-ky-nhap-vai"
       }
+    },
+    {
+      "id": "e2137044-bcac-4bad-87da-da09468a4d31",
+      "bookId": "book-lim-vacci",
+      "partId": "03bdb992-5dce-4010-8b81-f9fa86e1f163",
+      "episodeCode": "21",
+      "title": "Tập 21: Tấm lưới sương giữa hai cành táo",
+      "summary": "Hơi sương sau cơn mưa đêm còn lạnh buốt dưới những ngón chân mảnh khi Lim vừa đáp lên thanh rào gỗ cũ dẫn vào khu vườn táo. Trận mưa rào ở hẻm suối đã tạnh hẳn từ nửa đêm. Bầu trời đầu thu trong vắt một màu lam nhạt....",
+      "categoryTag": "Cuốn 2 · Dưới kính lúp đồng",
+      "coverUrl": "",
+      "contentMarkdown": "# TẬP 21: TẤM LƯỚI SƯƠNG GIỮA HAI CÀNH TÁO\n\n## LIM VÀ MẸ VACCI — CHUYẾN KHÁM PHÁ THỨ HAI MƯƠI MỐT\n\nHơi sương sau cơn mưa đêm còn lạnh buốt dưới những ngón chân mảnh khi Lim vừa đáp lên thanh rào gỗ cũ dẫn vào khu vườn táo. Trận mưa rào ở hẻm suối đã tạnh hẳn từ nửa đêm. Bầu trời đầu thu trong vắt một màu lam nhạt. Làn gió sớm lướt qua hàng rào, mang theo mùi vỏ táo ẩm quyện lẫn hương cỏ mật non dưới chân rào.\n\nCả khu vườn mở ra thoáng đãng dưới làn nắng xiên màu vỏ chanh chín. Trên ngọn cỏ mật xanh rì, mấy bụi mâm xôi dại bên kia lối cỏ hãy còn sót lại vài chùm quả chín muộn đỏ sẫm.\n\nLim khẽ nhún đôi chân mảnh trên thanh gỗ ẩm. Cậu chỉnh chiếc mũ beret xanh đá dẹt rồi vuốt gọn quai túi da nâu nhỏ đeo chéo dưới áo gile len xanh rêu khoét nách rộng. Trên đôi cánh nâu ô-liu của cậu, năm chấm tơ màu kem nhạt sáng lên dưới vệt nắng đầu ngày. Cậu ưỡn ngực cam đất dịu, vỗ cánh vút qua khoảng trống giữa hai cành táo thấp hướng sang bụi mâm xôi chín.\n\nChưa kịp lướt tới nửa quãng cành, một tia nắng sớm chợt quét ngang trước mỏ cậu. Giữa khoảng không tưởng như trống trải bỗng hiện ra hàng trăm hạt nước tròn nhỏ xíu xếp thành từng vòng xoắn đều tăm tắp mà chẳng hề rơi xuống đất!\n\nLim giật mình xòe rộng đuôi, quạt gấp hai nhịp cánh ngược lại để hãm đà bay. Cậu đáp vội xuống nhánh táo ngang cách đó chưa đầy hai gang cánh. Luồng gió từ cú phanh cánh thổi qua khiến cả chuỗi hạt sương rung khẽ. Vài giọt nước rơi lộp bộp xuống cỏ bên dưới trước khi tấm lưới đứng yên trở lại.\n\n— Suýt chút nữa thì con bay xuyên qua nhà của người ta rồi đấy, Lim ạ.\n\nMẹ Vacci hạ cánh nhẹ xuống chạc cây ngay phía trên vai con. Chiếc khăn len xanh xô thơm quấn gọn nơi cổ mẹ còn vương một giọt sương tròn. Dưới áo gile len đỏ gạch cài cúc gỗ khoét nách rộng, đôi cánh nâu của mẹ xếp gọn bên dải lông viền xám-xanh đá ôm lấy ngực cam đỏ.\n\nLim nghiêng cái đầu tròn hết sang phải lại sang trái, nheo đôi mắt đen nhìn thật kỹ khoảng không trước mặt. Nối giữa những giọt sương tròn xoe kia là những sợi tơ mảnh đến nỗi nhìn từ xa chẳng thấy nổi. Chúng đan thành tấm mạng tròn rộng gần bốn mươi xăng-ti-mét. Tấm mạng căng đứng giữa hai nhánh táo vừa đủ khoảng không cao thoáng vừa có nhiều mấu vỏ làm chỗ bám giữ.\n\nNgay phía trên điểm giữa tấm lưới ấy là một cô chủ nhỏ thân hình gọn ghẽ. Lưng bụng màu vàng nâu của cô điểm nhiều đốm trắng xếp thành hình chữ thập, với đôi đốm nằm ngang vuông góc cùng hàng đốm chạy dọc phía trước. Tám chiếc chân mảnh của cô đang xòe tròn trên các sợi tơ trung tâm.\n\nLúc Lim vừa phanh cánh lại gần, cô chủ nhỏ lập tức xoay trục thân mình vuông góc với đường bay của cậu để nhìn rõ hơn bằng các mắt chính. Cô hơi thu hai chân trước lại vẻ dè chừng. Nhưng thấy hai mẹ con chim cổ đỏ chỉ đậu yên trên cành táo bên cạnh chứ không chạm vào mạng, cô mới duỗi chân ra như cũ.\n\n— Cháu xin lỗi cô ạ — Lim cúi thấp chiếc mỏ thon nâu sẫm, giọng hãy còn nguyên vẻ ngạc nhiên. — Từ đằng xa nhìn tới cháu chẳng thấy sợi tơ nào cả, chỉ thấy hàng trăm hạt sương lơ lửng giữa trời thôi.\n\n— Không sao đâu cậu nhỏ, cậu dừng cánh khéo lắm — giọng nói mảnh nhẹ như tiếng hai cọng cỏ khô chạm nhau vang lên từ tâm chiếc mạng. — Cũng may tia nắng sớm vừa rọi xiên qua giùm cô đấy. Ngày nào cô cũng dệt lại một tấm mạng mới để tăng cơ hội đón khách bay ngang.\n\nMẹ Vacci giới thiệu với Lim đây là cô nhện vườn Mira. Lim dịch nửa bước trên vỏ cành táo nhám, giữ khoảng cách vừa đủ để hơi thở không chạm vào mép mạng. Cậu đếm lại thấy cô có tám chiếc chân xòe tròn, chẳng mang đôi cánh mỏng nào như chị ong nghệ ngoài luống hoa. Đôi chân trước của cô khá dài, thỉnh thoảng lại vươn nhẹ thăm dò khoảng không quanh mình.\n\n— Nhà nhện không phải họ hàng côn trùng đâu con — mẹ Vacci đáp khi thấy Lim nhìn mãi vào tám chiếc chân mảnh. — Họ hàng nhà cô Mira sống trên cạn với tám chân xòe tròn quanh thân. Phần thân trước của cô có vệt sẫm ở giữa và viền tối quanh rìa, nối sang phần bụng mang dấu chữ thập trắng kia kìa.\n\nCô Mira xoay nhẹ mình đón nắng sớm lướt qua tấm lưng vàng nâu. Cô kể rằng những bạn nhện vườn cùng loài với cô có bạn vàng nâu nhạt, có bạn cam đỏ, lại có bạn sẫm gần như đen tuyền. Thế nhưng nền lưng càng sẫm màu thì những đốm chữ thập trắng sáng xuyên qua lớp vỏ ngoài lại càng nổi rõ. Cô còn bật mí rằng các cô nhện cái như cô thường lớn gần gấp đôi các anh bạn nhện đực cùng loài.\n\n❦\n\nMột làn gió thu chợt lùa dọc luống táo làm hai cành cây khẽ lay động. Lim nín thở nhìn tấm lưới mỏng vẫn giữ nguyên khung dáng vững vàng. Đúng lúc ấy, một chú ruồi nhỏ từ bụi cỏ mật bay vút qua khoảng hở giữa hai nhánh cây. Chú đâm thẳng vào phần lưới bên dưới rồi mắc dính ngay lại ở vòng tơ.\n\nChỉ trong chớp mắt, cô Mira đã xoay người lao vút xuống phần lưới dưới. Cô nhanh nhẹn trao cho chú ruồi một nhát cắn làm tê liệt rồi quấn gọn vào lớp tơ mịn để dành dùng bữa sau. Xong xuôi, cô lại leo ngược trở về chỗ đứng ban đầu.\n\nLim chớp mắt nhìn tấm lưới vừa chặn đứng cú bay vút của chú ruồi mà chẳng hề rách toạc, bèn thắc mắc.\n\n— Cô ơi, sợi tơ mỏng thế mà sao đón cú va chạm bất ngờ của chú ruồi lại không đứt tung ra vậy ạ?\n\n— Cháu thử nhờ mẹ soi thật gần vào chỗ mấy sợi tơ giao nhau mà xem — cô Mira nhấc hai chân trước chỉ vào khung lưới của mình. — Chúng là hai kiểu tơ khác hẳn nhau đấy.\n\nMẹ Vacci mở túi vải lanh dẹt bên hông, lấy ra chiếc kính lúp viền đồng mỏng nhẹ. Mẹ đặt vành đồng tựa vững lên mấu cành táo ngay cạnh góc mạng ngoài cùng, canh đúng tầm mắt để Lim ghé nhìn qua mặt kính.\n\nQua thấu kính phóng đại, thế giới nhỏ bé trên cành táo hiện ra rõ mồn một đến từng giọt nước. Lim ngạc nhiên đếm thấy mỗi chân cô Mira gồm tới bảy đốt nối liền nhau, tận cùng ở đầu bàn chân có ba chiếc vuốt nhỏ xíu. Cậu cũng nhận ra tấm mạng tròn quả thực được dựng từ hai kiểu sợi tơ khác hẳn nhau.\n\nTừ tâm mạng, khoảng hai mươi lăm đến ba mươi sợi nan hoa cứng cáp chạy thẳng ra khung ngoài, chia đều thành từng góc từ mười hai đến mười lăm độ. Những sợi nan hoa thẳng tắp ấy không hề phủ keo dính. Ngược lại, những vòng tơ xoắn bắt ngang qua lại mềm dẻo co giãn và phủ đầy các giọt keo dính nhỏ xíu, đọng dày hơn ở vùng gần tâm mạng.\n\nRồi Lim chợt chỉ mỏ vào chỗ cô Mira đứng nghỉ.\n\n— Ơ cô ơi, hình như lúc dệt cô đặt tâm mạng hơi lệch lên phía trên một chút thì phải.\n\nCô Mira khẽ cười rồi lắc nhẹ hai chân trước.\n\n— Không phải cô đặt nhầm đâu cậu nhỏ. Tâm mạng được đặt hơi cao hơn chính giữa hình tròn một chút để cô lao xuống phần lưới dưới nhanh hơn đấy. Còn hồi cô còn nhỏ, tấm mạng của cô thường có nhiều sợi nan hoa hơn hẳn mạng của cô bây giờ nữa cơ.\n\nNhớ tới cú phanh cánh thót tim ban nãy, Lim ngước hỏi mẹ xem hai kiểu sợi ấy chia việc thế nào mỗi lần gặp cú va mạnh.\n\n— Tơ nhện là một trong những thứ sợi tự nhiên bền dai bậc nhất đấy con — mẹ Vacci cất kính lúp vào túi rồi đáp. — Khi côn trùng bay lao thẳng vào lưới, việc nặng nhất là phải hãm đứng đường bay ấy lại ngay. Phần việc chặn dừng đó dồn gần như trọn vẹn lên những sợi nan hoa cứng chắc kia, nhất là ở các tấm mạng lớn.\n\nCô Mira gật nhẹ hai chân trước tiếp lời.\n\n— Nhờ sợi nan hoa gánh phần lớn việc chặn cú bay, nhất là ở mạng lớn, nên vòng xoắn mềm mại mới tha hồ bám giữ chặt con mồi. Hầu như toàn bộ họ hàng nhện dệt mạng tròn ngày nay đều dùng kiểu vòng xoắn phủ keo dính này thay cho kiểu tơ cổ. Cùng một lượng tơ như nhau, giọt keo nhỏ xíu ấy giúp tấm lưới bám giữ chắc hơn hẳn đấy cậu nhỏ ạ.\n\n❦\n\nNắng sớm nhuộm ấm cả tán lá táo xanh thẫm. Lim thấy cô Mira lại ngồi yên bất động ở tâm mạng, tám chân đặt nhẹ lên các sợi tơ. Cậu lấy làm lạ vì cô chẳng phải xoay cổ ngó nghiêng khắp bốn phía như hai mẹ con mình. Lim liền hỏi nhỏ xem liệu cô có ngủ gật không, sao biết phía nào trên tấm lưới vừa có động tĩnh.\n\nCô Mira nhấc đôi chân trước dài của mình lên ngang tầm mắt Lim. Dưới nắng ban mai, trên các đốt chân ngoài của cô mọc dày những sợi lông cảm giác nhỏ li ti.\n\n— Cô chẳng ngủ gật đâu — cô Mira đáp. — Tấm mạng này giống như phần nối dài của chính cơ thể cô vậy. Ngồi trực tiếp ngay trên mạng, tám chiếc chân nhạy cảm của cô cảm nhận từng nhịp rung truyền qua sợi tơ. Nhờ thế cô đoán trúng vị trí đang động đậy và phân biệt được những nguồn rung khác nhau, như nhận ra ngay chú côn trùng vừa mắc vào tơ.\n\n— Thế lúc cô sang bên rìa nghỉ chân thì sao ạ? — Lim hỏi.\n\n— Khi sang bên nghỉ, cô vẫn giữ lấy sợi tơ tín hiệu nối về mạng — cô Mira đáp. — Còn có người anh em họ hàng dệt mạng tròn khác cẩn thận hơn, nấp hẳn trong chỗ trú ẩn kín đáo cho thêm phần an toàn. Bạn ấy kéo một sợi tơ tín hiệu nối từ mạng về tận chỗ trú ẩn ấy để nghe ngóng từ xa. Nhịp rung đi qua sợi dây dài đó vẫn tới kịp lúc chẳng hề chậm trễ, chỉ có điều độ rung về tới chân bạn ấy sẽ dịu yếu đi đôi chút.\n\nNhìn cô Mira chăm chút từng sợi tơ giữa vườn, Lim nhắc lại chuyện chú ruồi nhỏ ban nãy. Cô Mira kể họ nhà cô thường bắt ruồi, ong vò vẽ hay bướm bay lạc vào mạng, nhờ vậy góp phần giảm bớt sâu bọ gây hại trong vườn táo. Thế nhưng những hôm bầy côn trùng bay qua nhiều mà bụng cô đã no rồi, cô cũng chẳng vội vàng bắt thêm làm gì nữa.\n\nĐúng lúc ấy, một ngọn gió thu thổi nhẹ qua thảm cỏ mật dưới chân rào. Làn gió mang theo đám bụi phấn hoa vàng nhạt rắc lấm tấm lên mấy vòng tơ dính của cô Mira. Lim rướn cổ định hỏi xem cô có cần cậu vỗ nhẹ cánh thổi bay lớp bụi phấn ấy đi không.\n\n— Ấy, cậu nhỏ đừng thổi đi mà uổng — cô Mira vội vẫy chân ngăn lại. — Bữa ăn quý của cô đấy.\n\nLim tròn mắt quay sang nhìn mẹ Vacci. Cậu cứ tưởng cô nhện vườn chỉ ăn mỗi ruồi muỗi bay ngang qua thôi chứ.\n\n— Mỗi ngày trước khi dệt mạng mới, cô Mira đều cuốn ăn lại tấm mạng cũ để giữ nguồn chất đạm quý giá cho tơ đấy con — mẹ Vacci giải thích. — Khi thu dọn và ăn lại tấm lưới, cô cũng ăn luôn cả những hạt phấn hoa và có thể cả bào tử nấm vướng trên tơ nữa.\n\n— Những hạt phấn hoa to quá cỡ nên chẳng thể vô tình lọt vào bụng cùng sợi tơ được đâu — cô Mira gật nhẹ hai chân trước nói thêm. — Cô phải chủ động tiêu hóa từng hạt ở bên ngoài trước rồi mới ăn đấy.\n\nMẹ Vacci nói tiếp rằng hóa ra nhà nhện vườn chẳng phải chỉ ăn mỗi côn trùng như lời đồn đâu. Nhất là với những bạn nhện dệt mạng tròn còn non, khoảng một phần tư thức ăn của các bạn ấy là phấn hoa. Ba phần tư còn lại mới là côn trùng bay nhỏ, chủ yếu là ruồi nhỏ và ong nhỏ.\n\n❦\n\nNắng sớm lên cao quá ngọn táo, hong khô dần hàng trăm hạt nước đọng quanh những vòng tơ. Tấm lưới tròn giữa hai cành cây lại trở về vẻ mảnh mai gần như vô hình trong nắng mai. Lim ngước hỏi cô Mira xem mùa đông giá rét sắp tới cô có còn ngồi trên cành táo này nữa không.\n\n— Họ nhà cô thường xuất hiện nhiều nhất từ tháng Tư đến tháng Mười Một — cô Mira nhỏ nhẹ đáp. — Vào cuối mùa ấm, trước lúc làm chiếc kén đựng trứng, cô sẽ lui nghỉ yên tĩnh vài ngày. Trước hết cô dệt một lớp tơ mỏng đan khít rồi dùng bụng uốn thành chiếc đĩa nền. Rồi cô chui xuống dưới chiếc đĩa ấy, xoay tròn liên tục suốt chừng hai giờ để dệt chiếc thành tròn xoe cao chừng năm mi-li-mét. Cô đẻ trứng vào trong, phủ nhiều lớp tơ bện chặt rồi bọc lưới tơ ôm kín quanh chiếc kén. Xong xuôi, cô ở lại ngay bên cạnh canh giữ chiếc kén ấy cho tới tận cuối thu.\n\n— Vậy bao giờ các bạn nhện con mới chui ra hả cô? — Lim hỏi tiếp.\n\n— Chiếc kén giữ nguyên vẻ ngoài êm ả suốt mấy tháng trời trong khi đàn con lớn dần bên trong — giọng cô Mira ngân nhẹ. — Tới tháng Năm mùa xuân năm sau, cả bầy nhện con sẽ đồng loạt nở ra từ chiếc kén ấy. Mỗi bé sẽ thả ra những sợi tơ thật mảnh từ đầu nhả tơ để được gió mang đi tìm những khu vườn mới.\n\nTrước lúc hai mẹ con cất cánh chào tạm biệt, cô Mira lần dọc theo cành táo xuống sát gốc nhánh cây. Nơi kẽ vỏ sần sùi có một mảnh vỏ táo khô tự bong cong nhẹ, trên mặt vỏ hãy còn bám vài hạt bụi phấn hoa vàng từ làn gió thu ban sáng. Cô khéo léo gỡ mảnh vỏ ấy trao tặng Lim mang về làm kỷ niệm.\n\nLim cất gọn mảnh vỏ táo khô bám bụi phấn vàng vào chiếc túi da nâu nhỏ bên hông. Lần này khi bay sang bụi mâm xôi bên kia lối cỏ, cậu khéo léo lượn vòng thật cao qua ngọn tán táo. Cậu chẳng còn lao thẳng vào khoảng trống giữa hai nhánh thấp như lúc sáng nữa.\n\nHai mẹ con nán lại hái mấy trái mâm xôi chín dùng bữa rồi bay lượn dọc thung lũng cho tới chiều muộn. Lúc trở về tới ngôi nhà hốc rễ Cây Sồi Di Sản phủ rèm lá thường xuân, bóng chiều đã sẫm dần ngoài ô cửa sổ tròn. Lim lấy mảnh vỏ táo khô vương bụi phấn vàng ra, đặt ngay ngắn lên chiếc kệ gỗ cong cạnh góc tường ấm.\n\nCậu ngồi xuống bàn nu sồi, mở trang mới của tập sổ vỏ bạch dương và cầm mẩu than gỗ nhỏ lên. Cậu phác lại hình chiếc mạng tròn với những đường nan hoa chia góc đều tăm tắp. Rồi cậu điểm thêm vài chấm nhỏ li ti như những hạt phấn hoa nằm yên trên vòng tơ mảnh. Ngoài rèm lá thường xuân, gió chiều thu thổi khe khẽ đưa hơi sương dịu về ru êm khu vườn táo ngoài xa.",
+      "wordCount": 2849,
+      "isTextOnly": true,
+      "sortOrder": 21,
+      "status": "published",
+      "publishedAt": "2026-12-15T12:22:15.910Z",
+      "createdAt": "2026-12-15T12:22:15.910Z",
+      "updatedAt": "2026-12-15T12:22:15.910Z",
+      "deletedAt": null
     }
   ],
   "audioTracks": [
@@ -15478,7 +15506,7 @@
       "tokenHash": "cbfb45baef2af80db0d3ed5e9b7f9f52eed401fb68eaccdaa7a58dfdc1e649b7",
       "tokenPreview": "dms_lim-va-m...04b0",
       "createdAt": "2026-12-06T05:48:48.466Z",
-      "lastUsedAt": "2026-12-07T19:57:41.571Z"
+      "lastUsedAt": "2026-12-15T12:22:15.854Z"
     },
     {
       "id": "be3c495b-c972-451e-8a87-1616cc00f839",
@@ -15753,6 +15781,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "60b8954e-18fe-4387-95e8-ac013ee4edd4",
+      "timestamp": "2026-12-15T12:22:15.910Z",
+      "source": "cli",
+      "bookSlug": "lim-va-me-vacci",
+      "episodeCode": "21",
+      "episodeId": "e2137044-bcac-4bad-87da-da09468a4d31",
+      "title": "Tập 21: Tấm lưới sương giữa hai cành táo",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
+    {
       "id": "c8d50ce1-d78d-423c-9383-d216ddbc6c84",
       "timestamp": "2026-12-15T12:18:22.473Z",
       "source": "cli",
@@ -15762,7 +15802,8 @@
       "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ca5735c1-f7d0-4e88-a586-2c2df2b85408",
@@ -16416,19 +16457,6 @@
       "episodeCode": "01",
       "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
       "title": "Lõi Sắt Nóng Chảy & Chiếc Khiên Từ Trường Vô Hình Bảo Vệ Trái Đất",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "bff50505-84f2-470e-86f6-e55680c22cb1",
-      "timestamp": "2026-12-09T16:38:31.109Z",
-      "source": "cli",
-      "bookSlug": "tu-chiec-vi-nho-ra-the-gioi-lon",
-      "episodeCode": "01",
-      "episodeId": "37e21de5-5171-4ce9-a4eb-c62bf6929580",
-      "title": "Trước Khi Có Tiền — Nỗi Khổ Của Bác Đánh Cá Muốn Đổi Lấy Đôi Giày Mới",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
