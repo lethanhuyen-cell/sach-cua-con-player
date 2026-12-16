@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-15T17:29:03.763Z",
+  "exportedAt": "2026-12-16T01:02:55.979Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -13710,7 +13710,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T17:29:03.745Z",
       "createdAt": "2026-12-15T17:29:03.745Z",
-      "updatedAt": "2026-12-15T17:29:03.745Z",
+      "updatedAt": "2026-12-16T01:02:55.945Z",
       "deletedAt": null
     }
   ],
@@ -17640,7 +17640,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-15T17:29:03.680Z"
+      "lastUsedAt": "2026-12-16T01:02:55.868Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -17906,6 +17906,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "29118418-1363-4d49-8aa5-43c1e5a3c909",
+      "timestamp": "2026-12-16T01:02:55.945Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "74",
+      "episodeId": "3966fc67-5765-4d27-acad-a23228d0b1a1",
+      "title": "Tập 74. Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · ︎ Cơm cuộn rong biển năm sắc màu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "d6d7912c-7e34-44ad-aa44-fe4f213f9ae6",
       "timestamp": "2026-12-15T17:29:03.745Z",
       "source": "cli",
@@ -17918,7 +17933,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "c119a39d-0f33-4f08-b807-4bb50779cb95",
@@ -18680,22 +18696,6 @@
       "episodeCode": "26",
       "episodeId": "9f8755bf-e0e9-41f2-b024-c36a39cc1b76",
       "title": "Tập 26. Chảo gang đỏ lửa trong ngôi nhà gỗ ven cầu · ︎ Trứng om xốt cà chua thảo mộc Shakshuka",
-      "finalStatus": "published",
-      "actionType": "created",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành ở tiêu đề/tóm tắt theo Điều 3.2 GEMINI.md.",
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6c885382-7bc2-4282-a68d-f3ad869de2a0",
-      "timestamp": "2026-12-15T17:24:18.932Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "25",
-      "episodeId": "5bfc14ae-54ec-40b0-b0dd-c84c24c62708",
-      "title": "Tập 25. Túi nui cuối cùng trong đợt rét đậm · ︎ Nui sốt phô mai béo mịn",
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [
