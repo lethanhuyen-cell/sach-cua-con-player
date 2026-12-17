@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-17T14:06:52.183Z",
+  "exportedAt": "2026-12-17T14:08:26.446Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8405,7 +8405,7 @@
       "status": "published",
       "publishedAt": "2026-11-27T14:55:00.000Z",
       "createdAt": "2026-11-01T12:30:00.000Z",
-      "updatedAt": "2026-12-17T14:06:52.163Z",
+      "updatedAt": "2026-12-17T14:08:26.419Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -15076,7 +15076,7 @@
       "updatedAt": "2026-12-17T14:06:41.879Z"
     },
     {
-      "id": "48444020-1a9f-4e44-ae78-d6f024e6f8c2",
+      "id": "d8bae065-8aa9-4b8a-a838-d06b26c070e4",
       "episodeId": "ep-thd-00",
       "voiceProfileId": "vp-male-tam-duc",
       "audioUrl": "/audio/tieu-hat-de-thich-an-vung/00_male_thien_tam_duc_48khz_ae128318.mp3",
@@ -15085,7 +15085,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:06:52.163Z"
+      "updatedAt": "2026-12-17T14:08:26.419Z"
     }
   ],
   "illustrations": [
@@ -16618,52 +16618,52 @@
       "createdAt": "2026-12-10T11:37:40.488Z"
     },
     {
-      "id": "5b822636-a5a0-4502-a5e3-c4d55c20be46",
+      "id": "c5340640-6cf3-4032-95cf-3cd85fb0fda2",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_01.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 0,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "eebdf822-68c7-4fdb-877a-827f21d252e4",
+      "id": "8dfd33b8-80d6-4461-ba41-3e3b30405a77",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_02.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 1,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "11bdb51d-4d77-4d35-bd89-68cea94720ca",
+      "id": "f1f8e6c5-a7b9-45fb-b29b-daa4621d3b41",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_03.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 2,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "aa72f9e2-7df0-412c-80b4-6f39ea144ca3",
+      "id": "7ad9a1c7-f3e2-4059-9a5c-75b6f9e13e67",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_04.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 3,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "0711f87c-75c8-4b46-9cda-d198abfa9bec",
+      "id": "36a46dbe-b314-48c7-a4c1-459a901ea0b0",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_05.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 4,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "ebd1cbdb-6767-4988-bd1f-5610baa8ced0",
+      "id": "7486f0d0-6272-4fa3-bb71-972e12364335",
       "episodeId": "ep-thd-00",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/00/scene_06.jpg",
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 5,
-      "createdAt": "2026-12-17T14:06:52.163Z"
+      "createdAt": "2026-12-17T14:08:26.419Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -17776,7 +17776,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-17T14:06:52.062Z"
+      "lastUsedAt": "2026-12-17T14:08:26.295Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18042,8 +18042,8 @@
   ],
   "ingestLogs": [
     {
-      "id": "a5ef5fff-a29b-4f94-8b74-d840e67154e0",
-      "timestamp": "2026-12-17T14:06:52.163Z",
+      "id": "03f67aa4-a9ee-4a21-bc0f-931756a6a52a",
+      "timestamp": "2026-12-17T14:08:26.419Z",
       "source": "cli",
       "bookSlug": "tieu-hat-de-thich-an-vung",
       "episodeCode": "00",
@@ -18057,6 +18057,22 @@
       ]
     },
     {
+      "id": "a5ef5fff-a29b-4f94-8b74-d840e67154e0",
+      "timestamp": "2026-12-17T14:06:52.163Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "00",
+      "episodeId": "ep-thd-00",
+      "title": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
+        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ],
+      "cloudSynced": false
+    },
+    {
       "id": "94d6e88d-dee2-4e8c-8064-f4422f79367b",
       "timestamp": "2026-12-17T14:06:41.879Z",
       "source": "cli",
@@ -18066,7 +18082,8 @@
       "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "7c52b4df-fdfb-436d-bc27-9b196b9e7759",
@@ -18765,21 +18782,6 @@
       "episodeCode": "46",
       "episodeId": "8f0337ac-405b-4867-819b-270acc954e5b",
       "title": "Hương hạt thì là từ chuyến tàu phương xa · Bánh khoai tây đậu Hà Lan áp chảo",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "e05879ce-c8d7-414c-9826-9c7cf570e195",
-      "timestamp": "2026-12-16T02:25:27.394Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "45",
-      "episodeId": "917f6b71-e900-46d1-a6ea-a6bd08412ca5",
-      "title": "Bữa xế kéo sợi sau tiếng trống tan trường · Bánh kẹp phô mai áp chảo Quesadilla",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
