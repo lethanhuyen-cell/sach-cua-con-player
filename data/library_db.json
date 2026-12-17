@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-17T14:08:26.446Z",
+  "exportedAt": "2026-12-17T14:16:12.630Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12237,7 +12237,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:34:14.224Z",
       "createdAt": "2026-12-15T15:34:14.224Z",
-      "updatedAt": "2026-12-15T15:34:14.224Z",
+      "updatedAt": "2026-12-17T14:16:12.611Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -14848,18 +14848,6 @@
       "updatedAt": "2026-12-15T15:25:25.968Z"
     },
     {
-      "id": "f8c95836-a28e-476a-9e01-ccdd4af194ea",
-      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 962,
-      "fileSizeBytes": 8873375,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:34:14.224Z"
-    },
-    {
       "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
       "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15086,6 +15074,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-17T14:08:26.419Z"
+    },
+    {
+      "id": "f8c95836-a28e-476a-9e01-ccdd4af194ea",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 962,
+      "fileSizeBytes": 8873375,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-17T14:16:12.611Z"
+    },
+    {
+      "id": "ed7eed52-d625-4450-8cc6-2a93b34b4bcf",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 960,
+      "fileSizeBytes": 8098337,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-17T14:16:12.611Z"
     }
   ],
   "illustrations": [
@@ -17875,7 +17887,7 @@
       "tokenHash": "5aad68e46abbd5cee6c68ab6ecb38e301be87dd89dc44998cf89095dbe67f6aa",
       "tokenPreview": "dms_lich-su-...f242",
       "createdAt": "2026-12-07T08:07:23.442Z",
-      "lastUsedAt": "2026-12-15T15:34:14.167Z"
+      "lastUsedAt": "2026-12-17T14:16:12.515Z"
     },
     {
       "id": "81264192-7f4c-418c-8f12-34af67c849ee",
@@ -18042,6 +18054,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "02c55420-8eb6-4e5c-8d79-87118a9785b8",
+      "timestamp": "2026-12-17T14:16:12.611Z",
+      "source": "cli",
+      "bookSlug": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi",
+      "episodeCode": "01",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "title": "Hạt Muối Trắng — Nguyên Liệu Duy Nhất Từ Đá Biển Từng Dùng Để Trả Lương Chiến Binh La Mã",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "03f67aa4-a9ee-4a21-bc0f-931756a6a52a",
       "timestamp": "2026-12-17T14:08:26.419Z",
       "source": "cli",
@@ -18054,7 +18078,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
         "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "a5ef5fff-a29b-4f94-8b74-d840e67154e0",
@@ -18767,21 +18792,6 @@
       "episodeCode": "47",
       "episodeId": "367053b9-d4d8-4eb7-9ca1-2d645e5dc947",
       "title": "Tiếng vỏ bánh giòn tan át mùi đồ đông lạnh · Chả giò tôm thịt rau củ chiên hai lửa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "59ca8032-bff9-4e84-baa8-c1ee891baca3",
-      "timestamp": "2026-12-16T02:25:34.828Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "46",
-      "episodeId": "8f0337ac-405b-4867-819b-270acc954e5b",
-      "title": "Hương hạt thì là từ chuyến tàu phương xa · Bánh khoai tây đậu Hà Lan áp chảo",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
