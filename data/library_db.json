@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-17T13:50:18.560Z",
+  "exportedAt": "2026-12-17T14:06:41.913Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12292,7 +12292,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:44:02.108Z",
       "createdAt": "2026-12-15T15:44:02.108Z",
-      "updatedAt": "2026-12-15T15:44:02.108Z",
+      "updatedAt": "2026-12-17T14:06:41.879Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14863,18 +14863,6 @@
       "updatedAt": "2026-12-15T15:36:23.352Z"
     },
     {
-      "id": "6dddfda2-10de-414c-b014-c3e9a934a1a9",
-      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_My_Duyen_48kHz.mp3",
-      "durationSeconds": 929,
-      "fileSizeBytes": 8552005,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:44:02.108Z"
-    },
-    {
       "id": "dc878598-3a1b-4916-8d33-1d57c9463b0e",
       "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15053,6 +15041,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-17T13:50:18.519Z"
+    },
+    {
+      "id": "6dddfda2-10de-414c-b014-c3e9a934a1a9",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_My_Duyen_48kHz.mp3",
+      "durationSeconds": 929,
+      "fileSizeBytes": 8552005,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-17T14:06:41.879Z"
+    },
+    {
+      "id": "72dbaf25-dc2f-43b0-8846-65b1a3a2a309",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 930,
+      "fileSizeBytes": 7878444,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-17T14:06:41.879Z"
     }
   ],
   "illustrations": [
@@ -17650,7 +17662,7 @@
       "tokenHash": "317bf58090921b3968147b9dcde10be05d5156fd3d714600c9f4813fcbec99fa",
       "tokenPreview": "dms_mua-cay-...1d35",
       "createdAt": "2026-12-04T17:04:10.127Z",
-      "lastUsedAt": "2026-12-15T15:44:02.041Z"
+      "lastUsedAt": "2026-12-17T14:06:41.784Z"
     },
     {
       "id": "f8ec7607-3bef-411f-b5ae-a51737403c82",
@@ -17961,6 +17973,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "94d6e88d-dee2-4e8c-8064-f4422f79367b",
+      "timestamp": "2026-12-17T14:06:41.879Z",
+      "source": "cli",
+      "bookSlug": "mua-cay-thay-la-moi",
+      "episodeCode": "02",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "7c52b4df-fdfb-436d-bc27-9b196b9e7759",
       "timestamp": "2026-12-17T13:50:18.519Z",
       "source": "cli",
@@ -17970,7 +17994,8 @@
       "title": "Chòm Sao Bạch Dương (Aries) — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3c2d46bd-3e31-4986-b25d-c8ac40eb4103",
@@ -18686,21 +18711,6 @@
       "episodeCode": "44",
       "episodeId": "5ffefd80-5e7e-4481-918f-7cce673dc31a",
       "title": "Buổi chiều lò nướng lớn bỗng dưng tắt lửa · Pizza nướng chảo đế giòn rau củ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "ce1103dd-347e-49bc-a067-7398ffda46b9",
-      "timestamp": "2026-12-16T02:25:10.260Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "43",
-      "episodeId": "2cf494e1-da8b-495e-805d-e0ef429f4a09",
-      "title": "Rổ rau đầu mùa gửi đoàn thủy thủ viễn dương · Canh cải xanh thịt băm gừng tươi và rau chần",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
