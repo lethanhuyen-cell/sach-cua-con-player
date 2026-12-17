@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-17T14:16:12.630Z",
+  "exportedAt": "2026-12-17T14:25:05.446Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12207,7 +12207,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:25:25.968Z",
       "createdAt": "2026-12-15T15:25:25.968Z",
-      "updatedAt": "2026-12-15T15:25:25.968Z",
+      "updatedAt": "2026-12-17T14:25:05.409Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14836,18 +14836,6 @@
       "updatedAt": "2026-12-15T15:15:26.726Z"
     },
     {
-      "id": "72994300-eb05-4089-9272-fc8255058bac",
-      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_My_Duyen_48kHz.mp3",
-      "durationSeconds": 1005,
-      "fileSizeBytes": 9058017,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:25:25.968Z"
-    },
-    {
       "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
       "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15098,6 +15086,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-17T14:16:12.611Z"
+    },
+    {
+      "id": "72994300-eb05-4089-9272-fc8255058bac",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_My_Duyen_48kHz.mp3",
+      "durationSeconds": 1005,
+      "fileSizeBytes": 9058017,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-17T14:25:05.409Z"
+    },
+    {
+      "id": "b1ba8ef4-b514-43e8-b7eb-3e513b305fdc",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 989,
+      "fileSizeBytes": 8134030,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-17T14:25:05.409Z"
     }
   ],
   "illustrations": [
@@ -17959,7 +17971,7 @@
       "tokenHash": "9d97718101ec69c0013d3c354f5a4b73427613a43ceec24c0e9a8fe2f955a722",
       "tokenPreview": "dms_den-khuy...ed0f",
       "createdAt": "2026-12-07T08:07:24.324Z",
-      "lastUsedAt": "2026-12-15T15:25:25.908Z"
+      "lastUsedAt": "2026-12-17T14:25:05.310Z"
     },
     {
       "id": "db5f4ab0-4590-4e43-9ba1-fd7fab7fea7d",
@@ -18054,6 +18066,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "900bdda6-0162-4202-9afb-69003b9f7bae",
+      "timestamp": "2026-12-17T14:25:05.409Z",
+      "source": "cli",
+      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
+      "episodeCode": "07",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "title": "Chiếc Lá Cuối Cùng (O. Henry) — Kiệt Tác Vẽ Trong Đêm Mưa Tuyết Trên Bức Tường Gạch Cũ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "02c55420-8eb6-4e5c-8d79-87118a9785b8",
       "timestamp": "2026-12-17T14:16:12.611Z",
       "source": "cli",
@@ -18063,7 +18087,8 @@
       "title": "Hạt Muối Trắng — Nguyên Liệu Duy Nhất Từ Đá Biển Từng Dùng Để Trả Lương Chiến Binh La Mã",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "03f67aa4-a9ee-4a21-bc0f-931756a6a52a",
@@ -18777,21 +18802,6 @@
       "episodeCode": "48",
       "episodeId": "77f8e246-8887-411e-9845-ce263f440dae",
       "title": "Sắc nước sốt sóng sánh dưới nắng chiều dốc đá · Sườn non rim chua ngọt",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "9a505b36-1df3-4855-a761-9ac81287f03f",
-      "timestamp": "2026-12-16T02:25:42.569Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "47",
-      "episodeId": "367053b9-d4d8-4eb7-9ca1-2d645e5dc947",
-      "title": "Tiếng vỏ bánh giòn tan át mùi đồ đông lạnh · Chả giò tôm thịt rau củ chiên hai lửa",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
