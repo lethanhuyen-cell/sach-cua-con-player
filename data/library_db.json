@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:42.013Z",
+  "exportedAt": "2026-12-18T07:59:48.645Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12226,7 +12226,7 @@
       "bookId": "e135f74b-1536-5658-86a5-210c1fce5d65",
       "partId": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi-part-01",
       "episodeCode": "01",
-      "title": "Hạt Muối Trắng — Nguyên Liệu Duy Nhất Từ Đá Biển Từng Dùng Để Trả Lương Chiến Binh La Mã",
+      "title": "Hạt Muối Biển Từng Dùng Trả Lương La Mã",
       "summary": "Từ ruộng muối nắng gió miền Trung Việt Nam đến vai trò bảo quản thức ăn trước thời tủ lạnh",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12237,7 +12237,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:34:14.224Z",
       "createdAt": "2026-12-15T15:34:14.224Z",
-      "updatedAt": "2026-12-17T14:16:12.611Z",
+      "updatedAt": "2026-12-18T07:59:48.626Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -14644,30 +14644,6 @@
       "updatedAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "f8c95836-a28e-476a-9e01-ccdd4af194ea",
-      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 962,
-      "fileSizeBytes": 8873375,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:16:12.611Z"
-    },
-    {
-      "id": "ed7eed52-d625-4450-8cc6-2a93b34b4bcf",
-      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 960,
-      "fileSizeBytes": 8098337,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-17T14:16:12.611Z"
-    },
-    {
       "id": "72994300-eb05-4089-9272-fc8255058bac",
       "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:41.994Z"
+    },
+    {
+      "id": "f8c95836-a28e-476a-9e01-ccdd4af194ea",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 962,
+      "fileSizeBytes": 8873375,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:48.626Z"
+    },
+    {
+      "id": "ed7eed52-d625-4450-8cc6-2a93b34b4bcf",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi/01_LSMG_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 960,
+      "fileSizeBytes": 8098337,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:59:48.626Z"
     }
   ],
   "illustrations": [
@@ -18055,7 +18055,7 @@
       "tokenHash": "5aad68e46abbd5cee6c68ab6ecb38e301be87dd89dc44998cf89095dbe67f6aa",
       "tokenPreview": "dms_lich-su-...f242",
       "createdAt": "2026-12-07T08:07:23.442Z",
-      "lastUsedAt": "2026-12-17T14:16:12.515Z"
+      "lastUsedAt": "2026-12-18T07:59:48.558Z"
     },
     {
       "id": "81264192-7f4c-418c-8f12-34af67c849ee",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "18fc306f-1741-43c0-8565-229ab9c29f9d",
+      "timestamp": "2026-12-18T07:59:48.626Z",
+      "source": "cli",
+      "bookSlug": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi",
+      "episodeCode": "01",
+      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
+      "title": "Hạt Muối Biển Từng Dùng Trả Lương La Mã",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ed6af414-5adb-4d09-b82a-8aa7d8f79fd8",
       "timestamp": "2026-12-18T07:59:41.994Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Ba Phút Đầu Thoát Khói An Toàn Trong Nhà",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ba157cd0-e907-462e-baf7-7b48ec637e36",
@@ -18886,21 +18899,6 @@
       "episodeCode": "35",
       "episodeId": "b7127510-291c-4755-9aba-d4f06c392f8a",
       "title": "Cái gật đầu của người quản lý dãy nhà đá · Súp hải sản kem kiểu cảng biển",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6d1e433d-7b21-4519-a45c-04edaf38ced8",
-      "timestamp": "2026-12-16T07:02:18.001Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "34",
-      "episodeId": "6cb55ee8-1a2f-4473-b0c3-d9825c77c42c",
-      "title": "Những sợi mì đầu tay sau chuỗi ngày giông bão · Mì trứng tươi cán tay nước dùng thanh",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
