@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:54.929Z",
+  "exportedAt": "2026-12-18T08:05:01.632Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10476,7 +10476,7 @@
       "bookId": "ba-ga-cung-thuyen-1889-bilingual",
       "partId": "ba-ga-cung-thuyen-part-01",
       "episodeCode": "01",
-      "title": "Chương I (Đêm A) — Ba Bệnh Nhân Tưởng Tượng Và Cuốn Từ Điển Y Khoa Trong Bảo Tàng Anh",
+      "title": "Chương I (Phần 1) — Cuốn Từ Điển Y Khoa",
       "titleEn": "Chapter I (Night A) — Three Imaginary Invalids and the Medical Dictionary at the British Museum",
       "summary": "Đọc sách y học một buổi chiều mà thấy mình mắc đủ mọi chứng bệnh trên đời trừ đúng bệnh tràn dịch đầu gối",
       "categoryTag": "Quyển 1",
@@ -10904,7 +10904,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:27:03.776Z",
       "createdAt": "2026-12-09T17:27:03.776Z",
-      "updatedAt": "2026-12-10T05:08:45.955Z",
+      "updatedAt": "2026-12-18T08:05:01.612Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14392,30 +14392,6 @@
       "updatedAt": "2026-12-09T18:17:02.530Z"
     },
     {
-      "id": "858041bc-d89b-4f56-ad95-4ca6e2b8f645",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 895,
-      "fileSizeBytes": 7453133,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T05:08:45.955Z"
-    },
-    {
-      "id": "686e5bb4-1813-4d21-a235-ae04c9295862",
-      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
-      "voiceProfileId": "vp-en-british-emma",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_Emma_48kHz.mp3",
-      "durationSeconds": 600,
-      "fileSizeBytes": 5413632,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-10T05:08:45.955Z"
-    },
-    {
       "id": "5d9cd6f7-c4b8-458c-b829-9d14b50f8841",
       "episodeId": "c156608a-2673-4605-86d9-a6e310a31188",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:04:54.911Z"
+    },
+    {
+      "id": "858041bc-d89b-4f56-ad95-4ca6e2b8f645",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7453133,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:05:01.612Z"
+    },
+    {
+      "id": "686e5bb4-1813-4d21-a235-ae04c9295862",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/01_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 600,
+      "fileSizeBytes": 5413632,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:05:01.612Z"
     }
   ],
   "illustrations": [
@@ -18273,10 +18273,22 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-18T08:04:54.830Z"
+      "lastUsedAt": "2026-12-18T08:05:01.537Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "d048a7e0-7aa3-41fa-b648-be95452b38c6",
+      "timestamp": "2026-12-18T08:05:01.612Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "01",
+      "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
+      "title": "Chương I (Phần 1) — Cuốn Từ Điển Y Khoa",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "7d31cbb8-25c8-4182-8170-80224e67734f",
       "timestamp": "2026-12-18T08:04:54.911Z",
@@ -18291,7 +18303,8 @@
         "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
         "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "043e72d2-0a9e-47f9-8e2b-00e4d4fa3222",
@@ -18964,19 +18977,6 @@
       "episodeCode": "02",
       "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
       "title": "Vì Sao Có Bạn Cao Trước Bạn Lớn Sau?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "7335e216-d785-49ef-aaaf-81dd60863b57",
-      "timestamp": "2026-12-18T07:59:23.302Z",
-      "source": "cli",
-      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
-      "episodeCode": "01",
-      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
-      "title": "Tình Bạn Khiến Ta Nhẹ Nhõm Khi Cạnh Nhau",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
