@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:30.538Z",
+  "exportedAt": "2026-12-18T08:01:36.441Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10033,7 +10033,7 @@
       "bookId": "a1ee560c-01b7-58c5-965b-a29737471242",
       "partId": "tieng-cuoi-duoi-tan-soi-part-01",
       "episodeCode": "01",
-      "title": "Trạng Quỳnh Và Mâm Cỗ Đãi Khách 'Mầm Đá' — Khi Cơn Đói Trở Thành Gia Vị Ngon Nhất Trần Đời",
+      "title": "Trạng Quỳnh Và Món Mầm Đá Đãi Khách Quý",
       "summary": "Trí thông minh hóm hỉnh dùng chính sự chờ đợi để chữa thói kén ăn cầu kỳ",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -10044,7 +10044,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:10.288Z",
       "createdAt": "2026-12-07T16:55:10.288Z",
-      "updatedAt": "2026-12-08T06:29:18.434Z",
+      "updatedAt": "2026-12-18T08:01:36.422Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -14296,18 +14296,6 @@
       "updatedAt": "2026-12-07T19:57:41.675Z"
     },
     {
-      "id": "da299824-353b-4c7b-899f-ab19c3a0c038",
-      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz_46820fe2.mp3",
-      "durationSeconds": 844,
-      "fileSizeBytes": 6981741,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-08T06:29:18.434Z"
-    },
-    {
       "id": "8d1fea57-e309-417a-80a0-0694d980098d",
       "episodeId": "ea7eb4b7-4244-4c90-b280-72a5afdfe3c8",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:01:30.519Z"
+    },
+    {
+      "id": "7d1c46f7-be7d-4e3e-95e8-03dc3e537475",
+      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/tieng-cuoi-duoi-tan-soi/01_TCDS_01_Thien_Tam_Duc_48kHz_46820fe2.mp3",
+      "durationSeconds": 844,
+      "fileSizeBytes": 6981741,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:36.422Z"
     }
   ],
   "illustrations": [
@@ -18136,7 +18136,7 @@
       "tokenHash": "5bb8fbc3f7851735db12f2c9b2adb3be2beb108c11d2c5d34e838370dc9d4fef",
       "tokenPreview": "dms_tieng-cu...a6c7",
       "createdAt": "2026-12-07T08:07:24.553Z",
-      "lastUsedAt": "2026-12-08T06:29:18.380Z"
+      "lastUsedAt": "2026-12-18T08:01:36.358Z"
     },
     {
       "id": "f2125a93-6f35-4e1b-a4e9-1fe611b07cf9",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "4bae06e0-ea03-4fc9-b441-b8bb2c17779b",
+      "timestamp": "2026-12-18T08:01:36.422Z",
+      "source": "cli",
+      "bookSlug": "tieng-cuoi-duoi-tan-soi",
+      "episodeCode": "01",
+      "episodeId": "15ee963b-9afa-4d3b-9416-a98bc3949b71",
+      "title": "Trạng Quỳnh Và Món Mầm Đá Đãi Khách Quý",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "d1419478-042b-4bb6-a317-60b65f3c3cc7",
       "timestamp": "2026-12-18T08:01:30.519Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Cây Kem Que Sinh Ra Từ Đêm Sương Giá",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "231e366e-6c24-48f4-9818-9fec4bb87097",
@@ -18865,19 +18878,6 @@
       "episodeCode": "01",
       "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
       "title": "Điều Gì Làm Nên Một Tình Bạn Khiến Ta Thấy Nhẹ Nhõm Khi Ở Cạnh Nhau?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "b63835de-c05e-49fe-b917-23fc1493e16d",
-      "timestamp": "2026-12-17T14:40:17.787Z",
-      "source": "cli",
-      "bookSlug": "hat-giong-trong-tung-tieng-noi",
-      "episodeCode": "02",
-      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
-      "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
