@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T12:56:32.283Z",
+  "exportedAt": "2026-12-18T12:57:12.692Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -7538,6 +7538,15 @@
       "coverUrl": "",
       "sortOrder": 0,
       "createdAt": "2026-12-18T12:55:15.300Z"
+    },
+    {
+      "id": "4792ef66-6ed9-4279-97ec-9d8ab47d9473",
+      "bookId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "title": "Quyển 1: Những Chuyện Nhỏ Bên Bìa Vườn",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T12:56:54.495Z"
     }
   ],
   "episodes": [
@@ -13717,25 +13726,6 @@
       "deletedAt": null
     },
     {
-      "id": "e2e131fe-be4d-4080-952d-bad5722b64bc",
-      "bookId": "book-tieu-hat-de",
-      "partId": "baad1de3-d17b-40d7-bf17-77ab7eacd396",
-      "episodeCode": "73",
-      "title": "Tiếng bước chân người thầy cũ trước thềm quán nhỏ · Bánh xếp áp chảo Gyoza",
-      "summary": "Chiều nắng vàng dịu sau lễ trao giải ngoài quảng trường, ngay trên mặt cầu gỗ nơi con tàu gia vị vừa buộc chặt dây neo, hai cuộc hội ngộ mong chờ nhất suốt bốn mùa sóng gió đã diễn ra cùng một lúc.",
-      "categoryTag": "",
-      "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/73/cover.jpg",
-      "contentMarkdown": "# Tập 73. Tiếng bước chân người thầy cũ trước thềm quán nhỏ · ︎ Bánh xếp áp chảo Gyoza\n\nChiều nắng vàng dịu sau lễ trao giải ngoài quảng trường, ngay trên mặt cầu gỗ nơi con tàu gia vị vừa buộc chặt dây neo, hai cuộc hội ngộ mong chờ nhất suốt bốn mùa sóng gió đã diễn ra cùng một lúc.\n\nTiểu Hạt Dẻ phóng nhanh qua những tấm ván cầu tàu còn vương mùi muối biển, nhảy phốc lên đôi bàn tay dày ấm từng ủ khô bộ lông mình trong đêm mưa mùa thu năm ngoái. Con mèo nâu dụi đầu liên hồi vào vạt tạp dề vải lanh thơm mùi bơ thắng hạt dẻ của bác Bụng Tròn. Ngay sát bên cạnh, cô bé Kính Tròn đứng nép bên chú chó nhỏ Mũi Ướt, hồi hộp ngước nhìn bác Tay Gấu giữ đúng lời hứa bước tới thưa chuyện cùng vị thuyền trưởng tàu gia vị.\n\nChú chó nhỏ lông trắng kem tai vàng mật ong nay đã khỏe mạnh bóng mượt, đứng chắn sát gót chân cô bé đeo kính tròn. Kề hai bên nó, đôi bạn mèo Tiểu Hạt Dẻ và Tất Lệch cũng ngồi sóng đôi không rời nửa bước, khiến vị thuyền trưởng cùng bác Bụng Tròn nhìn nhau bật cười sảng khoái. Vị thuyền trưởng cúi xuống tháo chiếc thẻ đồng nhỏ của con tàu đặt vào lòng bàn tay Kính Tròn:\n\n— Chú chó nhỏ này đã tìm được bến đỗ thương yêu nhất đời nó rồi! Tôi chính thức tặng chú thủy thủ bốn chân này ở lại hẳn với cháu và ngôi nhà gỗ ven cầu cảng để canh lửa cùng đôi mèo bến tàu nhé.\n\nKính Tròn reo lên mừng rỡ, ôm chầm lấy cổ chú chó nhỏ Mũi Ướt đang vẫy đuôi tít mù và liếm khẽ lên má cô chủ nhỏ.\n\nTối hôm ấy, cánh cửa gỗ của quán Chảo Đồng Nhỏ khép lại sớm để dành trọn không gian cho bữa cơm đoàn viên của đại gia đình năm căn bếp. Quanh dãy bàn gỗ trải khăn sạch có đủ mặt bác Bụng Tròn cùng bác Gầy Nhom, bà Cuộn Len cùng chú Tổ Chim, chị Bánh Bao cùng bác Tay Gấu và ba phụ bếp nhỏ Mũi Dính Bột, Kẹp Nơ, Kính Tròn.\n\nTrước khi nổi lửa nấu bữa tối sum họp, bác Bụng Tròn bước tới bên chiếc chảo đồng tráng thiếc sáng bóng treo trang trọng nơi quầy bếp chính. Bác giơ cổ tay phải nay đã hết hẳn chứng run tay, nắm chặt đôi vai gầy vững chãi của bác Gầy Nhom trước mặt mọi người:\n\n— Suốt bốn mùa qua ở phương Bắc nghe thư gửi sang, tôi biết ông bạn đã giữ vẹn nguyên ngọn lửa của căn quán này. Ông bạn còn nấu ra những món ăn mang trọn cốt cách riêng và gắn kết cả năm căn bếp thành một mái nhà lớn! Từ ngày hôm nay, chức Bếp trưởng chính thức của quán Chảo Đồng Nhỏ thuộc về bác mãi mãi. Còn lão già này xin nhận chân phụ bếp chuyên nếm súp và dạy ba đứa nhỏ kia nhặt rau nhào bột thôi!\n\nÁnh mắt xám xanh vốn trầm tĩnh của bác Gầy Nhom chợt rưng rưng dưới ánh đèn vàng. Bác khẽ cúi đầu đón nhận tấm lòng của người bạn già tri kỷ giữa tràng vỗ tay ấm áp vang khắp gian phòng ăn nhỏ.\n\nĐể cả chín đôi bàn tay lớn nhỏ cùng được quây quần nặn chung một món ăn sum vầy, chú Tổ Chim và chị Bánh Bao liền góp ý món chính. Hai người rủ cả nhà cùng gói những chiếc bánh xếp Nhật Bản áp chảo kết hợp hấp hơi trên một lòng chảo mang tên Gyoza.\n\nSau khi tất cả cùng rửa sạch tay bằng xà phòng, bác Gầy Nhom trước hết tách riêng ba phần thịt thăn lợn nạc tươi nguyên chất. Phần thịt này để mộc hoàn toàn không hành hẹ, không tỏi và không nước tương, đem hấp chín mềm bằng nước lọc tinh khiết. Ba phần thịt mộc còn bốc làn hơi dịu được đặt lên ba chiếc đĩa sứ riêng ở góc sàn gỗ mát cho Tiểu Hạt Dẻ, Tất Lệch và Mũi Ướt thong thả mừng ngày sum họp không bao giờ còn phải chia xa.\n\nQuay lại chiếc bàn gỗ dài giữa bếp, Mũi Dính Bột pha sẵn chén nước chấm bốn vị thanh dịu không cay từ nước tương, chút giấm gạo, đường cát và vài giọt dầu mè thơm. Sang phần rau bắp cải trắng ngọt băm nhỏ để trộn nhân bánh, Kẹp Nơ định trút thẳng rổ bắp cải tươi vừa băm vào tô thịt nạc vai xay ngay. Bà Cuộn Len cùng chú Tổ Chim liền mỉm cười chỉ cho lũ trẻ bước khóa nước đầu tiên:\n\n— Lá bắp cải tươi chứa rất nhiều nước, nếu trộn sống ngay vào thịt thì lúc hấp nóng nước rau chảy tràn sẽ làm bục nát vỏ bánh. Các cháu hãy rắc một nhúm nhỏ muối tinh vào tô bắp cải băm đợi năm phút cho rau dịu mềm, rồi bọc vào khăn xô sạch vắt thật kiệt nước thừa cho sợi rau tơi ráo đã nhé.\n\nKhi bắp cải đã khô ráo nhẹ tênh, Kính Tròn cho thịt nạc vai xay mát cùng lá hẹ và chút gừng tỏi băm mịn vào tô. Cô bé nêm thêm nước tương, dầu mè cùng một muỗng nhỏ tinh bột bắp giữ vị ngọt. Tiếp đó, cô bé cầm đũa gỗ khuấy quết đều tay theo đúng một chiều cho tới khi khối nhân quyện dẻo sánh mịn, không đọng một giọt nước nào dưới đáy tô.\n\nCả sáu người đầu bếp và ba đứa trẻ cùng kéo ghế ngồi quây quần quanh bàn gói bánh. Mỗi người đặt lá vỏ bánh bột mì tròn mềm lên lòng bàn tay, dùng thìa xúc một muỗng nhỏ nhân vừa gọn đặt vào giữa chứ không nhồi quá đầy làm căng bục mép. Chấm đầu ngón tay thấm một vòng nước lọc sát viền vỏ xong, mọi người gập đôi lá bánh lại. Từng bàn tay khéo léo xếp bốn năm nếp gấp nhỏ đều đặn về một chiều, miết thật kín khít rồi đặt xuống khay tạo mặt đáy phẳng vững chãi. Chẳng mấy chốc, những chiếc bánh cong cong hình vầng trăng non đều tăm tắp đã xếp kín mặt khay, trước khi cả nhà đi rửa sạch tay bằng xà phòng và dọn bỏ lớp bột lót từng chạm vỏ bánh sống.\n\nỞ công đoạn nấu bánh bằng kỹ thuật ba nhịp trên một chiếc chảo chống dính có nắp vung kính, bác Bụng Tròn và bác Gầy Nhom cùng đứng cạnh bếp chỉ dẫn lũ trẻ quan sát từ khoảng cách an toàn.\n\nỞ nhịp đầu tiên, bác Gầy Nhom chỉ quét đúng một muỗng dầu ăn mỏng lên mặt chảo nguội chứ tuyệt đối không đổ nhiều dầu sôi kẻo lát nữa châm nước dễ bắn mạnh. Bác xếp hai mươi chiếc bánh đứng sát nhau thành vòng tròn như đóa hoa hướng dương rồi bật lửa vừa áp cho mặt đáy bánh chuyển dần sang sắc vàng ruộm.\n\nBước sang nhịp thứ hai, bác Gầy Nhom một tay cầm nắp vung kính che nghiêng phía trên miệng chảo, tay kia rót một chén nhỏ nước ấm dọc theo mép chảo ngập chừng một góc thân bánh rồi đậy thật kín vung lại ngay.\n\n— Đáy bánh áp lửa vừa ba phút đã lên màu vàng thơm thì mình dùng chính chiếc vung kính làm lá chắn hơi nóng các cháu nhé — bác Gầy Nhom ôn tồn giảng giải. — Giờ mình giữ lửa vừa hấp hơi sáu phút cho nhân chín thấu, sau đó mở vung hong khô thêm hai phút nữa là đáy bánh giòn trở lại.\n\nQua vòm kính trong vắt, Tiểu Hạt Dẻ ngồi trên ghế bành nhìn thấy làn hơi nước trắng cuộn tròn làm lớp vỏ xếp nếp phía trên chuyển sang màu trắng trong bóng dẻo, còn nhân thịt bên trong chín kỹ tới tận lõi.\n\nĐến nhịp thứ ba, bác Gầy Nhom mở nghiêng nắp vung hướng ra ngoài để tránh luồng hơi nóng, giữ lửa vừa mở thoáng mặt chảo cho toàn bộ nước hấp còn sót dưới đáy bay hơi khô kiệt. Cuối cùng, bác rưới vài giọt dầu mè quanh viền chảo nghe tiếng lách tách giòn rụm vang trở lại mới vặn tắt bếp, rồi úp chiếc đĩa sứ lớn lật trọn vòng hoa bánh vàng nâu giòn rụm ra bàn.\n\nMọi người cùng thưởng thức miếng bánh xếp nóng hổi có mặt đáy giòn tan đối lập với lưng bánh mềm dai và nhân thịt bắp cải mọng ngọt bên trong. Tiếng trò chuyện đoàn viên của sáu người thầy và ba học trò nhỏ ngân vang khắp gian phòng.\n\nKẹp Nơ vừa gấp ngay ngắn chiếc khăn ăn vừa ngước nhìn hai bác đầu bếp:\n\n— Hôm nào làm món bánh xếp này đãi khách ở quán, tụi cháu nhớ nhắc trước ba thành phần dễ gây dị ứng là bột lúa mì ở vỏ bánh, đậu nành trong nước tương và hạt mè thơm bác nhé. Phần bánh chưa ăn hết mình cũng cất mát trong vòng hai tiếng rồi hôm sau áp lại trên chảo khô mở vung là đáy giòn ngon nguyên vẹn ạ.\n\nNgoài khung cửa kính của quán Chảo Đồng Nhỏ, dòng nước kênh đêm trôi êm ả dưới ánh đèn lồng vàng dịu treo trước hiên gỗ. Dưới chân chiếc bàn dài đầm ấm tiếng người thân, Tiểu Hạt Dẻ, Tất Lệch và chú chó nhỏ Mũi Ướt nằm sát bên nhau trên tấm thảm vải khô. Đôi tai nâu của con mèo khẽ rung theo nhịp cười trầm ấm của bác Bụng Tròn và bác Gầy Nhom đang vang đều trong gian bếp cũ.",
-      "wordCount": 1682,
-      "isTextOnly": true,
-      "sortOrder": 73,
-      "status": "published",
-      "publishedAt": "2026-12-15T17:28:58.391Z",
-      "createdAt": "2026-12-15T17:28:58.391Z",
-      "updatedAt": "2026-12-16T07:03:50.783Z",
-      "deletedAt": null
-    },
-    {
       "id": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "bookId": "bfc0f544-cb4e-5947-b800-bb967fbea676",
       "partId": "muoi-hai-chom-sao-va-con-giap-ke-chuyen-part-01",
@@ -13956,6 +13946,442 @@
       "publishedAt": null,
       "createdAt": "2026-12-18T12:55:15.300Z",
       "updatedAt": "2026-12-18T12:55:15.300Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
+    },
+    {
+      "id": "dee66e2b-9fc4-4943-b92d-7c6103236eec",
+      "bookId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "partId": "4792ef66-6ed9-4279-97ec-9d8ab47d9473",
+      "episodeCode": "01",
+      "title": "Câu Chuyện Về Chú Thỏ Nhỏ Peter",
+      "titleEn": "The Tale of Peter Rabbit",
+      "summary": "Chú thỏ nghịch ngợm lẻn vào vườn rau ông McGregor, đánh rơi cả áo lẫn giày, và về nhà với một thìa trà hoa cúc",
+      "categoryTag": "Quyển 1",
+      "coverUrl": "/images/episodes/chuyen-vuon-que-cua-beatrix-potter/01/cover.jpg",
+      "contentMarkdown": "# Câu Chuyện Về Chú Thỏ Nhỏ Peter\n\n*Ở bìa một khu rừng, dưới gốc một cây linh sam to, có một cái hang cát ấm áp. Đêm nay ta ghé thăm bốn chú thỏ nhỏ sống trong hang ấy, và một khu vườn rau mà thỏ mẹ đã dặn đừng bao giờ bước vào.*\n\n* * *\n\nNgày xửa ngày xưa, có bốn chú thỏ nhỏ, tên là — Flopsy, Mopsy, Cotton-tail và Peter.\n\nBốn chú sống cùng Mẹ trong một bờ cát, ngay dưới gốc một cây linh sam rất to.\n\nMột buổi sáng, bà Thỏ già dặn: “Nào, mấy đứa con cưng của mẹ. Mấy đứa cứ ra đồng chơi, hay xuống con đường làng, nhưng đừng vào vườn ông McGregor nhé. Bố đã gặp nạn ở đó rồi: bố bị bà McGregor bỏ vào bánh nướng.”\n\n“Giờ thì chạy đi chơi, đừng nghịch dại đấy. Mẹ ra ngoài một lát.”\n\nRồi bà Thỏ già xách giỏ, cầm ô, băng qua rừng tới tiệm bánh. Bà mua một ổ bánh mì nâu và năm chiếc bánh nho khô.\n\nFlopsy, Mopsy và Cotton-tail là những chú thỏ con ngoan ngoãn, rủ nhau xuống con đường làng hái quả mâm xôi.\n\nCòn Peter thì nghịch lắm, chạy một mạch thẳng tới vườn ông McGregor, rồi lách mình chui qua khe cổng!\n\nThoạt tiên chú ăn ít rau diếp với đậu que; rồi chú ăn thêm mấy củ cải đỏ.\n\nRồi, thấy bụng hơi nôn nao, chú đi tìm ít rau mùi tây.\n\nNhưng vừa vòng qua đầu luống dưa chuột có khung kính, chú đụng ngay phải ai nào? Chính là ông McGregor!\n\nÔng McGregor đang quỳ bò dưới đất trồng mấy cây bắp cải non. Nhưng ông bật dậy đuổi theo Peter, tay vung cái cào, miệng hô: “Đứng lại, đồ ăn trộm!”\n\nPeter sợ ơi là sợ. Chú chạy cuống cuồng khắp vườn, vì chú đã quên mất đường quay ra cổng.\n\nChú đánh rơi một chiếc giày giữa đám bắp cải, còn chiếc kia thì rơi giữa luống khoai tây.\n\nMất giày rồi, chú chạy bằng cả bốn chân nên nhanh hơn hẳn. Tôi nghĩ có lẽ chú đã thoát hẳn rồi, nếu không chẳng may lao vào lưới bụi lý gai, vướng mấy chiếc khuy to trên áo. Đó là chiếc áo khoác màu xanh, khuy bằng đồng, còn mới tinh.\n\nPeter tưởng thế là hết đường thoát, nước mắt rơi lã chã. Nhưng mấy chú chim sẻ tốt bụng nghe tiếng chú thút thít, liền nhốn nháo bay tới, giục chú ráng sức vùng ra.\n\nÔng McGregor cầm cái rây đi tới, định úp chụp xuống đầu Peter. Nhưng Peter vừa kịp ngọ nguậy thoát ra, bỏ lại chiếc áo khoác phía sau.\n\nRồi chú lao vào nhà kho để đồ làm vườn, nhảy tọt vào một cái bình tưới. Đó hẳn là một chỗ trốn tuyệt vời, giá như trong bình không có nhiều nước đến thế.\n\nÔng McGregor chắc mẩm Peter đang ở đâu đó trong nhà kho, có lẽ đang nấp dưới một cái chậu hoa. Ông bắt đầu lật từng chậu lên thật cẩn thận, ngó xuống dưới từng chậu một.\n\nĐúng lúc ấy Peter hắt hơi — “Hắt-xì!” Ông McGregor đuổi theo chú ngay tức khắc.\n\nÔng định lấy chân chặn Peter lại, nhưng chú đã nhảy vọt qua cửa sổ, làm đổ ba chậu cây. Cửa sổ quá nhỏ, ông McGregor không chui lọt, mà ông cũng đã mệt vì đuổi theo Peter. Ông quay về với công việc của mình.\n\nPeter ngồi xuống nghỉ. Chú thở hổn hển, run lẩy bẩy vì sợ, và chẳng biết phải đi lối nào. Người chú lại còn ướt sũng, vì ngồi trong cái bình tưới ấy.\n\nMột lúc sau, chú bắt đầu đi lang thang, cứ lò dò — lò dò — chẳng nhanh lắm, mắt nhìn quanh quất khắp nơi.\n\nChú tìm thấy một cánh cửa trên bức tường; nhưng cửa đã khóa, mà khe dưới cửa thì hẹp quá, một chú thỏ nhỏ béo tròn không lách qua nổi.\n\nMột bà chuột già đang chạy ra chạy vào qua bậc cửa bằng đá, tha đậu Hà Lan và đậu que về cho gia đình trong rừng. Peter hỏi bà đường ra cổng, nhưng bà đang ngậm một hạt đậu to quá, chẳng trả lời được. Bà chỉ lắc đầu với chú. Peter bật khóc.\n\nRồi chú thử đi thẳng một mạch băng qua vườn, nhưng càng đi càng rối. Một lúc sau, chú tới bên cái ao nơi ông McGregor vẫn múc nước đổ vào bình tưới.\n\nMột cô mèo trắng đang chăm chăm nhìn mấy con cá vàng. Cô ngồi im phăng phắc, chỉ thỉnh thoảng chóp đuôi lại giật giật, như thể tự nó đang sống vậy. Peter nghĩ tốt nhất là lặng lẽ đi chỗ khác, đừng bắt chuyện với cô. Chú đã nghe anh họ là cậu thỏ bé Benjamin Bunny kể về loài mèo rồi.\n\nChú quay lại phía nhà kho, nhưng bỗng nhiên, ngay sát bên, chú nghe tiếng cuốc xới đất — xoèn-xoẹt, sột, sột, xoẹt. Peter vội lủi xuống dưới bụi cây.\n\nNhưng một lúc sau, thấy chẳng có động tĩnh gì, chú bò ra, trèo lên một chiếc xe cút kít và rướn cổ nhìn qua. Thứ đầu tiên chú thấy là ông McGregor đang xới luống hành. Ông quay lưng về phía Peter, và xa xa phía sau ông chính là cái cổng!\n\nPeter khẽ khàng trèo xuống khỏi xe cút kít, rồi cắm đầu chạy nhanh hết sức, men theo một lối đi thẳng tắp sau mấy bụi lý chua đen.\n\nÔng McGregor thoáng thấy chú ở góc vườn, nhưng Peter chẳng bận tâm. Chú lách qua khe dưới cổng, và cuối cùng đã an toàn trong khu rừng bên ngoài vườn.\n\nÔng McGregor treo chiếc áo khoác nhỏ và đôi giày lên làm bù nhìn, để dọa lũ chim hét.\n\nPeter cứ thế chạy, không dừng lại, cũng không ngoái đầu, cho tới khi về đến nhà dưới gốc cây linh sam to.\n\nChú mệt đến nỗi ngã phịch xuống lớp cát mềm êm trên nền hang thỏ, nhắm nghiền mắt lại. Mẹ chú đang bận nấu ăn; bà tự hỏi không biết chú đã làm gì với quần áo. Đây là chiếc áo khoác nhỏ và đôi giày thứ hai Peter làm mất chỉ trong nửa tháng!\n\nTôi rất tiếc phải kể rằng tối hôm ấy Peter không được khỏe lắm.\n\nMẹ đặt chú lên giường, pha ít trà hoa cúc, rồi cho Peter uống một liều!\n\n“Uống một thìa canh trước khi đi ngủ.”\n\nCòn Flopsy, Mopsy và Cotton-tail thì có bữa tối ngon lành với bánh mì, sữa và quả mâm xôi.",
+      "wordCount": 1129,
+      "isBilingual": true,
+      "contentMarkdownEn": "# The Tale of Peter Rabbit\n\n*At the edge of a wood, beneath a great fir-tree, there is a warm sandy burrow. Tonight we visit the four little rabbits who live there, and a vegetable garden their mother has told them never to enter.*\n\n* * *\n\nOnce upon a time there were four little Rabbits, and their names were—Flopsy, Mopsy, Cotton-tail, and Peter.\n\nThey lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.\n\n'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'\n\n'Now run along, and don't get into mischief. I am going out.'\n\nThen old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's. She bought a loaf of brown bread and five currant buns.\n\nFlopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to gather blackberries:\n\nBut Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the gate!\n\nFirst he ate some lettuces and some French beans; and then he ate some radishes;\n\nAnd then, feeling rather sick, he went to look for some parsley.\n\nBut round the end of a cucumber frame, whom should he meet but Mr. McGregor!\n\nMr. McGregor was on his hands and knees planting out young cabbages, but he jumped up and ran after Peter, waving a rake and calling out, 'Stop thief!'\n\nPeter was most dreadfully frightened; he rushed all over the garden, for he had forgotten the way back to the gate.\n\nHe lost one of his shoes among the cabbages, and the other shoe amongst the potatoes.\n\nAfter losing them, he ran on four legs and went faster, so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net, and got caught by the large buttons on his jacket. It was a blue jacket with brass buttons, quite new.\n\nPeter gave himself up for lost, and shed big tears; but his sobs were overheard by some friendly sparrows, who flew to him in great excitement, and implored him to exert himself.\n\nMr. McGregor came up with a sieve, which he intended to pop upon the top of Peter; but Peter wriggled out just in time, leaving his jacket behind him.\n\nAnd rushed into the tool-shed, and jumped into a can. It would have been a beautiful thing to hide in, if it had not had so much water in it.\n\nMr. McGregor was quite sure that Peter was somewhere in the tool-shed, perhaps hidden underneath a flower-pot. He began to turn them over carefully, looking under each.\n\nPresently Peter sneezed—'Kertyschoo!' Mr. McGregor was after him in no time.\n\nAnd tried to put his foot upon Peter, who jumped out of a window, upsetting three plants. The window was too small for Mr. McGregor, and he was tired of running after Peter. He went back to his work.\n\nPeter sat down to rest; he was out of breath and trembling with fright, and he had not the least idea which way to go. Also he was very damp with sitting in that can.\n\nAfter a time he began to wander about, going lippity—lippity—not very fast, and looking all round.\n\nHe found a door in a wall; but it was locked, and there was no room for a fat little rabbit to squeeze underneath.\n\nAn old mouse was running in and out over the stone doorstep, carrying peas and beans to her family in the wood. Peter asked her the way to the gate, but she had such a large pea in her mouth that she could not answer. She only shook her head at him. Peter began to cry.\n\nThen he tried to find his way straight across the garden, but he became more and more puzzled. Presently, he came to a pond where Mr. McGregor filled his water-cans.\n\nA white cat was staring at some gold-fish, she sat very, very still, but now and then the tip of her tail twitched as if it were alive. Peter thought it best to go away without speaking to her; he had heard about cats from his cousin, little Benjamin Bunny.\n\nHe went back towards the tool-shed, but suddenly, quite close to him, he heard the noise of a hoe—scr-r-ritch, scratch, scratch, scritch. Peter scuttered underneath the bushes.\n\nBut presently, as nothing happened, he came out, and climbed upon a wheelbarrow and peeped over. The first thing he saw was Mr. McGregor hoeing onions. His back was turned towards Peter, and beyond him was the gate!\n\nPeter got down very quietly off the wheelbarrow; and started running as fast as he could go, along a straight walk behind some black-currant bushes.\n\nMr. McGregor caught sight of him at the corner, but Peter did not care. He slipped underneath the gate, and was safe at last in the wood outside the garden.\n\nMr. McGregor hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.\n\nPeter never stopped running or looked behind him till he got home to the big fir-tree.\n\nHe was so tired that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes. His mother was busy cooking; she wondered what he had done with his clothes. It was the second little jacket and pair of shoes that Peter had lost in a fortnight!\n\nI am sorry to say that Peter was not very well during the evening.\n\nHis mother put him to bed, and made some camomile tea; and she gave a dose of it to Peter!\n\n'One table-spoonful to be taken at bed-time.'\n\nBut Flopsy, Mopsy, and Cotton-tail had bread and milk and blackberries for supper.",
+      "wordCountEn": 994,
+      "bilingualPayload": {
+        "book_slug": "chuyen-vuon-que-cua-beatrix-potter",
+        "episode_code": "01",
+        "title_vi": "Câu Chuyện Về Chú Thỏ Nhỏ Peter",
+        "title_en": "The Tale of Peter Rabbit",
+        "words_vi": 1125,
+        "words_en": 1019,
+        "paragraph_count": 38,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*At the edge of a wood, beneath a great fir-tree, there is a warm sandy burrow. Tonight we visit the four little rabbits who live there, and a vegetable garden their mother has told them never to enter.*",
+            "vi": "*Ở bìa một khu rừng, dưới gốc một cây linh sam to, có một cái hang cát ấm áp. Đêm nay ta ghé thăm bốn chú thỏ nhỏ sống trong hang ấy, và một khu vườn rau mà thỏ mẹ đã dặn đừng bao giờ bước vào.*",
+            "words_en": 39,
+            "words_vi": 47
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "Once upon a time there were four little Rabbits, and their names were—Flopsy, Mopsy, Cotton-tail, and Peter.",
+            "vi": "Ngày xửa ngày xưa, có bốn chú thỏ nhỏ, tên là — Flopsy, Mopsy, Cotton-tail và Peter.",
+            "words_en": 19,
+            "words_vi": 17
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.",
+            "vi": "Bốn chú sống cùng Mẹ trong một bờ cát, ngay dưới gốc một cây linh sam rất to.",
+            "words_en": 18,
+            "words_vi": 18
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'",
+            "vi": "Một buổi sáng, bà Thỏ già dặn: “Nào, mấy đứa con cưng của mẹ. Mấy đứa cứ ra đồng chơi, hay xuống con đường làng, nhưng đừng vào vườn ông McGregor nhé. Bố đã gặp nạn ở đó rồi: bố bị bà McGregor bỏ vào bánh nướng.”",
+            "words_en": 43,
+            "words_vi": 47
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "'Now run along, and don't get into mischief. I am going out.'",
+            "vi": "“Giờ thì chạy đi chơi, đừng nghịch dại đấy. Mẹ ra ngoài một lát.”",
+            "words_en": 13,
+            "words_vi": 14
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's. She bought a loaf of brown bread and five currant buns.",
+            "vi": "Rồi bà Thỏ già xách giỏ, cầm ô, băng qua rừng tới tiệm bánh. Bà mua một ổ bánh mì nâu và năm chiếc bánh nho khô.",
+            "words_en": 30,
+            "words_vi": 27
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "Flopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to gather blackberries:",
+            "vi": "Flopsy, Mopsy và Cotton-tail là những chú thỏ con ngoan ngoãn, rủ nhau xuống con đường làng hái quả mâm xôi.",
+            "words_en": 16,
+            "words_vi": 22
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "But Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the gate!",
+            "vi": "Còn Peter thì nghịch lắm, chạy một mạch thẳng tới vườn ông McGregor, rồi lách mình chui qua khe cổng!",
+            "words_en": 19,
+            "words_vi": 20
+          },
+          {
+            "type": "paragraph",
+            "index": 9,
+            "code_en": "P09",
+            "code_vi": "Đ09",
+            "en": "First he ate some lettuces and some French beans; and then he ate some radishes;",
+            "vi": "Thoạt tiên chú ăn ít rau diếp với đậu que; rồi chú ăn thêm mấy củ cải đỏ.",
+            "words_en": 15,
+            "words_vi": 18
+          },
+          {
+            "type": "paragraph",
+            "index": 10,
+            "code_en": "P10",
+            "code_vi": "Đ10",
+            "en": "And then, feeling rather sick, he went to look for some parsley.",
+            "vi": "Rồi, thấy bụng hơi nôn nao, chú đi tìm ít rau mùi tây.",
+            "words_en": 12,
+            "words_vi": 13
+          },
+          {
+            "type": "paragraph",
+            "index": 11,
+            "code_en": "P11",
+            "code_vi": "Đ11",
+            "en": "But round the end of a cucumber frame, whom should he meet but Mr. McGregor!",
+            "vi": "Nhưng vừa vòng qua đầu luống dưa chuột có khung kính, chú đụng ngay phải ai nào? Chính là ông McGregor!",
+            "words_en": 15,
+            "words_vi": 21
+          },
+          {
+            "type": "paragraph",
+            "index": 12,
+            "code_en": "P12",
+            "code_vi": "Đ12",
+            "en": "Mr. McGregor was on his hands and knees planting out young cabbages, but he jumped up and ran after Peter, waving a rake and calling out, 'Stop thief!'",
+            "vi": "Ông McGregor đang quỳ bò dưới đất trồng mấy cây bắp cải non. Nhưng ông bật dậy đuổi theo Peter, tay vung cái cào, miệng hô: “Đứng lại, đồ ăn trộm!”",
+            "words_en": 28,
+            "words_vi": 31
+          },
+          {
+            "type": "paragraph",
+            "index": 13,
+            "code_en": "P13",
+            "code_vi": "Đ13",
+            "en": "Peter was most dreadfully frightened; he rushed all over the garden, for he had forgotten the way back to the gate.",
+            "vi": "Peter sợ ơi là sợ. Chú chạy cuống cuồng khắp vườn, vì chú đã quên mất đường quay ra cổng.",
+            "words_en": 21,
+            "words_vi": 20
+          },
+          {
+            "type": "paragraph",
+            "index": 14,
+            "code_en": "P14",
+            "code_vi": "Đ14",
+            "en": "He lost one of his shoes among the cabbages, and the other shoe amongst the potatoes.",
+            "vi": "Chú đánh rơi một chiếc giày giữa đám bắp cải, còn chiếc kia thì rơi giữa luống khoai tây.",
+            "words_en": 16,
+            "words_vi": 19
+          },
+          {
+            "type": "paragraph",
+            "index": 15,
+            "code_en": "P15",
+            "code_vi": "Đ15",
+            "en": "After losing them, he ran on four legs and went faster, so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net, and got caught by the large buttons on his jacket. It was a blue jacket with brass buttons, quite new.",
+            "vi": "Mất giày rồi, chú chạy bằng cả bốn chân nên nhanh hơn hẳn. Tôi nghĩ có lẽ chú đã thoát hẳn rồi, nếu không chẳng may lao vào lưới bụi lý gai, vướng mấy chiếc khuy to trên áo. Đó là chiếc áo khoác màu xanh, khuy bằng đồng, còn mới tinh.",
+            "words_en": 51,
+            "words_vi": 52
+          },
+          {
+            "type": "paragraph",
+            "index": 16,
+            "code_en": "P16",
+            "code_vi": "Đ16",
+            "en": "Peter gave himself up for lost, and shed big tears; but his sobs were overheard by some friendly sparrows, who flew to him in great excitement, and implored him to exert himself.",
+            "vi": "Peter tưởng thế là hết đường thoát, nước mắt rơi lã chã. Nhưng mấy chú chim sẻ tốt bụng nghe tiếng chú thút thít, liền nhốn nháo bay tới, giục chú ráng sức vùng ra.",
+            "words_en": 32,
+            "words_vi": 35
+          },
+          {
+            "type": "paragraph",
+            "index": 17,
+            "code_en": "P17",
+            "code_vi": "Đ17",
+            "en": "Mr. McGregor came up with a sieve, which he intended to pop upon the top of Peter; but Peter wriggled out just in time, leaving his jacket behind him.",
+            "vi": "Ông McGregor cầm cái rây đi tới, định úp chụp xuống đầu Peter. Nhưng Peter vừa kịp ngọ nguậy thoát ra, bỏ lại chiếc áo khoác phía sau.",
+            "words_en": 29,
+            "words_vi": 28
+          },
+          {
+            "type": "paragraph",
+            "index": 18,
+            "code_en": "P18",
+            "code_vi": "Đ18",
+            "en": "And rushed into the tool-shed, and jumped into a can. It would have been a beautiful thing to hide in, if it had not had so much water in it.",
+            "vi": "Rồi chú lao vào nhà kho để đồ làm vườn, nhảy tọt vào một cái bình tưới. Đó hẳn là một chỗ trốn tuyệt vời, giá như trong bình không có nhiều nước đến thế.",
+            "words_en": 31,
+            "words_vi": 35
+          },
+          {
+            "type": "paragraph",
+            "index": 19,
+            "code_en": "P19",
+            "code_vi": "Đ19",
+            "en": "Mr. McGregor was quite sure that Peter was somewhere in the tool-shed, perhaps hidden underneath a flower-pot. He began to turn them over carefully, looking under each.",
+            "vi": "Ông McGregor chắc mẩm Peter đang ở đâu đó trong nhà kho, có lẽ đang nấp dưới một cái chậu hoa. Ông bắt đầu lật từng chậu lên thật cẩn thận, ngó xuống dưới từng chậu một.",
+            "words_en": 29,
+            "words_vi": 37
+          },
+          {
+            "type": "paragraph",
+            "index": 20,
+            "code_en": "P20",
+            "code_vi": "Đ20",
+            "en": "Presently Peter sneezed—'Kertyschoo!' Mr. McGregor was after him in no time.",
+            "vi": "Đúng lúc ấy Peter hắt hơi — “Hắt-xì!” Ông McGregor đuổi theo chú ngay tức khắc.",
+            "words_en": 12,
+            "words_vi": 16
+          },
+          {
+            "type": "paragraph",
+            "index": 21,
+            "code_en": "P21",
+            "code_vi": "Đ21",
+            "en": "And tried to put his foot upon Peter, who jumped out of a window, upsetting three plants. The window was too small for Mr. McGregor, and he was tired of running after Peter. He went back to his work.",
+            "vi": "Ông định lấy chân chặn Peter lại, nhưng chú đã nhảy vọt qua cửa sổ, làm đổ ba chậu cây. Cửa sổ quá nhỏ, ông McGregor không chui lọt, mà ông cũng đã mệt vì đuổi theo Peter. Ông quay về với công việc của mình.",
+            "words_en": 39,
+            "words_vi": 46
+          },
+          {
+            "type": "paragraph",
+            "index": 22,
+            "code_en": "P22",
+            "code_vi": "Đ22",
+            "en": "Peter sat down to rest; he was out of breath and trembling with fright, and he had not the least idea which way to go. Also he was very damp with sitting in that can.",
+            "vi": "Peter ngồi xuống nghỉ. Chú thở hổn hển, run lẩy bẩy vì sợ, và chẳng biết phải đi lối nào. Người chú lại còn ướt sũng, vì ngồi trong cái bình tưới ấy.",
+            "words_en": 35,
+            "words_vi": 33
+          },
+          {
+            "type": "paragraph",
+            "index": 23,
+            "code_en": "P23",
+            "code_vi": "Đ23",
+            "en": "After a time he began to wander about, going lippity—lippity—not very fast, and looking all round.",
+            "vi": "Một lúc sau, chú bắt đầu đi lang thang, cứ lò dò — lò dò — chẳng nhanh lắm, mắt nhìn quanh quất khắp nơi.",
+            "words_en": 18,
+            "words_vi": 23
+          },
+          {
+            "type": "paragraph",
+            "index": 24,
+            "code_en": "P24",
+            "code_vi": "Đ24",
+            "en": "He found a door in a wall; but it was locked, and there was no room for a fat little rabbit to squeeze underneath.",
+            "vi": "Chú tìm thấy một cánh cửa trên bức tường; nhưng cửa đã khóa, mà khe dưới cửa thì hẹp quá, một chú thỏ nhỏ béo tròn không lách qua nổi.",
+            "words_en": 24,
+            "words_vi": 30
+          },
+          {
+            "type": "paragraph",
+            "index": 25,
+            "code_en": "P25",
+            "code_vi": "Đ25",
+            "en": "An old mouse was running in and out over the stone doorstep, carrying peas and beans to her family in the wood. Peter asked her the way to the gate, but she had such a large pea in her mouth that she could not answer. She only shook her head at him. Peter began to cry.",
+            "vi": "Một bà chuột già đang chạy ra chạy vào qua bậc cửa bằng đá, tha đậu Hà Lan và đậu que về cho gia đình trong rừng. Peter hỏi bà đường ra cổng, nhưng bà đang ngậm một hạt đậu to quá, chẳng trả lời được. Bà chỉ lắc đầu với chú. Peter bật khóc.",
+            "words_en": 56,
+            "words_vi": 55
+          },
+          {
+            "type": "paragraph",
+            "index": 26,
+            "code_en": "P26",
+            "code_vi": "Đ26",
+            "en": "Then he tried to find his way straight across the garden, but he became more and more puzzled. Presently, he came to a pond where Mr. McGregor filled his water-cans.",
+            "vi": "Rồi chú thử đi thẳng một mạch băng qua vườn, nhưng càng đi càng rối. Một lúc sau, chú tới bên cái ao nơi ông McGregor vẫn múc nước đổ vào bình tưới.",
+            "words_en": 31,
+            "words_vi": 33
+          },
+          {
+            "type": "paragraph",
+            "index": 27,
+            "code_en": "P27",
+            "code_vi": "Đ27",
+            "en": "A white cat was staring at some gold-fish, she sat very, very still, but now and then the tip of her tail twitched as if it were alive. Peter thought it best to go away without speaking to her; he had heard about cats from his cousin, little Benjamin Bunny.",
+            "vi": "Một cô mèo trắng đang chăm chăm nhìn mấy con cá vàng. Cô ngồi im phăng phắc, chỉ thỉnh thoảng chóp đuôi lại giật giật, như thể tự nó đang sống vậy. Peter nghĩ tốt nhất là lặng lẽ đi chỗ khác, đừng bắt chuyện với cô. Chú đã nghe anh họ là cậu thỏ bé Benjamin Bunny kể về loài mèo rồi.",
+            "words_en": 51,
+            "words_vi": 63
+          },
+          {
+            "type": "paragraph",
+            "index": 28,
+            "code_en": "P28",
+            "code_vi": "Đ28",
+            "en": "He went back towards the tool-shed, but suddenly, quite close to him, he heard the noise of a hoe—scr-r-ritch, scratch, scratch, scritch. Peter scuttered underneath the bushes.",
+            "vi": "Chú quay lại phía nhà kho, nhưng bỗng nhiên, ngay sát bên, chú nghe tiếng cuốc xới đất — xoèn-xoẹt, sột, sột, xoẹt. Peter vội lủi xuống dưới bụi cây.",
+            "words_en": 31,
+            "words_vi": 30
+          },
+          {
+            "type": "paragraph",
+            "index": 29,
+            "code_en": "P29",
+            "code_vi": "Đ29",
+            "en": "But presently, as nothing happened, he came out, and climbed upon a wheelbarrow and peeped over. The first thing he saw was Mr. McGregor hoeing onions. His back was turned towards Peter, and beyond him was the gate!",
+            "vi": "Nhưng một lúc sau, thấy chẳng có động tĩnh gì, chú bò ra, trèo lên một chiếc xe cút kít và rướn cổ nhìn qua. Thứ đầu tiên chú thấy là ông McGregor đang xới luống hành. Ông quay lưng về phía Peter, và xa xa phía sau ông chính là cái cổng!",
+            "words_en": 38,
+            "words_vi": 53
+          },
+          {
+            "type": "paragraph",
+            "index": 30,
+            "code_en": "P30",
+            "code_vi": "Đ30",
+            "en": "Peter got down very quietly off the wheelbarrow; and started running as fast as he could go, along a straight walk behind some black-currant bushes.",
+            "vi": "Peter khẽ khàng trèo xuống khỏi xe cút kít, rồi cắm đầu chạy nhanh hết sức, men theo một lối đi thẳng tắp sau mấy bụi lý chua đen.",
+            "words_en": 26,
+            "words_vi": 29
+          },
+          {
+            "type": "paragraph",
+            "index": 31,
+            "code_en": "P31",
+            "code_vi": "Đ31",
+            "en": "Mr. McGregor caught sight of him at the corner, but Peter did not care. He slipped underneath the gate, and was safe at last in the wood outside the garden.",
+            "vi": "Ông McGregor thoáng thấy chú ở góc vườn, nhưng Peter chẳng bận tâm. Chú lách qua khe dưới cổng, và cuối cùng đã an toàn trong khu rừng bên ngoài vườn.",
+            "words_en": 30,
+            "words_vi": 31
+          },
+          {
+            "type": "paragraph",
+            "index": 32,
+            "code_en": "P32",
+            "code_vi": "Đ32",
+            "en": "Mr. McGregor hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.",
+            "vi": "Ông McGregor treo chiếc áo khoác nhỏ và đôi giày lên làm bù nhìn, để dọa lũ chim hét.",
+            "words_en": 18,
+            "words_vi": 19
+          },
+          {
+            "type": "paragraph",
+            "index": 33,
+            "code_en": "P33",
+            "code_vi": "Đ33",
+            "en": "Peter never stopped running or looked behind him till he got home to the big fir-tree.",
+            "vi": "Peter cứ thế chạy, không dừng lại, cũng không ngoái đầu, cho tới khi về đến nhà dưới gốc cây linh sam to.",
+            "words_en": 17,
+            "words_vi": 23
+          },
+          {
+            "type": "paragraph",
+            "index": 34,
+            "code_en": "P34",
+            "code_vi": "Đ34",
+            "en": "He was so tired that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes. His mother was busy cooking; she wondered what he had done with his clothes. It was the second little jacket and pair of shoes that Peter had lost in a fortnight!",
+            "vi": "Chú mệt đến nỗi ngã phịch xuống lớp cát mềm êm trên nền hang thỏ, nhắm nghiền mắt lại. Mẹ chú đang bận nấu ăn; bà tự hỏi không biết chú đã làm gì với quần áo. Đây là chiếc áo khoác nhỏ và đôi giày thứ hai Peter làm mất chỉ trong nửa tháng!",
+            "words_en": 55,
+            "words_vi": 55
+          },
+          {
+            "type": "paragraph",
+            "index": 35,
+            "code_en": "P35",
+            "code_vi": "Đ35",
+            "en": "I am sorry to say that Peter was not very well during the evening.",
+            "vi": "Tôi rất tiếc phải kể rằng tối hôm ấy Peter không được khỏe lắm.",
+            "words_en": 14,
+            "words_vi": 14
+          },
+          {
+            "type": "paragraph",
+            "index": 36,
+            "code_en": "P36",
+            "code_vi": "Đ36",
+            "en": "His mother put him to bed, and made some camomile tea; and she gave a dose of it to Peter!",
+            "vi": "Mẹ đặt chú lên giường, pha ít trà hoa cúc, rồi cho Peter uống một liều!",
+            "words_en": 20,
+            "words_vi": 16
+          },
+          {
+            "type": "paragraph",
+            "index": 37,
+            "code_en": "P37",
+            "code_vi": "Đ37",
+            "en": "'One table-spoonful to be taken at bed-time.'",
+            "vi": "“Uống một thìa canh trước khi đi ngủ.”",
+            "words_en": 9,
+            "words_vi": 8
+          },
+          {
+            "type": "paragraph",
+            "index": 38,
+            "code_en": "P38",
+            "code_vi": "Đ38",
+            "en": "But Flopsy, Mopsy, and Cotton-tail had bread and milk and blackberries for supper.",
+            "vi": "Còn Flopsy, Mopsy và Cotton-tail thì có bữa tối ngon lành với bánh mì, sữa và quả mâm xôi.",
+            "words_en": 14,
+            "words_vi": 20
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 1,
+      "status": "draft",
+      "publishedAt": null,
+      "createdAt": "2026-12-18T12:56:54.495Z",
+      "updatedAt": "2026-12-18T12:56:54.495Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -15509,6 +15935,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T12:55:15.300Z"
+    },
+    {
+      "id": "e0576b43-b990-4758-88f3-fc1f0b569d53",
+      "episodeId": "dee66e2b-9fc4-4943-b92d-7c6103236eec",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/01_BPT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 430,
+      "fileSizeBytes": 3495301,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T12:56:54.495Z"
+    },
+    {
+      "id": "50905935-e4f7-4abd-9808-c57e2f6b394e",
+      "episodeId": "dee66e2b-9fc4-4943-b92d-7c6103236eec",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/01_BPT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 345,
+      "fileSizeBytes": 3063672,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T12:56:54.495Z"
     }
   ],
   "illustrations": [
@@ -18255,7 +18705,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T12:56:16.340Z"
+      "lastUsedAt": "2026-12-18T12:57:12.547Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18525,10 +18975,38 @@
       "tokenHash": "79ef5c28c633880c248d55e5a29db8e7ee440ace9f6dcae61859ac86bd5e3cd2",
       "tokenPreview": "dms_chuyen-v...c9cd",
       "createdAt": "2026-12-18T12:55:15.141Z",
-      "lastUsedAt": "2026-12-18T12:56:32.154Z"
+      "lastUsedAt": "2026-12-18T12:56:54.366Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "e1e61c3a-587b-4889-9c38-ce26f769c037",
+      "timestamp": "2026-12-18T12:57:12.653Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "73",
+      "episodeId": "e2e131fe-be4d-4080-952d-bad5722b64bc",
+      "title": "Tiếng bước chân người thầy cũ trước thềm quán nhỏ · Bánh xếp áp chảo Gyoza",
+      "finalStatus": "published",
+      "actionType": "deleted",
+      "warnings": []
+    },
+    {
+      "id": "cdc9f2db-04e8-4937-9391-862ec49d697a",
+      "timestamp": "2026-12-18T12:56:54.495Z",
+      "source": "cli",
+      "bookSlug": "chuyen-vuon-que-cua-beatrix-potter",
+      "episodeCode": "01",
+      "episodeId": "dee66e2b-9fc4-4943-b92d-7c6103236eec",
+      "title": "Câu Chuyện Về Chú Thỏ Nhỏ Peter",
+      "finalStatus": "draft",
+      "actionType": "created",
+      "warnings": [
+        "[CỔNG KIỂM DUYỆT CD_014 — CỜ VÀNG (2 điểm lưu ý)] Tập tự động chuyển vào Hàng đợi xét duyệt /admin để Chủ thư viện kiểm tra ngữ cảnh.",
+        "[CỜ VÀNG · P6. Bản quyền & Trademark · Dòng 2] Khớp \"Peter Rabbit\" — Nhắc tên tác phẩm/tác giả còn thời hạn bảo hộ (mất sau 1975) hoặc vướng Trademark — xác nhận không trích dẫn dài hay phóng tác. (Trích: \"[Tiêu đề EN] The Tale of Peter Rabbit\")",
+        "[CỜ VÀNG · P6. Bản quyền & Trademark · Dòng 86] Khớp \"Peter Rabbit\" — Nhắc tên tác phẩm/tác giả còn thời hạn bảo hộ (mất sau 1975) hoặc vướng Trademark — xác nhận không trích dẫn dài hay phóng tác. (Trích: \"# The Tale of Peter Rabbit\")"
+      ]
+    },
     {
       "id": "b1d12c8b-2904-4689-82a6-548f084b6c75",
       "timestamp": "2026-12-18T12:56:32.252Z",
@@ -18539,7 +19017,8 @@
       "title": "Cập nhật bìa chuẩn Folio (CD_005): chuyen-vuon-que-cua-beatrix-potter",
       "finalStatus": "draft",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "bc0eb2f4-d97a-4b4a-9e71-f3372488fb80",
@@ -18551,7 +19030,8 @@
       "title": "Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · Cơm cuộn rong biển năm sắc màu",
       "finalStatus": "published",
       "actionType": "deleted",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "6586b9eb-1479-4c7b-8836-70715f050ec7",
@@ -19205,32 +19685,6 @@
       "episodeCode": "01",
       "episodeId": "29012065-8dee-4dd1-92cf-add077b386db",
       "title": "Sự Ra Đời Của Số Không Trong Toán Học",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3a49bb55-7e42-4519-820c-49041b1f43c4",
-      "timestamp": "2026-12-18T08:00:01.064Z",
-      "source": "cli",
-      "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
-      "episodeCode": "01",
-      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
-      "title": "Mặt Bàn Gọn Gàng Giúp Đầu Óc Sáng Rõ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3b76082c-937d-4767-ac73-7924a79a000a",
-      "timestamp": "2026-12-18T07:59:54.512Z",
-      "source": "cli",
-      "bookSlug": "phia-sau-vach-dich",
-      "episodeCode": "01",
-      "episodeId": "8e83acbe-d925-4db9-8010-1d628b5cdcd5",
-      "title": "Lời Khuyên Của Đối Thủ Trên Hố Nhảy Xa",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
