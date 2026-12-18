@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:51.163Z",
+  "exportedAt": "2026-12-18T08:03:57.222Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9386,7 +9386,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "19",
-      "title": "Căn hầm củ mở cửa giữa ngày biển động · Súp khoai tây sữa ấm",
+      "title": "Căn hầm mở ngày bão · Súp khoai tây sữa",
       "summary": "Sau đêm ba hồi chuông đồng từ đỉnh hải đăng gióng vang báo bão, buổi sáng đầu đông mở ra bằng những đợt sóng bạc đầu đập ầm ầm vào bờ kè đá ngoài vịnh biển.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/19/cover.jpg",
@@ -9397,7 +9397,7 @@
       "status": "published",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "createdAt": "2026-11-10T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:44.586Z",
+      "updatedAt": "2026-12-18T08:03:57.203Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:51.075Z"
+      "lastUsedAt": "2026-12-18T08:03:57.132Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "1ef8f66a-7577-4f89-b8ff-56d1a93895d6",
+      "timestamp": "2026-12-18T08:03:57.203Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "19",
+      "episodeId": "ep-thd-19",
+      "title": "Căn hầm mở ngày bão · Súp khoai tây sữa",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "7327d882-0b4b-4b2b-97f2-4041ea58990d",
       "timestamp": "2026-12-18T08:03:51.144Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "d2f50e7e-bfc2-4f37-8bd6-ee962ff4e5c6",
@@ -18953,21 +18968,6 @@
       "episodeCode": "04",
       "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
       "title": "Mohenjo-daro — Đô Thị Nước Sạch Thời Đồ Đồng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "0af2c03d-cbbd-4d33-924b-9a1785556f43",
-      "timestamp": "2026-12-18T07:58:28.290Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "03",
-      "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
-      "title": "Kỹ Thuật Xây Kim Tự Tháp Ai Cập",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
