@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:20.159Z",
+  "exportedAt": "2026-12-18T08:03:26.670Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9115,7 +9115,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "14",
-      "title": "Bó củi thông khô xếp gọn dưới mái hiên · Trứng đúc lá ngải cứu non",
+      "title": "Bó củi thông dưới hiên · Trứng đúc ngải cứu",
       "summary": "Cơn mưa phùn tối qua vừa dứt hẳn vào lúc rạng sáng thì đợt gió heo may khô lạnh đầu tiên từ phía bắc vịnh biển đã tràn dọc theo các con ngõ đá. Từng chiếc lá sồi vàng sẫm bị gió cuốn xoay tròn trên mặt thềm ẩm...",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/14/cover.jpg",
@@ -9126,7 +9126,7 @@
       "status": "published",
       "publishedAt": "2026-11-08T13:00:00.000Z",
       "createdAt": "2026-11-08T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:04.805Z",
+      "updatedAt": "2026-12-18T08:03:26.650Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:20.034Z"
+      "lastUsedAt": "2026-12-18T08:03:26.561Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "209cb40e-f7b2-499f-be5e-a6e6ada5eaf8",
+      "timestamp": "2026-12-18T08:03:26.650Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "14",
+      "episodeId": "ep-thd-14",
+      "title": "Bó củi thông dưới hiên · Trứng đúc ngải cứu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "1dbdd402-4453-475b-b52c-85ef06c7e02c",
       "timestamp": "2026-12-18T08:03:20.136Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "b272a30a-f2d5-4144-a53a-15d15ce6ec63",
@@ -18951,19 +18966,6 @@
       "episodeCode": "01",
       "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
       "title": "Vì Sao Lều Tuyết Người Inuit Giữ Ấm?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "ca0d5084-6027-4d09-9ca8-2039d7161045",
-      "timestamp": "2026-12-18T07:57:46.249Z",
-      "source": "cli",
-      "bookSlug": "ban-giao-huong-bon-ty-nam",
-      "episodeCode": "01",
-      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
-      "title": "Tế Bào Đầu Tiên Nơi Miệng Phun Đáy Biển",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
