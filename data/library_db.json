@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:30.046Z",
+  "exportedAt": "2026-12-18T07:59:35.925Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12483,7 +12483,7 @@
       "bookId": "f551f7c4-ee48-5361-a530-87711d01bea1",
       "partId": "la-ban-cua-nguoi-tu-chu-part-01",
       "episodeCode": "01",
-      "title": "Ảo Giác Thành Thạo — Vì Sao Đọc Lại Sách Ba Lần Thấy Quen Mà Vào Phòng Thi Lại Quên?",
+      "title": "Ảo Giác Thành Thạo Khi Đọc Quen Mà Quên",
       "summary": "Sự khác biệt lớn giữa nhận diện mặt chữ thụ động và tự truy xuất kiến thức từ trí nhớ",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12494,7 +12494,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:28:34.036Z",
       "createdAt": "2026-12-15T16:28:34.036Z",
-      "updatedAt": "2026-12-15T16:28:34.036Z",
+      "updatedAt": "2026-12-18T07:59:35.906Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14560,18 +14560,6 @@
       "updatedAt": "2026-12-15T16:19:55.183Z"
     },
     {
-      "id": "a2a6039c-ac0f-4af0-a791-4f8b1112bb28",
-      "episodeId": "5fa66fac-6a21-4370-9627-86e797a75838",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/la-ban-cua-nguoi-tu-chu/01_NTTC_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 900,
-      "fileSizeBytes": 7615334,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:28:34.036Z"
-    },
-    {
       "id": "3fe2108d-6d00-4ae7-9311-20f5b4877f67",
       "episodeId": "c4df74f9-3f3c-4702-8a81-38537018aae5",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:59:30.027Z"
+    },
+    {
+      "id": "a2a6039c-ac0f-4af0-a791-4f8b1112bb28",
+      "episodeId": "5fa66fac-6a21-4370-9627-86e797a75838",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/la-ban-cua-nguoi-tu-chu/01_NTTC_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 900,
+      "fileSizeBytes": 7615334,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:35.906Z"
     }
   ],
   "illustrations": [
@@ -18046,7 +18046,7 @@
       "tokenHash": "c65e74d021742885d36fc8be554ae420f973bd2ebe1ae176669d73592e520512",
       "tokenPreview": "dms_la-ban-c...7075",
       "createdAt": "2026-12-07T08:07:23.333Z",
-      "lastUsedAt": "2026-12-15T16:28:33.961Z"
+      "lastUsedAt": "2026-12-18T07:59:35.836Z"
     },
     {
       "id": "aa4d68e6-ffed-4789-baa4-8351f5b15bc2",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ba157cd0-e907-462e-baf7-7b48ec637e36",
+      "timestamp": "2026-12-18T07:59:35.906Z",
+      "source": "cli",
+      "bookSlug": "la-ban-cua-nguoi-tu-chu",
+      "episodeCode": "01",
+      "episodeId": "5fa66fac-6a21-4370-9627-86e797a75838",
+      "title": "Ảo Giác Thành Thạo Khi Đọc Quen Mà Quên",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ea934643-f2da-45f0-80d8-b8aa6e6446a1",
       "timestamp": "2026-12-18T07:59:30.027Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Vì Sao Có Bạn Cao Trước Bạn Lớn Sau?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "7335e216-d785-49ef-aaaf-81dd60863b57",
@@ -18890,21 +18903,6 @@
       "episodeCode": "33",
       "episodeId": "03b5649e-947c-488d-bdf4-d137fa980cd6",
       "title": "Món quà trả ơn của đoàn thuyền mở biển · Cá chẽm hấp xì dầu gừng sợi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "df7af423-86ff-4db7-b82f-68db846ebab3",
-      "timestamp": "2026-12-16T07:01:58.513Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "32",
-      "episodeId": "f286e900-fd76-4029-863b-1334448a4dd6",
-      "title": "Buổi sáng sương muối trên luồng tàu mới dọn · Đậu hũ non chan nước đường gừng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
