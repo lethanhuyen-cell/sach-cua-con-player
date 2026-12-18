@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:33:08.567Z",
+  "exportedAt": "2026-12-18T07:57:46.282Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11642,7 +11642,7 @@
       "bookId": "bc47d5a0-0f13-56db-b52a-2b08960767c3",
       "partId": "ban-giao-huong-bon-ty-nam-part-01",
       "episodeCode": "01",
-      "title": "Miệng Phun Thủy Nhiệt Đáy Biển — Nơi Những Tế Bào Đầu Tiên Thức Giấc",
+      "title": "Tế Bào Đầu Tiên Nơi Miệng Phun Đáy Biển",
       "summary": "Sự sống đã bắt đầu như thế nào trong bóng tối ấm nóng dưới lòng đại dương nguyên thủy?",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -11653,7 +11653,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T20:11:23.356Z",
       "createdAt": "2026-12-09T20:11:23.356Z",
-      "updatedAt": "2026-12-09T20:11:23.356Z",
+      "updatedAt": "2026-12-18T07:57:46.249Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -14464,18 +14464,6 @@
       "updatedAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "959be6f2-c043-454c-967d-c3f99ecd6425",
-      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ban-giao-huong-bon-ty-nam/01_BTSN_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 938,
-      "fileSizeBytes": 7843427,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T20:11:23.356Z"
-    },
-    {
       "id": "094ef145-b2ce-43e8-b0b0-64dc7b4cef45",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:33:08.548Z"
+    },
+    {
+      "id": "959be6f2-c043-454c-967d-c3f99ecd6425",
+      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ban-giao-huong-bon-ty-nam/01_BTSN_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 938,
+      "fileSizeBytes": 7843427,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:57:46.249Z"
     }
   ],
   "illustrations": [
@@ -17965,7 +17965,7 @@
       "tokenHash": "52730b8cf794850cb28f12a2f84f47653643450a84f485e8020ce1a45bafb207",
       "tokenPreview": "dms_ban-giao...c192",
       "createdAt": "2026-12-07T08:07:22.321Z",
-      "lastUsedAt": "2026-12-09T20:11:23.312Z"
+      "lastUsedAt": "2026-12-18T07:57:46.158Z"
     },
     {
       "id": "bfdb725d-5b94-4dec-8e34-920ca20b8503",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ca0d5084-6027-4d09-9ca8-2039d7161045",
+      "timestamp": "2026-12-18T07:57:46.249Z",
+      "source": "cli",
+      "bookSlug": "ban-giao-huong-bon-ty-nam",
+      "episodeCode": "01",
+      "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
+      "title": "Tế Bào Đầu Tiên Nơi Miệng Phun Đáy Biển",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "3c22042c-9595-4a25-a160-da4c43e8396a",
       "timestamp": "2026-12-18T07:33:08.548Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Bạch Dương — Cừu Lông Vàng Và Điểm Xuân Phân",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "164bc27c-e4d0-4377-beee-7a66a25b85f0",
@@ -18911,21 +18924,6 @@
       "episodeCode": "67",
       "episodeId": "6eb9bb9d-49f5-4a2f-a5a4-3fabe8cc1da9",
       "title": "Những cuộn bánh trong vắt chiều dựng rạp quảng trường · Gỏi cuốn tôm thịt rau vườn chấm tương đậu",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "b48d2a41-05a1-4092-af06-4da3fbb19a7e",
-      "timestamp": "2026-12-16T02:28:02.510Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "66",
-      "episodeId": "73ee94fc-ba7a-4ba0-8190-fc4cc1ea63af",
-      "title": "Chuyến đi khảo sát ngoài bờ đê chắn sóng · Bánh trứng khoai tây áp chảo Tortilla",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
