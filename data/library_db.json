@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:26.622Z",
+  "exportedAt": "2026-12-18T08:04:37.402Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9918,7 +9918,7 @@
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
       "partId": "cad5339d-6522-4bb7-bb7b-73835c8da373",
       "episodeCode": "07",
-      "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
+      "title": "Nắng Ban Mai Và Đèn Vàng Phòng Thử Đồ",
       "summary": "Phân biệt màu ấm – màu lạnh ngay tại nhà và tránh cái bẫy đèn vàng ấm trong tiệm quần áo khiến bạn mua nhầm sắc độ.",
       "categoryTag": "COLOR LAB",
       "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/cover_9d65d89b.jpg",
@@ -9929,7 +9929,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:05.692Z",
       "createdAt": "2026-12-07T16:39:05.692Z",
-      "updatedAt": "2026-12-18T02:19:20.166Z",
+      "updatedAt": "2026-12-18T08:04:37.383Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14488,30 +14488,6 @@
       "updatedAt": "2026-12-18T02:15:04.427Z"
     },
     {
-      "id": "7fea359d-98d9-4f43-ba32-a3fd4cfe001e",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_My_Duyen_48kHz.mp3",
-      "durationSeconds": 467,
-      "fileSizeBytes": 4193111,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
-      "id": "6e1a46e6-3b5e-4ffa-98ab-a436d1fa5432",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 468,
-      "fileSizeBytes": 3815646,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
       "id": "e049ade0-e96b-4219-88ea-66275024ea72",
       "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "2d7a81b3-d38a-4329-b97d-2b0050043a36",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_My_Duyen_48kHz.mp3",
+      "durationSeconds": 467,
+      "fileSizeBytes": 4193111,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "dfe8a6ce-6ae2-4660-b2ad-7491c8cc2696",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/07_GU_07_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 468,
+      "fileSizeBytes": 3815646,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:04:37.383Z"
     }
   ],
   "illustrations": [
@@ -16662,38 +16662,6 @@
       "createdAt": "2026-12-18T02:15:04.427Z"
     },
     {
-      "id": "6fa28630-141c-42f4-a5b6-4ff625ef65d0",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg",
-      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
-      "sortOrder": 0,
-      "createdAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
-      "id": "bc7f3f09-a179-47bd-96ca-083fa35beaf0",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
-      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
-      "id": "6ba95cf3-5231-4d9e-a61a-dec817cdb078",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
-      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
-      "sortOrder": 2,
-      "createdAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
-      "id": "627c2d39-a028-4cd0-8c8e-baee27bc1efd",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg",
-      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
-      "sortOrder": 3,
-      "createdAt": "2026-12-18T02:19:20.166Z"
-    },
-    {
       "id": "7dcc15f7-a6b1-47df-8afc-d2a68a30dcb6",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
@@ -16876,6 +16844,38 @@
       "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
       "sortOrder": 3,
       "createdAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "b65c3f6d-d2ef-49e8-95d8-9f78ea24f92d",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_01_7d1d9abf.jpg",
+      "altText": "Bảng nhiệt độ màu dưới ánh nắng tự nhiên",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "5e51f022-f358-4d08-84d4-7dd98cab586b",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_02.jpg",
+      "altText": "Cùng một chiếc áo dưới đèn vàng phòng thử đồ và nắng cửa sổ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "d63c2445-fd86-4729-9871-c5eb7dca44e1",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_03.jpg",
+      "altText": "Ba cặp màu ấm và lạnh hay bị nhầm lẫn nhất",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "d333bef5-b1ae-40d3-a905-8b4964cfed15",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/07/scene_04_5158d01e.jpg",
+      "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
+      "sortOrder": 3,
+      "createdAt": "2026-12-18T08:04:37.383Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -18228,7 +18228,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-18T08:04:26.492Z"
+      "lastUsedAt": "2026-12-18T08:04:37.316Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -18278,6 +18278,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "5c0d92ac-3664-4469-994a-3476056bad07",
+      "timestamp": "2026-12-18T08:04:37.383Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "07",
+      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
+      "title": "Nắng Ban Mai Và Đèn Vàng Phòng Thử Đồ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "de8c8527-5021-47b3-a99a-960c90beae70",
       "timestamp": "2026-12-18T08:04:26.603Z",
       "source": "cli",
@@ -18287,7 +18299,8 @@
       "title": "Gu Bắt Đầu Từ Đôi Mắt Biết Quan Sát",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "5698384d-f488-449a-b42a-579bf6860fa6",
@@ -18960,19 +18973,6 @@
       "episodeCode": "01",
       "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
       "title": "Trận Bóng Đá Không Đường Biên Và Trọng Tài",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "f50a2a3a-550d-4be8-99a3-9e9aeee5d5f0",
-      "timestamp": "2026-12-18T07:59:04.636Z",
-      "source": "cli",
-      "bookSlug": "chiec-la-ban-giua-rung-thong-tin",
-      "episodeCode": "01",
-      "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
-      "title": "Đường Đi Thật Của Tin Nhắn Xuyên Biển",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
