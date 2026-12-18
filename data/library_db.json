@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:12.213Z",
+  "exportedAt": "2026-12-18T08:02:18.305Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8551,7 +8551,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "b8578378-a839-4565-a4d1-44cd77c238a2",
       "episodeCode": "03",
-      "title": "Ba chiếc bóng tách rời trong chiều gió · Cơm gà Hải Nam",
+      "title": "Ba chiếc bóng chiều gió · Cơm gà Hải Nam",
       "summary": "Nắng buổi sáng mùa thu trải một vệt vàng mỏng lên những bậc đá cuội dốc thoai thoải của Con Dốc Đá. Thế nhưng vừa phóng lên gờ tường rêu đối diện quán Mái Hiên Xanh, chiếc mũi hồng của Tiểu Hạt Dẻ đã ngửi thấy mùi...",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/03/cover.jpg",
@@ -8562,7 +8562,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:53:00.000Z",
       "createdAt": "2026-11-02T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:10.484Z",
+      "updatedAt": "2026-12-18T08:02:18.287Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:12.110Z"
+      "lastUsedAt": "2026-12-18T08:02:18.221Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "62c44a30-7ab2-4f97-899f-1dc07a4591b3",
+      "timestamp": "2026-12-18T08:02:18.287Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "03",
+      "episodeId": "ep-thd-03",
+      "title": "Ba chiếc bóng chiều gió · Cơm gà Hải Nam",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "d2ef6de0-afb7-4e69-a5b3-467dcad6be79",
       "timestamp": "2026-12-18T08:02:12.194Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "56184d93-a4a7-49ef-bf2b-5eb5d9abbe05",
@@ -18929,19 +18944,6 @@
       "episodeCode": "21",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "a96b819e-3254-4674-87ce-3587a91fc008",
-      "timestamp": "2026-12-18T02:11:22.047Z",
-      "source": "cli",
-      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
-      "episodeCode": "01",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
