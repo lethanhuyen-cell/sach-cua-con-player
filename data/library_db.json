@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:36.098Z",
+  "exportedAt": "2026-12-18T08:02:42.039Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8755,7 +8755,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "07",
-      "title": "Gói lá chuối xanh đặt bên cửa sổ hậu · Xôi đậu xanh mỡ gà",
+      "title": "Gói lá bên cửa hậu · Xôi đậu xanh",
       "summary": "Gió mùa thu thổi từ ngoài mũi đá vào cầu cảng mỗi sáng một thêm se sắt. Hơi sương mặn làm những chiếc khay thiếc mỏng đựng cơm hâm sẵn của Trạm Đồ Hộp Tốc Hành nguội lạnh đi chỉ sau vài trăm bước chân.",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/07/cover.jpg",
@@ -8766,7 +8766,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:57:00.000Z",
       "createdAt": "2026-11-04T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:41.665Z",
+      "updatedAt": "2026-12-18T08:02:42.021Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:36.010Z"
+      "lastUsedAt": "2026-12-18T08:02:41.956Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "c210a881-acb0-433a-a7dd-94e424f994ec",
+      "timestamp": "2026-12-18T08:02:42.021Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "07",
+      "episodeId": "ep-thd-07",
+      "title": "Gói lá bên cửa hậu · Xôi đậu xanh",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "23bc35cb-9040-4788-a763-85c3cfcd1191",
       "timestamp": "2026-12-18T08:02:36.079Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "55d1feec-181b-47f3-91bb-59a978effbc0",
@@ -18937,19 +18952,6 @@
       "episodeCode": "01",
       "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
       "title": "Sáu thanh điệu như sáu nốt nhạc làm nên hơi thở tiếng Việt",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "03a44da6-c869-424a-829e-773526b0dbf1",
-      "timestamp": "2026-12-18T02:32:40.488Z",
-      "source": "cli",
-      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
-      "episodeCode": "01",
-      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
-      "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
