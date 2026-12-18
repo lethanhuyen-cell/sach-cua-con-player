@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:24.220Z",
+  "exportedAt": "2026-12-18T08:02:30.237Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8654,7 +8654,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "05",
-      "title": "Làn hương gừng nướng lúc sương chưa tan · Phở gà ta nước trong",
+      "title": "Hương gừng nướng trong sương · Phở gà nước trong",
       "summary": "Trời còn chưa rạng hẳn trên mặt vịnh, những ngọn đèn bão ngoài đầu cầu tàu vẫn còn lấp loáng trong màn sương thu lành lạnh. Trên căn gác xép, Tiểu Hạt Dẻ đã thức giấc vì tiếng bước chân ủng cao su nện rầm rập dọc...",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/05/cover.jpg",
@@ -8665,7 +8665,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:55:00.000Z",
       "createdAt": "2026-11-03T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:27.054Z",
+      "updatedAt": "2026-12-18T08:02:30.219Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:24.132Z"
+      "lastUsedAt": "2026-12-18T08:02:30.151Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "55d1feec-181b-47f3-91bb-59a978effbc0",
+      "timestamp": "2026-12-18T08:02:30.219Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "05",
+      "episodeId": "ep-thd-05",
+      "title": "Hương gừng nướng trong sương · Phở gà nước trong",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "1cd2424e-8eb1-48c4-bd58-89bb60eed0c4",
       "timestamp": "2026-12-18T08:02:24.201Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "62c44a30-7ab2-4f97-899f-1dc07a4591b3",
@@ -18933,19 +18948,6 @@
       "episodeCode": "01",
       "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
       "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "0837f53d-4626-45fd-80a3-58328e5b396f",
-      "timestamp": "2026-12-18T02:19:20.166Z",
-      "source": "cli",
-      "bookSlug": "gu-thoi-trang-va-phong-cach",
-      "episodeCode": "07",
-      "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
-      "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
