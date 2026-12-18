@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T14:14:19.583Z",
+  "exportedAt": "2026-12-18T14:23:11.497Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1835,13 +1835,13 @@
       "sortOrder": 42,
       "status": "published",
       "createdAt": "2026-12-18T12:55:15.300Z",
-      "updatedAt": "2026-12-18T14:14:19.289Z",
+      "updatedAt": "2026-12-18T14:23:11.394Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
         "primaryLine": "VII.2",
         "secondaryLines": [
-          "I.3"
+          "VII.1"
         ],
         "audienceBand": "foundation_8_11",
         "listeningRhythm": "wind_down",
@@ -1877,14 +1877,13 @@
       "sortOrder": 43,
       "status": "draft",
       "createdAt": "2026-12-18T14:14:19.472Z",
-      "updatedAt": "2026-12-18T14:14:19.472Z",
+      "updatedAt": "2026-12-18T14:23:11.484Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
         "primaryLine": "VII.1",
         "secondaryLines": [
-          "VII.2",
-          "VI.1"
+          "VII.2"
         ],
         "audienceBand": "foundation_8_11",
         "listeningRhythm": "wind_down",
