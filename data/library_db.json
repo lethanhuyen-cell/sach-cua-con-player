@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:07.800Z",
+  "exportedAt": "2026-12-18T08:00:14.173Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12015,7 +12015,7 @@
       "bookId": "f08793be-a4c8-5a86-805b-2dcbf2fe5ae7",
       "partId": "nhung-la-thu-tu-khu-vuon-triet-hoc-part-01",
       "episodeCode": "01",
-      "title": "Câu Hỏi Dưới Cội Bồ Đề — Đức Phật Và Bài Học Nhìn Thấu Nguồn Cơn Của Nỗi Khổ Và Lòng Từ Bi",
+      "title": "Câu Hỏi Từ Bi Dưới Bóng Cội Bồ Đề",
       "summary": "Sự tỉnh thức, trung đạo và lòng thương yêu muôn loài không phân biệt",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12026,7 +12026,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T12:36:55.457Z",
       "createdAt": "2026-12-15T12:36:55.457Z",
-      "updatedAt": "2026-12-15T12:36:55.457Z",
+      "updatedAt": "2026-12-18T08:00:14.155Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "f4632504-5e28-4f78-a43a-dbb23248e973",
-      "episodeId": "d2a2a1a5-d733-4150-a6b0-5db562268328",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-la-thu-tu-khu-vuon-triet-hoc/01_DTTG_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 939,
-      "fileSizeBytes": 7848532,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T12:36:55.457Z"
-    },
-    {
       "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
       "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:07.781Z"
+    },
+    {
+      "id": "f4632504-5e28-4f78-a43a-dbb23248e973",
+      "episodeId": "d2a2a1a5-d733-4150-a6b0-5db562268328",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-la-thu-tu-khu-vuon-triet-hoc/01_DTTG_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 939,
+      "fileSizeBytes": 7848532,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:14.155Z"
     }
   ],
   "illustrations": [
@@ -18091,7 +18091,7 @@
       "tokenHash": "f8b975996a663e80ca2af600d7edb76e5380a02da003c9cca5f1b930d1ba24e7",
       "tokenPreview": "dms_nhung-la...a4d4",
       "createdAt": "2026-12-07T08:07:23.890Z",
-      "lastUsedAt": "2026-12-15T12:36:55.392Z"
+      "lastUsedAt": "2026-12-18T08:00:14.062Z"
     },
     {
       "id": "1550adc6-0ff1-4e0b-a1f4-9ab9c500e3a7",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ecff07d5-80dd-4ca5-a3a7-c5823d29f11b",
+      "timestamp": "2026-12-18T08:00:14.155Z",
+      "source": "cli",
+      "bookSlug": "nhung-la-thu-tu-khu-vuon-triet-hoc",
+      "episodeCode": "01",
+      "episodeId": "d2a2a1a5-d733-4150-a6b0-5db562268328",
+      "title": "Câu Hỏi Từ Bi Dưới Bóng Cội Bồ Đề",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "deec3f80-bc2b-4108-ae07-5eef02a0c07c",
       "timestamp": "2026-12-18T08:00:07.781Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Sự Ra Đời Của Số Không Trong Toán Học",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3a49bb55-7e42-4519-820c-49041b1f43c4",
@@ -18878,21 +18891,6 @@
       "episodeCode": "61",
       "episodeId": "fbcac13d-cd9e-4f80-ae75-84cf3ebe138b",
       "title": "Đôi tai cụp nằm buồn nơi bậc gỗ bến thuyền · Cơm thịt băm xào lá húng quế",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "66e3bf9c-45ab-4fec-9bd0-6ae63fd7349d",
-      "timestamp": "2026-12-16T07:03:00.209Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "60",
-      "episodeId": "a4a90740-7d40-448f-95ee-5981e74f5689",
-      "title": "Nồi canh chua sẻ chia qua con dốc nắng · Canh chua cá biển nấu dứa chín",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
