@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:10.586Z",
+  "exportedAt": "2026-12-18T07:58:19.198Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10155,7 +10155,7 @@
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "34f38465-e524-4377-bd24-43f772fd9641",
       "episodeCode": "02",
-      "title": "Lưỡng Hà & Những Viên Gạch Đất Sét Ghi Nợ Đầu Tiên",
+      "title": "Lưỡng Hà Và Viên Gạch Đất Sét Ghi Nợ",
       "summary": "Chữ hình nêm, hệ đếm cơ số 60 và bộ luật khắc trên bia đá bazan đen",
       "categoryTag": "Phần 1",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/cover.jpg",
@@ -10166,7 +10166,7 @@
       "status": "published",
       "publishedAt": "2026-12-08T01:49:08.561Z",
       "createdAt": "2026-12-08T01:49:08.561Z",
-      "updatedAt": "2026-12-09T18:31:10.779Z",
+      "updatedAt": "2026-12-18T07:58:19.178Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14440,30 +14440,6 @@
       "updatedAt": "2026-12-09T18:17:02.530Z"
     },
     {
-      "id": "eb816089-182b-486e-b530-bbce3d831560",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Thien_Tam_Duc_48kHz_b7b8ae00.mp3",
-      "durationSeconds": 993,
-      "fileSizeBytes": 8220079,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T18:31:10.779Z"
-    },
-    {
-      "id": "00b9f5e2-b96a-4937-bfaf-5f1eef718ebd",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_My_Duyen_48kHz.mp3",
-      "durationSeconds": 988,
-      "fileSizeBytes": 8894048,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-09T18:31:10.779Z"
-    },
-    {
       "id": "094ef145-b2ce-43e8-b0b0-64dc7b4cef45",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:58:10.567Z"
+    },
+    {
+      "id": "04586152-9322-4ffd-9f37-b22fcf65e035",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_Thien_Tam_Duc_48kHz_b7b8ae00.mp3",
+      "durationSeconds": 993,
+      "fileSizeBytes": 8220079,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:19.178Z"
+    },
+    {
+      "id": "20081587-c7f7-4411-b3fe-047b1e25a8b3",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/02_GMVM_02_My_Duyen_48kHz.mp3",
+      "durationSeconds": 988,
+      "fileSizeBytes": 8894048,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:58:19.178Z"
     }
   ],
   "illustrations": [
@@ -16582,14 +16582,6 @@
       "createdAt": "2026-12-09T18:11:23.833Z"
     },
     {
-      "id": "dd044076-e941-4a66-8e7c-eef5d8b06110",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/scene_01_de620d5a.jpg",
-      "altText": "Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates",
-      "sortOrder": 0,
-      "createdAt": "2026-12-09T18:31:10.779Z"
-    },
-    {
       "id": "b972c1de-6384-4b2f-8158-8ea619f41d34",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/03/scene_01.jpg",
@@ -16844,6 +16836,14 @@
       "altText": "Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở",
       "sortOrder": 2,
       "createdAt": "2026-12-18T07:58:10.567Z"
+    },
+    {
+      "id": "b5618a35-4f3f-4209-82c6-6786e1c015ea",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/02/scene_01_de620d5a.jpg",
+      "altText": "Quả cầu đất sét ghi nợ bulla in dấu lăn động vật nằm cạnh bảy viên đếm calculi và thanh sậy vát đầu phẳng tù bên khung cửa nhìn ra sông Euphrates",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T07:58:19.178Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -17848,7 +17848,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-18T07:58:10.478Z"
+      "lastUsedAt": "2026-12-18T07:58:19.113Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -18222,6 +18222,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "6a10c356-14db-4bb9-b577-52682087123e",
+      "timestamp": "2026-12-18T07:58:19.178Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "02",
+      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
+      "title": "Lưỡng Hà Và Viên Gạch Đất Sét Ghi Nợ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "e91d6f9c-5ef2-4677-bbc6-c800daf43b0d",
       "timestamp": "2026-12-18T07:58:10.567Z",
       "source": "cli",
@@ -18233,7 +18247,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "10da1fdc-33fa-4720-b3f9-f47871d50e2b",
@@ -18905,21 +18920,6 @@
       "episodeCode": "11",
       "episodeId": "ep-thd-11",
       "title": "Hai mảnh giấy gặp nhau trong buổi sáng sương mù · Bánh bao nhân thịt trứng cút",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "34dbfff7-b851-4188-9c48-f6ccc8e93ffd",
-      "timestamp": "2026-12-16T06:58:11.676Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "10",
-      "episodeId": "ep-thd-10",
-      "title": "Hộp giấy đáp lễ và kẻ lạ từ kho Bắc · Bánh khoai tây chiên xù Korokke",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
