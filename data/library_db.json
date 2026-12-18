@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:21.543Z",
+  "exportedAt": "2026-12-18T08:00:27.966Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12256,7 +12256,7 @@
       "bookId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
       "partId": "hai-van-dam-duoi-day-bien-part-01",
       "episodeCode": "00",
-      "title": "Lời Mở Quyển — Jules Verne Năm 1870 Và Giấc Mơ Tiên Tri Về Con Tàu Đi Dưới Năm Đại Dương",
+      "title": "Lời Mở Quyển — Giấc Mơ Biển Của Jules Verne",
       "summary": "Làm sao Jules Verne mô tả chính xác tàu ngầm chạy điện trước cả khi ngành hàng hải hiện đại ra đời",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12267,7 +12267,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:36:23.352Z",
       "createdAt": "2026-12-15T15:36:23.352Z",
-      "updatedAt": "2026-12-15T15:36:23.352Z",
+      "updatedAt": "2026-12-18T08:00:27.949Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
-      "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/hai-van-dam-duoi-day-bien/00_HVDDDB_00_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 240,
-      "fileSizeBytes": 2023112,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:36:23.352Z"
-    },
-    {
       "id": "dc878598-3a1b-4916-8d33-1d57c9463b0e",
       "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:00:21.525Z"
+    },
+    {
+      "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
+      "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/hai-van-dam-duoi-day-bien/00_HVDDDB_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 240,
+      "fileSizeBytes": 2023112,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:27.949Z"
     }
   ],
   "illustrations": [
@@ -18199,7 +18199,7 @@
       "tokenHash": "cb0c697efd4d525583e98a31e74576c6b35ae8380ab55644de3126773476c3c4",
       "tokenPreview": "dms_hai-van-...eb80",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-15T15:53:39.842Z"
+      "lastUsedAt": "2026-12-18T08:00:27.884Z"
     },
     {
       "id": "bd2b2466-6e50-448c-9941-08e330a25260",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "8c408c7d-8bbc-43b3-bd79-1c905b62a606",
+      "timestamp": "2026-12-18T08:00:27.949Z",
+      "source": "cli",
+      "bookSlug": "hai-van-dam-duoi-day-bien",
+      "episodeCode": "00",
+      "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
+      "title": "Lời Mở Quyển — Giấc Mơ Biển Của Jules Verne",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "2c4a1599-5f96-40c7-bcfd-934e3a8d8f3a",
       "timestamp": "2026-12-18T08:00:21.525Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Khu Vườn Từ Láy Gợi Sắc Xanh Tâm Trạng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ecff07d5-80dd-4ca5-a3a7-c5823d29f11b",
@@ -18874,21 +18887,6 @@
       "episodeCode": "71",
       "episodeId": "d8d09af9-a3ce-4f57-b5d1-642dec66f367",
       "title": "Dàn chảo lửa sống đỏ rực giữa giông mất điện · Cánh gà chiên nước mắm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "61b02f72-b254-4ba4-8685-77bb87fb54d4",
-      "timestamp": "2026-12-16T07:03:20.943Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "70",
-      "episodeId": "62760745-2483-4029-9230-1766ef8f62da",
-      "title": "Đêm tĩnh lặng trước ngày phán quyết · Thạch kem sữa Ý Panna Cotta",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
