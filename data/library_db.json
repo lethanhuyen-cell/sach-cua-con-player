@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:47.978Z",
+  "exportedAt": "2026-12-18T08:02:54.152Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8862,7 +8862,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "09",
-      "title": "Những bọt khí tròn trên mặt chảo gang · Bánh kếp bơ mật ong Pancake",
+      "title": "Bọt khí trên chảo gang · Bánh kếp mật ong",
       "summary": "Thấy ba căn bếp dưới Phố Kênh và lưng chừng Con Dốc Đá liên tiếp kéo được thợ đóng tàu quay lại bằng phở nóng, xôi lá chuối và bánh mì trứng rau, Trạm Đồ Hộp Tốc Hành liền đổi hướng. Ngay buổi sáng hửng nắng nghỉ...",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/09/cover.jpg",
@@ -8873,7 +8873,7 @@
       "status": "published",
       "publishedAt": "2026-11-05T13:00:00.000Z",
       "createdAt": "2026-11-05T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:56.832Z",
+      "updatedAt": "2026-12-18T08:02:54.133Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:47.876Z"
+      "lastUsedAt": "2026-12-18T08:02:54.047Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "fdadab40-7217-42df-b7c9-e00d9a430ba9",
+      "timestamp": "2026-12-18T08:02:54.133Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "09",
+      "episodeId": "ep-thd-09",
+      "title": "Bọt khí trên chảo gang · Bánh kếp mật ong",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "52aa3929-1f80-400e-b27b-6c920853ff03",
       "timestamp": "2026-12-18T08:02:47.960Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "c210a881-acb0-433a-a7dd-94e424f994ec",
@@ -18941,19 +18956,6 @@
       "episodeCode": "01",
       "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
       "title": "Mưa bụi tháng Giêng và chiếc búp bàng non mở mắt",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "5920fc22-fbda-4cbd-beef-4b4fce3a8e04",
-      "timestamp": "2026-12-18T02:55:36.678Z",
-      "source": "cli",
-      "bookSlug": "mua-cay-thay-la-moi",
-      "episodeCode": "01",
-      "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
-      "title": "Những người đưa thư tí hon mang tên hormone",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
