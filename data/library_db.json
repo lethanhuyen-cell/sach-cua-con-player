@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:00.374Z",
+  "exportedAt": "2026-12-18T08:03:06.631Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8964,7 +8964,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "11",
-      "title": "Hai mảnh giấy gặp nhau trong buổi sáng sương mù · Bánh bao nhân thịt trứng cút",
+      "title": "Hai mảnh giấy sương sớm · Bánh bao trứng cút",
       "summary": "Sương mù cuối thu giăng trắng xóa cả mặt vịnh vào một buổi sáng nghỉ ca se lạnh. Màn sương dày đến mức đứng trên sân gạch đất nung của Tiệm Bánh Gác Thượng chỉ còn nghe tiếng chuông báo luồng từ ngọn hải đăng vọng...",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/11/cover.jpg",
@@ -8975,7 +8975,7 @@
       "status": "published",
       "publishedAt": "2026-11-06T13:00:00.000Z",
       "createdAt": "2026-11-06T13:00:00.000Z",
-      "updatedAt": "2026-12-16T07:00:20.016Z",
+      "updatedAt": "2026-12-18T08:03:06.612Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:00.281Z"
+      "lastUsedAt": "2026-12-18T08:03:06.544Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "cc9bc63b-a3f3-4ee2-9d9f-1a925c039e3d",
+      "timestamp": "2026-12-18T08:03:06.612Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "11",
+      "episodeId": "ep-thd-11",
+      "title": "Hai mảnh giấy sương sớm · Bánh bao trứng cút",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "d6c38a21-03b7-499b-a581-a0bc1bf1da6a",
       "timestamp": "2026-12-18T08:03:00.356Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "fdadab40-7217-42df-b7c9-e00d9a430ba9",
@@ -18945,19 +18960,6 @@
       "episodeCode": "02",
       "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "title": "Chòm Sao Bạch Dương — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "ca292ef8-30ef-4498-bf5d-f1b11ecd1cce",
-      "timestamp": "2026-12-18T03:11:51.547Z",
-      "source": "cli",
-      "bookSlug": "mat-ma-hanh-tinh-xanh",
-      "episodeCode": "01",
-      "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
-      "title": "Lõi Sắt Nóng Chảy & Chiếc Khiên Từ Trường Vô Hình Bảo Vệ Trái Đất",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
