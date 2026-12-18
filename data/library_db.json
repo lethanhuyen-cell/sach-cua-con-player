@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:05:08.527Z",
+  "exportedAt": "2026-12-18T12:56:16.483Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1814,6 +1814,29 @@
           "en"
         ]
       }
+    },
+    {
+      "id": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "slug": "chuyen-vuon-que-cua-beatrix-potter",
+      "title": "chuyen-vuon-que-cua-beatrix-potter",
+      "subtitle": "",
+      "description": "",
+      "author": "",
+      "illustrator": "",
+      "ageRange": "4–10 tuổi",
+      "genreTag": "Thiên nhiên kỳ thú",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "moss",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 42,
+      "status": "draft",
+      "createdAt": "2026-12-18T12:55:15.300Z",
+      "updatedAt": "2026-12-18T12:55:15.300Z",
+      "deletedAt": null
     }
   ],
   "parts": [
@@ -7506,6 +7529,15 @@
       "coverUrl": "",
       "sortOrder": 12,
       "createdAt": "2026-12-17T14:06:52.163Z"
+    },
+    {
+      "id": "2fb4d477-bcb6-4369-a7a6-563cbb9c65f0",
+      "bookId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "title": "Quyển 0: Lời Mở Quyển",
+      "description": "",
+      "coverUrl": "",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T12:55:15.300Z"
     }
   ],
   "episodes": [
@@ -13704,25 +13736,6 @@
       "deletedAt": null
     },
     {
-      "id": "3966fc67-5765-4d27-acad-a23228d0b1a1",
-      "bookId": "book-tieu-hat-de",
-      "partId": "baad1de3-d17b-40d7-bf17-77ab7eacd396",
-      "episodeCode": "74",
-      "title": "Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · Cơm cuộn rong biển năm sắc màu",
-      "summary": "Bình minh ngày cuối cùng của mùa hạ thức dậy trong trẻo và dịu mát. Một làn gió biển đầu mùa thu mới đã bắt đầu thoang thoảng lướt qua những mái ngói đỏ còn đọng hơi sương của thị trấn cảng.",
-      "categoryTag": "",
-      "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/74/cover.jpg",
-      "contentMarkdown": "# Tập 74. Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · ︎ Cơm cuộn rong biển năm sắc màu\n\nBình minh ngày cuối cùng của mùa hạ thức dậy trong trẻo và dịu mát. Một làn gió biển đầu mùa thu mới đã bắt đầu thoang thoảng lướt qua những mái ngói đỏ còn đọng hơi sương của thị trấn cảng.\n\nSáng hôm ấy, tại gian bếp thoáng rộng của quán Mái Hiên Xanh trên lưng chừng Con Dốc Đá, đại gia đình sáu người đầu bếp và ba đứa trẻ đã tề tựu đông đủ. Tiếng trò chuyện rộn rã vang bên hiên gỗ khi cả nhà cùng nhau chuẩn bị giỏ quà cho buổi dã ngoại khép lại bốn mùa trên đỉnh Đồi Hải Đăng. Mỗi căn bếp mang tới góp một thức nguyên liệu tươi ngon nhất của nhà mình. Chú Tổ Chim nấu nồi cơm gạo hạt tròn dẻo thơm, còn bác Gầy Nhom cùng bác Bụng Tròn mang sang rổ trứng gà tươi và những dải ức gà nạc từ quán Chảo Đồng Nhỏ. Bà Cuộn Len góp bó cải ngọt non cùng cà rốt mới nhổ ngoài vườn, còn chị Bánh Bao đem xuống lọ vừng trắng vừa rang thơm bùi trên gác thượng. Từ nhà gỗ ven cầu cảng, bác Tay Gấu cũng xách lên rổ dưa leo giòn mát kèm khúc cá thu biển tươi rói.\n\nTừ trên gờ lan can gỗ đẫm nắng mai, Tiểu Hạt Dẻ, Tất Lệch và chú chó nhỏ Mũi Ướt ngồi sát bên nhau, chăm chú dõi theo những đôi bàn tay thân thuộc đã che chở mình đi qua suốt bốn mùa mưa nắng.\n\nNgay ở công đoạn đầu tiên trước khi mở nắp chai dầu mè hay nêm bất kỳ hạt muối nào của bàn người ăn, bác Bụng Tròn và bác Gầy Nhom đã sóng vai đứng bên chiếc xửng hấp thép nhỏ. Hai người thầy cẩn thận miết đầu ngón tay dọc theo từng thớ thịt, rút sạch trơn không để sót một sợi xương dăm nào khỏi khúc phi lê cá thu biển tươi. Khúc cá trắng tinh được đặt hấp chín kỹ cùng những dải thịt ức gà nạc mộc bằng hơi nước tinh khiết. Khi thịt cá đã thật nguội ráo, hai bác mới xếp riêng vào hộp sứ sạch đặt trong túi giữ mát mang lên đồi cho ba đứa nhỏ bốn chân.\n\nSau khi Mũi Dính Bột, Kẹp Nơ và Kính Tròn đều đã chà rửa sạch tay bằng xà phòng, chú Tổ Chim xới ngay nồi cơm gạo hạt tròn vừa chín tới ra một chiếc khay sứ rộng. Thấy Mũi Dính Bột định bưng luôn khay cơm đang bốc khói nóng hầm hập ấy trải thẳng lên tấm lá rong biển khô để cuốn ngay cho dẻo, chú Tổ Chim và chị Bánh Bao liền mỉm cười ngăn lại:\n\n— Nếu cháu trải cơm đang bốc khói nóng bỏng lên lá rong biển khô ngay lúc này, hơi nước nóng sẽ làm lá rong biển co rúm nhăn nheo và dai ngoách. Hơn nữa cơm đóng hộp lúc còn nóng cũng đọng mồ hôi rất mau thiu. Mình hãy cầm quạt giấy quạt đều chừng năm sáu phút cho khay cơm bay hết hơi nóng hầm hập, dịu về mức hơi ấm nhẹ đã nhé. Lúc ấy mới rưới chút dầu mè thơm, nhúm muối nhỏ cùng hạt mè rang rồi xới tơi đều tay để không làm nát hạt cơm.\n\nSang khâu chuẩn bị năm sắc màu nhân cuộn tượng trưng cho năm căn bếp, cả ba đứa trẻ nay đã thuần thục từng thao tác giữ ráo thực phẩm đi đường mà chẳng cần người lớn nhắc nhiều. Trứng gà được tráng chín đặc hoàn toàn rồi thái thành những dải vàng tươi, còn thịt ức gà thái dải dài được áp chảo chín kỹ tới tận lõi. Bên cạnh đó, những thanh cà rốt sắc cam và rau cải non xanh mướt chần chín tới đều được vắt và thấm thật kiệt nước.\n\nĐến lượt những trái dưa leo thon dài tươi giòn, Kính Tròn bổ dọc trái dưa rồi chủ động dùng mũi thìa cùng con dao nhỏ gọt bỏ hoàn toàn phần lõi ruột có hạt mềm chứa nhiều nước ở chính giữa. Cô bé chỉ giữ lại phần cùi vỏ xanh giòn ráo, thái thành từng thanh dài rồi thấm khô một lượt nữa bằng khăn giấy bếp sạch:\n\n— Bỏ sạch phần ruột hạt nhiều nước này đi thì cuộn cơm mang lên tới đỉnh Đồi Hải Đăng quá trưa vẫn khô ráo săn chắc, không chảy một giọt nước nào làm nhão cơm hết các cậu nhé!\n\nBà Cuộn Len và bác Bụng Tròn đứng cạnh bàn bếp lặng nhìn ba đứa trẻ phối hợp nhịp nhàng không thừa một động tác nhỏ. Ba cô cậu học trò từng bướng bỉnh cãi nhau làm rỗ bát trứng hấp, làm nhão nồi khoai nghiền và làm lại đường chảo mứt hồi đầu thu năm trước. Vậy mà hôm nay cả ba đã lớn khôn chững chạc, khiến ánh mắt người lớn ai nấy đều ánh lên niềm tự hào dịu ấm.\n\nKhi trải tấm lót trúc cuốn cơm lên mặt thớt sạch và lấy lá rong biển khô từ túi kín ra, Kẹp Nơ sờ hai mặt lá rong biển thấy một mặt trơn bóng còn một mặt sần nhám liền hỏi khẽ:\n\n— Chú ơi, mình trải cơm lên mặt bóng hay mặt nhám của lá rong biển mới đúng ạ?\n\nChú Tổ Chim chỉ dẫn rành rọt cho cô học trò nhỏ:\n\n— Luôn đặt mặt trơn bóng úp xuống dưới tấm lót trúc để làm lớp áo ngoài bóng đẹp của cuộn cơm, còn mặt nhám sần ngửa lên trên để hạt cơm bám chặt không trượt cháu ạ. Khi dàn mỏng lớp cơm ấm dịu, các cháu nhớ chừa trống một dải mép rong biển rộng cỡ hai đốt ngón tay ở cạnh phía trên không phủ cơm nhé. Đấy chính là dải mép khóa giúp cuộn cơm ôm khít mà không bị bung khi cắt.\n\nBa đứa trẻ chia nhau xếp ngay ngắn năm dải màu vàng tươi, đỏ cam, xanh non, xanh thẫm và trắng hồng nằm gọn giữa nền cơm trắng ngần. Từng đôi tay nhỏ nâng tấm lót trúc cuộn trùm qua phần nhân rồi siết êm đều tay theo từng nấc lăn. Cuối cùng, lũ trẻ chấm vài giọt nước lọc sạch lên dải mép rong biển trống phía trên và lăn khóa khít thành cuộn cơm tròn lẳn chắc tay.\n\nỞ bước cắt cuộn cơm thành từng khoanh vừa miệng, bác Tay Gấu đứng sát bên hướng dẫn lũ trẻ cách cầm con dao sắc bản mỏng thật an toàn. Cứ sau vài nhát cắt, người cầm dao lại dùng tấm khăn vải ẩm sạch gập thật dày, luôn đặt từ phía sống lưng dao cùn lau vuốt hướng ra ngoài chứ tuyệt đối không bao giờ kẹp ngón tay dọc theo lưỡi sắc. Nhờ lưỡi dao luôn sạch hạt tinh bột và có độ ẩm mỏng, từng nhát cắt lướt êm qua cuộn cơm mà không làm rách mép lá rong biển.\n\nBa mươi sáu khoanh cơm cuộn tròn vành vạnh khảm năm sắc màu tươi tắn được xếp thưa trên khay thoáng cho nguội ráo hẳn, không còn chút hơi ẩm nào mới đặt vào hộp kín cất trong túi giữ mát.\n\nMũi Dính Bột cẩn thận kéo khóa túi giữ mát rồi khoác quai túi lên vai:\n\n— Món cơm cuộn hôm nay có hạt mè rang với dầu mè và trứng gà tráng, lát nữa lên đồi gặp các bác gác đèn hải đăng tụi mình nhớ hỏi trước hai món dễ gây dị ứng ấy nhé. Trời nắng cuối hạ mình giữ hộp cơm trong túi mát dưới bóng râm rồi dùng gọn ngay trong buổi sáng là ngon và lành nhất.\n\nCon đường mòn thoai thoải dẫn lên đỉnh Đồi Hải Đăng rợp bóng nắng mai và thoảng hương cỏ mật đầu thu. Dưới tán cây thông biển cổ thụ nhìn bao quát trọn vòng cung vịnh biển xanh thẳm, tấm khăn vải lanh rộng được trải phẳng trên thảm cỏ cho buổi sum họp giữa đất trời. Phía dưới chân đồi xa xa, năm mái ngói thân thương trải dọc từ Phố Kênh lên Con Dốc Đá và vòng ra bến nước. Quán Chảo Đồng Nhỏ, quán Mái Hiên Xanh, Căn Bếp Cửa Sổ Kính, Tiệm Bánh Gác Thượng cùng Căn Bếp Nhà Gỗ Ven Cầu Cảng đều nằm yên bình soi bóng xuống dòng kênh xanh trong.\n\nTrước khi người lớn và lũ trẻ nâng những khoanh cơm cuộn năm sắc màu lên thưởng thức, bác Bụng Tròn và bác Gầy Nhom cùng mỉm cười quỳ một gối xuống thảm cỏ mềm. Bốn bàn tay đượm hương bơ hạt dẻ và hương thảo mộc trân trọng đặt xuống bóng râm dưới gốc thông ba chiếc đĩa sứ men xanh rêu. Trên mỗi đĩa bày đầy những thớ cá thu biển và thịt ức gà hấp mộc ngọt lành dành riêng cho Tiểu Hạt Dẻ, Tất Lệch và chú chó nhỏ Mũi Ướt.\n\nSát ngang mặt cỏ xanh êm mượt trên đỉnh đồi lộng gió, Tiểu Hạt Dẻ thong thả nhai miếng cá biển ngọt thanh bên cạnh hai người bạn bốn chân tri kỷ. No bụng, con mèo nâu chậm rãi liếm sạch mép ria trắng rồi thu gọn bốn bàn chân dưới ức. Nó lim dim đôi mắt xanh xám, lắng nghe tiếng cười trong trẻo của ba đứa trẻ hòa vào tiếng sóng vỗ rì rào dưới chân cầu cảng. Chiếc mũi hồng nhỏ nhắn khẽ phập phồng đón ngọn gió biển bốn mùa mang theo hương cơm mới và mùi bơ hạt dẻ ấm. Từ năm mái ngói nhỏ dưới chân đồi, làn khói bếp dịu hiền vẫn bay lên mảnh mai mà bền bỉ giữa nắng mai. Một tiếng gừ êm ngân đều trong lồng ngực lông nâu ấm sực, hòa vào nhịp thở bình yên của cả thị trấn cảng bên bờ sóng.",
-      "wordCount": 1711,
-      "isTextOnly": true,
-      "sortOrder": 74,
-      "status": "published",
-      "publishedAt": "2026-12-15T17:29:03.745Z",
-      "createdAt": "2026-12-15T17:29:03.745Z",
-      "updatedAt": "2026-12-16T07:04:00.520Z",
-      "deletedAt": null
-    },
-    {
       "id": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "bookId": "bfc0f544-cb4e-5947-b800-bb967fbea676",
       "partId": "muoi-hai-chom-sao-va-con-giap-ke-chuyen-part-01",
@@ -13751,6 +13764,212 @@
         "listeningRhythm": "wind_down",
         "cognitiveDensity": "gentle",
         "narrativeForm": "bieu-tuong-van-hoa"
+      }
+    },
+    {
+      "id": "61a20ff3-dc11-404b-96a4-807fc07221b2",
+      "bookId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "partId": "2fb4d477-bcb6-4369-a7a6-563cbb9c65f0",
+      "episodeCode": "00",
+      "title": "Lời Mở Quyển — Khu Vườn Nhỏ Của Beatrix Potter",
+      "titleEn": "Prologue — The Small Country Garden of Beatrix Potter",
+      "summary": "Beatrix Potter là ai, và vì sao những cuốn sách nhỏ xíu của bà được trẻ em khắp thế giới nâng niu hơn một trăm năm",
+      "categoryTag": "Quyển 0",
+      "coverUrl": "/images/episodes/chuyen-vuon-que-cua-beatrix-potter/00/cover.jpg",
+      "contentMarkdown": "# Lời Mở Quyển — Khu Vườn Nhỏ Của Beatrix Potter\n\n*Đêm nay, căn phòng nhỏ của Đồi Mơ mở ra một khu vườn quê, có thỏ, có chuột, có bờ rào và những luống rau. Trước khi bước qua cổng vườn, mời ngồi xuống một lát để gặp người đã vẽ và kể những câu chuyện ấy.*\n\n* * *\n\nBeatrix Potter sinh ở Luân Đôn ngày 28 tháng 7 năm 1866. Thuở nhỏ, cô bé sống khá cô đơn, ít bạn, chỉ có cô gia sư bầu bạn. Ngoài giờ học, Beatrix mê vẽ cây cỏ và muông thú.\n\nTrong phòng trẻ, Beatrix và em trai Bertram nuôi đủ thứ con vật: sa giông, ếch, dơi, cả một con rắn. Lại có một chú thỏ nhỏ mà Beatrix đặt tên là Peter Piper. Cô vẽ đi vẽ lại từng con vật ấy rất nhiều lần.\n\nMỗi năm, cả nhà đi nghỉ dài ngày ở miền quê Scotland và Vùng Hồ. Beatrix dành hàng giờ đi khám phá và vẽ lại cỏ cây, muông thú. Cô còn mê nấm, và dần dần có hơn hai trăm năm mươi bức vẽ các loài nấm.\n\nNgày 4 tháng 9 năm 1893, Beatrix viết một bức thư có vẽ tranh gửi cậu bé Noel Moore. Noel năm tuổi, là con trai cô Annie Moore, người bạn từng là gia sư của Beatrix. Khi ấy Noel đang dần khỏi bệnh tinh hồng nhiệt.\n\nĐể cậu bé vui, Beatrix kể một câu chuyện về chính con thỏ cưng có thật của mình, tên là Peter Piper. Bức thư mở đầu thế này: “Cô chẳng biết viết gì cho cháu. Thôi thì cô sẽ kể cháu nghe chuyện bốn chú thỏ nhỏ, tên là Flopsy, Mopsy, Cottontail và Peter…”\n\nNhững năm sau, Beatrix còn gửi thêm nhiều bức thư tranh cho Noel và các anh chị em của cậu. Có thư kể về một chú sóc tên Nutkin hỗn hào hết mức, có thư kể về chú ếch Jeremy Fisher buồn thiu.\n\nNăm 1900, cô Annie gợi ý rằng những bức thư ấy có thể thành sách tranh. May sao, bọn trẻ vẫn giữ thư cẩn thận, nên Beatrix mượn lại để chép và sửa lời, sửa tranh.\n\nBeatrix muốn cuốn sách thật nhỏ, vừa vặn bàn tay trẻ con, và giá phải rẻ. Ít nhất sáu nhà xuất bản đã từ chối bản thảo của cô.\n\nThế là cô quyết định tự in lấy. Ngày 16 tháng 12 năm 1901, hai trăm năm mươi cuốn Câu Chuyện Về Chú Thỏ Nhỏ Peter in xong, với tranh đen trắng.\n\nCũng ngày hôm ấy, nhà Frederick Warne viết thư mời in sách, với điều kiện cô rút gọn lời kể và tô màu cho tranh. Tháng 10 năm 1902, lần in đầu tiên của nhà Warne ra đời với tám nghìn cuốn. Beatrix sửng sốt: “Hẳn là mọi người mê thỏ lắm đây!”\n\nVề sau, Beatrix dùng tiền bán sách mua trang trại đầu tiên của mình, trang trại Hill Top ở Vùng Hồ. Trang trại và miền quê quanh đó đã gợi cảm hứng cho nhiều cuốn sách nhỏ tiếp theo. Năm 1918, Câu Chuyện Về Chuột Phố Johnny ra đời dưới tên nhà Frederick Warne, với một lời đề tặng ngắn gửi Aesop.\n\nBeatrix còn gắn bó với ruộng đồng và nuôi cả một đàn cừu. Bà làm việc cùng Quỹ Ủy thác Quốc gia, giúp Quỹ có thêm đất và trông nom các trang trại, để giữ gìn chúng lâu dài. Khi bà mất năm 1943, bà để lại rất nhiều đất đai và đồng quê cho Quỹ gìn giữ.\n\nĐôi lời của người làm sách: các truyện trong quyển này là bản dịch mới, song ngữ Anh – Việt, dịch thẳng từ văn bản gốc tiếng Anh. Câu Chuyện Về Chú Thỏ Nhỏ Peter theo ấn bản Frederick Warne năm 1902, và Câu Chuyện Về Chuột Phố Johnny theo ấn bản Frederick Warne năm 1918. Các văn bản gốc ấy nay đều thuộc phạm vi công cộng.\n\nẤn bản hiệu chỉnh cho bé từ bốn đến tám tuổi trước giờ ngủ này giữ trọn lời kể gốc của các truyện nhỏ. Người làm sách chỉ lược đồng bộ hai ngôn ngữ một cụm bốn chữ mang nét bạo lực cổ trong truyện sóc Nutkin. Vài dòng ngắn cũng tách gộp lại cho thoáng mắt, và tranh trong sách đều là tranh vẽ mới.",
+      "wordCount": 741,
+      "isBilingual": true,
+      "contentMarkdownEn": "# Prologue — The Small Country Garden of Beatrix Potter\n\n*Tonight our little room opens onto a country garden, with rabbits and mice, hedges and rows of vegetables. Before we step through the garden gate, let us sit for a moment and meet the woman who drew and told these stories.*\n\n* * *\n\nBeatrix Potter was born in London on 28 July 1866. Her childhood was rather lonely, with few friends and only a governess for company. Outside lessons, Beatrix loved to sketch plants and animals.\n\nIn their nursery, Beatrix and her brother Bertram kept all sorts of animals: newts, frogs, bats, and even a snake. There was also a little rabbit Beatrix called Peter Piper. Every one of them was drawn and painted many times over.\n\nEach year the family took long holidays in the countryside of Scotland and the Lake District. Beatrix spent hours exploring and sketching the wildlife. She also loved fungi, and in time she had over 250 drawings of them.\n\nOn 4 September 1893, Beatrix wrote an illustrated letter to a little boy called Noel Moore. Noel was five years old, the son of her friend and former governess, Annie Moore. At the time, Noel was recovering from scarlet fever.\n\nTo amuse him, Beatrix told a story about her own real pet rabbit, Peter Piper. The letter began like this: 'I don't know what to write to you, so I shall tell you a story about four little rabbits, whose names were Flopsy, Mopsy, Cottontail, and Peter…'\n\nIn the following years, Beatrix sent other picture letters to Noel and to his brother and sisters. One told of an \"excessively impertinent\" squirrel called Nutkin, another of a disconsolate frog called Mr. Jeremy Fisher.\n\nIn 1900, Annie suggested that the letters might make picture books. Fortunately, the children had kept their letters safe, so Beatrix borrowed them to copy and rework the words and pictures.\n\nBeatrix wanted her book to be small, to fit a child's hands, and affordable. At least six publishers rejected her manuscript.\n\nSo she decided to publish the book herself. On 16 December 1901, 250 copies of The Tale of Peter Rabbit were printed, with black and white illustrations.\n\nOn that same day, Frederick Warne wrote to offer terms for the book, if she would cut the text and colour the illustrations. In October 1902, Warne's first edition appeared, with 8,000 copies. Beatrix was astonished: \"The public must be fond of rabbits!\"\n\nLater, Beatrix used the profits from her books to buy her first farm, Hill Top, in the Lake District. The farm and the countryside around it inspired many of her later little books. In 1918, The Tale of Johnny Town-Mouse was published by Frederick Warne, with a short dedication to Aesop.\n\nBeatrix also took to farming, and kept her own flock of sheep. She worked closely with the National Trust, helping it to acquire land and manage farms, to keep them safe for the long term. When she died in 1943, she left a great deal of land and countryside in the Trust's care.\n\nA word from the bookmakers: the tales in this volume are a new bilingual English – Vietnamese translation, made directly from the original English texts. The Tale of Peter Rabbit follows the Frederick Warne edition of 1902, and The Tale of Johnny Town-Mouse follows the Frederick Warne edition of 1918. These original texts are now in the public domain.\n\nThis Youth Bedtime Curated Edition for children aged four to eight keeps the original storytelling of the little tales in full. In both languages, the bookmakers omit only one four-word phrase with an old violent touch in the tale of Squirrel Nutkin. A few short lines have also been arranged into airy paragraphs, and all the pictures in this book are newly drawn.",
+      "wordCountEn": 636,
+      "bilingualPayload": {
+        "book_slug": "chuyen-vuon-que-cua-beatrix-potter",
+        "episode_code": "00",
+        "title_vi": "Lời Mở Quyển — Khu Vườn Nhỏ Của Beatrix Potter",
+        "title_en": "Prologue — The Small Country Garden of Beatrix Potter",
+        "words_vi": 735,
+        "words_en": 638,
+        "paragraph_count": 15,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*Tonight our little room opens onto a country garden, with rabbits and mice, hedges and rows of vegetables. Before we step through the garden gate, let us sit for a moment and meet the woman who drew and told these stories.*",
+            "vi": "*Đêm nay, căn phòng nhỏ của Đồi Mơ mở ra một khu vườn quê, có thỏ, có chuột, có bờ rào và những luống rau. Trước khi bước qua cổng vườn, mời ngồi xuống một lát để gặp người đã vẽ và kể những câu chuyện ấy.*",
+            "words_en": 41,
+            "words_vi": 47
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "Beatrix Potter was born in London on 28 July 1866. Her childhood was rather lonely, with few friends and only a governess for company. Outside lessons, Beatrix loved to sketch plants and animals.",
+            "vi": "Beatrix Potter sinh ở Luân Đôn ngày 28 tháng 7 năm 1866. Thuở nhỏ, cô bé sống khá cô đơn, ít bạn, chỉ có cô gia sư bầu bạn. Ngoài giờ học, Beatrix mê vẽ cây cỏ và muông thú.",
+            "words_en": 33,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "In their nursery, Beatrix and her brother Bertram kept all sorts of animals: newts, frogs, bats, and even a snake. There was also a little rabbit Beatrix called Peter Piper. Every one of them was drawn and painted many times over.",
+            "vi": "Trong phòng trẻ, Beatrix và em trai Bertram nuôi đủ thứ con vật: sa giông, ếch, dơi, cả một con rắn. Lại có một chú thỏ nhỏ mà Beatrix đặt tên là Peter Piper. Cô vẽ đi vẽ lại từng con vật ấy rất nhiều lần.",
+            "words_en": 41,
+            "words_vi": 46
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "Each year the family took long holidays in the countryside of Scotland and the Lake District. Beatrix spent hours exploring and sketching the wildlife. She also loved fungi, and in time she had over 250 drawings of them.",
+            "vi": "Mỗi năm, cả nhà đi nghỉ dài ngày ở miền quê Scotland và Vùng Hồ. Beatrix dành hàng giờ đi khám phá và vẽ lại cỏ cây, muông thú. Cô còn mê nấm, và dần dần có hơn hai trăm năm mươi bức vẽ các loài nấm.",
+            "words_en": 38,
+            "words_vi": 47
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "On 4 September 1893, Beatrix wrote an illustrated letter to a little boy called Noel Moore. Noel was five years old, the son of her friend and former governess, Annie Moore. At the time, Noel was recovering from scarlet fever.",
+            "vi": "Ngày 4 tháng 9 năm 1893, Beatrix viết một bức thư có vẽ tranh gửi cậu bé Noel Moore. Noel năm tuổi, là con trai cô Annie Moore, người bạn từng là gia sư của Beatrix. Khi ấy Noel đang dần khỏi bệnh tinh hồng nhiệt.",
+            "words_en": 40,
+            "words_vi": 46
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "To amuse him, Beatrix told a story about her own real pet rabbit, Peter Piper. The letter began like this: 'I don't know what to write to you, so I shall tell you a story about four little rabbits, whose names were Flopsy, Mopsy, Cottontail, and Peter…'",
+            "vi": "Để cậu bé vui, Beatrix kể một câu chuyện về chính con thỏ cưng có thật của mình, tên là Peter Piper. Bức thư mở đầu thế này: “Cô chẳng biết viết gì cho cháu. Thôi thì cô sẽ kể cháu nghe chuyện bốn chú thỏ nhỏ, tên là Flopsy, Mopsy, Cottontail và Peter…”",
+            "words_en": 48,
+            "words_vi": 54
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "In the following years, Beatrix sent other picture letters to Noel and to his brother and sisters. One told of an \"excessively impertinent\" squirrel called Nutkin, another of a disconsolate frog called Mr. Jeremy Fisher.",
+            "vi": "Những năm sau, Beatrix còn gửi thêm nhiều bức thư tranh cho Noel và các anh chị em của cậu. Có thư kể về một chú sóc tên Nutkin hỗn hào hết mức, có thư kể về chú ếch Jeremy Fisher buồn thiu.",
+            "words_en": 35,
+            "words_vi": 43
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "In 1900, Annie suggested that the letters might make picture books. Fortunately, the children had kept their letters safe, so Beatrix borrowed them to copy and rework the words and pictures.",
+            "vi": "Năm 1900, cô Annie gợi ý rằng những bức thư ấy có thể thành sách tranh. May sao, bọn trẻ vẫn giữ thư cẩn thận, nên Beatrix mượn lại để chép và sửa lời, sửa tranh.",
+            "words_en": 31,
+            "words_vi": 36
+          },
+          {
+            "type": "paragraph",
+            "index": 9,
+            "code_en": "P09",
+            "code_vi": "Đ09",
+            "en": "Beatrix wanted her book to be small, to fit a child's hands, and affordable. At least six publishers rejected her manuscript.",
+            "vi": "Beatrix muốn cuốn sách thật nhỏ, vừa vặn bàn tay trẻ con, và giá phải rẻ. Ít nhất sáu nhà xuất bản đã từ chối bản thảo của cô.",
+            "words_en": 22,
+            "words_vi": 29
+          },
+          {
+            "type": "paragraph",
+            "index": 10,
+            "code_en": "P10",
+            "code_vi": "Đ10",
+            "en": "So she decided to publish the book herself. On 16 December 1901, 250 copies of The Tale of Peter Rabbit were printed, with black and white illustrations.",
+            "vi": "Thế là cô quyết định tự in lấy. Ngày 16 tháng 12 năm 1901, hai trăm năm mươi cuốn Câu Chuyện Về Chú Thỏ Nhỏ Peter in xong, với tranh đen trắng.",
+            "words_en": 27,
+            "words_vi": 32
+          },
+          {
+            "type": "paragraph",
+            "index": 11,
+            "code_en": "P11",
+            "code_vi": "Đ11",
+            "en": "On that same day, Frederick Warne wrote to offer terms for the book, if she would cut the text and colour the illustrations. In October 1902, Warne's first edition appeared, with 8,000 copies. Beatrix was astonished: \"The public must be fond of rabbits!\"",
+            "vi": "Cũng ngày hôm ấy, nhà Frederick Warne viết thư mời in sách, với điều kiện cô rút gọn lời kể và tô màu cho tranh. Tháng 10 năm 1902, lần in đầu tiên của nhà Warne ra đời với tám nghìn cuốn. Beatrix sửng sốt: “Hẳn là mọi người mê thỏ lắm đây!”",
+            "words_en": 45,
+            "words_vi": 53
+          },
+          {
+            "type": "paragraph",
+            "index": 12,
+            "code_en": "P12",
+            "code_vi": "Đ12",
+            "en": "Later, Beatrix used the profits from her books to buy her first farm, Hill Top, in the Lake District. The farm and the countryside around it inspired many of her later little books. In 1918, The Tale of Johnny Town-Mouse was published by Frederick Warne, with a short dedication to Aesop.",
+            "vi": "Về sau, Beatrix dùng tiền bán sách mua trang trại đầu tiên của mình, trang trại Hill Top ở Vùng Hồ. Trang trại và miền quê quanh đó đã gợi cảm hứng cho nhiều cuốn sách nhỏ tiếp theo. Năm 1918, Câu Chuyện Về Chuột Phố Johnny ra đời dưới tên nhà Frederick Warne, với một lời đề tặng ngắn gửi Aesop.",
+            "words_en": 52,
+            "words_vi": 62
+          },
+          {
+            "type": "paragraph",
+            "index": 13,
+            "code_en": "P13",
+            "code_vi": "Đ13",
+            "en": "Beatrix also took to farming, and kept her own flock of sheep. She worked closely with the National Trust, helping it to acquire land and manage farms, to keep them safe for the long term. When she died in 1943, she left a great deal of land and countryside in the Trust's care.",
+            "vi": "Beatrix còn gắn bó với ruộng đồng và nuôi cả một đàn cừu. Bà làm việc cùng Quỹ Ủy thác Quốc gia, giúp Quỹ có thêm đất và trông nom các trang trại, để giữ gìn chúng lâu dài. Khi bà mất năm 1943, bà để lại rất nhiều đất đai và đồng quê cho Quỹ gìn giữ.",
+            "words_en": 54,
+            "words_vi": 58
+          },
+          {
+            "type": "paragraph",
+            "index": 14,
+            "code_en": "P14",
+            "code_vi": "Đ14",
+            "en": "A word from the bookmakers: the tales in this volume are a new bilingual English – Vietnamese translation, made directly from the original English texts. The Tale of Peter Rabbit follows the Frederick Warne edition of 1902, and The Tale of Johnny Town-Mouse follows the Frederick Warne edition of 1918. These original texts are now in the public domain.",
+            "vi": "Đôi lời của người làm sách: các truyện trong quyển này là bản dịch mới, song ngữ Anh – Việt, dịch thẳng từ văn bản gốc tiếng Anh. Câu Chuyện Về Chú Thỏ Nhỏ Peter theo ấn bản Frederick Warne năm 1902, và Câu Chuyện Về Chuột Phố Johnny theo ấn bản Frederick Warne năm 1918. Các văn bản gốc ấy nay đều thuộc phạm vi công cộng.",
+            "words_en": 59,
+            "words_vi": 67
+          },
+          {
+            "type": "paragraph",
+            "index": 15,
+            "code_en": "P15",
+            "code_vi": "Đ15",
+            "en": "This Youth Bedtime Curated Edition for children aged four to eight keeps the original storytelling of the little tales in full. In both languages, the bookmakers omit only one four-word phrase with an old violent touch in the tale of Squirrel Nutkin. A few short lines have also been arranged into airy paragraphs, and all the pictures in this book are newly drawn.",
+            "vi": "Ấn bản hiệu chỉnh cho bé từ bốn đến tám tuổi trước giờ ngủ này giữ trọn lời kể gốc của các truyện nhỏ. Người làm sách chỉ lược đồng bộ hai ngôn ngữ một cụm bốn chữ mang nét bạo lực cổ trong truyện sóc Nutkin. Vài dòng ngắn cũng tách gộp lại cho thoáng mắt, và tranh trong sách đều là tranh vẽ mới.",
+            "words_en": 64,
+            "words_vi": 66
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 0,
+      "status": "draft",
+      "publishedAt": null,
+      "createdAt": "2026-12-18T12:55:15.300Z",
+      "updatedAt": "2026-12-18T12:55:15.300Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
       }
     }
   ],
@@ -15266,6 +15485,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:05:08.507Z"
+    },
+    {
+      "id": "e92fa69d-a5a3-44a3-8224-914c221068fe",
+      "episodeId": "61a20ff3-dc11-404b-96a4-807fc07221b2",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/00_BPT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 295,
+      "fileSizeBytes": 2441247,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T12:55:15.300Z"
+    },
+    {
+      "id": "99b8ac61-4f6c-4a74-8a3e-a1f543a27253",
+      "episodeId": "61a20ff3-dc11-404b-96a4-807fc07221b2",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/00_BPT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 250,
+      "fileSizeBytes": 2281680,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T12:55:15.300Z"
     }
   ],
   "illustrations": [
@@ -18012,7 +18255,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:04:15.155Z"
+      "lastUsedAt": "2026-12-18T12:56:16.340Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18274,9 +18517,46 @@
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
       "lastUsedAt": "2026-12-18T08:05:08.429Z"
+    },
+    {
+      "id": "cad9ee89-88ec-4087-96ea-f293f06d7b01",
+      "studioName": "Dự án chuyen-vuon-que-cua-beatrix-potter",
+      "bookSlug": "chuyen-vuon-que-cua-beatrix-potter",
+      "tokenHash": "79ef5c28c633880c248d55e5a29db8e7ee440ace9f6dcae61859ac86bd5e3cd2",
+      "tokenPreview": "dms_chuyen-v...c9cd",
+      "createdAt": "2026-12-18T12:55:15.141Z",
+      "lastUsedAt": "2026-12-18T12:55:15.147Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "bc0eb2f4-d97a-4b4a-9e71-f3372488fb80",
+      "timestamp": "2026-12-18T12:56:16.450Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "74",
+      "episodeId": "3966fc67-5765-4d27-acad-a23228d0b1a1",
+      "title": "Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · Cơm cuộn rong biển năm sắc màu",
+      "finalStatus": "published",
+      "actionType": "deleted",
+      "warnings": []
+    },
+    {
+      "id": "6586b9eb-1479-4c7b-8836-70715f050ec7",
+      "timestamp": "2026-12-18T12:55:15.300Z",
+      "source": "cli",
+      "bookSlug": "chuyen-vuon-que-cua-beatrix-potter",
+      "episodeCode": "00",
+      "episodeId": "61a20ff3-dc11-404b-96a4-807fc07221b2",
+      "title": "Lời Mở Quyển — Khu Vườn Nhỏ Của Beatrix Potter",
+      "finalStatus": "draft",
+      "actionType": "created",
+      "warnings": [
+        "[CỔNG KIỂM DUYỆT CD_014 — CỜ VÀNG (2 điểm lưu ý)] Tập tự động chuyển vào Hàng đợi xét duyệt /admin để Chủ thư viện kiểm tra ngữ cảnh.",
+        "[CỜ VÀNG · P6. Bản quyền & Trademark · Dòng 62] Khớp \"Peter Rabbit\" — Nhắc tên tác phẩm/tác giả còn thời hạn bảo hộ (mất sau 1975) hoặc vướng Trademark — xác nhận không trích dẫn dài hay phóng tác. (Trích: \"So she decided to publish the book herself. On 16 December 1901, 250 copies of The Tale of Peter Rabbit were printed, with black and white illustrations.\")",
+        "[CỜ VÀNG · P6. Bản quyền & Trademark · Dòng 70] Khớp \"Peter Rabbit\" — Nhắc tên tác phẩm/tác giả còn thời hạn bảo hộ (mất sau 1975) hoặc vướng Trademark — xác nhận không trích dẫn dài hay phóng tác. (Trích: \"A word from the bookmakers: the tales in this volume are a new bilingual English – Vietnamese translation, made directly from the original English texts. The Tale of Peter Rabbit f\")"
+      ]
+    },
     {
       "id": "2da8f0bf-a7d8-4aee-92c8-e99e1f7a32fe",
       "timestamp": "2026-12-18T08:05:08.507Z",
@@ -18287,7 +18567,8 @@
       "title": "Chương I (Phần 2) — Đơn Thuốc Đi Nghỉ Dưỡng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "d048a7e0-7aa3-41fa-b648-be95452b38c6",
@@ -18951,32 +19232,6 @@
       "episodeCode": "01",
       "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
       "title": "Hạt Muối Biển Từng Dùng Trả Lương La Mã",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "ed6af414-5adb-4d09-b82a-8aa7d8f79fd8",
-      "timestamp": "2026-12-18T07:59:41.994Z",
-      "source": "cli",
-      "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
-      "episodeCode": "01",
-      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
-      "title": "Ba Phút Đầu Thoát Khói An Toàn Trong Nhà",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "ba157cd0-e907-462e-baf7-7b48ec637e36",
-      "timestamp": "2026-12-18T07:59:35.906Z",
-      "source": "cli",
-      "bookSlug": "la-ban-cua-nguoi-tu-chu",
-      "episodeCode": "01",
-      "episodeId": "5fa66fac-6a21-4370-9627-86e797a75838",
-      "title": "Ảo Giác Thành Thạo Khi Đọc Quen Mà Quên",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
