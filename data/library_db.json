@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:09.144Z",
+  "exportedAt": "2026-12-18T08:04:15.244Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9541,7 +9541,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "22",
-      "title": "Phần cơm nóng chia qua hai vách tường đá · Đậu phụ nhồi thịt sốt cà chua",
+      "title": "Cơm nóng qua vách đá · Đậu phụ nhồi thịt",
       "summary": "Bước sang ngày thứ tư biển động, gió mùa đông bắc vẫn thổi rít qua các mái hiên đá khiến mọi sạp thịt tươi ở chợ bến cảng đều đóng cửa im ỉm.",
       "categoryTag": "Chặng 4 · Hạt gạo & Tinh bột",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/22/cover.jpg",
@@ -9552,7 +9552,7 @@
       "status": "published",
       "publishedAt": "2026-11-28T02:20:00.000Z",
       "createdAt": "2026-11-28T02:20:00.000Z",
-      "updatedAt": "2026-12-16T07:00:58.601Z",
+      "updatedAt": "2026-12-18T08:04:15.224Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:04:09.057Z"
+      "lastUsedAt": "2026-12-18T08:04:15.155Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "5698384d-f488-449a-b42a-579bf6860fa6",
+      "timestamp": "2026-12-18T08:04:15.224Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "22",
+      "episodeId": "ep-thd-22",
+      "title": "Cơm nóng qua vách đá · Đậu phụ nhồi thịt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
+        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "a5f76119-8402-4612-a3cb-51eca9e7284f",
       "timestamp": "2026-12-18T08:04:09.126Z",
       "source": "cli",
@@ -18289,7 +18304,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "7ebcdedc-d7f0-463a-8f21-f8d9cd32b23f",
@@ -18957,19 +18973,6 @@
       "episodeCode": "01",
       "episodeId": "a5f6d46a-c152-4a58-88a3-971bbf1ad300",
       "title": "Sợi Tơ Tằm Và Trạm Nghỉ Giữa Sa Mạc",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "224cebf0-0499-425f-8c29-92647bca793d",
-      "timestamp": "2026-12-18T07:58:52.249Z",
-      "source": "cli",
-      "bookSlug": "khi-ho-trac-tuoi-muoi-hai",
-      "episodeCode": "01",
-      "episodeId": "d2511d69-af07-441e-b9d2-8ba2619e0549",
-      "title": "Cậu Bé Lê Quý Đôn Ghi Chép Sách",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
