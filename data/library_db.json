@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:27.966Z",
+  "exportedAt": "2026-12-18T08:00:34.184Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12320,7 +12320,7 @@
       "bookId": "37f0adfb-670c-4252-b121-c8a8b83185c7",
       "partId": "hai-van-dam-duoi-day-bien-part-01",
       "episodeCode": "01",
-      "title": "Đêm 01: Tảng Đá Ngầm Biết Bơi — Chấn Động Hàng Hải Năm 1866 Và Bức Thư Gửi Giáo Sư Aronnax",
+      "title": "Tảng Đá Ngầm Biết Bơi Và Giáo Sư Aronnax",
       "summary": "Hiện tượng vật thể phát sáng nhanh hơn mọi tàu hơi nước trên thế giới",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12331,7 +12331,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:53:39.905Z",
       "createdAt": "2026-12-15T15:53:39.905Z",
-      "updatedAt": "2026-12-15T15:53:39.905Z",
+      "updatedAt": "2026-12-18T08:00:34.164Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "dc878598-3a1b-4916-8d33-1d57c9463b0e",
-      "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/hai-van-dam-duoi-day-bien/01_HVDDDB_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 1092,
-      "fileSizeBytes": 9036948,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:53:39.905Z"
-    },
-    {
       "id": "4a2bab61-6d05-4fc3-a6c7-2b871862e9b7",
       "episodeId": "c3636edb-3086-4212-a135-7de0b67699f6",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:27.949Z"
+    },
+    {
+      "id": "dc878598-3a1b-4916-8d33-1d57c9463b0e",
+      "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/hai-van-dam-duoi-day-bien/01_HVDDDB_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 1092,
+      "fileSizeBytes": 9036948,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:34.164Z"
     }
   ],
   "illustrations": [
@@ -18199,7 +18199,7 @@
       "tokenHash": "cb0c697efd4d525583e98a31e74576c6b35ae8380ab55644de3126773476c3c4",
       "tokenPreview": "dms_hai-van-...eb80",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-18T08:00:27.884Z"
+      "lastUsedAt": "2026-12-18T08:00:34.095Z"
     },
     {
       "id": "bd2b2466-6e50-448c-9941-08e330a25260",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "7cccadbe-263d-48d4-85f4-8235c5a00f4d",
+      "timestamp": "2026-12-18T08:00:34.164Z",
+      "source": "cli",
+      "bookSlug": "hai-van-dam-duoi-day-bien",
+      "episodeCode": "01",
+      "episodeId": "d13628ba-41c4-4afb-8455-848b915b315a",
+      "title": "Tảng Đá Ngầm Biết Bơi Và Giáo Sư Aronnax",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "8c408c7d-8bbc-43b3-bd79-1c905b62a606",
       "timestamp": "2026-12-18T08:00:27.949Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Lời Mở Quyển — Giấc Mơ Biển Của Jules Verne",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "2c4a1599-5f96-40c7-bcfd-934e3a8d8f3a",
@@ -18872,21 +18885,6 @@
       "episodeCode": "72",
       "episodeId": "201d0c5e-a6b4-4dba-a8f0-acaf1e95758b",
       "title": "Nắng hửng sau mưa và bản giao ước Phố Kênh · Chè hạt sen đậu xanh lá dứa nước cốt dừa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "97cb051e-ccd3-4ac4-91e8-54622555d348",
-      "timestamp": "2026-12-16T07:03:30.777Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "71",
-      "episodeId": "d8d09af9-a3ce-4f57-b5d1-642dec66f367",
-      "title": "Dàn chảo lửa sống đỏ rực giữa giông mất điện · Cánh gà chiên nước mắm",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
