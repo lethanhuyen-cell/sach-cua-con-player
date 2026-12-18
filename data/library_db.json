@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:51.965Z",
+  "exportedAt": "2026-12-18T08:02:06.031Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8445,7 +8445,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "b8578378-a839-4565-a4d1-44cd77c238a2",
       "episodeCode": "01",
-      "title": "Cơn giận bên khung cửa kính đọng mưa · Trứng hấp xì dầu",
+      "title": "Khung cửa kính đọng mưa · Trứng hấp xì dầu",
       "summary": "Một tiếng kim loại va chạm khô khốc bất chợt dội ra từ sau cánh cửa gỗ của gian bếp nhỏ ven kênh.",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/01/cover_1bfc7470.jpg",
@@ -8456,7 +8456,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:51:00.000Z",
       "createdAt": "2026-11-01T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:21:54.828Z",
+      "updatedAt": "2026-12-18T08:02:06.011Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:01:51.865Z"
+      "lastUsedAt": "2026-12-18T08:02:05.924Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,21 @@
   ],
   "ingestLogs": [
     {
+      "id": "56184d93-a4a7-49ef-bf2b-5eb5d9abbe05",
+      "timestamp": "2026-12-18T08:02:06.011Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "01",
+      "episodeId": "ep-thd-01",
+      "title": "Khung cửa kính đọng mưa · Trứng hấp xì dầu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
+        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "a674531b-6654-4565-b409-1d4df3b2b27f",
       "timestamp": "2026-12-18T08:01:51.941Z",
       "source": "cli",
@@ -18290,7 +18305,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
         "Đã tự động đan 10 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "4bae06e0-ea03-4fc9-b441-b8bb2c17779b",
@@ -18924,19 +18940,6 @@
       "episodeCode": "02",
       "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "title": "Chòm Sao Bạch Dương (Aries) — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "aebefd94-6813-4546-9c30-9cf3a23e7060",
-      "timestamp": "2026-12-18T02:01:57.445Z",
-      "source": "cli",
-      "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
-      "episodeCode": "01",
-      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
-      "title": "Vì Sao Một Mặt Bàn Gọn Gàng Lại Giúp Đầu Óc Bớt Rối Ngay Lập Tức?",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
