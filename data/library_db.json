@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T03:03:30.015Z",
+  "exportedAt": "2026-12-18T03:11:51.579Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10426,7 +10426,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T16:43:52.907Z",
       "createdAt": "2026-12-09T16:43:52.907Z",
-      "updatedAt": "2026-12-09T16:43:52.907Z",
+      "updatedAt": "2026-12-18T03:11:51.547Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "I",
@@ -14368,18 +14368,6 @@
       "updatedAt": "2026-12-09T16:38:31.109Z"
     },
     {
-      "id": "8776d3e6-21c1-4c90-98be-6e541d1e0df6",
-      "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/mat-ma-hanh-tinh-xanh/01_MMHT_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 872,
-      "fileSizeBytes": 8029301,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T16:43:52.907Z"
-    },
-    {
       "id": "d4af0180-d93a-470c-8efa-43789ea0e445",
       "episodeId": "433018dc-e28e-459c-8834-620311dd4274",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15254,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T03:03:29.995Z"
+    },
+    {
+      "id": "8776d3e6-21c1-4c90-98be-6e541d1e0df6",
+      "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/mat-ma-hanh-tinh-xanh/01_MMHT_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 872,
+      "fileSizeBytes": 8029301,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T03:11:51.547Z"
+    },
+    {
+      "id": "5e95f662-1148-49dc-bc7f-4031db297f02",
+      "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mat-ma-hanh-tinh-xanh/01_MMHT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 883,
+      "fileSizeBytes": 7475067,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T03:11:51.547Z"
     }
   ],
   "illustrations": [
@@ -17854,7 +17866,7 @@
       "tokenHash": "39a4cc3b42061d3674e3e463f443b1e1d8982da4ea4428a2b1c230c57c65ebba",
       "tokenPreview": "dms_mat-ma-h...a62c",
       "createdAt": "2026-12-04T11:05:09.000Z",
-      "lastUsedAt": "2026-12-09T16:43:52.849Z"
+      "lastUsedAt": "2026-12-18T03:11:51.481Z"
     },
     {
       "id": "6d475004-8d1f-47bb-90bf-1dc4224acb78",
@@ -18210,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ca292ef8-30ef-4498-bf5d-f1b11ecd1cce",
+      "timestamp": "2026-12-18T03:11:51.547Z",
+      "source": "cli",
+      "bookSlug": "mat-ma-hanh-tinh-xanh",
+      "episodeCode": "01",
+      "episodeId": "1209fb6e-3a38-46c2-8788-f0792cca372a",
+      "title": "Lõi Sắt Nóng Chảy & Chiếc Khiên Từ Trường Vô Hình Bảo Vệ Trái Đất",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "6f04645d-b687-484f-91d5-033b31a69288",
       "timestamp": "2026-12-18T03:03:29.995Z",
       "source": "cli",
@@ -18219,7 +18243,8 @@
       "title": "Mưa bụi tháng Giêng và chiếc búp bàng non mở mắt",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "5920fc22-fbda-4cbd-beef-4b4fce3a8e04",
@@ -18905,21 +18930,6 @@
       "episodeCode": "64",
       "episodeId": "6b36e2fa-0311-4f73-9f14-0381a14a0142",
       "title": "Cơn mưa rào chiều và kế sách dưới tấm bạt · Bánh xèo tôm thịt giòn rụm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "a922e88d-8314-43e5-82bf-451d2d04db1a",
-      "timestamp": "2026-12-16T02:27:36.183Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "63",
-      "episodeId": "a2d06fc1-1597-42f9-87ab-bb1fa73c32e7",
-      "title": "Chiếc rây yên ắng và lời hứa người đi biển · Sinh tố sữa chua xoài thảo quả Mango Lassi",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
