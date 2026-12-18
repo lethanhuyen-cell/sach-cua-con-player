@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:57:53.392Z",
+  "exportedAt": "2026-12-18T07:58:01.298Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9595,7 +9595,7 @@
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "ebec8748-c4cc-4455-a7f5-7cf38e56821d",
       "episodeCode": "00",
-      "title": "Lời mở đầu: Tiếng vọng từ những tầng đất ngủ yên",
+      "title": "Lời Mở Đầu — Tiếng Vọng Từ Tầng Đất",
       "summary": "Cách khảo cổ học đọc lại ký ức nhân loại từ những mảnh vỡ dưới lòng đất",
       "categoryTag": "Lời mở đầu",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/00/cover_9de46234.jpg",
@@ -9606,7 +9606,7 @@
       "status": "published",
       "publishedAt": "2026-12-04T11:05:05.743Z",
       "createdAt": "2026-12-04T11:05:05.743Z",
-      "updatedAt": "2026-12-10T11:04:54.792Z",
+      "updatedAt": "2026-12-18T07:58:01.279Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14608,18 +14608,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "2d260b78-8018-47de-a710-2c6528b1812a",
-      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/00_GMVM_00_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 976,
-      "fileSizeBytes": 8201533,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T11:04:54.792Z"
-    },
-    {
       "id": "53ca2901-3697-4267-b095-02b7678f2410",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:57:53.372Z"
+    },
+    {
+      "id": "2d260b78-8018-47de-a710-2c6528b1812a",
+      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/00_GMVM_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 976,
+      "fileSizeBytes": 8201533,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:01.279Z"
     }
   ],
   "illustrations": [
@@ -17848,7 +17848,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-10T11:05:47.563Z"
+      "lastUsedAt": "2026-12-18T07:58:01.214Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "10da1fdc-33fa-4720-b3f9-f47871d50e2b",
+      "timestamp": "2026-12-18T07:58:01.279Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "00",
+      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
+      "title": "Lời Mở Đầu — Tiếng Vọng Từ Tầng Đất",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "1092d199-e74c-431c-96ce-e60fd22c86c3",
       "timestamp": "2026-12-18T07:57:53.372Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Vì Sao Lều Tuyết Người Inuit Giữ Ấm?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ca0d5084-6027-4d09-9ca8-2039d7161045",
@@ -18907,21 +18920,6 @@
       "episodeCode": "69",
       "episodeId": "82e5afc5-fe60-4820-bf4b-a773f3909572",
       "title": "Cánh buồm quen thấp thoáng ngoài đường chân trời · Tôm biển rim mật ong tỏi bơ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "b803c63a-8058-444f-93e9-7da4e58d6253",
-      "timestamp": "2026-12-16T02:28:18.588Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "68",
-      "episodeId": "e398082f-a926-46e9-b773-babefa36729b",
-      "title": "Buổi tổng duyệt ngọt mát khi hoàng hôn buông · Thạch dứa rim và sữa chua xoài",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
