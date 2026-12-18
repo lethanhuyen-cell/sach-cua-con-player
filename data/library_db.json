@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:24.540Z",
+  "exportedAt": "2026-12-18T08:01:30.538Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10094,7 +10094,7 @@
       "bookId": "0505125c-9ec9-5a0b-b66d-8fa2bfea10e3",
       "partId": "the-gioi-that-ky-quac-part-01",
       "episodeCode": "01",
-      "title": "Que Nước Ngọt Bỏ Quên Ngoài Hiên Đêm Sương Giá Năm 1905 Của Cậu Bé 11 Tuổi Frank Epperson",
+      "title": "Cây Kem Que Sinh Ra Từ Đêm Sương Giá",
       "summary": "Sự ra đời tình cờ của cây kem que Popsicle từ một chiếc que khuấy đông cứng",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -10105,7 +10105,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:55:11.120Z",
       "createdAt": "2026-12-07T16:55:11.120Z",
-      "updatedAt": "2026-12-09T18:11:34.078Z",
+      "updatedAt": "2026-12-18T08:01:30.519Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -14380,18 +14380,6 @@
       "updatedAt": "2026-12-09T18:11:23.833Z"
     },
     {
-      "id": "cf890231-3138-4105-900a-e2b664929d24",
-      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 849,
-      "fileSizeBytes": 7133090,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T18:11:34.078Z"
-    },
-    {
       "id": "789e67bf-7801-4149-879f-a77980faf258",
       "episodeId": "8a188820-3dda-4b3b-8922-a52324d39dd9",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:01:24.522Z"
+    },
+    {
+      "id": "49b7a7bc-b63c-4ca1-83aa-987cf382059b",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/the-gioi-that-ky-quac/01_TGKQ_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 849,
+      "fileSizeBytes": 7133090,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:30.519Z"
     }
   ],
   "illustrations": [
@@ -18163,7 +18163,7 @@
       "tokenHash": "0daf242e008cfc074b8c35086669cb976b313d92fb718b16b504f7cd53b0640e",
       "tokenPreview": "dms_the-gioi...f3b0",
       "createdAt": "2026-12-07T08:07:25.055Z",
-      "lastUsedAt": "2026-12-09T18:11:34.041Z"
+      "lastUsedAt": "2026-12-18T08:01:30.455Z"
     },
     {
       "id": "24dab5d7-11d8-4410-9973-f90f1df9a740",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "d1419478-042b-4bb6-a317-60b65f3c3cc7",
+      "timestamp": "2026-12-18T08:01:30.519Z",
+      "source": "cli",
+      "bookSlug": "the-gioi-that-ky-quac",
+      "episodeCode": "01",
+      "episodeId": "3ca4667d-835c-4538-a735-294329ce1a52",
+      "title": "Cây Kem Que Sinh Ra Từ Đêm Sương Giá",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "231e366e-6c24-48f4-9818-9fec4bb87097",
       "timestamp": "2026-12-18T08:01:24.522Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Chiếc Lá Cuối Cùng — O. Henry",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3a74113a-39ec-4bb6-9fea-b458a3ecfc6b",
@@ -18865,19 +18878,6 @@
       "episodeCode": "02",
       "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
       "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "25950b65-531b-4c11-8f59-5c646afa797e",
-      "timestamp": "2026-12-17T14:31:38.047Z",
-      "source": "cli",
-      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
-      "episodeCode": "01",
-      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
-      "title": "Gió Lạnh Đầu Mùa (Thạch Lam) — Chiếc Áo Bông Cũ Và Hơi Ấm Tình Thương Trẻ Nhỏ Xóm Chợ",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
