@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T14:02:59.562Z",
+  "exportedAt": "2026-12-18T14:14:19.583Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1818,13 +1818,13 @@
     {
       "id": "de62933c-0a6c-42fd-8b09-742250cfa381",
       "slug": "chuyen-vuon-que-cua-beatrix-potter",
-      "title": "chuyen-vuon-que-cua-beatrix-potter",
-      "subtitle": "",
-      "description": "",
-      "author": "",
-      "illustrator": "",
-      "ageRange": "4–10 tuổi",
-      "genreTag": "Thiên nhiên kỳ thú",
+      "title": "Chuyện Vườn Quê Của Beatrix Potter",
+      "subtitle": "Ấn bản Song Ngữ Anh – Việt cho bé 4–8 tuổi",
+      "description": "Tuyển tập những chuyện đồng thoại kinh điển miền đồng quê nước Anh của Beatrix Potter (1866–1943) — từ chú thỏ nhỏ Peter, anh họ Benjamin trong vườn rau ông McGregor đến chuột đồng Timmy Willie và bác ếch Jeremy đi câu. Ấn bản song ngữ Anh – Việt chuyển ngữ mới từ nguyên tác cho giờ nghe êm dịu của bé trước khi ngủ.",
+      "author": "Beatrix Potter",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "4–8 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Đồi Mơ Giới thiệu",
       "rightsConfirmed": true,
       "coverUrl": "/images/books/chuyen-vuon-que-cua-beatrix-potter-cover.jpg",
       "coverFocalPoint": "center",
@@ -1835,8 +1835,107 @@
       "sortOrder": 42,
       "status": "published",
       "createdAt": "2026-12-18T12:55:15.300Z",
-      "updatedAt": "2026-12-18T13:17:29.501Z",
-      "deletedAt": null
+      "updatedAt": "2026-12-18T14:14:19.289Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "secondaryLines": [
+          "I.3"
+        ],
+        "audienceBand": "foundation_8_11",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Những chuyện đồng thoại kinh điển miền đồng quê nước Anh đầu thế kỷ XX của Beatrix Potter (1866–1943, Public Domain) — Đồi Mơ chuyển ngữ song ngữ Anh – Việt dịu dàng cho bé trước giờ ngủ.",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
+    },
+    {
+      "id": "715d54bd-b0a3-4ba4-9b89-b92cee0f0f32",
+      "slug": "ngu-ngon-aesop-cho-be",
+      "title": "Ngụ Ngôn Aesop Cho Bé",
+      "subtitle": "Ấn bản Kể Đêm Dịu Dàng Cho Bé · Aesop",
+      "description": "Tuyển tập những chuyện ngụ ngôn kinh điển của Aesop thuộc phạm vi công cộng — kể lại bằng giọng văn ấm áp, dí dỏm và trong trẻo cho giờ nghe tối của bé.",
+      "author": "Aesop",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "4–10 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "ochre",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 43,
+      "status": "draft",
+      "createdAt": "2026-12-18T14:14:19.472Z",
+      "updatedAt": "2026-12-18T14:14:19.472Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.1",
+        "secondaryLines": [
+          "VII.2",
+          "VI.1"
+        ],
+        "audienceBand": "foundation_8_11",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Kho tàng ngụ ngôn cổ điển Hy Lạp của Aesop (Public Domain) — Đồi Mơ kể lại ấm áp, hóm hỉnh và không giáo điều cho giờ nghe trước giấc ngủ."
+      }
+    },
+    {
+      "id": "26327fe1-3539-49ea-aff9-2cbf28a4f203",
+      "slug": "truyen-co-andersen-song-ngu",
+      "title": "Truyện Cổ Andersen",
+      "subtitle": "Ấn bản Song Ngữ Anh – Việt Tuyển Chọn · Hans Christian Andersen",
+      "description": "Tuyển chọn những câu chuyện cổ tích giàu chất thơ và lòng nhân hậu của Hans Christian Andersen (1805–1875) — chuyển ngữ song ngữ Anh – Việt dịu dàng cho giờ nghe buổi tối.",
+      "author": "Hans Christian Andersen",
+      "illustrator": "Xưởng Mỹ Thuật Sách Nói Liti",
+      "ageRange": "6–14 tuổi",
+      "genreTag": "Văn chương & Nghệ thuật · Đồi Mơ Giới thiệu",
+      "rightsConfirmed": true,
+      "coverUrl": "",
+      "coverFocalPoint": "center",
+      "themePreset": "lavender",
+      "tocMode": "thematic",
+      "defaultAutoNext": false,
+      "showEpisodeNumbers": true,
+      "sortOrder": 44,
+      "status": "draft",
+      "createdAt": "2026-12-18T14:14:19.568Z",
+      "updatedAt": "2026-12-18T14:14:19.568Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.1",
+        "secondaryLines": [
+          "VII.2"
+        ],
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "readingSeason": "Mùa I",
+        "librarianNote": "Những truyện cổ tích giàu chất thơ của Hans Christian Andersen (1805–1875, Public Domain) — Đồi Mơ tuyển chọn và chuyển ngữ song ngữ Anh – Việt êm dịu cho giờ nghe tối.",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
     }
   ],
   "parts": [
@@ -11842,10 +11941,10 @@
       },
       "isTextOnly": false,
       "sortOrder": 0,
-      "status": "draft",
-      "publishedAt": null,
+      "status": "published",
+      "publishedAt": "2026-12-18T14:14:19.371Z",
       "createdAt": "2026-12-18T12:55:15.300Z",
-      "updatedAt": "2026-12-18T14:02:59.544Z",
+      "updatedAt": "2026-12-18T14:14:19.371Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -12278,10 +12377,10 @@
       },
       "isTextOnly": false,
       "sortOrder": 1,
-      "status": "draft",
-      "publishedAt": null,
+      "status": "published",
+      "publishedAt": "2026-12-18T14:14:19.371Z",
       "createdAt": "2026-12-18T12:56:54.495Z",
-      "updatedAt": "2026-12-18T12:56:54.495Z",
+      "updatedAt": "2026-12-18T14:14:19.371Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -13397,10 +13496,10 @@
       },
       "isTextOnly": false,
       "sortOrder": 3,
-      "status": "draft",
-      "publishedAt": null,
+      "status": "published",
+      "publishedAt": "2026-12-18T14:14:19.371Z",
       "createdAt": "2026-12-18T13:17:58.954Z",
-      "updatedAt": "2026-12-18T13:17:58.954Z",
+      "updatedAt": "2026-12-18T14:14:19.371Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -18428,7 +18527,8 @@
       "title": "Câu Chuyện Bác Ếch Jeremy Đi Câu",
       "finalStatus": "published",
       "actionType": "created",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "fb8b8784-c2af-4954-81e1-8a804a6b27f2",
