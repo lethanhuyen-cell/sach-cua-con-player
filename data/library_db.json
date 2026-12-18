@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:40.024Z",
+  "exportedAt": "2026-12-18T08:00:47.222Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12449,7 +12449,7 @@
       "bookId": "0b859583-8cff-41a1-a587-6405bdaff285",
       "partId": "la-co-theu-sau-chu-vang-part-01",
       "episodeCode": "01",
-      "title": "Đêm 01: Giấc Mơ Trên Núi & Bến Bình Than Sương Sớm — Khi Hoài Văn Hầu Chưa Đủ Tuổi Dự Bàn Việc Nước",
+      "title": "Hoài Văn Hầu Trước Bến Bình Than Sương Sớm",
       "summary": "Mục 1–2 nguyên tác: Nỗi bồn chồn của người thiếu niên mười sáu tuổi trước vận nước",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12460,7 +12460,7 @@
       "status": "draft",
       "publishedAt": null,
       "createdAt": "2026-12-15T16:19:55.183Z",
-      "updatedAt": "2026-12-15T16:19:55.183Z",
+      "updatedAt": "2026-12-18T08:00:45.904Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -12513,7 +12513,7 @@
       "bookId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
       "partId": "linh-nam-chich-quai-part-01",
       "episodeCode": "00",
-      "title": "Lời Mở Quyển — Vũ Quỳnh, Kiều Phú Và Cuốn Sách Giữ Hồn Huyền Sử Ngàn Năm Của Người Việt",
+      "title": "Lời Mở Quyển — Cuốn Sách Giữ Hồn Huyền Sử",
       "summary": "Vì sao năm 1492–1493 các bậc trí giả thế kỷ XV chép lại Lĩnh Nam chích quái để giữ căn cước văn hóa dân tộc",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12524,7 +12524,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:30:56.432Z",
       "createdAt": "2026-12-15T16:30:56.432Z",
-      "updatedAt": "2026-12-15T16:30:56.432Z",
+      "updatedAt": "2026-12-18T08:00:47.200Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,30 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "74053f27-3386-4e3d-b7ef-8c157dd2802b",
-      "episodeId": "a0aa4fbb-c080-4ed6-9cb6-f948ab7777dd",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/la-co-theu-sau-chu-vang/01_LCTSCV_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 518,
-      "fileSizeBytes": 4197071,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:19:55.183Z"
-    },
-    {
-      "id": "3fe2108d-6d00-4ae7-9311-20f5b4877f67",
-      "episodeId": "c4df74f9-3f3c-4702-8a81-38537018aae5",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/linh-nam-chich-quai/00_LNCQ_00_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 248,
-      "fileSizeBytes": 2063112,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:30:56.432Z"
-    },
-    {
       "id": "c355e509-cb85-4f38-98bd-15de753dfe03",
       "episodeId": "1c3bcb87-aa56-4f98-bd96-b7f6c8d3fee6",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:40.006Z"
+    },
+    {
+      "id": "74053f27-3386-4e3d-b7ef-8c157dd2802b",
+      "episodeId": "a0aa4fbb-c080-4ed6-9cb6-f948ab7777dd",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/la-co-theu-sau-chu-vang/01_LCTSCV_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 518,
+      "fileSizeBytes": 4197071,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:45.904Z"
+    },
+    {
+      "id": "3fe2108d-6d00-4ae7-9311-20f5b4877f67",
+      "episodeId": "c4df74f9-3f3c-4702-8a81-38537018aae5",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/linh-nam-chich-quai/00_LNCQ_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2063112,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:47.200Z"
     }
   ],
   "illustrations": [
@@ -18181,7 +18181,7 @@
       "tokenHash": "0eab92a99ebc1c0b15927e874927fc6cd1a32b1a5250481ea90f272870be3e84",
       "tokenPreview": "dms_la-co-th...beb7",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-18T08:00:39.941Z"
+      "lastUsedAt": "2026-12-18T08:00:45.833Z"
     },
     {
       "id": "befa8ea2-7cd2-453a-b958-e6e1aa71d013",
@@ -18190,7 +18190,7 @@
       "tokenHash": "49fa14028b55205a320008f76ab09a3c875fe8e155c8eb2c5cfbbea5b35569b1",
       "tokenPreview": "dms_linh-nam...65aa",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-15T16:38:34.693Z"
+      "lastUsedAt": "2026-12-18T08:00:47.112Z"
     },
     {
       "id": "3b800002-10a5-4c38-b230-e476119a2db6",
@@ -18222,6 +18222,34 @@
   ],
   "ingestLogs": [
     {
+      "id": "caf2b96c-7984-47e8-977d-bdca4d6333c4",
+      "timestamp": "2026-12-18T08:00:47.200Z",
+      "source": "cli",
+      "bookSlug": "linh-nam-chich-quai",
+      "episodeCode": "00",
+      "episodeId": "c4df74f9-3f3c-4702-8a81-38537018aae5",
+      "title": "Lời Mở Quyển — Cuốn Sách Giữ Hồn Huyền Sử",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
+      "id": "3f6d9964-5b03-4c76-926e-37cfa6ba36bc",
+      "timestamp": "2026-12-18T08:00:45.904Z",
+      "source": "cli",
+      "bookSlug": "la-co-theu-sau-chu-vang",
+      "episodeCode": "01",
+      "episodeId": "a0aa4fbb-c080-4ed6-9cb6-f948ab7777dd",
+      "title": "Hoài Văn Hầu Trước Bến Bình Than Sương Sớm",
+      "finalStatus": "draft",
+      "actionType": "updated",
+      "warnings": [
+        "[CỔNG KIỂM DUYỆT CD_014 — CỜ VÀNG (2 điểm lưu ý)] Tập tự động chuyển vào Hàng đợi xét duyệt /admin để Chủ thư viện kiểm tra ngữ cảnh.",
+        "[CỜ VÀNG · P2. Văn hóa Việt Nam (CD_013) · Dòng 13] Khớp \"Tử Cấm thành\" — Cảnh báo nguy cơ lệch văn hóa ngoại lai (12 con giáp Việt dùng Mèo/Mão chứ không dùng Thỏ; kiểm tra kỹ bối cảnh nếu viết về sử Việt). (Trích: \"Tháng trước, Sài Thung sang sứ, tự tiện qua Tử Cấm thành, ngang nhiên cưỡi ngựa đi thẳng vào cửa Dương Minh. Lính canh cửa ngăn lại thì Thung cầm roi ngựa quất túi bụi vào đầu ngườ\")",
+        "[CỜ VÀNG · P2. Văn hóa Việt Nam (CD_013) · Dòng 43] Khớp \"Tử Cấm thành\" — Cảnh báo nguy cơ lệch văn hóa ngoại lai (12 con giáp Việt dùng Mèo/Mão chứ không dùng Thỏ; kiểm tra kỹ bối cảnh nếu viết về sử Việt). (Trích: \"Quốc Toản chạy như bắn qua bao nhiêu vườn, bao nhiêu hồ, bao nhiêu tòa giả sơn, bao nhiêu lâu đài cung điện, Hầu không biết nữa. Hầu chạy một mạch khỏi Tử Cấm thành, tìm đến quán n\")"
+      ]
+    },
+    {
       "id": "c852530d-bfc6-42dc-8bbe-3d965a818970",
       "timestamp": "2026-12-18T08:00:40.006Z",
       "source": "cli",
@@ -18231,7 +18259,8 @@
       "title": "Lời Mở Quyển — Trang Văn Của Nguyễn Huy Tưởng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "7cccadbe-263d-48d4-85f4-8235c5a00f4d",
@@ -18858,36 +18887,6 @@
       "finalStatus": "published",
       "actionType": "created",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3c2d46bd-3e31-4986-b25d-c8ac40eb4103",
-      "timestamp": "2026-12-16T07:04:00.520Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "74",
-      "episodeId": "3966fc67-5765-4d27-acad-a23228d0b1a1",
-      "title": "Chiếc đĩa sứ xanh rêu trên ngọn đồi hải đăng · Cơm cuộn rong biển năm sắc màu",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "7cda66b5-50a0-4557-8220-2291466e4663",
-      "timestamp": "2026-12-16T07:03:50.783Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "73",
-      "episodeId": "e2e131fe-be4d-4080-952d-bad5722b64bc",
-      "title": "Tiếng bước chân người thầy cũ trước thềm quán nhỏ · Bánh xếp áp chảo Gyoza",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
       "cloudSynced": true
     }
   ]
