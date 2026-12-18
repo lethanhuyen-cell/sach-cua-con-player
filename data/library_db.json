@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:42.039Z",
+  "exportedAt": "2026-12-18T08:02:47.978Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8810,7 +8810,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "08",
-      "title": "Tiếng còi tàu ca sớm dưới mái hiên xanh · Bánh mì nướng trứng bắp cải đường phố",
+      "title": "Còi tàu dưới hiên xanh · Bánh mì trứng nướng",
       "summary": "Hồi còi tàu kéo neo báo hiệu sắp tới ca sáng vừa ngân dài một tiếng trầm đục ngoài cửa vịnh, làm đàn hải âu đậu trên trụ dây neo vỗ cánh bay vọt lên nền trời thu trong vắt.",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/08/cover.jpg",
@@ -8821,7 +8821,7 @@
       "status": "published",
       "publishedAt": "2026-11-05T13:00:00.000Z",
       "createdAt": "2026-11-05T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:49.889Z",
+      "updatedAt": "2026-12-18T08:02:47.960Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:41.956Z"
+      "lastUsedAt": "2026-12-18T08:02:47.876Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "52aa3929-1f80-400e-b27b-6c920853ff03",
+      "timestamp": "2026-12-18T08:02:47.960Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "08",
+      "episodeId": "ep-thd-08",
+      "title": "Còi tàu dưới hiên xanh · Bánh mì trứng nướng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "c210a881-acb0-433a-a7dd-94e424f994ec",
       "timestamp": "2026-12-18T08:02:42.021Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "23bc35cb-9040-4788-a763-85c3cfcd1191",
@@ -18939,19 +18954,6 @@
       "episodeCode": "01",
       "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
       "title": "Những người đưa thư tí hon mang tên hormone",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "1bca6482-9274-4c7e-9bb0-62dd49923cd6",
-      "timestamp": "2026-12-18T02:41:52.572Z",
-      "source": "cli",
-      "bookSlug": "hat-giong-trong-tung-tieng-noi",
-      "episodeCode": "01",
-      "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
-      "title": "Sáu thanh điệu như sáu nốt nhạc làm nên hơi thở tiếng Việt",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
