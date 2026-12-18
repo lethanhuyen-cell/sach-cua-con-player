@@ -6,6 +6,12 @@ import {
   LibraryWayfinder,
   LibraryWayfinderProps
 } from '@/components/layout/LibraryWayfinder';
+import { useFestiveSeason } from '@/lib/seasonal';
+import {
+  FestiveMastheadRule,
+  FestivePineGarlandValance,
+  NoelWreathBadge
+} from '@/components/ui/FestiveWinterTouches';
 
 interface LibraryMastheadProps {
   wayfinder: LibraryWayfinderProps;
@@ -17,7 +23,13 @@ interface LibraryMastheadProps {
  * Huy hiệu Khắc Đồng Vàng Thư viện Đồi Mơ (Bespoke Copperplate SVG Crest — 1.3px fine strokes):
  * Khung vòm ấn bản cổ điển ôm cuốn sách mở trên sườn đồi và trăng lưỡi liềm + sao đêm.
  */
-function DreamHillCrest({ size = 30 }: { size?: number }) {
+function DreamHillCrest({
+  size = 30,
+  festive = false
+}: {
+  size?: number;
+  festive?: boolean;
+}) {
   return (
     <span
       aria-hidden="true"
@@ -29,7 +41,7 @@ function DreamHillCrest({ size = 30 }: { size?: number }) {
         boxShadow:
           'inset 0 0 0 1.5px rgba(246, 226, 179, 0.16), 0 1px 4px rgba(8, 14, 10, 0.45)'
       }}
-      className="rounded-[8px] inline-flex items-center justify-center shrink-0"
+      className="relative rounded-[8px] inline-flex items-center justify-center shrink-0"
     >
       <svg
         width={Math.round(size * 0.74)}
@@ -46,11 +58,15 @@ function DreamHillCrest({ size = 30 }: { size?: number }) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        {/* Tiny 4-point Evening Star */}
+        {/* Tiny 4-point Evening / Bethlehem Winter Star */}
         <path
-          d="M16.5 4.2V6.6M15.3 5.4H17.7"
+          d={
+            festive
+              ? 'M17 3.5V7.3M15.1 5.4H18.9M15.8 4.2L18.2 6.6M18.2 4.2L15.8 6.6'
+              : 'M16.5 4.2V6.6M15.3 5.4H17.7'
+          }
           stroke="#F7E4B4"
-          strokeWidth="1.3"
+          strokeWidth={festive ? '1.15' : '1.3'}
           strokeLinecap="round"
         />
         {/* Gentle Rolling Dream Hill curve */}
@@ -69,6 +85,16 @@ function DreamHillCrest({ size = 30 }: { size?: number }) {
           strokeLinejoin="round"
         />
       </svg>
+      {festive && (
+        <span
+          aria-hidden="true"
+          style={{
+            backgroundColor: '#C95A49',
+            boxShadow: '0 0 0 1px #F2D28B, 0 1px 2px rgba(8, 14, 10, 0.5)'
+          }}
+          className="w-[5px] h-[5px] rounded-full absolute -top-[1.5px] -right-[1.5px]"
+        />
+      )}
     </span>
   );
 }
@@ -105,9 +131,16 @@ export function LibraryMasthead({
   compactReader = false
 }: LibraryMastheadProps) {
   const { navigateToFoyer } = useLibraryPlayer();
+  const festive = useFestiveSeason();
+  // Giữ trang đọc chữ (compactReader) tuyệt đối tĩnh tại theo Điều 1.3 GEMINI.md
+  const showFestiveTouch = festive.isActive && !compactReader;
 
   return (
-    <header className="library-masthead sticky top-0 z-20 pt-[env(safe-area-inset-top)]">
+    <header
+      className={`library-masthead ${
+        showFestiveTouch ? 'is-festive-masthead' : ''
+      } sticky top-0 z-20 pt-[env(safe-area-inset-top)]`}
+    >
       {/* Desktop (>= 768px): Single Regal Clothbound Masthead Row (62px) */}
       <div className="hidden md:flex h-[62px] px-6 items-center justify-between gap-4">
         <div className="flex items-center gap-3.5 min-w-0 flex-1">
@@ -120,7 +153,7 @@ export function LibraryMasthead({
             }}
             className="inline-flex items-center gap-2.5 shrink-0 text-left group transition hover:brightness-110 disabled:opacity-45"
           >
-            <DreamHillCrest size={34} />
+            <DreamHillCrest size={34} festive={festive.isActive} />
             <span className="inline-flex items-center">
               <span
                 className="gilded-masthead-title text-[21.5px] font-bold tracking-[0.015em] whitespace-nowrap py-0.5"
@@ -128,7 +161,7 @@ export function LibraryMasthead({
               >
                 Thư Viện Đồi Mơ
               </span>
-              <GildedDiamondRule />
+              {showFestiveTouch ? <FestiveMastheadRule /> : <GildedDiamondRule />}
             </span>
           </button>
 
@@ -166,7 +199,7 @@ export function LibraryMasthead({
             }}
             className="inline-flex items-center gap-1.5 min-[390px]:gap-2 min-w-0 text-left transition active:opacity-85 disabled:opacity-45"
           >
-            <DreamHillCrest size={compactReader ? 26 : 28} />
+            <DreamHillCrest size={compactReader ? 26 : 28} festive={festive.isActive} />
             <span className="inline-flex items-center min-w-0">
               <span
                 className={`gilded-masthead-title ${
@@ -178,17 +211,28 @@ export function LibraryMasthead({
               >
                 Thư Viện Đồi Mơ
               </span>
-              <svg
-                aria-hidden="true"
-                width="6"
-                height="6"
-                viewBox="0 0 8 8"
-                fill="none"
-                className="ml-1.5 shrink-0 opacity-90 hidden min-[385px]:block min-[410px]:hidden"
-              >
-                <path d="M4 0.6L7.4 4L4 7.4L0.6 4L4 0.6Z" fill="#E6C278" />
-              </svg>
-              <GildedDiamondRule compactOnMobile />
+              {showFestiveTouch ? (
+                <>
+                  <span className="ml-1 shrink-0 hidden min-[360px]:inline-flex min-[390px]:hidden">
+                    <NoelWreathBadge size={15} />
+                  </span>
+                  <FestiveMastheadRule compactOnMobile />
+                </>
+              ) : (
+                <>
+                  <svg
+                    aria-hidden="true"
+                    width="6"
+                    height="6"
+                    viewBox="0 0 8 8"
+                    fill="none"
+                    className="ml-1.5 shrink-0 opacity-90 hidden min-[385px]:block min-[410px]:hidden"
+                  >
+                    <path d="M4 0.6L7.4 4L4 7.4L0.6 4L4 0.6Z" fill="#E6C278" />
+                  </svg>
+                  <GildedDiamondRule compactOnMobile />
+                </>
+              )}
             </span>
           </button>
 
@@ -210,6 +254,16 @@ export function LibraryMasthead({
           <LibraryWayfinder {...wayfinder} surface="masthead" />
         </div>
       </div>
+
+      {/* Festive Pine Bough, Red Velvet Bow, Bauble & Warm Amber Fairy-Lantern Valance */}
+      {showFestiveTouch && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 top-full h-[22px] md:h-[27px] pointer-events-none select-none z-[19]"
+        >
+          <FestivePineGarlandValance />
+        </div>
+      )}
     </header>
   );
 }

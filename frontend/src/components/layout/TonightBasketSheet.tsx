@@ -4,6 +4,8 @@ import React, { useEffect, useMemo, useRef } from 'react';
 import { MAX_TONIGHT_BASKET, useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { useSwipeDownDismiss } from '@/lib/useSwipeDownDismiss';
 import { BookCover } from '@/components/ui/BookCover';
+import { NoelWreathBadge } from '@/components/ui/FestiveWinterTouches';
+import { useFestiveSeason } from '@/lib/seasonal';
 import {
   ArrowDownIcon,
   ArrowUpIcon,
@@ -31,6 +33,7 @@ export function TonightBasketSheet() {
   } = useLibraryPlayer();
 
   const sheetRef = useRef<HTMLDivElement | null>(null);
+  const festive = useFestiveSeason();
   const openerRef = useRef<HTMLElement | null>(null);
   const { sheetMotionStyle, swipeHandleProps } = useSwipeDownDismiss(closeBasket, {
     disabled: !isBasketOpen
@@ -149,7 +152,11 @@ export function TonightBasketSheet() {
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <span style={{ color: 'var(--accent-warm-text)' }} className="shrink-0">
-                <BasketIcon size={19} strokeWidth={1.65} />
+                {festive.isActive ? (
+                  <NoelWreathBadge size={19} />
+                ) : (
+                  <BasketIcon size={19} strokeWidth={1.65} />
+                )}
               </span>
               <h2 className="text-[19px] font-bold font-editorial leading-[1.4]">
                 Giỏ sách tối nay

@@ -4,7 +4,13 @@ import React, { useEffect, useRef, useState } from 'react';
 import { BookPreset, CoverFocalPoint } from '@/lib/types';
 import { focalPointClass } from '@/lib/presets';
 import { BookCover } from '@/components/ui/BookCover';
+import {
+  FestiveShelfCardGarnish,
+  FestiveSnowfallOverlay,
+  FestiveStageCorners
+} from '@/components/ui/FestiveWinterTouches';
 import { CloseIcon } from '@/components/ui/Icons';
+import { useFestiveSeason } from '@/lib/seasonal';
 
 export type HeroStageVariant = 'immersive' | 'bookplate' | 'bookplate-expanded' | 'showcase';
 
@@ -51,6 +57,8 @@ export function StorybookHeroStage({
   const secondarySrc = (fallbackSrc || '').trim();
   const [failedPrimary, setFailedPrimary] = useState(false);
   const [failedSecondary, setFailedSecondary] = useState(false);
+  const festive = useFestiveSeason();
+  const isFestiveStage = festive.isActive && variant !== 'bookplate-expanded';
   const zoomCloseRef = useRef<HTMLButtonElement | null>(null);
   const zoomOpenerRef = useRef<HTMLElement | null>(null);
 
@@ -104,7 +112,11 @@ export function StorybookHeroStage({
     <>
       {variant === 'immersive' ? (
         <section className="pb-0.5 md:pb-0">
-          <div className="md:rounded-[12px] md:p-2 md:bg-[var(--bg-elevated)] md:border md:border-[var(--border-hairline)] md:shadow-sm">
+          <div
+            className={`md:rounded-[12px] md:p-2 md:bg-[var(--bg-elevated)] md:border md:border-[var(--border-hairline)] md:shadow-sm relative ${
+              isFestiveStage ? 'md:festive-stage-card' : ''
+            }`}
+          >
             <div className="relative w-full">
               {hasValidImage ? (
                 <button
@@ -112,7 +124,7 @@ export function StorybookHeroStage({
                   onClick={() => setIsZoomOpen(true)}
                   aria-label={`Chạm để xem toàn màn hình: ${alt}`}
                   style={{ backgroundColor: washBg || 'var(--bg-surface)' }}
-                  className="block relative w-full h-[126px] sm:h-[144px] md:h-auto md:aspect-[3/4] overflow-hidden select-none md:rounded-[8px] md:border md:border-[var(--border-hairline)] transition active:scale-[0.99]"
+                  className="block relative w-full h-[138px] sm:h-[154px] md:h-auto md:aspect-[3/4] overflow-hidden select-none md:rounded-[8px] md:border md:border-[var(--border-hairline)] transition active:scale-[0.99]"
                 >
                   <img
                     src={activeSrc}
@@ -122,6 +134,10 @@ export function StorybookHeroStage({
                     onError={handleImgError}
                     className={`w-full h-full object-cover ${objectPositionClass || focalPointClass(focalPoint)} block select-none`}
                   />
+                  {isFestiveStage && festive.snowEnabled && (
+                    <FestiveSnowfallOverlay variant="foyer" />
+                  )}
+                  {isFestiveStage && <FestiveShelfCardGarnish />}
                   <div
                     aria-hidden="true"
                     style={{
@@ -151,7 +167,11 @@ export function StorybookHeroStage({
                   hasValidImage ? '-mt-5' : 'mt-2.5'
                 } relative z-10 md:mt-0 md:px-1.5 md:pt-2.5 md:pb-1`}
               >
-                <div className="rounded-[10px] px-3 py-2 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-sm md:rounded-none md:p-0 md:bg-transparent md:border-0 md:shadow-none">
+                <div
+                  className={`rounded-[10px] px-3 py-2 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-sm md:rounded-none md:p-0 md:bg-transparent md:border-0 md:shadow-none ${
+                    isFestiveStage ? 'festive-noel-card md:bg-none md:border-0 md:shadow-none' : ''
+                  }`}
+                >
                   {children}
                 </div>
               </div>
@@ -215,7 +235,15 @@ export function StorybookHeroStage({
               className="absolute inset-x-0 top-0 h-[240px] pointer-events-none md:hidden"
             />
           )}
-          <div className="relative z-10 w-full rounded-[14px] md:rounded-[12px] px-4 pt-4 pb-3.5 md:p-2.5 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-[0_10px_28px_-12px_rgba(20,26,22,0.12)] md:shadow-sm overflow-hidden">
+          <div
+            className={`relative z-10 w-full rounded-[14px] md:rounded-[12px] px-4 pt-4 pb-3.5 md:p-2.5 bg-[var(--bg-elevated)] border border-[var(--border-hairline)] shadow-[0_10px_28px_-12px_rgba(20,26,22,0.12)] md:shadow-sm overflow-hidden ${
+              isFestiveStage ? 'festive-stage-card' : ''
+            }`}
+          >
+            {isFestiveStage && <FestiveStageCorners />}
+            {isFestiveStage && festive.snowEnabled && (
+              <FestiveSnowfallOverlay variant="foyer" />
+            )}
             {washBg && (
               <div
                 aria-hidden="true"

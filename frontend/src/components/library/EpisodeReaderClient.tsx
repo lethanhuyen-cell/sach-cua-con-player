@@ -20,6 +20,7 @@ import {
 } from '@/lib/presets';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
+import { FestiveReaderPeriodicMagic } from '@/components/ui/FestiveWinterTouches';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import {
   ChevronDownIcon,
@@ -957,6 +958,8 @@ export function EpisodeReaderClient({
           Chế độ xem trước quản trị (Bản nháp chưa công khai cho người nghe)
         </div>
       )}
+
+      <FestiveReaderPeriodicMagic />
 
       {/* 2–5. Open-Book Spread on >= 768px (when cover + story mode) or Centered Editorial Column */}
       <div

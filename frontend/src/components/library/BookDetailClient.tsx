@@ -29,6 +29,7 @@ import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 import { SiblingNavItem, SiblingPager, SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { FestiveSubpageRibbon } from '@/components/ui/FestiveWinterTouches';
 import { BookPlannedOutline, hasPlannedOutline } from '@/components/library/BookPlannedOutline';
 import { SemanticTitle, vnFlow } from '@/lib/vietnameseTypography';
 import {
@@ -502,8 +503,9 @@ export function BookDetailClient({ book }: { book: HydratedBook }) {
         }
       />
 
-      <div className="px-3.5 md:px-6 pt-3 md:pt-3.5">
+      <div className="px-3.5 md:px-6 pt-3.5 md:pt-4 space-y-2">
         <SmartBackBar fallbackHref={`/halls/${hall.slug}`} fallbackLabel={`Về ${hall.title}`} />
+        <FestiveSubpageRibbon compact />
       </div>
 
       <div className="md:grid md:grid-cols-[268px_1fr] lg:grid-cols-[288px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">

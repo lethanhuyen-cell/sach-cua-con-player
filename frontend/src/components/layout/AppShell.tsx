@@ -13,6 +13,12 @@ import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
 import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
 import { BackToTopButton, useTrackLibraryRoute } from '@/components/ui/EditorialPageNav';
 import {
+  FestiveSnowfallOverlay,
+  HollySprigOrnament,
+  NoelWreathBadge
+} from '@/components/ui/FestiveWinterTouches';
+import { useFestiveSeason } from '@/lib/seasonal';
+import {
   BasketIcon,
   BookmarkIcon,
   BookOpenIcon,
@@ -33,6 +39,7 @@ import {
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || '/';
   const router = useRouter();
+  const festive = useFestiveSeason();
   const {
     books,
     activeBook,
@@ -201,10 +208,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     ? 'w-full max-w-none'
     : 'max-w-[480px] md:max-w-[1040px]';
 
+  const isFestiveShell = festive.isActive && !isAdminRoute && !isEpisodeReaderRoute;
+
   return (
     <div
-      className={`min-h-[100dvh] flex flex-col ${shellWidthClass} mx-auto relative bg-[var(--bg-canvas)] text-[var(--text-primary)]`}
+      className={`min-h-[100dvh] flex flex-col ${shellWidthClass} mx-auto relative bg-[var(--bg-canvas)] text-[var(--text-primary)] ${
+        isFestiveShell && !isAtClosedGate ? 'festive-hearth-shell' : ''
+      }`}
     >
+      {isFestiveShell && !isAtClosedGate && festive.snowEnabled && (
+        <FestiveSnowfallOverlay variant="viewport" />
+      )}
       <main
         className={`flex-1 flex flex-col ${
           showMiniPlayer ? 'pb-[88px]' : isAtClosedGate ? 'pb-0' : 'pb-4'
@@ -214,6 +228,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {!isAdminRoute && !isEpisodeReaderRoute && !isAtClosedGate && (
           <footer className="px-4 md:px-6 pt-4 pb-5 flex flex-col items-center gap-2.5 text-center">
             <BackToTopButton />
+            {festive.isActive && (
+              <div
+                className="px-3.5 py-1 rounded-full festive-noel-card inline-flex items-center gap-1.5 text-[11.5px] font-editorial italic"
+                style={{ color: 'var(--accent-warm-text)', lineHeight: 1.48 }}
+              >
+                <NoelWreathBadge size={15} />
+                <span>{festive.colophonNote} · Đêm đọc sách ấm áp &amp; an lành</span>
+                <HollySprigOrnament size={14} surface="paper" />
+              </div>
+            )}
             <p
               className="text-[11px] inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1"
               style={{ color: 'var(--text-secondary)' }}
@@ -400,9 +424,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             color: 'var(--text-primary)',
             ...fullPlayerMotionStyle
           }}
-          className="fixed inset-0 z-50 overflow-y-auto overscroll-contain flex flex-col md:px-6 md:py-6"
+          className={`fixed inset-0 z-50 overflow-y-auto overscroll-contain flex flex-col md:px-6 md:py-6 ${
+            festive.isActive ? 'festive-hearth-shell' : ''
+          }`}
         >
-          <div className="w-full max-w-[480px] md:max-w-[840px] flex-1 md:flex-initial md:my-auto mx-auto px-5 md:px-9 pt-[max(10px,env(safe-area-inset-top))] pb-[max(24px,calc(env(safe-area-inset-bottom)+14px))] md:py-7 md:rounded-[16px] md:bg-[var(--bg-elevated)] md:border md:border-[var(--border-hairline)] md:shadow-[0_20px_48px_-16px_rgba(12,18,14,0.20)] flex flex-col justify-between md:justify-start md:gap-6">
+          {festive.isActive && festive.snowEnabled && (
+            <FestiveSnowfallOverlay variant="viewport" />
+          )}
+          <div
+            className={`w-full max-w-[480px] md:max-w-[840px] flex-1 md:flex-initial md:my-auto mx-auto px-5 md:px-9 pt-[max(10px,env(safe-area-inset-top))] pb-[max(24px,calc(env(safe-area-inset-bottom)+14px))] md:py-7 md:rounded-[16px] md:bg-[var(--bg-elevated)] md:border md:border-[var(--border-hairline)] md:shadow-[0_20px_48px_-16px_rgba(12,18,14,0.20)] flex flex-col justify-between md:justify-start md:gap-6 relative z-10 ${
+              festive.isActive ? 'md:festive-stage-card' : ''
+            }`}
+          >
             {/* Top bar + Pinned 5-Step Wayfinder (Swipe-down dismissable when unlocked) */}
             <div {...fullPlayerSwipeProps} className={isKidLocked ? '' : 'touch-none select-none'}>
               <div className="flex items-center justify-between">

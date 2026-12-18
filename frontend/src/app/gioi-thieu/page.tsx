@@ -4,6 +4,7 @@ import React, { useEffect, useId, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { FestiveSubpageRibbon } from '@/components/ui/FestiveWinterTouches';
 import {
   BasketIcon,
   BookOpenIcon,
@@ -605,8 +606,9 @@ export default function AboutDreamHillPage() {
         {/* Single Unbroken Literary Stream with Delicate Lim & Vacci Marginalia */}
         <article
           aria-labelledby="about-letter-title"
-          className="relative z-10 w-full max-w-[760px] mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-6"
+          className="relative z-10 w-full max-w-[760px] mx-auto px-3.5 sm:px-6 pt-7 sm:pt-12 pb-6"
         >
+          <FestiveSubpageRibbon compact className="mb-4" />
           <div
             ref={sheetReveal.ref}
             className={`broadside-sheet relative rounded-[12px] px-6 py-8 sm:px-16 sm:py-14 md:px-[74px] md:py-16 emag-reveal ${

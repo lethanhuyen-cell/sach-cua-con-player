@@ -36,6 +36,7 @@ import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { SiblingNavItem, SiblingPager, SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
+import { FestiveSubpageRibbon } from '@/components/ui/FestiveWinterTouches';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { SemanticTitle, vnFlow } from '@/lib/vietnameseTypography';
 import {
@@ -385,8 +386,9 @@ export function HallShelfClient({
         }
       />
 
-      <div className="px-4 md:px-6 pt-2.5 md:pt-3.5">
+      <div className="px-4 md:px-6 pt-3.5 md:pt-4 space-y-2">
         <SmartBackBar fallbackHref="/cabinets" fallbackLabel="Về Tủ sách" />
+        <FestiveSubpageRibbon compact />
       </div>
 
       <div className="md:grid md:grid-cols-[224px_1fr] lg:grid-cols-[248px_1fr] md:gap-7 md:px-6 md:pt-2 md:items-start">

@@ -7,6 +7,11 @@ import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
 import { BookCover } from '@/components/ui/BookCover';
 import { SmartBackBar } from '@/components/ui/EditorialPageNav';
 import {
+  FestiveSubpageRibbon,
+  NoelWreathBadge
+} from '@/components/ui/FestiveWinterTouches';
+import { useFestiveSeason } from '@/lib/seasonal';
+import {
   BasketIcon,
   BookmarkIcon,
   ChevronRightIcon,
@@ -40,6 +45,7 @@ export default function LibraryCabinetsPage() {
   } = useLibraryPlayer();
 
   const [activeFilter, setActiveFilter] = useState<CabinetFilterKey>('all');
+  const festive = useFestiveSeason();
 
   useEffect(() => {
     try {
@@ -215,8 +221,9 @@ export default function LibraryCabinetsPage() {
         }
       />
 
-      <div className="px-4 md:px-6 pt-3 md:pt-4">
-        <SmartBackBar fallbackHref="/" fallbackLabel="Về Sảnh" className="mb-1.5" />
+      <div className="px-4 md:px-6 pt-3.5 md:pt-4">
+        <SmartBackBar fallbackHref="/" fallbackLabel="Về Sảnh" className="mb-2" />
+        <FestiveSubpageRibbon className="mb-3" />
         {/* Đầu trang tối giản: Tiêu đề 1 dòng + 1 thanh lọc mảnh duy nhất */}
         <header
           style={{ borderBottom: '1px solid var(--border-hairline)' }}
@@ -224,10 +231,11 @@ export default function LibraryCabinetsPage() {
         >
           <div className="flex items-baseline justify-between md:justify-start gap-2.5">
             <h1
-              className="text-[22px] md:text-[26px] font-bold font-editorial tracking-tight"
+              className="text-[22px] md:text-[26px] font-bold font-editorial tracking-tight inline-flex items-center gap-2"
               style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
             >
-              Tủ sách
+              {festive.isActive && <NoelWreathBadge size={21} />}
+              <span>Tủ sách</span>
             </h1>
             <span
               className="text-xs tabular-nums"

@@ -6,6 +6,16 @@ import { ContinueSuggestion, useLibraryPlayer } from '@/context/LibraryPlayerCon
 import { BookCover } from '@/components/ui/BookCover';
 import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import {
+  FestiveShelfCardGarnish,
+  FestiveSnowfallOverlay,
+  HollySprigOrnament,
+  NoelTreeIllustration,
+  NoelWreathBadge,
+  SnowCrystalMotif,
+  WinterStarOrnament
+} from '@/components/ui/FestiveWinterTouches';
+import { useFestiveSeason } from '@/lib/seasonal';
 import { vnFlow } from '@/lib/vietnameseTypography';
 import {
   BasketIcon,
@@ -84,6 +94,7 @@ export default function HomeLibraryPage() {
   const [isHeroZoomOpen, setIsHeroZoomOpen] = useState(false);
   const [expandedHallSlugs, setExpandedHallSlugs] = useState<Record<string, boolean>>({});
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
+  const festive = useFestiveSeason();
   const heroZoomCloseRef = useRef<HTMLButtonElement | null>(null);
   const heroZoomOpenerRef = useRef<HTMLElement | null>(null);
 
@@ -229,7 +240,13 @@ export default function HomeLibraryPage() {
   // LỚP 1: CỔNG ĐỒI MƠ (Full-bleed 100vw × 100dvh, chữ & nút "Mời vào!" đè lên đáy tranh)
   // ============================================================================
   if (!hasPassedGate) {
-    const gateArtSrc = isNight ? '/images/home/doi-mo-night.jpg' : '/images/home/doi-mo-day.jpg';
+    const gateArtSrc = festive.isActive
+      ? isNight
+        ? festive.gateArt.night
+        : festive.gateArt.day
+      : isNight
+        ? '/images/home/doi-mo-night.jpg'
+        : '/images/home/doi-mo-day.jpg';
     return (
       <div
         className={`relative w-full h-[100dvh] max-h-[100dvh] overflow-hidden select-none bg-[#101612] transition-all duration-500 ${
@@ -279,6 +296,26 @@ export default function HomeLibraryPage() {
           )}
         </button>
 
+        {festive.isActive && (
+          <button
+            type="button"
+            onClick={festive.toggleSnow}
+            aria-pressed={festive.snowEnabled}
+            aria-label={festive.snowEnabled ? 'Tắt hiệu ứng tuyết rơi' : 'Bật hiệu ứng tuyết rơi'}
+            style={{
+              backgroundColor: 'rgba(18, 24, 20, 0.56)',
+              border: '1px solid rgba(242, 210, 139, 0.38)',
+              color: festive.snowEnabled ? '#F7DF9C' : 'rgba(248, 245, 238, 0.65)'
+            }}
+            className="h-9 md:h-10 px-3 rounded-full backdrop-blur-md inline-flex items-center gap-1.5 text-xs font-medium absolute top-[max(14px,env(safe-area-inset-top))] left-4 md:top-5 md:left-6 z-20 shadow-sm transition hover:scale-105"
+          >
+            <SnowCrystalMotif size={13} />
+            <span>{festive.snowEnabled ? 'Tuyết rơi' : 'Tuyết: Tắt'}</span>
+          </button>
+        )}
+
+        {festive.isActive && festive.snowEnabled && <FestiveSnowfallOverlay variant="gate" />}
+
         {isNight && (
           <>
             <div
@@ -302,6 +339,27 @@ export default function HomeLibraryPage() {
           }}
           className="absolute inset-x-0 bottom-0 pt-16 md:pt-20 pb-[max(24px,calc(env(safe-area-inset-bottom)+16px))] md:pb-9 px-6 flex flex-col items-center text-center z-10"
         >
+          {festive.isActive && (
+            <div
+              style={{
+                background:
+                  'linear-gradient(135deg, rgba(132, 38, 30, 0.72) 0%, rgba(22, 38, 28, 0.82) 55%, rgba(110, 78, 30, 0.72) 100%)',
+                border: '1px solid rgba(244, 212, 138, 0.55)',
+                color: '#FCF3DF'
+              }}
+              className="mb-2.5 px-3.5 py-1.5 rounded-full backdrop-blur-md inline-flex items-center gap-2 shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
+            >
+              <NoelWreathBadge size={17} />
+              <span
+                className="text-[12px] sm:text-[13px] font-editorial italic font-medium tracking-wide"
+                style={{ lineHeight: 1.48 }}
+              >
+                {festive.gateBadgeText}
+              </span>
+              <HollySprigOrnament size={15} surface="gate" />
+            </div>
+          )}
+
           <h1 className="text-[24px] sm:text-[28px] md:text-[34px] font-bold font-editorial text-[#F8F5EE] leading-snug tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
             Thư viện Đồi Mơ
           </h1>
@@ -352,7 +410,13 @@ export default function HomeLibraryPage() {
   // ============================================================================
   // LỚP 2: KHÔNG GIAN CHUNG (Ấn Bản Giấy Cotton + Nghe tiếp 1 chạm)
   // ============================================================================
-  const foyerArtSrc = isNight ? FOYER_HERO_ART.night : FOYER_HERO_ART.day;
+  const foyerArtSrc = festive.isActive
+    ? isNight
+      ? festive.foyerArt.night
+      : festive.foyerArt.day
+    : isNight
+      ? FOYER_HERO_ART.night
+      : FOYER_HERO_ART.day;
   const foyerWashBg = isNight ? BOOK_PRESETS.moss.nightWash : BOOK_PRESETS.moss.dayWash;
   const totalPublishedEpisodes = visibleBooks.reduce((sum, b) => sum + b.episodes.length, 0);
 
@@ -459,25 +523,46 @@ export default function HomeLibraryPage() {
       />
 
       {/* Scenic Hero Stage + Centered "Không gian chung" + Minimalist 1-Line Collapsible Resume */}
-      <section aria-label="Không gian chung" className="md:px-6 md:pt-3.5">
+      <section
+        aria-label="Không gian chung"
+        className={festive.isActive ? 'md:px-6 md:pt-5' : 'md:px-6 md:pt-3.5'}
+      >
         <button
           type="button"
           onClick={() => setIsHeroZoomOpen(true)}
           aria-label="Chạm để xem toàn màn hình tranh Không gian chung"
-          style={{ backgroundColor: foyerWashBg }}
-          className="block relative w-full h-[136px] sm:h-[156px] md:h-[180px] lg:h-[196px] md:rounded-[12px] md:border md:border-[var(--border-hairline)] overflow-hidden select-none transition active:scale-[0.995]"
+          style={{
+            backgroundColor: foyerWashBg,
+            boxShadow: festive.isActive
+              ? '0 12px 30px -12px rgba(140, 88, 32, 0.28)'
+              : undefined
+          }}
+          className={`block relative w-full ${
+            festive.isActive
+              ? 'h-[192px] sm:h-[224px] md:h-[268px] lg:h-[296px]'
+              : 'h-[136px] sm:h-[156px] md:h-[180px] lg:h-[196px]'
+          } md:rounded-[12px] md:border ${
+            festive.isActive
+              ? 'md:border-[rgba(202,154,78,0.48)]'
+              : 'md:border-[var(--border-hairline)]'
+          } overflow-hidden select-none transition active:scale-[0.995]`}
         >
           <img
             src={foyerArtSrc}
             alt="Không gian chung Thư viện Đồi Mơ"
             fetchPriority="high"
             decoding="async"
-            className="w-full h-full object-cover object-center block select-none"
+            className={`w-full h-full object-cover ${
+              festive.isActive ? 'object-[50%_47%]' : 'object-center'
+            } block select-none`}
           />
+          {festive.isActive && festive.snowEnabled && <FestiveSnowfallOverlay variant="foyer" />}
           <div
             aria-hidden="true"
             style={{
-              background: 'linear-gradient(180deg, rgba(0,0,0,0) 40%, var(--bg-canvas) 100%)'
+              background: festive.isActive
+                ? 'linear-gradient(180deg, rgba(0,0,0,0) 56%, var(--bg-canvas) 100%)'
+                : 'linear-gradient(180deg, rgba(0,0,0,0) 40%, var(--bg-canvas) 100%)'
             }}
             className="absolute inset-0 pointer-events-none"
           />
@@ -496,6 +581,67 @@ export default function HomeLibraryPage() {
               : `${visibleBooks.length}/${books.length} bộ sách`}{' '}
             · {THEMATIC_HALLS.length} kệ sách · {totalPublishedEpisodes} tập
           </p>
+
+          {/* THIỆP CHÀO MÙA GIÁNG SINH & NĂM MỚI ẤM ÁP (Cây thông Noel thắp đèn + Lời chúc + Công tắc Tuyết rơi) */}
+          {festive.isActive && (
+            <div className="mt-2.5 w-full max-w-[600px] festive-noel-card rounded-[13px] px-3 sm:px-4 py-2.5 flex items-center gap-2.5 sm:gap-3.5 text-left relative overflow-hidden">
+              {/* Soft snow-frost highlight along upper card rim */}
+              <span
+                aria-hidden="true"
+                style={{
+                  background:
+                    'linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.65) 50%, transparent 100%)'
+                }}
+                className="absolute inset-x-6 top-0 h-[1.5px] pointer-events-none"
+              />
+
+              <NoelTreeIllustration size={44} />
+
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-1.5">
+                  <span
+                    className="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-[0.05em] truncate"
+                    style={{ color: 'var(--accent-berry)', lineHeight: 1.45 }}
+                  >
+                    {festive.eyebrowText}
+                  </span>
+                  <WinterStarOrnament size={12} surface="paper" />
+                </div>
+                <p
+                  className="text-[13px] sm:text-[14px] font-bold font-editorial"
+                  style={{ color: 'var(--text-primary)', lineHeight: 1.45 }}
+                >
+                  {festive.foyerHeadline}
+                </p>
+                <p
+                  className="text-[11.5px] hidden sm:block truncate mt-0.5"
+                  style={{ color: 'var(--text-secondary)', lineHeight: 1.46 }}
+                >
+                  {festive.foyerSubline}
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onClick={festive.toggleSnow}
+                aria-pressed={festive.snowEnabled}
+                aria-label={festive.snowEnabled ? 'Tắt tuyết rơi' : 'Bật tuyết rơi'}
+                style={{
+                  backgroundColor: festive.snowEnabled
+                    ? 'var(--accent-primary)'
+                    : 'var(--bg-surface)',
+                  color: festive.snowEnabled
+                    ? 'var(--accent-primary-fg)'
+                    : 'var(--text-secondary)',
+                  border: '1px solid var(--border-hairline)'
+                }}
+                className="h-8 px-2.5 rounded-full text-[11px] font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer transition hover:opacity-90 active:scale-[0.97]"
+              >
+                <SnowCrystalMotif size={12} />
+                <span>{festive.snowEnabled ? 'Tuyết' : 'Tắt'}</span>
+              </button>
+            </div>
+          )}
 
           {/* Thanh lọc chiều sâu tiếp nhận (Tất cả · Khởi mở 8–11 · Suy tưởng 12–18) */}
           <div
@@ -718,7 +864,8 @@ export default function HomeLibraryPage() {
         <section aria-label="Các kệ sách">
           <div className="flex items-end justify-between gap-2 mb-2.5">
             <div className="min-w-0">
-              <Link href="/cabinets" className="inline-block hover:underline">
+              <Link href="/cabinets" className="inline-flex items-center gap-1.5 hover:underline">
+                {festive.isActive && <NoelWreathBadge size={17} />}
                 <h2 className="text-[16px] md:text-[17.5px] font-bold font-editorial">
                   Các kệ sách
                 </h2>
@@ -780,6 +927,7 @@ export default function HomeLibraryPage() {
                         className="w-full h-full object-cover object-[50%_56%] block select-none transition duration-500 group-hover:scale-[1.03]"
                       />
                     </picture>
+                    {festive.isActive && <FestiveShelfCardGarnish />}
                   </Link>
 
                   <div className="px-2.5 sm:px-3 py-2.5 flex flex-col">
@@ -843,8 +991,9 @@ export default function HomeLibraryPage() {
           <section aria-label="Có thể bạn sẽ thích" className="min-w-0 space-y-3">
             <div className="flex items-end justify-between gap-2">
               <div className="min-w-0">
-                <h2 className="text-[17px] md:text-[18px] font-bold font-editorial">
-                  Có thể bạn sẽ thích
+                <h2 className="text-[17px] md:text-[18px] font-bold font-editorial inline-flex items-center gap-1.5">
+                  {festive.isActive && <WinterStarOrnament size={15} surface="paper" />}
+                  <span>Có thể bạn sẽ thích</span>
                 </h2>
                 <p
                   suppressHydrationWarning
@@ -972,8 +1121,9 @@ export default function HomeLibraryPage() {
               </p>
 
               <div className="flex items-baseline justify-between gap-2">
-                <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42]">
-                  Sách Đồi Mơ
+                <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42] inline-flex items-center gap-1.5">
+                  {festive.isActive && <HollySprigOrnament size={16} surface="paper" />}
+                  <span>Sách Đồi Mơ</span>
                 </h2>
                 <span
                   className="text-xs tabular-nums shrink-0"
@@ -1072,8 +1222,9 @@ export default function HomeLibraryPage() {
             </p>
 
             <div className="flex items-baseline justify-between gap-2">
-              <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42]">
-                Đồi Mơ Giới thiệu
+              <h2 className="text-[17px] md:text-[19px] font-bold font-editorial leading-[1.42] inline-flex items-center gap-1.5">
+                {festive.isActive && <HollySprigOrnament size={16} surface="paper" />}
+                <span>Đồi Mơ Giới thiệu</span>
               </h2>
               {totalCuratedCount > 0 && (
                 <span

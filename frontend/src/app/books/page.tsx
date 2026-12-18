@@ -6,7 +6,12 @@ import { useLibraryPlayer } from '@/context/LibraryPlayerContext';
 import { BookCover } from '@/components/ui/BookCover';
 import { SmartBackBar } from '@/components/ui/EditorialPageNav';
 import { StorybookHeroStage } from '@/components/ui/StorybookHeroStage';
+import {
+  FestiveSubpageRibbon,
+  NoelWreathBadge
+} from '@/components/ui/FestiveWinterTouches';
 import { LibraryMasthead } from '@/components/layout/LibraryMasthead';
+import { useFestiveSeason } from '@/lib/seasonal';
 import { vnFlow } from '@/lib/vietnameseTypography';
 import {
   BasketIcon,
@@ -71,6 +76,7 @@ export default function BooksShelfPage() {
   const [audienceFilter, setAudienceFilter] = useState<AudienceFilterKey>('ALL');
   const [audioOnly, setAudioOnly] = useState(false);
   const [showPlannedSection, setShowPlannedSection] = useState(true);
+  const festive = useFestiveSeason();
 
   useEffect(() => {
     try {
@@ -245,20 +251,33 @@ export default function BooksShelfPage() {
         }
       />
 
-      <div className="px-3.5 md:px-6 pt-2.5 md:pt-3.5">
+      <div className="px-3.5 md:px-6 pt-3.5 md:pt-4 space-y-2">
         <SmartBackBar fallbackHref="/cabinets" fallbackLabel="Về Tủ sách" />
+        <FestiveSubpageRibbon compact />
       </div>
 
       <div className="md:grid md:grid-cols-[212px_1fr] lg:grid-cols-[232px_1fr] md:gap-6 md:px-6 md:pt-2 md:items-start">
         <div className="md:sticky md:top-[68px]">
           <StorybookHeroStage
-            src={isNight ? FOYER_HERO_ART.night : FOYER_HERO_ART.day}
+            src={
+              festive.isActive
+                ? isNight
+                  ? festive.foyerArt.night
+                  : festive.foyerArt.day
+                : isNight
+                  ? FOYER_HERO_ART.night
+                  : FOYER_HERO_ART.day
+            }
             alt="Danh mục toàn bộ sách Thư viện Đồi Mơ"
+            objectPositionClass={festive.isActive ? 'object-[50%_47%]' : undefined}
             washBg={washBg}
             variant="immersive"
           >
             <div className="flex items-baseline justify-between gap-2">
-              <h1 className="text-[17px] font-bold font-editorial leading-snug">Tất cả bộ sách</h1>
+              <h1 className="text-[17px] font-bold font-editorial leading-snug inline-flex items-center gap-1.5">
+                {festive.isActive && <NoelWreathBadge size={16} />}
+                <span>Tất cả bộ sách</span>
+              </h1>
               <span className="text-[11.5px] tabular-nums" style={{ color: 'var(--text-secondary)' }}>
                 {books.length} bộ
               </span>
