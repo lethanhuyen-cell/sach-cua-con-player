@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:16.607Z",
+  "exportedAt": "2026-12-18T07:59:23.320Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12075,7 +12075,7 @@
       "bookId": "bfc47b99-2532-5b07-b8c5-cc1083b40d3a",
       "partId": "nhung-chiec-cau-giua-chung-ta-part-01",
       "episodeCode": "01",
-      "title": "Điều Gì Làm Nên Một Tình Bạn Khiến Ta Thấy Nhẹ Nhõm Khi Ở Cạnh Nhau?",
+      "title": "Tình Bạn Khiến Ta Nhẹ Nhõm Khi Cạnh Nhau",
       "summary": "Sự tin cậy, tôn trọng khác biệt và niềm vui không cần đóng vai người khác",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12086,7 +12086,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T14:49:45.964Z",
       "createdAt": "2026-12-15T14:49:45.964Z",
-      "updatedAt": "2026-12-18T01:54:31.026Z",
+      "updatedAt": "2026-12-18T07:59:23.302Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14788,30 +14788,6 @@
       "updatedAt": "2026-12-17T14:40:17.787Z"
     },
     {
-      "id": "ebf89d68-36e6-4a0a-ac61-d24a4f6a792d",
-      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 890,
-      "fileSizeBytes": 8231585,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T01:54:31.026Z"
-    },
-    {
-      "id": "d7d60e13-8f5f-4a89-9ab7-e93b385db8e0",
-      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 895,
-      "fileSizeBytes": 7578756,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T01:54:31.026Z"
-    },
-    {
       "id": "77a468d0-ee1e-4207-84c2-0b52a71bc116",
       "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:16.586Z"
+    },
+    {
+      "id": "ebf89d68-36e6-4a0a-ac61-d24a4f6a792d",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 890,
+      "fileSizeBytes": 8231585,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:23.302Z"
+    },
+    {
+      "id": "d7d60e13-8f5f-4a89-9ab7-e93b385db8e0",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7578756,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:59:23.302Z"
     }
   ],
   "illustrations": [
@@ -18037,7 +18037,7 @@
       "tokenHash": "5bfa7c0722e9b8b178cf5d3b8502a9ebd30edece64239fdcf5cfdc52f0c3c0e7",
       "tokenPreview": "dms_nhung-ch...6979",
       "createdAt": "2026-12-07T08:07:23.216Z",
-      "lastUsedAt": "2026-12-18T01:54:30.948Z"
+      "lastUsedAt": "2026-12-18T07:59:23.219Z"
     },
     {
       "id": "0384565a-56e0-49c5-8e15-d6bb127f00ce",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "7335e216-d785-49ef-aaaf-81dd60863b57",
+      "timestamp": "2026-12-18T07:59:23.302Z",
+      "source": "cli",
+      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
+      "episodeCode": "01",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "title": "Tình Bạn Khiến Ta Nhẹ Nhõm Khi Cạnh Nhau",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "7db8af9a-3db2-47a0-b0e5-7af423d27462",
       "timestamp": "2026-12-18T07:59:16.586Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "0fdd22aa-26f2-43d4-acfc-813f8aa6bacf",
@@ -18894,21 +18907,6 @@
       "episodeCode": "31",
       "episodeId": "7c592f5f-2dbc-48ac-859b-ee75bf11c564",
       "title": "Ánh củi hồng và kẻ lạ co dưới gầm hiên · Cháo gà gừng ấm bụng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "f6fce68e-8e7f-48a4-affd-7fe3b95a6db5",
-      "timestamp": "2026-12-16T07:01:37.401Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "30",
-      "episodeId": "846f3ffe-e63c-4bb5-8ee6-06de5ebbd349",
-      "title": "Tiếng khách đẩy cửa quay lại quán cũ · Thịt thăn áp chảo sốt kem nấm",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
