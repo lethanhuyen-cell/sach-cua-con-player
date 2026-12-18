@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:05.711Z",
+  "exportedAt": "2026-12-18T08:01:11.370Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12709,7 +12709,7 @@
       "bookId": "0cd1dccf-028a-5f67-ac32-086b17071d4b",
       "partId": "nhung-huyen-thoai-thuo-binh-minh-part-01",
       "episodeCode": "01",
-      "title": "Thần Trụ Trời, Sơn Tinh – Thủy Tinh & Ký Ức Trị Thủy Muôn Đời Của Cư Dân Lúa Nước",
+      "title": "Thần Trụ Trời Và Ký Ức Trị Thủy Xưa",
       "summary": "Cách tổ tiên người Việt gửi gắm quy luật gió mùa lũ lụt vào hình tượng thần thoại",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12720,7 +12720,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T17:19:58.506Z",
       "createdAt": "2026-12-15T17:19:58.506Z",
-      "updatedAt": "2026-12-15T17:19:58.506Z",
+      "updatedAt": "2026-12-18T08:01:11.352Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "af6a5772-ce8c-4fb4-aa47-be2f6897249f",
-      "episodeId": "c975ea66-3e69-4272-814f-1f06807aaed1",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-huyen-thoai-thuo-binh-minh/01_TTST_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 902,
-      "fileSizeBytes": 7554485,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T17:19:58.506Z"
-    },
-    {
       "id": "d8bae065-8aa9-4b8a-a838-d06b26c070e4",
       "episodeId": "ep-thd-00",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:01:05.692Z"
+    },
+    {
+      "id": "af6a5772-ce8c-4fb4-aa47-be2f6897249f",
+      "episodeId": "c975ea66-3e69-4272-814f-1f06807aaed1",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-huyen-thoai-thuo-binh-minh/01_TTST_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 902,
+      "fileSizeBytes": 7554485,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:11.352Z"
     }
   ],
   "illustrations": [
@@ -18118,7 +18118,7 @@
       "tokenHash": "3e4ae5575336d986b3282b2594970cc5bc0257bed44e4481dcd8324666fd9610",
       "tokenPreview": "dms_nhung-hu...32bd",
       "createdAt": "2026-12-07T08:07:24.213Z",
-      "lastUsedAt": "2026-12-15T17:19:58.446Z"
+      "lastUsedAt": "2026-12-18T08:01:11.286Z"
     },
     {
       "id": "ed7c8217-c0ca-4fa4-ab47-299b4f7c6889",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "be62576f-7283-4fad-8c45-0284f5c4af0d",
+      "timestamp": "2026-12-18T08:01:11.352Z",
+      "source": "cli",
+      "bookSlug": "nhung-huyen-thoai-thuo-binh-minh",
+      "episodeCode": "01",
+      "episodeId": "c975ea66-3e69-4272-814f-1f06807aaed1",
+      "title": "Thần Trụ Trời Và Ký Ức Trị Thủy Xưa",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "d20c0786-5c6a-4d63-8d80-dc4aa7d55461",
       "timestamp": "2026-12-18T08:01:05.692Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Hội Tóc Đỏ (Phần 1) — Tờ Quảng Cáo Lạ",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "839131fc-034e-4c98-9b42-f75c73641fe5",
@@ -18868,22 +18881,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "03f67aa4-a9ee-4a21-bc0f-931756a6a52a",
-      "timestamp": "2026-12-17T14:08:26.419Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "00",
-      "episodeId": "ep-thd-00",
-      "title": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
