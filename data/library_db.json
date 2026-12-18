@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:03.243Z",
+  "exportedAt": "2026-12-18T08:04:09.144Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9488,7 +9488,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "21",
-      "title": "Ánh đèn trực đêm trên ngọn hải đăng · Miến gà nấm hương măng khô",
+      "title": "Ánh đèn đêm hải đăng · Miến gà măng nấm",
       "summary": "Sang ngày thứ ba cơn bão mùa đông khóa chặt cửa vịnh, mưa đã ngớt thành từng đợt bụi nước lạnh buốt nhưng gió bấc vẫn thổi hun hút qua các bậc thang đá cuội dẫn lên Con Dốc Đá.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/21/cover.jpg",
@@ -9499,7 +9499,7 @@
       "status": "published",
       "publishedAt": "2026-11-25T14:00:00.000Z",
       "createdAt": "2026-11-25T14:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:52.193Z",
+      "updatedAt": "2026-12-18T08:04:09.126Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:04:03.151Z"
+      "lastUsedAt": "2026-12-18T08:04:09.057Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "a5f76119-8402-4612-a3cb-51eca9e7284f",
+      "timestamp": "2026-12-18T08:04:09.126Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "21",
+      "episodeId": "ep-thd-21",
+      "title": "Ánh đèn đêm hải đăng · Miến gà măng nấm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "7ebcdedc-d7f0-463a-8f21-f8d9cd32b23f",
       "timestamp": "2026-12-18T08:04:03.225Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "1ef8f66a-7577-4f89-b8ff-56d1a93895d6",
@@ -18958,21 +18973,6 @@
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "c7897dbe-71ea-42cf-bb3c-8ec4d0c11929",
-      "timestamp": "2026-12-18T07:58:45.954Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "05",
-      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
-      "title": "Trống Đồng Đông Sơn Và Khuôn Sáp Mất",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
       "cloudSynced": true
     }
   ]
