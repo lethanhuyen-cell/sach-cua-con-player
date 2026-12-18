@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:41:52.598Z",
+  "exportedAt": "2026-12-18T02:55:36.709Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11531,7 +11531,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:50:03.028Z",
       "createdAt": "2026-12-09T17:50:03.028Z",
-      "updatedAt": "2026-12-09T17:50:03.028Z",
+      "updatedAt": "2026-12-18T02:55:36.678Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14416,18 +14416,6 @@
       "updatedAt": "2026-12-09T17:40:28.870Z"
     },
     {
-      "id": "2d2d9c51-560c-4400-8476-5570423fe09c",
-      "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/mua-cay-thay-la-moi/01_MCTL_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 849,
-      "fileSizeBytes": 7743547,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:50:03.028Z"
-    },
-    {
       "id": "a103d8e7-b0b7-44a8-8933-b19f73795e5f",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15230,6 +15218,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:41:52.572Z"
+    },
+    {
+      "id": "2d2d9c51-560c-4400-8476-5570423fe09c",
+      "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/01_MCTL_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 849,
+      "fileSizeBytes": 7743547,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:55:36.678Z"
+    },
+    {
+      "id": "53d37483-9d70-4021-9abd-ef7d7603d182",
+      "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/01_MCTL_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 859,
+      "fileSizeBytes": 7172160,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:55:36.678Z"
     }
   ],
   "illustrations": [
@@ -17875,7 +17887,7 @@
       "tokenHash": "317bf58090921b3968147b9dcde10be05d5156fd3d714600c9f4813fcbec99fa",
       "tokenPreview": "dms_mua-cay-...1d35",
       "createdAt": "2026-12-04T17:04:10.127Z",
-      "lastUsedAt": "2026-12-17T14:06:41.784Z"
+      "lastUsedAt": "2026-12-18T02:55:36.604Z"
     },
     {
       "id": "f8ec7607-3bef-411f-b5ae-a51737403c82",
@@ -18186,6 +18198,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "5920fc22-fbda-4cbd-beef-4b4fce3a8e04",
+      "timestamp": "2026-12-18T02:55:36.678Z",
+      "source": "cli",
+      "bookSlug": "mua-cay-thay-la-moi",
+      "episodeCode": "01",
+      "episodeId": "c57d3f2e-f797-4120-af30-0869eeba6002",
+      "title": "Những người đưa thư tí hon mang tên hormone",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "1bca6482-9274-4c7e-9bb0-62dd49923cd6",
       "timestamp": "2026-12-18T02:41:52.572Z",
       "source": "cli",
@@ -18195,7 +18219,8 @@
       "title": "Sáu thanh điệu như sáu nốt nhạc làm nên hơi thở tiếng Việt",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "03a44da6-c869-424a-829e-773526b0dbf1",
@@ -18885,21 +18910,6 @@
       "episodeCode": "62",
       "episodeId": "a2a7c15a-dddb-4819-b7be-86d860513973",
       "title": "Khoanh bí xanh trong giữa ngày nắng gắt · Canh bí đao nhồi thịt hầm thanh nhiệt",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "7a416b26-cdd8-48a2-80fe-5c043e4c6472",
-      "timestamp": "2026-12-16T02:27:20.416Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "59",
-      "episodeId": "bf4f3e8b-7dc9-4b34-9106-fab9509b32df",
-      "title": "Làn gió mát thổi qua buổi trưa oi ả · Bún thịt nướng sả mật ong và rau sống",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
