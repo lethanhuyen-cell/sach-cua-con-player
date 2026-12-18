@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:58.474Z",
+  "exportedAt": "2026-12-18T07:59:04.655Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11490,7 +11490,7 @@
       "bookId": "c3a9067c-3a7c-4338-b067-d9ee4e2b296d",
       "partId": "355f1b32-70f4-4ab9-9403-5b553eb607f6",
       "episodeCode": "01",
-      "title": "Đường đi thật sự của một tin nhắn xuyên đại dương",
+      "title": "Đường Đi Thật Của Tin Nhắn Xuyên Biển",
       "summary": "Cáp quang đáy biển, trung tâm dữ liệu và vật lý đằng sau \"đám mây\"",
       "categoryTag": "Cuốn 1",
       "coverUrl": "",
@@ -11501,7 +11501,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:40:28.870Z",
       "createdAt": "2026-12-09T17:40:28.870Z",
-      "updatedAt": "2026-12-09T17:40:28.870Z",
+      "updatedAt": "2026-12-18T07:59:04.636Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "III",
@@ -14368,18 +14368,6 @@
       "updatedAt": "2026-12-09T17:08:14.573Z"
     },
     {
-      "id": "8d77bb23-7aa8-43a4-b080-b486c373eb7d",
-      "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/chiec-la-ban-giua-rung-thong-tin/01_LBTT_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 919,
-      "fileSizeBytes": 7742673,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:40:28.870Z"
-    },
-    {
       "id": "a103d8e7-b0b7-44a8-8933-b19f73795e5f",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:58:58.456Z"
+    },
+    {
+      "id": "8d77bb23-7aa8-43a4-b080-b486c373eb7d",
+      "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/chiec-la-ban-giua-rung-thong-tin/01_LBTT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 919,
+      "fileSizeBytes": 7742673,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:04.636Z"
     }
   ],
   "illustrations": [
@@ -17902,7 +17902,7 @@
       "tokenHash": "609009724038734e95b5b8f20751b63a670369cb88b8d35c88346d8df46d5662",
       "tokenPreview": "dms_chiec-la...78c9",
       "createdAt": "2026-12-04T17:04:10.106Z",
-      "lastUsedAt": "2026-12-09T17:40:28.822Z"
+      "lastUsedAt": "2026-12-18T07:59:04.570Z"
     },
     {
       "id": "532b18f4-8f60-448b-ace8-73178882b170",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "f50a2a3a-550d-4be8-99a3-9e9aeee5d5f0",
+      "timestamp": "2026-12-18T07:59:04.636Z",
+      "source": "cli",
+      "bookSlug": "chiec-la-ban-giua-rung-thong-tin",
+      "episodeCode": "01",
+      "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
+      "title": "Đường Đi Thật Của Tin Nhắn Xuyên Biển",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "01303bc8-8b4f-4b39-8e88-259e0a40f572",
       "timestamp": "2026-12-18T07:58:58.456Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Sợi Tơ Tằm Và Trạm Nghỉ Giữa Sa Mạc",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "224cebf0-0499-425f-8c29-92647bca793d",
@@ -18900,21 +18913,6 @@
       "episodeCode": "24",
       "episodeId": "896702f9-cc50-42b5-9d7b-9dfbf37439e2",
       "title": "Đêm canh kho bột của hai con mèo bến cảng · Bánh mì bơ tỏi bỏ lò",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "63ef83b6-7036-4745-8e47-d22f4ecf1f3a",
-      "timestamp": "2026-12-16T07:01:07.875Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "23",
-      "episodeId": "598ee82a-3476-453b-821e-0f7a705a2018",
-      "title": "Lần đầu tiên ba đôi tay đứng chung một bếp · Súp gà nấm ngô ngọt",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
