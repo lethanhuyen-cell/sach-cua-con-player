@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:29:15.580Z",
+  "exportedAt": "2026-12-18T07:33:08.567Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -13727,7 +13727,7 @@
       "bookId": "bfc0f544-cb4e-5947-b800-bb967fbea676",
       "partId": "muoi-hai-chom-sao-va-con-giap-ke-chuyen-part-01",
       "episodeCode": "02",
-      "title": "Chòm Sao Bạch Dương — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
+      "title": "Bạch Dương — Cừu Lông Vàng Và Điểm Xuân Phân",
       "summary": "Vì sao ba ngôi sao khiêm nhường của Bạch Dương đứng đầu vòng Hoàng đạo suốt hai thiên niên kỷ, truyền thuyết chú cừu lông vàng và góc nhìn khoa học về nét tính cách tiên phong",
       "categoryTag": "Phần 1",
       "coverUrl": "/images/episodes/muoi-hai-chom-sao-va-con-giap-ke-chuyen/02/cover.jpg",
@@ -13738,7 +13738,7 @@
       "status": "published",
       "publishedAt": "2026-12-17T13:50:18.519Z",
       "createdAt": "2026-12-17T13:50:18.519Z",
-      "updatedAt": "2026-12-18T07:29:15.540Z",
+      "updatedAt": "2026-12-18T07:33:08.548Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VIII",
@@ -15244,7 +15244,7 @@
       "updatedAt": "2026-12-18T03:11:51.547Z"
     },
     {
-      "id": "ff146bfd-9f3e-4f57-ae4e-b73c45826120",
+      "id": "00c3f25f-d645-4c8a-ad06-529a577739f9",
       "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "voiceProfileId": "vp-female-my-duyen",
       "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/02_CSCG_02_My_Duyen_48kHz.mp3",
@@ -15253,10 +15253,10 @@
       "mimeType": "audio/mpeg",
       "isDefault": true,
       "sortOrder": 0,
-      "updatedAt": "2026-12-18T07:29:15.540Z"
+      "updatedAt": "2026-12-18T07:33:08.548Z"
     },
     {
-      "id": "16315aaf-b2bb-44cc-a91c-4e6ac689152d",
+      "id": "846ae9d9-3753-437a-bbd6-270b6902f031",
       "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
       "voiceProfileId": "vp-male-tam-duc",
       "audioUrl": "/audio/muoi-hai-chom-sao-va-con-giap-ke-chuyen/02_CSCG_02_Thien_Tam_Duc_48kHz.mp3",
@@ -15265,7 +15265,7 @@
       "mimeType": "audio/mpeg",
       "isDefault": false,
       "sortOrder": 1,
-      "updatedAt": "2026-12-18T07:29:15.540Z"
+      "updatedAt": "2026-12-18T07:33:08.548Z"
     }
   ],
   "illustrations": [
@@ -18154,7 +18154,7 @@
       "tokenHash": "41c929c3a27854f955281e44af253434760f20a8de3970a2437f6074943b1ee2",
       "tokenPreview": "dms_muoi-hai...5808",
       "createdAt": "2026-12-07T08:07:24.872Z",
-      "lastUsedAt": "2026-12-18T07:29:15.420Z"
+      "lastUsedAt": "2026-12-18T07:33:08.441Z"
     },
     {
       "id": "65974404-6be5-42d5-bed0-11078b0362e2",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "3c22042c-9595-4a25-a160-da4c43e8396a",
+      "timestamp": "2026-12-18T07:33:08.548Z",
+      "source": "cli",
+      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
+      "episodeCode": "02",
+      "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
+      "title": "Bạch Dương — Cừu Lông Vàng Và Điểm Xuân Phân",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "164bc27c-e4d0-4377-beee-7a66a25b85f0",
       "timestamp": "2026-12-18T07:29:15.540Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Chòm Sao Bạch Dương — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ca292ef8-30ef-4498-bf5d-f1b11ecd1cce",
@@ -18913,21 +18926,6 @@
       "episodeCode": "66",
       "episodeId": "73ee94fc-ba7a-4ba0-8190-fc4cc1ea63af",
       "title": "Chuyến đi khảo sát ngoài bờ đê chắn sóng · Bánh trứng khoai tây áp chảo Tortilla",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "9263bdf8-afbf-40fc-a527-8b12e40f3394",
-      "timestamp": "2026-12-16T02:27:54.861Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "65",
-      "episodeId": "72bcf519-aef0-4246-be7a-caa554583487",
-      "title": "Nhịp chổi trúc xanh bên những lá cờ ngày hội · Trà sữa Matcha trân châu đường nâu",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
