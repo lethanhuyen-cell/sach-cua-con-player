@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T14:23:11.497Z",
+  "exportedAt": "2026-12-18T14:29:05.871Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -19156,5 +19156,10 @@
       "warnings": [],
       "cloudSynced": true
     }
-  ]
+  ],
+  "publishSettings": {
+    "ingestPublishMode": "auto_publish",
+    "autoCloudSync": false,
+    "updatedAt": "2026-12-18T14:29:05.857Z"
+  }
 }
