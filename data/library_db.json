@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T12:56:16.483Z",
+  "exportedAt": "2026-12-18T12:56:32.283Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1826,7 +1826,7 @@
       "ageRange": "4–10 tuổi",
       "genreTag": "Thiên nhiên kỳ thú",
       "rightsConfirmed": true,
-      "coverUrl": "",
+      "coverUrl": "/images/books/chuyen-vuon-que-cua-beatrix-potter-cover.jpg",
       "coverFocalPoint": "center",
       "themePreset": "moss",
       "tocMode": "thematic",
@@ -1835,7 +1835,7 @@
       "sortOrder": 42,
       "status": "draft",
       "createdAt": "2026-12-18T12:55:15.300Z",
-      "updatedAt": "2026-12-18T12:55:15.300Z",
+      "updatedAt": "2026-12-18T12:56:32.252Z",
       "deletedAt": null
     }
   ],
@@ -18525,10 +18525,22 @@
       "tokenHash": "79ef5c28c633880c248d55e5a29db8e7ee440ace9f6dcae61859ac86bd5e3cd2",
       "tokenPreview": "dms_chuyen-v...c9cd",
       "createdAt": "2026-12-18T12:55:15.141Z",
-      "lastUsedAt": "2026-12-18T12:55:15.147Z"
+      "lastUsedAt": "2026-12-18T12:56:32.154Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "b1d12c8b-2904-4689-82a6-548f084b6c75",
+      "timestamp": "2026-12-18T12:56:32.252Z",
+      "source": "cli",
+      "bookSlug": "chuyen-vuon-que-cua-beatrix-potter",
+      "episodeCode": "COVER",
+      "episodeId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "title": "Cập nhật bìa chuẩn Folio (CD_005): chuyen-vuon-que-cua-beatrix-potter",
+      "finalStatus": "draft",
+      "actionType": "updated",
+      "warnings": []
+    },
     {
       "id": "bc0eb2f4-d97a-4b4a-9e71-f3372488fb80",
       "timestamp": "2026-12-18T12:56:16.450Z",
@@ -19219,19 +19231,6 @@
       "episodeCode": "01",
       "episodeId": "8e83acbe-d925-4db9-8010-1d628b5cdcd5",
       "title": "Lời Khuyên Của Đối Thủ Trên Hố Nhảy Xa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "18fc306f-1741-43c0-8565-229ab9c29f9d",
-      "timestamp": "2026-12-18T07:59:48.626Z",
-      "source": "cli",
-      "bookSlug": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi",
-      "episodeCode": "01",
-      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
-      "title": "Hạt Muối Biển Từng Dùng Trả Lương La Mã",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
