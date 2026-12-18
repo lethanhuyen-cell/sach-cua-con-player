@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:11.370Z",
+  "exportedAt": "2026-12-18T08:01:18.007Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12136,7 +12136,7 @@
       "bookId": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
       "partId": "den-khuya-doc-truyen-kinh-dien-part-01",
       "episodeCode": "01",
-      "title": "Gió Lạnh Đầu Mùa (Thạch Lam) — Chiếc Áo Bông Cũ Và Hơi Ấm Tình Thương Trẻ Nhỏ Xóm Chợ",
+      "title": "Gió Lạnh Đầu Mùa — Thạch Lam",
       "summary": "Một trong những truyện ngắn nhân hậu, trong trẻo nhất của văn học Việt Nam thế kỷ 20",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12147,7 +12147,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:06:17.466Z",
       "createdAt": "2026-12-15T15:06:17.466Z",
-      "updatedAt": "2026-12-17T14:31:38.047Z",
+      "updatedAt": "2026-12-18T08:01:17.988Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14524,30 +14524,6 @@
       "updatedAt": "2026-12-17T14:25:05.409Z"
     },
     {
-      "id": "ba47a79a-74f9-43ec-82f3-49300783eee5",
-      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/01_TKDKD_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 765,
-      "fileSizeBytes": 6596771,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:31:38.047Z"
-    },
-    {
-      "id": "64f3518b-45e5-41f6-9c0f-b2d954e96da9",
-      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/01_TKDKD_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 759,
-      "fileSizeBytes": 6073048,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-17T14:31:38.047Z"
-    },
-    {
       "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:01:11.352Z"
+    },
+    {
+      "id": "ba47a79a-74f9-43ec-82f3-49300783eee5",
+      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/01_TKDKD_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 765,
+      "fileSizeBytes": 6596771,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:17.988Z"
+    },
+    {
+      "id": "64f3518b-45e5-41f6-9c0f-b2d954e96da9",
+      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/01_TKDKD_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 759,
+      "fileSizeBytes": 6073048,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:01:17.988Z"
     }
   ],
   "illustrations": [
@@ -18127,7 +18127,7 @@
       "tokenHash": "9d97718101ec69c0013d3c354f5a4b73427613a43ceec24c0e9a8fe2f955a722",
       "tokenPreview": "dms_den-khuy...ed0f",
       "createdAt": "2026-12-07T08:07:24.324Z",
-      "lastUsedAt": "2026-12-17T14:31:37.938Z"
+      "lastUsedAt": "2026-12-18T08:01:17.895Z"
     },
     {
       "id": "db5f4ab0-4590-4e43-9ba1-fd7fab7fea7d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "3a74113a-39ec-4bb6-9fea-b458a3ecfc6b",
+      "timestamp": "2026-12-18T08:01:17.988Z",
+      "source": "cli",
+      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
+      "episodeCode": "01",
+      "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
+      "title": "Gió Lạnh Đầu Mùa — Thạch Lam",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "be62576f-7283-4fad-8c45-0284f5c4af0d",
       "timestamp": "2026-12-18T08:01:11.352Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Thần Trụ Trời Và Ký Ức Trị Thủy Xưa",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "d20c0786-5c6a-4d63-8d80-dc4aa7d55461",
@@ -18865,19 +18878,6 @@
       "episodeCode": "07",
       "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
       "title": "Chiếc Lá Cuối Cùng (O. Henry) — Kiệt Tác Vẽ Trong Đêm Mưa Tuyết Trên Bức Tường Gạch Cũ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "02c55420-8eb6-4e5c-8d79-87118a9785b8",
-      "timestamp": "2026-12-17T14:16:12.611Z",
-      "source": "cli",
-      "bookSlug": "lich-su-ngon-lanh-cua-muoi-tra-va-gia-vi",
-      "episodeCode": "01",
-      "episodeId": "02fc76a1-39ef-4477-9774-38a5e24265fc",
-      "title": "Hạt Muối Trắng — Nguyên Liệu Duy Nhất Từ Đá Biển Từng Dùng Để Trả Lương Chiến Binh La Mã",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
