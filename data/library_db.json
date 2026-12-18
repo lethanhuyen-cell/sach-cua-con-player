@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:23:25.718Z",
+  "exportedAt": "2026-12-18T02:32:40.520Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11622,7 +11622,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T20:02:00.768Z",
       "createdAt": "2026-12-09T20:02:00.768Z",
-      "updatedAt": "2026-12-09T20:02:00.768Z",
+      "updatedAt": "2026-12-18T02:32:40.488Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14512,18 +14512,6 @@
       "updatedAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "e049ade0-e96b-4219-88ea-66275024ea72",
-      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/thanh-am-sac-mau-va-nghe-thuat-song/01_TASM_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 906,
-      "fileSizeBytes": 8354515,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T20:02:00.768Z"
-    },
-    {
       "id": "959be6f2-c043-454c-967d-c3f99ecd6425",
       "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15206,6 +15194,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "e049ade0-e96b-4219-88ea-66275024ea72",
+      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/thanh-am-sac-mau-va-nghe-thuat-song/01_TASM_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 906,
+      "fileSizeBytes": 8354515,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:32:40.488Z"
+    },
+    {
+      "id": "8f2ea425-c762-45f2-9eb4-99b4a01e171b",
+      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/thanh-am-sac-mau-va-nghe-thuat-song/01_TASM_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 918,
+      "fileSizeBytes": 7736330,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:32:40.488Z"
     }
   ],
   "illustrations": [
@@ -17824,7 +17836,7 @@
       "tokenHash": "48c453bc46bb76cca5af2115443d5996900a9e90bbe336f7e7513a3fd72489d7",
       "tokenPreview": "dms_thanh-am...086a",
       "createdAt": "2026-12-04T11:05:12.094Z",
-      "lastUsedAt": "2026-12-09T20:02:00.718Z"
+      "lastUsedAt": "2026-12-18T02:32:40.419Z"
     },
     {
       "id": "bfa91558-6d13-4e6f-b567-1734d00207dc",
@@ -18162,6 +18174,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "03a44da6-c869-424a-829e-773526b0dbf1",
+      "timestamp": "2026-12-18T02:32:40.488Z",
+      "source": "cli",
+      "bookSlug": "thanh-am-sac-mau-va-nghe-thuat-song",
+      "episodeCode": "01",
+      "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
+      "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "20d8d3d2-190c-4e8f-af1d-f5f4b97c31ff",
       "timestamp": "2026-12-18T02:23:25.698Z",
       "source": "cli",
@@ -18171,7 +18195,8 @@
       "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "0837f53d-4626-45fd-80a3-58328e5b396f",
@@ -18865,21 +18890,6 @@
       "episodeCode": "58",
       "episodeId": "e3845f71-62fa-42df-a78a-2dcdd7021bff",
       "title": "Những vòng tròn đỏ đánh dấu trên tờ lịch tường · Sữa chua trái cây hạt giòn",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "753873ae-af8c-4be6-b7cb-8a7cc3c6d1b4",
-      "timestamp": "2026-12-16T02:27:03.836Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "57",
-      "episodeId": "fa2667ac-ae6d-47ce-8eab-02913ec3b55d",
-      "title": "Khói nướng chiều nắng ngoài sân cầu cảng · Sườn nướng BBQ mềm mọng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
