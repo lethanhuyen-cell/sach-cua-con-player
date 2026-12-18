@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:10.536Z",
+  "exportedAt": "2026-12-18T07:59:16.607Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12354,7 +12354,7 @@
       "bookId": "3cf9b185-8f89-5053-b77e-0dfc5a0e650b",
       "partId": "mot-ngay-trong-the-gioi-nghe-nghiep-part-01",
       "episodeCode": "01",
-      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa — Lắng Nghe Cả Những Bệnh Nhân Chưa Biết Kể Đau Ở Đâu",
+      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa",
       "summary": "Sự kết hợp giữa chẩn đoán khoa học chuẩn xác, tính kỷ luật và trái tim kiên nhẫn",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12365,7 +12365,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:02:48.739Z",
       "createdAt": "2026-12-15T16:02:48.739Z",
-      "updatedAt": "2026-12-15T16:02:48.739Z",
+      "updatedAt": "2026-12-18T07:59:16.586Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "III",
@@ -14536,18 +14536,6 @@
       "updatedAt": "2026-12-15T15:53:39.905Z"
     },
     {
-      "id": "6ba80839-e1f8-4efa-aa83-0b5b1e572975",
-      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/mot-ngay-trong-the-gioi-nghe-nghiep/01_TGNN_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 997,
-      "fileSizeBytes": 8492023,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:02:48.739Z"
-    },
-    {
       "id": "4a2bab61-6d05-4fc3-a6c7-2b871862e9b7",
       "episodeId": "c3636edb-3086-4212-a135-7de0b67699f6",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:10.518Z"
+    },
+    {
+      "id": "6ba80839-e1f8-4efa-aa83-0b5b1e572975",
+      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mot-ngay-trong-the-gioi-nghe-nghiep/01_TGNN_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 997,
+      "fileSizeBytes": 8492023,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:16.586Z"
     }
   ],
   "illustrations": [
@@ -18019,7 +18019,7 @@
       "tokenHash": "f5b87e8325a2bde4a4e580cd1982c88338aeac988c5a782f4e669141d7cdbde3",
       "tokenPreview": "dms_mot-ngay...1852",
       "createdAt": "2026-12-07T08:07:22.976Z",
-      "lastUsedAt": "2026-12-15T16:02:48.671Z"
+      "lastUsedAt": "2026-12-18T07:59:16.507Z"
     },
     {
       "id": "8066e626-f36d-410a-ae78-95bb80eefd7c",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "7db8af9a-3db2-47a0-b0e5-7af423d27462",
+      "timestamp": "2026-12-18T07:59:16.586Z",
+      "source": "cli",
+      "bookSlug": "mot-ngay-trong-the-gioi-nghe-nghiep",
+      "episodeCode": "01",
+      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
+      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "0fdd22aa-26f2-43d4-acfc-813f8aa6bacf",
       "timestamp": "2026-12-18T07:59:10.518Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Trận Bóng Đá Không Đường Biên Và Trọng Tài",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "f50a2a3a-550d-4be8-99a3-9e9aeee5d5f0",
@@ -18896,21 +18909,6 @@
       "episodeCode": "30",
       "episodeId": "846f3ffe-e63c-4bb5-8ee6-06de5ebbd349",
       "title": "Tiếng khách đẩy cửa quay lại quán cũ · Thịt thăn áp chảo sốt kem nấm",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "ccb24d41-66f1-4baf-b010-f1785bc9fdaa",
-      "timestamp": "2026-12-16T07:01:28.211Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "25",
-      "episodeId": "5bfc14ae-54ec-40b0-b0dd-c84c24c62708",
-      "title": "Túi nui cuối cùng trong đợt rét đậm · Nui sốt phô mai béo mịn",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
