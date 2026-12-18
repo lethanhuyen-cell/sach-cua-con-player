@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:34.184Z",
+  "exportedAt": "2026-12-18T08:00:40.024Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12384,7 +12384,7 @@
       "bookId": "0b859583-8cff-41a1-a587-6405bdaff285",
       "partId": "la-co-theu-sau-chu-vang-part-01",
       "episodeCode": "00",
-      "title": "Lời Mở Quyển — Nguyễn Huy Tưởng Và Trang Văn Lịch Sử Viết Cho Tuổi Thiếu Niên Nước Việt",
+      "title": "Lời Mở Quyển — Trang Văn Của Nguyễn Huy Tưởng",
       "summary": "Hoàn cảnh ra đời tác phẩm năm 1960 và vẻ đẹp trong sáng của văn xuôi lịch sử Nguyễn Huy Tưởng",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12395,7 +12395,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:05:21.042Z",
       "createdAt": "2026-12-15T16:05:21.042Z",
-      "updatedAt": "2026-12-15T16:05:21.042Z",
+      "updatedAt": "2026-12-18T08:00:40.006Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "4a2bab61-6d05-4fc3-a6c7-2b871862e9b7",
-      "episodeId": "c3636edb-3086-4212-a135-7de0b67699f6",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/la-co-theu-sau-chu-vang/00_LCTSCV_00_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 236,
-      "fileSizeBytes": 1961993,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:05:21.042Z"
-    },
-    {
       "id": "74053f27-3386-4e3d-b7ef-8c157dd2802b",
       "episodeId": "a0aa4fbb-c080-4ed6-9cb6-f948ab7777dd",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:34.164Z"
+    },
+    {
+      "id": "4a2bab61-6d05-4fc3-a6c7-2b871862e9b7",
+      "episodeId": "c3636edb-3086-4212-a135-7de0b67699f6",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/la-co-theu-sau-chu-vang/00_LCTSCV_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 236,
+      "fileSizeBytes": 1961993,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:40.006Z"
     }
   ],
   "illustrations": [
@@ -18181,7 +18181,7 @@
       "tokenHash": "0eab92a99ebc1c0b15927e874927fc6cd1a32b1a5250481ea90f272870be3e84",
       "tokenPreview": "dms_la-co-th...beb7",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-15T16:19:55.108Z"
+      "lastUsedAt": "2026-12-18T08:00:39.941Z"
     },
     {
       "id": "befa8ea2-7cd2-453a-b958-e6e1aa71d013",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "c852530d-bfc6-42dc-8bbe-3d965a818970",
+      "timestamp": "2026-12-18T08:00:40.006Z",
+      "source": "cli",
+      "bookSlug": "la-co-theu-sau-chu-vang",
+      "episodeCode": "00",
+      "episodeId": "c3636edb-3086-4212-a135-7de0b67699f6",
+      "title": "Lời Mở Quyển — Trang Văn Của Nguyễn Huy Tưởng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "7cccadbe-263d-48d4-85f4-8235c5a00f4d",
       "timestamp": "2026-12-18T08:00:34.164Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Tảng Đá Ngầm Biết Bơi Và Giáo Sư Aronnax",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "8c408c7d-8bbc-43b3-bd79-1c905b62a606",
@@ -18870,21 +18883,6 @@
       "episodeCode": "73",
       "episodeId": "e2e131fe-be4d-4080-952d-bad5722b64bc",
       "title": "Tiếng bước chân người thầy cũ trước thềm quán nhỏ · Bánh xếp áp chảo Gyoza",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6a5b08c2-0cbe-4b7a-a141-655e4b100612",
-      "timestamp": "2026-12-16T07:03:39.687Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "72",
-      "episodeId": "201d0c5e-a6b4-4dba-a8f0-acaf1e95758b",
-      "title": "Nắng hửng sau mưa và bản giao ước Phố Kênh · Chè hạt sen đậu xanh lá dứa nước cốt dừa",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
