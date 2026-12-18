@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:04.655Z",
+  "exportedAt": "2026-12-18T07:59:10.536Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12166,7 +12166,7 @@
       "bookId": "ed43b2fe-da29-5bc4-932a-6a332f675b70",
       "partId": "luat-choi-cua-xa-hoi-van-minh-part-01",
       "episodeCode": "01",
-      "title": "Một Trận Bóng Đá Không Có Đường Biên Và Trọng Tài Sẽ Kết Thúc Thế Nào?",
+      "title": "Trận Bóng Đá Không Đường Biên Và Trọng Tài",
       "summary": "Vì sao luật lệ rõ ràng không làm mất tự do mà bảo vệ người chơi trung thực khỏi kẻ mạnh hiếp yếu",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12177,7 +12177,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:15:26.726Z",
       "createdAt": "2026-12-15T15:15:26.726Z",
-      "updatedAt": "2026-12-15T15:15:26.726Z",
+      "updatedAt": "2026-12-18T07:59:10.518Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "III",
@@ -14512,18 +14512,6 @@
       "updatedAt": "2026-12-15T12:36:55.457Z"
     },
     {
-      "id": "3ffb5112-840c-4cc2-b338-daaeb1cbe4f7",
-      "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/luat-choi-cua-xa-hoi-van-minh/01_LCXH_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 935,
-      "fileSizeBytes": 7864333,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T15:15:26.726Z"
-    },
-    {
       "id": "25e33242-a4c0-4166-8410-2a2fc49f48ff",
       "episodeId": "e36e15af-d7b9-47c8-93ef-6c57663a2e21",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:04.636Z"
+    },
+    {
+      "id": "3ffb5112-840c-4cc2-b338-daaeb1cbe4f7",
+      "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/luat-choi-cua-xa-hoi-van-minh/01_LCXH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 935,
+      "fileSizeBytes": 7864333,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:10.518Z"
     }
   ],
   "illustrations": [
@@ -18010,7 +18010,7 @@
       "tokenHash": "05231dc766ee4d415706b582cd603dd2bf7b815c58efab065b2a111e6cebc8ed",
       "tokenPreview": "dms_luat-cho...eb0b",
       "createdAt": "2026-12-07T08:07:22.869Z",
-      "lastUsedAt": "2026-12-15T15:15:26.677Z"
+      "lastUsedAt": "2026-12-18T07:59:10.452Z"
     },
     {
       "id": "301e3c0e-e767-4ec7-85c7-9fd195d7318d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "0fdd22aa-26f2-43d4-acfc-813f8aa6bacf",
+      "timestamp": "2026-12-18T07:59:10.518Z",
+      "source": "cli",
+      "bookSlug": "luat-choi-cua-xa-hoi-van-minh",
+      "episodeCode": "01",
+      "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
+      "title": "Trận Bóng Đá Không Đường Biên Và Trọng Tài",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "f50a2a3a-550d-4be8-99a3-9e9aeee5d5f0",
       "timestamp": "2026-12-18T07:59:04.636Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Đường Đi Thật Của Tin Nhắn Xuyên Biển",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "01303bc8-8b4f-4b39-8e88-259e0a40f572",
@@ -18898,21 +18911,6 @@
       "episodeCode": "25",
       "episodeId": "5bfc14ae-54ec-40b0-b0dd-c84c24c62708",
       "title": "Túi nui cuối cùng trong đợt rét đậm · Nui sốt phô mai béo mịn",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "c2ff3ff2-bb63-47d4-b429-57e74eb0d814",
-      "timestamp": "2026-12-16T07:01:18.294Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "24",
-      "episodeId": "896702f9-cc50-42b5-9d7b-9dfbf37439e2",
-      "title": "Đêm canh kho bột của hai con mèo bến cảng · Bánh mì bơ tỏi bỏ lò",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
