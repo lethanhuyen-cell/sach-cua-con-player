@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:01.298Z",
+  "exportedAt": "2026-12-18T07:58:10.586Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9791,7 +9791,7 @@
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "34f38465-e524-4377-bd24-43f772fd9641",
       "episodeCode": "01",
-      "title": "Göbekli Tepe — Ngôi Đền 11.000 Năm Trước Nông Nghiệp",
+      "title": "Göbekli Tepe — Ngôi Đền Trước Thời Nông Nghiệp",
       "summary": "Tổ hợp cột đá chạm khắc làm đảo lộn giả thuyết về bình minh văn minh",
       "categoryTag": "Phần 1",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/cover_298c2570.jpg",
@@ -9802,7 +9802,7 @@
       "status": "published",
       "publishedAt": "2026-12-04T13:13:15.766Z",
       "createdAt": "2026-12-04T13:13:15.766Z",
-      "updatedAt": "2026-12-10T11:05:47.665Z",
+      "updatedAt": "2026-12-18T07:58:10.567Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14608,18 +14608,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "53ca2901-3697-4267-b095-02b7678f2410",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/01_GMVM_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 995,
-      "fileSizeBytes": 8351263,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T11:05:47.665Z"
-    },
-    {
       "id": "867a7b41-02df-4672-8538-272ad3f873ec",
       "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:58:01.279Z"
+    },
+    {
+      "id": "c9e4f6ef-fbe2-42fb-ac13-3493dfef77be",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/01_GMVM_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 995,
+      "fileSizeBytes": 8351263,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:10.567Z"
     }
   ],
   "illustrations": [
@@ -16630,30 +16630,6 @@
       "createdAt": "2026-12-10T04:09:31.027Z"
     },
     {
-      "id": "3247af97-a848-45f6-9bdd-b863a131851f",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
-      "altText": "Nhà khảo cổ quỳ bên sườn đồi đá vôi phủ sương sớm nhẹ tay quét lớp bụi phủ quanh mép cột đá chôn ngầm",
-      "sortOrder": 0,
-      "createdAt": "2026-12-10T11:05:47.665Z"
-    },
-    {
-      "id": "42bc92c7-e2d3-49ea-9e94-b6efbe25ece6",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg",
-      "altText": "Đàn linh dương hoang dã đi ngang thảm lúa mì dại trên thảo nguyên Thượng Lưỡng Hà dưới những tán dẻ cười cổ thụ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-10T11:05:47.665Z"
-    },
-    {
-      "id": "d0c8d985-bfde-4245-a001-a60cbb652e2c",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg",
-      "altText": "Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở",
-      "sortOrder": 2,
-      "createdAt": "2026-12-10T11:05:47.665Z"
-    },
-    {
       "id": "a9bc099d-4252-4c99-98f1-0dc35bd80b7a",
       "episodeId": "ep-thd-01",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/01/scene_02.jpg",
@@ -16844,6 +16820,30 @@
       "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
       "sortOrder": 3,
       "createdAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "7dcc15f7-a6b1-47df-8afc-d2a68a30dcb6",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
+      "altText": "Nhà khảo cổ quỳ bên sườn đồi đá vôi phủ sương sớm nhẹ tay quét lớp bụi phủ quanh mép cột đá chôn ngầm",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T07:58:10.567Z"
+    },
+    {
+      "id": "76bb17f1-dc47-4a33-981b-1d8d83634cdf",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_03.jpg",
+      "altText": "Đàn linh dương hoang dã đi ngang thảm lúa mì dại trên thảo nguyên Thượng Lưỡng Hà dưới những tán dẻ cười cổ thụ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T07:58:10.567Z"
+    },
+    {
+      "id": "8dff7a59-7873-4626-a8c1-31b2049bb076",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_04.jpg",
+      "altText": "Đôi tay thợ đá nắm chắc búa đá bazan sẫm màu gõ tách rãnh thẳng tắp trên nền đá vôi trắng bên thân cột đang dang dở",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T07:58:10.567Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -17848,7 +17848,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-18T07:58:01.214Z"
+      "lastUsedAt": "2026-12-18T07:58:10.478Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -18222,6 +18222,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "e91d6f9c-5ef2-4677-bbc6-c800daf43b0d",
+      "timestamp": "2026-12-18T07:58:10.567Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "01",
+      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
+      "title": "Göbekli Tepe — Ngôi Đền Trước Thời Nông Nghiệp",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "10da1fdc-33fa-4720-b3f9-f47871d50e2b",
       "timestamp": "2026-12-18T07:58:01.279Z",
       "source": "cli",
@@ -18231,7 +18245,8 @@
       "title": "Lời Mở Đầu — Tiếng Vọng Từ Tầng Đất",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "1092d199-e74c-431c-96ce-e60fd22c86c3",
@@ -18905,21 +18920,6 @@
       "episodeCode": "10",
       "episodeId": "ep-thd-10",
       "title": "Hộp giấy đáp lễ và kẻ lạ từ kho Bắc · Bánh khoai tây chiên xù Korokke",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "ea33cc34-91ab-4263-99c5-6a923d2d4e34",
-      "timestamp": "2026-12-16T02:28:26.198Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "69",
-      "episodeId": "82e5afc5-fe60-4820-bf4b-a773f3909572",
-      "title": "Cánh buồm quen thấp thoáng ngoài đường chân trời · Tôm biển rim mật ong tỏi bơ",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
