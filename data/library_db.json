@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T13:05:36.698Z",
+  "exportedAt": "2026-12-18T13:17:29.548Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -1833,9 +1833,9 @@
       "defaultAutoNext": false,
       "showEpisodeNumbers": true,
       "sortOrder": 42,
-      "status": "draft",
+      "status": "published",
       "createdAt": "2026-12-18T12:55:15.300Z",
-      "updatedAt": "2026-12-18T12:56:32.252Z",
+      "updatedAt": "2026-12-18T13:17:29.501Z",
       "deletedAt": null
     }
   ],
@@ -12297,6 +12297,482 @@
           "en"
         ]
       }
+    },
+    {
+      "id": "ade8349e-e214-4099-a19c-cd4bac67c689",
+      "bookId": "de62933c-0a6c-42fd-8b09-742250cfa381",
+      "partId": "4792ef66-6ed9-4279-97ec-9d8ab47d9473",
+      "episodeCode": "02",
+      "title": "Câu Chuyện Về Chuột Phố Johnny",
+      "titleEn": "The Tale of Johnny Town-Mouse",
+      "summary": "Chú chuột đồng Timmy Willie ngủ quên trong giỏ rau và lạc lên phố — mỗi nơi hợp với một người",
+      "categoryTag": "Quyển 1",
+      "coverUrl": "/images/episodes/chuyen-vuon-que-cua-beatrix-potter/02/cover.jpg",
+      "contentMarkdown": "# Câu Chuyện Về Chuột Phố Johnny\n\n*Có những chú chuột sinh ra trong vườn, lại có những chú chuột sinh ra trong tủ bếp. Đêm nay, một chiếc giỏ rau sẽ đưa một chú chuột đồng nhỏ đi xa hơn hẳn những gì chú từng định.*\n\n* * *\n\nKính tặng Aesop, người đứng trong bóng tối.\n\nJohnny Chuột Phố sinh ra trong một cái tủ chạn, còn Timmy Willie sinh ra trong một khu vườn. Timmy Willie là một chú chuột đồng nhỏ, chỉ vì nhầm lẫn mà lên phố trong một chiếc giỏ mây. Ông làm vườn mỗi tuần gửi rau lên phố một lần nhờ bác đánh xe chở hàng, và ông xếp rau vào một chiếc giỏ mây to.\n\nÔng làm vườn để chiếc giỏ bên cổng vườn, chờ bác đánh xe đi ngang qua nhấc lên. Timmy Willie lẻn vào qua một lỗ hổng trên nan mây, ăn mấy hạt đậu Hà Lan xong rồi ngủ say tít.\n\nChú giật mình tỉnh dậy, hoảng hốt đúng lúc chiếc giỏ đang được nhấc lên xe. Rồi xe xóc nảy, vó ngựa lộp cộp, người ta lại đặt thêm các kiện hàng khác lên xe và cứ thế đi mãi — xóc, xóc, xóc! Timmy Willie run rẩy nằm nép giữa đống rau lộn xộn.\n\nCuối cùng xe dừng trước một ngôi nhà. Người ta nhấc chiếc giỏ xuống, mang vào trong và đặt xuống sàn. Bà đầu bếp trả bác đánh xe sáu xu; cửa sau đóng sầm, rồi xe lọc cọc đi mất.\n\nNhưng quanh nhà chẳng hề yên tĩnh chút nào, ngoài đường như có hàng trăm chiếc xe đang chạy qua. Chó sủa vang, lũ trẻ huýt sáo ngoài phố, bà đầu bếp cười to và cô giúp việc chạy lên chạy xuống cầu thang. Lại thêm một chú chim hoàng yến cứ hót inh ỏi như đầu máy hơi nước.\n\nTimmy Willie cả đời chỉ sống trong vườn, nên sợ hết cả hồn vía. Lát sau, bà đầu bếp mở giỏ, bắt đầu lấy rau ra. Timmy Willie đang khiếp vía liền phóng vọt ra ngoài.\n\nBà đầu bếp nhảy phắt lên ghế, la toáng: “Chuột, chuột! Mau gọi mèo vào đây, đưa tôi cái que cời lửa, Sarah!”\n\nTimmy Willie chẳng đợi Sarah mang que cời tới. Chú chạy dọc theo chân tường cho tới một cái lỗ nhỏ, rồi chui tọt vào.\n\nChú rơi hẫng xuống chừng một gang tay, đâm sầm vào giữa một bữa tiệc tối của nhà chuột, làm vỡ ba cái cốc. “Ai thế này nhỉ?” Johnny Chuột Phố hỏi. Nhưng sau tiếng kêu ngạc nhiên đầu tiên, cậu lấy lại ngay dáng vẻ lịch sự.\n\nThật nhã nhặn, cậu giới thiệu Timmy Willie với chín chú chuột khác, chú nào cũng đuôi dài, thắt cà vạt trắng. Đuôi của Timmy Willie thì ngắn ngủn, chẳng đáng kể gì. Johnny Chuột Phố và các bạn cũng nhận ra, nhưng vốn lịch thiệp nên không ai chê bai khách. Chỉ có một chú khẽ hỏi Timmy Willie đã bao giờ bị sập bẫy chưa.\n\nBữa tối có tám món; món nào cũng chẳng nhiều, nhưng bày biện thật sang. Món nào Timmy Willie cũng thấy lạ lẫm, chú hơi ngại chưa dám nếm, có điều chú đói lắm và rất muốn giữ phép lịch sự của khách. Trên lầu cứ ồn ào không dứt làm chú hồi hộp đánh rơi cả đĩa, nhưng Johnny cười bảo: “Kệ nó, đâu phải đồ của tụi mình.”\n\n“Sao mấy đứa nhỏ kia mãi chưa mang món tráng miệng về nhỉ?” Phải kể thêm rằng có hai chú chuột nhỏ đang bưng bê cho bữa tiệc, cứ hết một món lại lăng xăng chạy lên bếp trên lầu.\n\nĐã mấy lần hai chú lăn nhào vào phòng, vừa kêu chí chóe vừa cười, làm Timmy Willie giật thót khi biết hai chú đang bị con mèo rượt. Chú bỗng hết cả thèm ăn, người cứ bủn rủn đi. “Thử chút thạch không?” Johnny Chuột Phố hỏi.\n\n“Không à? Hay cậu muốn đi ngủ? Tôi sẽ chỉ cho cậu một chiếc gối tựa trên ghế dài, êm nhất nhà.”\n\nChiếc gối tựa có một cái lỗ thủng. Johnny Chuột Phố thật lòng giới thiệu đó là chỗ ngủ tốt nhất, chỉ dành riêng cho khách. Nhưng chiếc ghế dài sặc mùi mèo, nên Timmy Willie đành nằm co ro suốt một đêm mất ngủ dưới tấm chắn lò sưởi.\n\nSang hôm sau cũng y như vậy. Một bữa sáng thật ngon được dọn ra cho lũ chuột quen ăn thịt xông khói, còn Timmy Willie từ bé chỉ quen ăn rễ cây và rau non.\n\nJohnny Chuột Phố và các bạn chạy nhảy ầm ĩ dưới gầm sàn, rồi tối đến lại mạnh dạn kéo nhau đi khắp nhà. Có một tiếng loảng xoảng rất to khi cô Sarah trượt chân ở cầu thang làm đổ khay trà. Thế là có vụn bánh, đường và mấy vệt mứt để đi nhặt, mặc kệ con mèo.\n\nTimmy Willie chỉ mong được về nhà, về cái tổ yên bình bên bờ đất đầy nắng. Đồ ăn lạ làm chú khó chịu trong bụng, còn tiếng ồn làm chú không sao ngủ được.\n\nChỉ vài ngày mà chú gầy hẳn đi, khiến Johnny Chuột Phố để ý và ân cần hỏi han. Cậu nghe Timmy Willie kể chuyện rồi hỏi về khu vườn: “Nghe có vẻ hơi buồn tẻ, thế trời mưa thì cậu làm gì?”\n\n“Khi trời mưa, tôi ngồi trong cái hang cát nhỏ của mình, bóc vỏ hạt thóc và hạt giống cất sẵn từ mùa thu. Tôi ngó ra xem lũ chim hoét và chim sáo trên bãi cỏ, cả anh bạn Robin Cổ Đỏ của tôi nữa. Rồi khi nắng lên, vườn tôi nở đầy hoa hồng, cẩm chướng, păng-xê; chẳng ồn ào gì ngoài tiếng chim, tiếng ong và tiếng cừu non trên đồng.”\n\n“Con mèo lại tới kìa!” Johnny Chuột Phố kêu lên. Khi cả hai đã nấp yên trong hầm than, cậu nói tiếp: “Thú thật tôi hơi buồn, vì tụi tôi đã cố hết sức tiếp đãi cậu, Timothy William ạ.”\n\n“Ồ vâng, các cậu tử tế lắm, nhưng tôi thấy trong người mệt quá,” Timmy Willie nói.\n\n“Có lẽ răng và bụng dạ cậu chưa quen với đồ ăn của chúng tôi; có lẽ tốt hơn cả là cậu nên trở về bằng chiếc giỏ.”\n\n“Ồ, thật sao!” Timmy Willie reo lên.\n\n“Mà thật ra, nếu thế thì tụi tôi đã có thể gửi cậu về từ tuần trước rồi,” Johnny nói, giọng hơi dỗi một chút. “Cậu không biết là cứ thứ Bảy chiếc giỏ rỗng lại được chở về à?”\n\nThế là Timmy Willie chào tạm biệt những người bạn mới, nấp vào chiếc giỏ cùng một mẩu bánh ngọt và một lá bắp cải héo. Sau một chặng đường xóc nảy, chú được đặt xuống an toàn ngay trong khu vườn thân thuộc của mình.\n\nĐôi khi vào thứ Bảy, chú lại ra ngắm chiếc giỏ nằm bên cổng, nhưng chú đã biết dè chừng nên không chui vào lần nữa. Mà cũng chẳng có ai chui ra, dù Johnny Chuột Phố đã nửa hứa là sẽ ghé thăm.\n\nMùa đông qua đi, mặt trời ấm lại ló dạng. Timmy Willie ngồi bên cửa hang sưởi ấm bộ lông nhỏ, hít hà hương hoa tím và mùi cỏ xuân. Chú gần như đã quên chuyến lên phố dạo nọ. Thì kìa, trên con đường cát, ăn vận bảnh bao và xách chiếc túi da nâu nhỏ, Johnny Chuột Phố đang bước tới!\n\nTimmy Willie dang rộng vòng tay đón bạn. “Cậu tới đúng vào mùa đẹp nhất trong năm đấy, tụi mình sẽ ăn bánh hấp rau thơm và ngồi sưởi nắng.”\n\n“Hừm hừm, ở đây hơi ẩm đấy,” Johnny Chuột Phố nói, tay kẹp cái đuôi dưới nách cho khỏi lấm bùn.\n\n“Tiếng gì to ghê gớm thế kia?” cậu giật bắn mình.\n\n“Cái đó à?” Timmy Willie đáp. “Chỉ là bác bò sữa thôi, để tôi xin bác ấy ít sữa; bò hiền lắm, miễn đừng đứng ngay chỗ bác ấy nằm xuống. Các bạn của tụi mình trên phố vẫn khỏe cả chứ?”\n\nJohnny kể thì mọi chuyện trên ấy cũng chẳng mấy êm ả, rồi cậu giải thích vì sao mình đi thăm sớm như vậy. Cả nhà chủ đã ra bờ biển nghỉ lễ Phục Sinh. Bà đầu bếp ở lại dọn dẹp mùa xuân, được trả tiền ăn riêng và được dặn kỹ phải đuổi hết lũ chuột.\n\nNhà có bốn chú mèo con, và con mèo đã vồ mất chú chim hoàng yến.\n\n“Người ta bảo tụi tôi làm đấy, nhưng tôi biết rõ là không phải,” Johnny Chuột Phố nói. “Mà tiếng gì ầm ĩ thế kia?”\n\n“Đó chỉ là cái máy cắt cỏ thôi, lát nữa tôi sẽ đi gom ít cỏ vụn về lót giường êm cho cậu. Tôi chắc là cậu chuyển về quê ở hẳn thì thích hơn, Johnny ạ.”\n\n“Hừm hừm — cứ để tới thứ Ba tuần sau hẵng tính; trong lúc nhà chủ đi biển thì chiếc giỏ rau tạm nghỉ.”\n\n“Tôi chắc là cậu sẽ chẳng bao giờ muốn sống trên phố nữa đâu,” Timmy Willie nói.\n\nThế mà Johnny vẫn muốn đấy. Cậu nhảy lên ngay chuyến giỏ rau kế tiếp để về phố, vì cậu bảo ở quê yên tĩnh quá!\n\nNơi này hợp với người này, nơi kia hợp với người kia. Còn tôi thì tôi thích sống ở miền quê, giống như Timmy Willie.",
+      "wordCount": 1613,
+      "isBilingual": true,
+      "contentMarkdownEn": "# The Tale of Johnny Town-Mouse\n\n*Some mice are born in gardens, and some are born in kitchen cupboards. Tonight a basket of vegetables carries one little country mouse much farther than he ever meant to go.*\n\n* * *\n\nTo Aesop in the Shadows.\n\nJohnny Town-mouse was born in a cupboard. Timmy Willie was born in a garden. Timmy Willie was a little country mouse who went to town by mistake in a hamper. The gardener sent vegetables to town once a week by carrier; he packed them in a big hamper.\n\nThe gardener left the hamper by the garden gate, so that the carrier could pick it up when he passed. Timmy Willie crept in through a hole in the wicker-work, and after eating some peas—Timmy Willie fell fast asleep.\n\nHe awoke in a fright, while the hamper was being lifted into the carrier's cart. Then there was a jolting, and a clattering of horse's feet; other packages were thrown in; for miles and miles—jolt—jolt—jolt! and Timmy Willie trembled amongst the jumbled up vegetables.\n\nAt last the cart stopped at a house, where the hamper was taken out, carried in, and set down. The cook gave the carrier sixpence; the back door banged, and the cart rumbled away.\n\nBut there was no quiet; there seemed to be hundreds of carts passing. Dogs barked; boys whistled in the street; the cook laughed, the parlour maid ran up and down-stairs; and a canary sang like a steam engine.\n\nTimmy Willie, who had lived all his life in a garden, was almost frightened to death. Presently the cook opened the hamper and began to unpack the vegetables. Out sprang the terrified Timmy Willie.\n\nUp jumped the cook on a chair, exclaiming \"A mouse! a mouse! Call the cat! Fetch me the poker, Sarah!\"\n\nTimmy Willie did not wait for Sarah with the poker; he rushed along the skirting board till he came to a little hole, and in he popped.\n\nHe dropped half a foot, and crashed into the middle of a mouse dinner party, breaking three glasses.—\"Who in the world is this?\" inquired Johnny Town-mouse. But after the first exclamation of surprise he instantly recovered his manners.\n\nWith the utmost politeness he introduced Timmy Willie to nine other mice, all with long tails and white neckties. Timmy Willie's own tail was insignificant. Johnny Town-mouse and his friends noticed it; but they were too well bred to make personal remarks; only one of them asked Timmy Willie if he had ever been in a trap?\n\nThe dinner was of eight courses; not much of anything, but truly elegant. All the dishes were unknown to Timmy Willie, who would have been a little afraid of tasting them; only he was very hungry, and very anxious to behave with company manners. The continual noise upstairs made him so nervous, that he dropped a plate. \"Never mind, they don't belong to us,\" said Johnny.\n\n\"Why don't those youngsters come back with the dessert?\" It should be explained that two young mice, who were waiting on the others, went skirmishing upstairs to the kitchen between courses.\n\nSeveral times they had come tumbling in, squeaking and laughing; Timmy Willie learnt with horror that they were being chased by the cat. His appetite failed, he felt faint. \"Try some jelly?\" said Johnny Town-mouse.\n\n\"No? Would you rather go to bed? I will show you a most comfortable sofa pillow.\"\n\nThe sofa pillow had a hole in it. Johnny Town-mouse quite honestly recommended it as the best bed, kept exclusively for visitors. But the sofa smelt of cat. Timmy Willie preferred to spend a miserable night under the fender.\n\nIt was just the same next day. An excellent breakfast was provided—for mice accustomed to eat bacon; but Timmy Willie had been reared on roots and salad.\n\nJohnny Town-mouse and his friends racketted about under the floors, and came boldly out all over the house in the evening. One particularly loud crash had been caused by Sarah tumbling downstairs with the tea-tray; there were crumbs and sugar and smears of jam to be collected, in spite of the cat.\n\nTimmy Willie longed to be at home in his peaceful nest in a sunny bank. The food disagreed with him; the noise prevented him from sleeping.\n\nIn a few days he grew so thin that Johnny Town-mouse noticed it, and questioned him. He listened to Timmy Willie's story and inquired about the garden. \"It sounds rather a dull place? What do you do when it rains?\"\n\n\"When it rains, I sit in my little sandy burrow and shell corn and seeds from my Autumn store. I peep out at the throstles and blackbirds on the lawn, and my friend Cock Robin. And when the sun comes out again, you should see my garden and the flowers—roses and pinks and pansies—no noise except the birds and bees, and the lambs in the meadows.\"\n\n\"There goes that cat again!\" exclaimed Johnny Town-mouse. When they had taken refuge in the coal-cellar he resumed the conversation; \"I confess I am a little disappointed; we have endeavoured to entertain you, Timothy William.\"\n\n\"Oh yes, yes, you have been most kind; but I do feel so ill,\" said Timmy Willie.\n\n\"It may be that your teeth and digestion are unaccustomed to our food; perhaps it might be wiser for you to return in the hamper.\"\n\n\"Oh? Oh!\" cried Timmy Willie.\n\n\"Why of course for the matter of that we could have sent you back last week,\" said Johnny rather huffily—\"did you not know that the hamper goes back empty on Saturdays?\"\n\nSo Timmy Willie said good-bye to his new friends, and hid in the hamper with a crumb of cake and a withered cabbage leaf; and after much jolting, he was set down safely in his own garden.\n\nSometimes on Saturdays he went to look at the hamper lying by the gate, but he knew better than to get in again. And nobody got out, though Johnny Town-mouse had half promised a visit.\n\nThe winter passed; the sun came out again; Timmy Willie sat by his burrow warming his little fur coat and sniffing the smell of violets and spring grass. He had nearly forgotten his visit to town. When up the sandy path all spick and span with a brown leather bag came Johnny Town-mouse!\n\nTimmy Willie received him with open arms. \"You have come at the best of all the year, we will have herb pudding and sit in the sun.\"\n\n\"H'm'm! it is a little damp,\" said Johnny Town-mouse, who was carrying his tail under his arm, out of the mud.\n\n\"What is that fearful noise?\" he started violently.\n\n\"That?\" said Timmy Willie, \"that is only a cow; I will beg a little milk, they are quite harmless, unless they happen to lie down upon you. How are all our friends?\"\n\nJohnny's account was rather middling. He explained why he was paying his visit so early in the season; the family had gone to the sea-side for Easter; the cook was doing spring cleaning, on board wages, with particular instructions to clear out the mice.\n\nThere were four kittens, and the cat had killed the canary.\n\n\"They say we did it; but I know better,\" said Johnny Town-mouse. \"Whatever is that fearful racket?\"\n\n\"That is only the lawn-mower; I will fetch some of the grass clippings presently to make your bed. I am sure you had better settle in the country, Johnny.\"\n\n\"H'm'm—we shall see by Tuesday week; the hamper is stopped while they are at the sea-side.\"\n\n\"I am sure you will never want to live in town again,\" said Timmy Willie.\n\nBut he did. He went back in the very next hamper of vegetables; he said it was too quiet!!\n\nOne place suits one person, another place suits another person. For my part I prefer to live in the country, like Timmy Willie.",
+      "wordCountEn": 1322,
+      "bilingualPayload": {
+        "book_slug": "chuyen-vuon-que-cua-beatrix-potter",
+        "episode_code": "02",
+        "title_vi": "Câu Chuyện Về Chuột Phố Johnny",
+        "title_en": "The Tale of Johnny Town-Mouse",
+        "words_vi": 1608,
+        "words_en": 1360,
+        "paragraph_count": 42,
+        "cd014_status": "CLEAN_PASS",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "index": 1,
+            "code_en": "P01",
+            "code_vi": "Đ01",
+            "en": "*Some mice are born in gardens, and some are born in kitchen cupboards. Tonight a basket of vegetables carries one little country mouse much farther than he ever meant to go.*",
+            "vi": "*Có những chú chuột sinh ra trong vườn, lại có những chú chuột sinh ra trong tủ bếp. Đêm nay, một chiếc giỏ rau sẽ đưa một chú chuột đồng nhỏ đi xa hơn hẳn những gì chú từng định.*",
+            "words_en": 31,
+            "words_vi": 40
+          },
+          {
+            "type": "break",
+            "code_en": "***",
+            "code_vi": "***",
+            "en": "* * *",
+            "vi": "* * *"
+          },
+          {
+            "type": "paragraph",
+            "index": 2,
+            "code_en": "P02",
+            "code_vi": "Đ02",
+            "en": "To Aesop in the Shadows.",
+            "vi": "Kính tặng Aesop, người đứng trong bóng tối.",
+            "words_en": 5,
+            "words_vi": 8
+          },
+          {
+            "type": "paragraph",
+            "index": 3,
+            "code_en": "P03",
+            "code_vi": "Đ03",
+            "en": "Johnny Town-mouse was born in a cupboard. Timmy Willie was born in a garden. Timmy Willie was a little country mouse who went to town by mistake in a hamper. The gardener sent vegetables to town once a week by carrier; he packed them in a big hamper.",
+            "vi": "Johnny Chuột Phố sinh ra trong một cái tủ chạn, còn Timmy Willie sinh ra trong một khu vườn. Timmy Willie là một chú chuột đồng nhỏ, chỉ vì nhầm lẫn mà lên phố trong một chiếc giỏ mây. Ông làm vườn mỗi tuần gửi rau lên phố một lần nhờ bác đánh xe chở hàng, và ông xếp rau vào một chiếc giỏ mây to.",
+            "words_en": 49,
+            "words_vi": 66
+          },
+          {
+            "type": "paragraph",
+            "index": 4,
+            "code_en": "P04",
+            "code_vi": "Đ04",
+            "en": "The gardener left the hamper by the garden gate, so that the carrier could pick it up when he passed. Timmy Willie crept in through a hole in the wicker-work, and after eating some peas—Timmy Willie fell fast asleep.",
+            "vi": "Ông làm vườn để chiếc giỏ bên cổng vườn, chờ bác đánh xe đi ngang qua nhấc lên. Timmy Willie lẻn vào qua một lỗ hổng trên nan mây, ăn mấy hạt đậu Hà Lan xong rồi ngủ say tít.",
+            "words_en": 41,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 5,
+            "code_en": "P05",
+            "code_vi": "Đ05",
+            "en": "He awoke in a fright, while the hamper was being lifted into the carrier's cart. Then there was a jolting, and a clattering of horse's feet; other packages were thrown in; for miles and miles—jolt—jolt—jolt! and Timmy Willie trembled amongst the jumbled up vegetables.",
+            "vi": "Chú giật mình tỉnh dậy, hoảng hốt đúng lúc chiếc giỏ đang được nhấc lên xe. Rồi xe xóc nảy, vó ngựa lộp cộp, người ta lại đặt thêm các kiện hàng khác lên xe và cứ thế đi mãi — xóc, xóc, xóc! Timmy Willie run rẩy nằm nép giữa đống rau lộn xộn.",
+            "words_en": 49,
+            "words_vi": 54
+          },
+          {
+            "type": "paragraph",
+            "index": 6,
+            "code_en": "P06",
+            "code_vi": "Đ06",
+            "en": "At last the cart stopped at a house, where the hamper was taken out, carried in, and set down. The cook gave the carrier sixpence; the back door banged, and the cart rumbled away.",
+            "vi": "Cuối cùng xe dừng trước một ngôi nhà. Người ta nhấc chiếc giỏ xuống, mang vào trong và đặt xuống sàn. Bà đầu bếp trả bác đánh xe sáu xu; cửa sau đóng sầm, rồi xe lọc cọc đi mất.",
+            "words_en": 34,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 7,
+            "code_en": "P07",
+            "code_vi": "Đ07",
+            "en": "But there was no quiet; there seemed to be hundreds of carts passing. Dogs barked; boys whistled in the street; the cook laughed, the parlour maid ran up and down-stairs; and a canary sang like a steam engine.",
+            "vi": "Nhưng quanh nhà chẳng hề yên tĩnh chút nào, ngoài đường như có hàng trăm chiếc xe đang chạy qua. Chó sủa vang, lũ trẻ huýt sáo ngoài phố, bà đầu bếp cười to và cô giúp việc chạy lên chạy xuống cầu thang. Lại thêm một chú chim hoàng yến cứ hót inh ỏi như đầu máy hơi nước.",
+            "words_en": 39,
+            "words_vi": 60
+          },
+          {
+            "type": "paragraph",
+            "index": 8,
+            "code_en": "P08",
+            "code_vi": "Đ08",
+            "en": "Timmy Willie, who had lived all his life in a garden, was almost frightened to death. Presently the cook opened the hamper and began to unpack the vegetables. Out sprang the terrified Timmy Willie.",
+            "vi": "Timmy Willie cả đời chỉ sống trong vườn, nên sợ hết cả hồn vía. Lát sau, bà đầu bếp mở giỏ, bắt đầu lấy rau ra. Timmy Willie đang khiếp vía liền phóng vọt ra ngoài.",
+            "words_en": 34,
+            "words_vi": 36
+          },
+          {
+            "type": "paragraph",
+            "index": 9,
+            "code_en": "P09",
+            "code_vi": "Đ09",
+            "en": "Up jumped the cook on a chair, exclaiming \"A mouse! a mouse! Call the cat! Fetch me the poker, Sarah!\"",
+            "vi": "Bà đầu bếp nhảy phắt lên ghế, la toáng: “Chuột, chuột! Mau gọi mèo vào đây, đưa tôi cái que cời lửa, Sarah!”",
+            "words_en": 20,
+            "words_vi": 23
+          },
+          {
+            "type": "paragraph",
+            "index": 10,
+            "code_en": "P10",
+            "code_vi": "Đ10",
+            "en": "Timmy Willie did not wait for Sarah with the poker; he rushed along the skirting board till he came to a little hole, and in he popped.",
+            "vi": "Timmy Willie chẳng đợi Sarah mang que cời tới. Chú chạy dọc theo chân tường cho tới một cái lỗ nhỏ, rồi chui tọt vào.",
+            "words_en": 27,
+            "words_vi": 25
+          },
+          {
+            "type": "paragraph",
+            "index": 11,
+            "code_en": "P11",
+            "code_vi": "Đ11",
+            "en": "He dropped half a foot, and crashed into the middle of a mouse dinner party, breaking three glasses.—\"Who in the world is this?\" inquired Johnny Town-mouse. But after the first exclamation of surprise he instantly recovered his manners.",
+            "vi": "Chú rơi hẫng xuống chừng một gang tay, đâm sầm vào giữa một bữa tiệc tối của nhà chuột, làm vỡ ba cái cốc. “Ai thế này nhỉ?” Johnny Chuột Phố hỏi. Nhưng sau tiếng kêu ngạc nhiên đầu tiên, cậu lấy lại ngay dáng vẻ lịch sự.",
+            "words_en": 40,
+            "words_vi": 48
+          },
+          {
+            "type": "paragraph",
+            "index": 12,
+            "code_en": "P12",
+            "code_vi": "Đ12",
+            "en": "With the utmost politeness he introduced Timmy Willie to nine other mice, all with long tails and white neckties. Timmy Willie's own tail was insignificant. Johnny Town-mouse and his friends noticed it; but they were too well bred to make personal remarks; only one of them asked Timmy Willie if he had ever been in a trap?",
+            "vi": "Thật nhã nhặn, cậu giới thiệu Timmy Willie với chín chú chuột khác, chú nào cũng đuôi dài, thắt cà vạt trắng. Đuôi của Timmy Willie thì ngắn ngủn, chẳng đáng kể gì. Johnny Chuột Phố và các bạn cũng nhận ra, nhưng vốn lịch thiệp nên không ai chê bai khách. Chỉ có một chú khẽ hỏi Timmy Willie đã bao giờ bị sập bẫy chưa.",
+            "words_en": 59,
+            "words_vi": 67
+          },
+          {
+            "type": "paragraph",
+            "index": 13,
+            "code_en": "P13",
+            "code_vi": "Đ13",
+            "en": "The dinner was of eight courses; not much of anything, but truly elegant. All the dishes were unknown to Timmy Willie, who would have been a little afraid of tasting them; only he was very hungry, and very anxious to behave with company manners. The continual noise upstairs made him so nervous, that he dropped a plate. \"Never mind, they don't belong to us,\" said Johnny.",
+            "vi": "Bữa tối có tám món; món nào cũng chẳng nhiều, nhưng bày biện thật sang. Món nào Timmy Willie cũng thấy lạ lẫm, chú hơi ngại chưa dám nếm, có điều chú đói lắm và rất muốn giữ phép lịch sự của khách. Trên lầu cứ ồn ào không dứt làm chú hồi hộp đánh rơi cả đĩa, nhưng Johnny cười bảo: “Kệ nó, đâu phải đồ của tụi mình.”",
+            "words_en": 67,
+            "words_vi": 70
+          },
+          {
+            "type": "paragraph",
+            "index": 14,
+            "code_en": "P14",
+            "code_vi": "Đ14",
+            "en": "\"Why don't those youngsters come back with the dessert?\" It should be explained that two young mice, who were waiting on the others, went skirmishing upstairs to the kitchen between courses.",
+            "vi": "“Sao mấy đứa nhỏ kia mãi chưa mang món tráng miệng về nhỉ?” Phải kể thêm rằng có hai chú chuột nhỏ đang bưng bê cho bữa tiệc, cứ hết một món lại lăng xăng chạy lên bếp trên lầu.",
+            "words_en": 32,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 15,
+            "code_en": "P15",
+            "code_vi": "Đ15",
+            "en": "Several times they had come tumbling in, squeaking and laughing; Timmy Willie learnt with horror that they were being chased by the cat. His appetite failed, he felt faint. \"Try some jelly?\" said Johnny Town-mouse.",
+            "vi": "Đã mấy lần hai chú lăn nhào vào phòng, vừa kêu chí chóe vừa cười, làm Timmy Willie giật thót khi biết hai chú đang bị con mèo rượt. Chú bỗng hết cả thèm ăn, người cứ bủn rủn đi. “Thử chút thạch không?” Johnny Chuột Phố hỏi.",
+            "words_en": 36,
+            "words_vi": 48
+          },
+          {
+            "type": "paragraph",
+            "index": 16,
+            "code_en": "P16",
+            "code_vi": "Đ16",
+            "en": "\"No? Would you rather go to bed? I will show you a most comfortable sofa pillow.\"",
+            "vi": "“Không à? Hay cậu muốn đi ngủ? Tôi sẽ chỉ cho cậu một chiếc gối tựa trên ghế dài, êm nhất nhà.”",
+            "words_en": 16,
+            "words_vi": 22
+          },
+          {
+            "type": "paragraph",
+            "index": 17,
+            "code_en": "P17",
+            "code_vi": "Đ17",
+            "en": "The sofa pillow had a hole in it. Johnny Town-mouse quite honestly recommended it as the best bed, kept exclusively for visitors. But the sofa smelt of cat. Timmy Willie preferred to spend a miserable night under the fender.",
+            "vi": "Chiếc gối tựa có một cái lỗ thủng. Johnny Chuột Phố thật lòng giới thiệu đó là chỗ ngủ tốt nhất, chỉ dành riêng cho khách. Nhưng chiếc ghế dài sặc mùi mèo, nên Timmy Willie đành nằm co ro suốt một đêm mất ngủ dưới tấm chắn lò sưởi.",
+            "words_en": 40,
+            "words_vi": 50
+          },
+          {
+            "type": "paragraph",
+            "index": 18,
+            "code_en": "P18",
+            "code_vi": "Đ18",
+            "en": "It was just the same next day. An excellent breakfast was provided—for mice accustomed to eat bacon; but Timmy Willie had been reared on roots and salad.",
+            "vi": "Sang hôm sau cũng y như vậy. Một bữa sáng thật ngon được dọn ra cho lũ chuột quen ăn thịt xông khói, còn Timmy Willie từ bé chỉ quen ăn rễ cây và rau non.",
+            "words_en": 28,
+            "words_vi": 36
+          },
+          {
+            "type": "paragraph",
+            "index": 19,
+            "code_en": "P19",
+            "code_vi": "Đ19",
+            "en": "Johnny Town-mouse and his friends racketted about under the floors, and came boldly out all over the house in the evening. One particularly loud crash had been caused by Sarah tumbling downstairs with the tea-tray; there were crumbs and sugar and smears of jam to be collected, in spite of the cat.",
+            "vi": "Johnny Chuột Phố và các bạn chạy nhảy ầm ĩ dưới gầm sàn, rồi tối đến lại mạnh dạn kéo nhau đi khắp nhà. Có một tiếng loảng xoảng rất to khi cô Sarah trượt chân ở cầu thang làm đổ khay trà. Thế là có vụn bánh, đường và mấy vệt mứt để đi nhặt, mặc kệ con mèo.",
+            "words_en": 54,
+            "words_vi": 60
+          },
+          {
+            "type": "paragraph",
+            "index": 20,
+            "code_en": "P20",
+            "code_vi": "Đ20",
+            "en": "Timmy Willie longed to be at home in his peaceful nest in a sunny bank. The food disagreed with him; the noise prevented him from sleeping.",
+            "vi": "Timmy Willie chỉ mong được về nhà, về cái tổ yên bình bên bờ đất đầy nắng. Đồ ăn lạ làm chú khó chịu trong bụng, còn tiếng ồn làm chú không sao ngủ được.",
+            "words_en": 26,
+            "words_vi": 35
+          },
+          {
+            "type": "paragraph",
+            "index": 21,
+            "code_en": "P21",
+            "code_vi": "Đ21",
+            "en": "In a few days he grew so thin that Johnny Town-mouse noticed it, and questioned him. He listened to Timmy Willie's story and inquired about the garden. \"It sounds rather a dull place? What do you do when it rains?\"",
+            "vi": "Chỉ vài ngày mà chú gầy hẳn đi, khiến Johnny Chuột Phố để ý và ân cần hỏi han. Cậu nghe Timmy Willie kể chuyện rồi hỏi về khu vườn: “Nghe có vẻ hơi buồn tẻ, thế trời mưa thì cậu làm gì?”",
+            "words_en": 42,
+            "words_vi": 43
+          },
+          {
+            "type": "paragraph",
+            "index": 22,
+            "code_en": "P22",
+            "code_vi": "Đ22",
+            "en": "\"When it rains, I sit in my little sandy burrow and shell corn and seeds from my Autumn store. I peep out at the throstles and blackbirds on the lawn, and my friend Cock Robin. And when the sun comes out again, you should see my garden and the flowers—roses and pinks and pansies—no noise except the birds and bees, and the lambs in the meadows.\"",
+            "vi": "“Khi trời mưa, tôi ngồi trong cái hang cát nhỏ của mình, bóc vỏ hạt thóc và hạt giống cất sẵn từ mùa thu. Tôi ngó ra xem lũ chim hoét và chim sáo trên bãi cỏ, cả anh bạn Robin Cổ Đỏ của tôi nữa. Rồi khi nắng lên, vườn tôi nở đầy hoa hồng, cẩm chướng, păng-xê; chẳng ồn ào gì ngoài tiếng chim, tiếng ong và tiếng cừu non trên đồng.”",
+            "words_en": 68,
+            "words_vi": 75
+          },
+          {
+            "type": "paragraph",
+            "index": 23,
+            "code_en": "P23",
+            "code_vi": "Đ23",
+            "en": "\"There goes that cat again!\" exclaimed Johnny Town-mouse. When they had taken refuge in the coal-cellar he resumed the conversation; \"I confess I am a little disappointed; we have endeavoured to entertain you, Timothy William.\"",
+            "vi": "“Con mèo lại tới kìa!” Johnny Chuột Phố kêu lên. Khi cả hai đã nấp yên trong hầm than, cậu nói tiếp: “Thú thật tôi hơi buồn, vì tụi tôi đã cố hết sức tiếp đãi cậu, Timothy William ạ.”",
+            "words_en": 37,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 24,
+            "code_en": "P24",
+            "code_vi": "Đ24",
+            "en": "\"Oh yes, yes, you have been most kind; but I do feel so ill,\" said Timmy Willie.",
+            "vi": "“Ồ vâng, các cậu tử tế lắm, nhưng tôi thấy trong người mệt quá,” Timmy Willie nói.",
+            "words_en": 17,
+            "words_vi": 17
+          },
+          {
+            "type": "paragraph",
+            "index": 25,
+            "code_en": "P25",
+            "code_vi": "Đ25",
+            "en": "\"It may be that your teeth and digestion are unaccustomed to our food; perhaps it might be wiser for you to return in the hamper.\"",
+            "vi": "“Có lẽ răng và bụng dạ cậu chưa quen với đồ ăn của chúng tôi; có lẽ tốt hơn cả là cậu nên trở về bằng chiếc giỏ.”",
+            "words_en": 25,
+            "words_vi": 28
+          },
+          {
+            "type": "paragraph",
+            "index": 26,
+            "code_en": "P26",
+            "code_vi": "Đ26",
+            "en": "\"Oh? Oh!\" cried Timmy Willie.",
+            "vi": "“Ồ, thật sao!” Timmy Willie reo lên.",
+            "words_en": 5,
+            "words_vi": 7
+          },
+          {
+            "type": "paragraph",
+            "index": 27,
+            "code_en": "P27",
+            "code_vi": "Đ27",
+            "en": "\"Why of course for the matter of that we could have sent you back last week,\" said Johnny rather huffily—\"did you not know that the hamper goes back empty on Saturdays?\"",
+            "vi": "“Mà thật ra, nếu thế thì tụi tôi đã có thể gửi cậu về từ tuần trước rồi,” Johnny nói, giọng hơi dỗi một chút. “Cậu không biết là cứ thứ Bảy chiếc giỏ rỗng lại được chở về à?”",
+            "words_en": 32,
+            "words_vi": 40
+          },
+          {
+            "type": "paragraph",
+            "index": 28,
+            "code_en": "P28",
+            "code_vi": "Đ28",
+            "en": "So Timmy Willie said good-bye to his new friends, and hid in the hamper with a crumb of cake and a withered cabbage leaf; and after much jolting, he was set down safely in his own garden.",
+            "vi": "Thế là Timmy Willie chào tạm biệt những người bạn mới, nấp vào chiếc giỏ cùng một mẩu bánh ngọt và một lá bắp cải héo. Sau một chặng đường xóc nảy, chú được đặt xuống an toàn ngay trong khu vườn thân thuộc của mình.",
+            "words_en": 38,
+            "words_vi": 46
+          },
+          {
+            "type": "paragraph",
+            "index": 29,
+            "code_en": "P29",
+            "code_vi": "Đ29",
+            "en": "Sometimes on Saturdays he went to look at the hamper lying by the gate, but he knew better than to get in again. And nobody got out, though Johnny Town-mouse had half promised a visit.",
+            "vi": "Đôi khi vào thứ Bảy, chú lại ra ngắm chiếc giỏ nằm bên cổng, nhưng chú đã biết dè chừng nên không chui vào lần nữa. Mà cũng chẳng có ai chui ra, dù Johnny Chuột Phố đã nửa hứa là sẽ ghé thăm.",
+            "words_en": 36,
+            "words_vi": 44
+          },
+          {
+            "type": "paragraph",
+            "index": 30,
+            "code_en": "P30",
+            "code_vi": "Đ30",
+            "en": "The winter passed; the sun came out again; Timmy Willie sat by his burrow warming his little fur coat and sniffing the smell of violets and spring grass. He had nearly forgotten his visit to town. When up the sandy path all spick and span with a brown leather bag came Johnny Town-mouse!",
+            "vi": "Mùa đông qua đi, mặt trời ấm lại ló dạng. Timmy Willie ngồi bên cửa hang sưởi ấm bộ lông nhỏ, hít hà hương hoa tím và mùi cỏ xuân. Chú gần như đã quên chuyến lên phố dạo nọ. Thì kìa, trên con đường cát, ăn vận bảnh bao và xách chiếc túi da nâu nhỏ, Johnny Chuột Phố đang bước tới!",
+            "words_en": 54,
+            "words_vi": 63
+          },
+          {
+            "type": "paragraph",
+            "index": 31,
+            "code_en": "P31",
+            "code_vi": "Đ31",
+            "en": "Timmy Willie received him with open arms. \"You have come at the best of all the year, we will have herb pudding and sit in the sun.\"",
+            "vi": "Timmy Willie dang rộng vòng tay đón bạn. “Cậu tới đúng vào mùa đẹp nhất trong năm đấy, tụi mình sẽ ăn bánh hấp rau thơm và ngồi sưởi nắng.”",
+            "words_en": 27,
+            "words_vi": 30
+          },
+          {
+            "type": "paragraph",
+            "index": 32,
+            "code_en": "P32",
+            "code_vi": "Đ32",
+            "en": "\"H'm'm! it is a little damp,\" said Johnny Town-mouse, who was carrying his tail under his arm, out of the mud.",
+            "vi": "“Hừm hừm, ở đây hơi ẩm đấy,” Johnny Chuột Phố nói, tay kẹp cái đuôi dưới nách cho khỏi lấm bùn.",
+            "words_en": 24,
+            "words_vi": 21
+          },
+          {
+            "type": "paragraph",
+            "index": 33,
+            "code_en": "P33",
+            "code_vi": "Đ33",
+            "en": "\"What is that fearful noise?\" he started violently.",
+            "vi": "“Tiếng gì to ghê gớm thế kia?” cậu giật bắn mình.",
+            "words_en": 8,
+            "words_vi": 11
+          },
+          {
+            "type": "paragraph",
+            "index": 34,
+            "code_en": "P34",
+            "code_vi": "Đ34",
+            "en": "\"That?\" said Timmy Willie, \"that is only a cow; I will beg a little milk, they are quite harmless, unless they happen to lie down upon you. How are all our friends?\"",
+            "vi": "“Cái đó à?” Timmy Willie đáp. “Chỉ là bác bò sữa thôi, để tôi xin bác ấy ít sữa; bò hiền lắm, miễn đừng đứng ngay chỗ bác ấy nằm xuống. Các bạn của tụi mình trên phố vẫn khỏe cả chứ?”",
+            "words_en": 32,
+            "words_vi": 42
+          },
+          {
+            "type": "paragraph",
+            "index": 35,
+            "code_en": "P35",
+            "code_vi": "Đ35",
+            "en": "Johnny's account was rather middling. He explained why he was paying his visit so early in the season; the family had gone to the sea-side for Easter; the cook was doing spring cleaning, on board wages, with particular instructions to clear out the mice.",
+            "vi": "Johnny kể thì mọi chuyện trên ấy cũng chẳng mấy êm ả, rồi cậu giải thích vì sao mình đi thăm sớm như vậy. Cả nhà chủ đã ra bờ biển nghỉ lễ Phục Sinh. Bà đầu bếp ở lại dọn dẹp mùa xuân, được trả tiền ăn riêng và được dặn kỹ phải đuổi hết lũ chuột.",
+            "words_en": 46,
+            "words_vi": 58
+          },
+          {
+            "type": "paragraph",
+            "index": 36,
+            "code_en": "P36",
+            "code_vi": "Đ36",
+            "en": "There were four kittens, and the cat had killed the canary.",
+            "vi": "Nhà có bốn chú mèo con, và con mèo đã vồ mất chú chim hoàng yến.",
+            "words_en": 11,
+            "words_vi": 16
+          },
+          {
+            "type": "paragraph",
+            "index": 37,
+            "code_en": "P37",
+            "code_vi": "Đ37",
+            "en": "\"They say we did it; but I know better,\" said Johnny Town-mouse. \"Whatever is that fearful racket?\"",
+            "vi": "“Người ta bảo tụi tôi làm đấy, nhưng tôi biết rõ là không phải,” Johnny Chuột Phố nói. “Mà tiếng gì ầm ĩ thế kia?”",
+            "words_en": 18,
+            "words_vi": 25
+          },
+          {
+            "type": "paragraph",
+            "index": 38,
+            "code_en": "P38",
+            "code_vi": "Đ38",
+            "en": "\"That is only the lawn-mower; I will fetch some of the grass clippings presently to make your bed. I am sure you had better settle in the country, Johnny.\"",
+            "vi": "“Đó chỉ là cái máy cắt cỏ thôi, lát nữa tôi sẽ đi gom ít cỏ vụn về lót giường êm cho cậu. Tôi chắc là cậu chuyển về quê ở hẳn thì thích hơn, Johnny ạ.”",
+            "words_en": 30,
+            "words_vi": 37
+          },
+          {
+            "type": "paragraph",
+            "index": 39,
+            "code_en": "P39",
+            "code_vi": "Đ39",
+            "en": "\"H'm'm—we shall see by Tuesday week; the hamper is stopped while they are at the sea-side.\"",
+            "vi": "“Hừm hừm — cứ để tới thứ Ba tuần sau hẵng tính; trong lúc nhà chủ đi biển thì chiếc giỏ rau tạm nghỉ.”",
+            "words_en": 20,
+            "words_vi": 23
+          },
+          {
+            "type": "paragraph",
+            "index": 40,
+            "code_en": "P40",
+            "code_vi": "Đ40",
+            "en": "\"I am sure you will never want to live in town again,\" said Timmy Willie.",
+            "vi": "“Tôi chắc là cậu sẽ chẳng bao giờ muốn sống trên phố nữa đâu,” Timmy Willie nói.",
+            "words_en": 15,
+            "words_vi": 17
+          },
+          {
+            "type": "paragraph",
+            "index": 41,
+            "code_en": "P41",
+            "code_vi": "Đ41",
+            "en": "But he did. He went back in the very next hamper of vegetables; he said it was too quiet!!",
+            "vi": "Thế mà Johnny vẫn muốn đấy. Cậu nhảy lên ngay chuyến giỏ rau kế tiếp để về phố, vì cậu bảo ở quê yên tĩnh quá!",
+            "words_en": 19,
+            "words_vi": 26
+          },
+          {
+            "type": "paragraph",
+            "index": 42,
+            "code_en": "P42",
+            "code_vi": "Đ42",
+            "en": "One place suits one person, another place suits another person. For my part I prefer to live in the country, like Timmy Willie.",
+            "vi": "Nơi này hợp với người này, nơi kia hợp với người kia. Còn tôi thì tôi thích sống ở miền quê, giống như Timmy Willie.",
+            "words_en": 23,
+            "words_vi": 25
+          }
+        ]
+      },
+      "isTextOnly": false,
+      "sortOrder": 2,
+      "status": "published",
+      "publishedAt": "2026-12-18T13:17:29.501Z",
+      "createdAt": "2026-12-18T13:17:29.501Z",
+      "updatedAt": "2026-12-18T13:17:29.501Z",
+      "deletedAt": null,
+      "knowledgeMeta": {
+        "primaryPillar": "VII",
+        "primaryLine": "VII.2",
+        "audienceBand": "cross_age",
+        "listeningRhythm": "wind_down",
+        "cognitiveDensity": "gentle",
+        "narrativeForm": "van-chuong-huyen-thoai",
+        "classicShelf": "world_classic",
+        "isBilingual": true,
+        "languages": [
+          "vi",
+          "en"
+        ]
+      }
     }
   ],
   "audioTracks": [
@@ -13859,6 +14335,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T12:56:54.495Z"
+    },
+    {
+      "id": "17bfdc6e-c7c6-4693-97eb-f3d9763344ed",
+      "episodeId": "ade8349e-e214-4099-a19c-cd4bac67c689",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/02_BPT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 586,
+      "fileSizeBytes": 4799731,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T13:17:29.501Z"
+    },
+    {
+      "id": "8eebf96a-df09-4619-8b28-9b613e7b48bc",
+      "episodeId": "ade8349e-e214-4099-a19c-cd4bac67c689",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/chuyen-vuon-que-cua-beatrix-potter/02_BPT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 462,
+      "fileSizeBytes": 4100376,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T13:17:29.501Z"
     }
   ],
   "illustrations": [
@@ -16763,10 +17263,22 @@
       "tokenHash": "79ef5c28c633880c248d55e5a29db8e7ee440ace9f6dcae61859ac86bd5e3cd2",
       "tokenPreview": "dms_chuyen-v...c9cd",
       "createdAt": "2026-12-18T12:55:15.141Z",
-      "lastUsedAt": "2026-12-18T12:56:54.366Z"
+      "lastUsedAt": "2026-12-18T13:17:29.380Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "63d300a5-22ca-4a91-bf39-7619cc8ef338",
+      "timestamp": "2026-12-18T13:17:29.501Z",
+      "source": "cli",
+      "bookSlug": "chuyen-vuon-que-cua-beatrix-potter",
+      "episodeCode": "02",
+      "episodeId": "ade8349e-e214-4099-a19c-cd4bac67c689",
+      "title": "Câu Chuyện Về Chuột Phố Johnny",
+      "finalStatus": "published",
+      "actionType": "created",
+      "warnings": []
+    },
     {
       "id": "1ebe4766-90f8-4eff-8d02-2f533fe135a1",
       "timestamp": "2026-12-18T13:05:36.668Z",
@@ -16777,7 +17289,8 @@
       "title": "Khung cửa kính đọng mưa · Trứng hấp xì dầu",
       "finalStatus": "published",
       "actionType": "deleted",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "e68e28ea-76bb-4149-b5f4-cf364d5ca4c0",
@@ -17398,19 +17911,6 @@
       "episodeCode": "49",
       "episodeId": "3968e101-0be8-446a-bc3e-f6afb259987b",
       "title": "Chiếc áo giòn rụm giữ mềm thớ thịt bên trong · Thịt cốt lết chiên xù Tonkatsu",
-      "finalStatus": "published",
-      "actionType": "deleted",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "5f8883a7-590d-4fc9-affb-c8e6b12a1ce6",
-      "timestamp": "2026-12-18T13:00:42.129Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "50",
-      "episodeId": "ece82087-67e3-4d24-8856-d227ff38b46e",
-      "title": "Đội tuần tra hai mèo một chó nơi bến thuyền · Cá tẩm bột chiên giòn kiểu cảng Fish & Chips",
       "finalStatus": "published",
       "actionType": "deleted",
       "warnings": [],
