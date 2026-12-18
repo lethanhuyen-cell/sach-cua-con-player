@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T01:54:31.063Z",
+  "exportedAt": "2026-12-18T02:01:57.465Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12056,7 +12056,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T14:37:17.841Z",
       "createdAt": "2026-12-15T14:37:17.841Z",
-      "updatedAt": "2026-12-15T14:37:17.841Z",
+      "updatedAt": "2026-12-18T02:01:57.445Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -14776,18 +14776,6 @@
       "updatedAt": "2026-12-15T12:36:55.457Z"
     },
     {
-      "id": "77a468d0-ee1e-4207-84c2-0b52a71bc116",
-      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 855,
-      "fileSizeBytes": 7806508,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T14:37:17.841Z"
-    },
-    {
       "id": "3ffb5112-840c-4cc2-b338-daaeb1cbe4f7",
       "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15146,6 +15134,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T01:54:31.026Z"
+    },
+    {
+      "id": "77a468d0-ee1e-4207-84c2-0b52a71bc116",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 855,
+      "fileSizeBytes": 7806508,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:01:57.445Z"
+    },
+    {
+      "id": "0f8c87ac-d1d1-49dc-aab2-17e715c2e541",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 857,
+      "fileSizeBytes": 7214028,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:01:57.445Z"
     }
   ],
   "illustrations": [
@@ -17944,7 +17956,7 @@
       "tokenHash": "5e398de57744a579bc4ba0184d4cb9adf32432fdad41393e5743c2ecd3801f4f",
       "tokenPreview": "dms_goc-nho-...2d32",
       "createdAt": "2026-12-07T08:07:23.555Z",
-      "lastUsedAt": "2026-12-15T14:37:17.783Z"
+      "lastUsedAt": "2026-12-18T02:01:57.378Z"
     },
     {
       "id": "3c079146-46b8-44c0-91a9-511829ff684d",
@@ -18102,6 +18114,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "aebefd94-6813-4546-9c30-9cf3a23e7060",
+      "timestamp": "2026-12-18T02:01:57.445Z",
+      "source": "cli",
+      "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
+      "episodeCode": "01",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "title": "Vì Sao Một Mặt Bàn Gọn Gàng Lại Giúp Đầu Óc Bớt Rối Ngay Lập Tức?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "e8aeb608-cdbe-4b6e-8718-ac88e2be4fb9",
       "timestamp": "2026-12-18T01:54:31.026Z",
       "source": "cli",
@@ -18111,7 +18135,8 @@
       "title": "Điều Gì Làm Nên Một Tình Bạn Khiến Ta Thấy Nhẹ Nhõm Khi Ở Cạnh Nhau?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "b63835de-c05e-49fe-b917-23fc1493e16d",
@@ -18817,21 +18842,6 @@
       "episodeCode": "52",
       "episodeId": "cd3acf1b-aa52-4e3d-ad59-9a3396a45009",
       "title": "Ngày bốn bàn khăn trắng chẳng còn chỗ trống · Mì Ý sốt cà chua thịt viên",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "d109f0b9-8907-4cda-a895-37afca127754",
-      "timestamp": "2026-12-16T02:26:14.640Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "51",
-      "episodeId": "29ac95f9-53ea-454f-87aa-90a8a0ad645f",
-      "title": "Nhịp quết mật ong mở màn ngày hội dốc đá · Thịt xá xíu mật ong",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
