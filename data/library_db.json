@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:37.402Z",
+  "exportedAt": "2026-12-18T08:04:48.095Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9960,7 +9960,7 @@
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
       "partId": "8891d1db-b8c3-49c8-9726-bd78c3adeac6",
       "episodeCode": "21",
-      "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
+      "title": "Quy Tắc Một Phần Ba Khi Phối Đồ",
       "summary": "Bí quyết đặt điểm rơi gấu áo ở eo tự nhiên để chia tỷ lệ 1/3 trên – 2/3 dưới, giúp vóc dáng thanh thoát hơn hẳn lối chia đôi 1/2 – 1/2.",
       "categoryTag": "MIX & MATCH",
       "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/cover_f3753ed3.jpg",
@@ -9971,7 +9971,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:07.879Z",
       "createdAt": "2026-12-07T16:39:07.879Z",
-      "updatedAt": "2026-12-18T02:15:04.427Z",
+      "updatedAt": "2026-12-18T08:04:48.074Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14464,30 +14464,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_My_Duyen_48kHz.mp3",
-      "durationSeconds": 396,
-      "fileSizeBytes": 3554212,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
-      "id": "890234e0-64c9-4ca5-be5e-53fd683b8152",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 391,
-      "fileSizeBytes": 3187486,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
       "id": "e049ade0-e96b-4219-88ea-66275024ea72",
       "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "b40e33be-49c2-4cc1-8343-c7aeae86acf6",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_My_Duyen_48kHz.mp3",
+      "durationSeconds": 396,
+      "fileSizeBytes": 3554212,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:04:48.074Z"
+    },
+    {
+      "id": "a062f640-07f2-4bca-831e-791437b6453d",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 391,
+      "fileSizeBytes": 3187486,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:04:48.074Z"
     }
   ],
   "illustrations": [
@@ -16630,38 +16630,6 @@
       "createdAt": "2026-12-10T11:37:40.488Z"
     },
     {
-      "id": "da7cb5dc-87b3-462c-8f94-36b14908445c",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
-      "sortOrder": 0,
-      "createdAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
-      "id": "e54d95cf-0c82-4eb6-ae5c-8d7c919f3b66",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
-      "id": "bcc2f89e-f233-4d0f-937c-8793e8729386",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
-      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
-      "sortOrder": 2,
-      "createdAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
-      "id": "359f747e-b168-45af-a6d7-dd56b2445e5c",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg",
-      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
-      "sortOrder": 3,
-      "createdAt": "2026-12-18T02:15:04.427Z"
-    },
-    {
       "id": "7dcc15f7-a6b1-47df-8afc-d2a68a30dcb6",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
@@ -16876,6 +16844,38 @@
       "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
       "sortOrder": 3,
       "createdAt": "2026-12-18T08:04:37.383Z"
+    },
+    {
+      "id": "54d0211e-3ac2-4d0d-b23f-9044d080feb2",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T08:04:48.074Z"
+    },
+    {
+      "id": "55ec1170-c564-4968-9dbc-fd5c71ba9a13",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T08:04:48.074Z"
+    },
+    {
+      "id": "bc9e593e-7999-49be-8324-84bfa23d1464",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
+      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T08:04:48.074Z"
+    },
+    {
+      "id": "600eb570-b0a4-4a3d-8543-87f8b8dd3b86",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg",
+      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
+      "sortOrder": 3,
+      "createdAt": "2026-12-18T08:04:48.074Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -18228,7 +18228,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-18T08:04:37.316Z"
+      "lastUsedAt": "2026-12-18T08:04:47.975Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -18278,6 +18278,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "043e72d2-0a9e-47f9-8e2b-00e4d4fa3222",
+      "timestamp": "2026-12-18T08:04:48.074Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "21",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "title": "Quy Tắc Một Phần Ba Khi Phối Đồ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "5c0d92ac-3664-4469-994a-3476056bad07",
       "timestamp": "2026-12-18T08:04:37.383Z",
       "source": "cli",
@@ -18287,7 +18299,8 @@
       "title": "Nắng Ban Mai Và Đèn Vàng Phòng Thử Đồ",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "de8c8527-5021-47b3-a99a-960c90beae70",
@@ -18960,19 +18973,6 @@
       "episodeCode": "01",
       "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
       "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "0fdd22aa-26f2-43d4-acfc-813f8aa6bacf",
-      "timestamp": "2026-12-18T07:59:10.518Z",
-      "source": "cli",
-      "bookSlug": "luat-choi-cua-xa-hoi-van-minh",
-      "episodeCode": "01",
-      "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
-      "title": "Trận Bóng Đá Không Đường Biên Và Trọng Tài",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
