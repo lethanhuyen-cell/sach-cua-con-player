@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:54.530Z",
+  "exportedAt": "2026-12-18T08:00:01.083Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12045,7 +12045,7 @@
       "bookId": "55b0b212-e0de-52a0-bd37-23d7c8a65258",
       "partId": "goc-nho-tinh-tuom-va-doi-tay-tao-tac-part-01",
       "episodeCode": "01",
-      "title": "Vì Sao Một Mặt Bàn Gọn Gàng Lại Giúp Đầu Óc Bớt Rối Ngay Lập Tức?",
+      "title": "Mặt Bàn Gọn Gàng Giúp Đầu Óc Sáng Rõ",
       "summary": "Tác động tâm lý của trật tự thị giác tới sự bình tĩnh và khả năng tập trung",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12056,7 +12056,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T14:37:17.841Z",
       "createdAt": "2026-12-15T14:37:17.841Z",
-      "updatedAt": "2026-12-18T02:01:57.445Z",
+      "updatedAt": "2026-12-18T08:00:01.064Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -14704,30 +14704,6 @@
       "updatedAt": "2026-12-17T14:40:17.787Z"
     },
     {
-      "id": "77a468d0-ee1e-4207-84c2-0b52a71bc116",
-      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 855,
-      "fileSizeBytes": 7806508,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T02:01:57.445Z"
-    },
-    {
-      "id": "0f8c87ac-d1d1-49dc-aab2-17e715c2e541",
-      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 857,
-      "fileSizeBytes": 7214028,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T02:01:57.445Z"
-    },
-    {
       "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:54.512Z"
+    },
+    {
+      "id": "77a468d0-ee1e-4207-84c2-0b52a71bc116",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 855,
+      "fileSizeBytes": 7806508,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:01.064Z"
+    },
+    {
+      "id": "0f8c87ac-d1d1-49dc-aab2-17e715c2e541",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/goc-nho-tinh-tuom-va-doi-tay-tao-tac/01_DTKG_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 857,
+      "fileSizeBytes": 7214028,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:00:01.064Z"
     }
   ],
   "illustrations": [
@@ -18064,7 +18064,7 @@
       "tokenHash": "5e398de57744a579bc4ba0184d4cb9adf32432fdad41393e5743c2ecd3801f4f",
       "tokenPreview": "dms_goc-nho-...2d32",
       "createdAt": "2026-12-07T08:07:23.555Z",
-      "lastUsedAt": "2026-12-18T02:01:57.378Z"
+      "lastUsedAt": "2026-12-18T08:00:00.997Z"
     },
     {
       "id": "3c079146-46b8-44c0-91a9-511829ff684d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "3a49bb55-7e42-4519-820c-49041b1f43c4",
+      "timestamp": "2026-12-18T08:00:01.064Z",
+      "source": "cli",
+      "bookSlug": "goc-nho-tinh-tuom-va-doi-tay-tao-tac",
+      "episodeCode": "01",
+      "episodeId": "616f49be-b351-4623-a238-2abac08b7245",
+      "title": "Mặt Bàn Gọn Gàng Giúp Đầu Óc Sáng Rõ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "3b76082c-937d-4767-ac73-7924a79a000a",
       "timestamp": "2026-12-18T07:59:54.512Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Lời Khuyên Của Đối Thủ Trên Hố Nhảy Xa",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "18fc306f-1741-43c0-8565-229ab9c29f9d",
@@ -18882,21 +18895,6 @@
       "episodeCode": "37",
       "episodeId": "de9299ed-0a55-4aab-b699-6f14ac6ab6e2",
       "title": "Chiếc khăn mùi quế và chú chó nhỏ bến tàu · Cá hồi áp chảo bơ chanh",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "1dab0aea-e42b-4659-9a4d-247261f21bc8",
-      "timestamp": "2026-12-16T07:02:42.394Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "36",
-      "episodeId": "3214b32b-f56c-47ca-8feb-7deacfe0d212",
-      "title": "Đêm quây quần bên ánh đèn tiệm bánh · Chè trôi nước nhân đậu xanh nước đường gừng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
