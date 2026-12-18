@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:30.237Z",
+  "exportedAt": "2026-12-18T08:02:36.098Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8705,7 +8705,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "32857ec0-90e8-45f3-b84b-0e8c878e6486",
       "episodeCode": "06",
-      "title": "Hơi ấm còn giữ dưới đáy chảo đồng · Trứng khuấy bơ mềm",
+      "title": "Hơi ấm đáy chảo đồng · Trứng khuấy bơ mềm",
       "summary": "Nắng buổi sớm mùa thu vừa chạm vào dãy lan can đá dọc Phố Kênh khi Tiểu Hạt Dẻ rời hiên nhà bà Cuộn Len, khoan thai sải bước về phía cánh cửa gỗ xanh cổ vịt của quán Chảo Đồng Nhỏ.",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/06/cover.jpg",
@@ -8716,7 +8716,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:56:00.000Z",
       "createdAt": "2026-11-04T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:34.270Z",
+      "updatedAt": "2026-12-18T08:02:36.079Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:30.151Z"
+      "lastUsedAt": "2026-12-18T08:02:36.010Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "23bc35cb-9040-4788-a763-85c3cfcd1191",
+      "timestamp": "2026-12-18T08:02:36.079Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "06",
+      "episodeId": "ep-thd-06",
+      "title": "Hơi ấm đáy chảo đồng · Trứng khuấy bơ mềm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "55d1feec-181b-47f3-91bb-59a978effbc0",
       "timestamp": "2026-12-18T08:02:30.219Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "1cd2424e-8eb1-48c4-bd58-89bb60eed0c4",
@@ -18935,19 +18950,6 @@
       "episodeCode": "01",
       "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
       "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "20d8d3d2-190c-4e8f-af1d-f5f4b97c31ff",
-      "timestamp": "2026-12-18T02:23:25.698Z",
-      "source": "cli",
-      "bookSlug": "gu-thoi-trang-va-phong-cach",
-      "episodeCode": "01",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
