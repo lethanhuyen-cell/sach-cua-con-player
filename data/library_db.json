@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-17T14:40:17.826Z",
+  "exportedAt": "2026-12-18T01:54:31.063Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12086,7 +12086,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T14:49:45.964Z",
       "createdAt": "2026-12-15T14:49:45.964Z",
-      "updatedAt": "2026-12-15T14:49:45.964Z",
+      "updatedAt": "2026-12-18T01:54:31.026Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14788,18 +14788,6 @@
       "updatedAt": "2026-12-15T14:37:17.841Z"
     },
     {
-      "id": "ebf89d68-36e6-4a0a-ac61-d24a4f6a792d",
-      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 890,
-      "fileSizeBytes": 8231585,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T14:49:45.964Z"
-    },
-    {
       "id": "3ffb5112-840c-4cc2-b338-daaeb1cbe4f7",
       "episodeId": "4b9ce469-f3d6-4b4e-b797-84b189eb571f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15134,6 +15122,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-17T14:40:17.787Z"
+    },
+    {
+      "id": "ebf89d68-36e6-4a0a-ac61-d24a4f6a792d",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 890,
+      "fileSizeBytes": 8231585,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T01:54:31.026Z"
+    },
+    {
+      "id": "d7d60e13-8f5f-4a89-9ab7-e93b385db8e0",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-chiec-cau-giua-chung-ta/01_GMVM_QH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 895,
+      "fileSizeBytes": 7578756,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T01:54:31.026Z"
     }
   ],
   "illustrations": [
@@ -17905,7 +17917,7 @@
       "tokenHash": "5bfa7c0722e9b8b178cf5d3b8502a9ebd30edece64239fdcf5cfdc52f0c3c0e7",
       "tokenPreview": "dms_nhung-ch...6979",
       "createdAt": "2026-12-07T08:07:23.216Z",
-      "lastUsedAt": "2026-12-15T14:49:45.905Z"
+      "lastUsedAt": "2026-12-18T01:54:30.948Z"
     },
     {
       "id": "0384565a-56e0-49c5-8e15-d6bb127f00ce",
@@ -18090,6 +18102,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "e8aeb608-cdbe-4b6e-8718-ac88e2be4fb9",
+      "timestamp": "2026-12-18T01:54:31.026Z",
+      "source": "cli",
+      "bookSlug": "nhung-chiec-cau-giua-chung-ta",
+      "episodeCode": "01",
+      "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
+      "title": "Điều Gì Làm Nên Một Tình Bạn Khiến Ta Thấy Nhẹ Nhõm Khi Ở Cạnh Nhau?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "b63835de-c05e-49fe-b917-23fc1493e16d",
       "timestamp": "2026-12-17T14:40:17.787Z",
       "source": "cli",
@@ -18099,7 +18123,8 @@
       "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "25950b65-531b-4c11-8f59-5c646afa797e",
@@ -18807,21 +18832,6 @@
       "episodeCode": "51",
       "episodeId": "29ac95f9-53ea-454f-87aa-90a8a0ad645f",
       "title": "Nhịp quết mật ong mở màn ngày hội dốc đá · Thịt xá xíu mật ong",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "46c4e1e7-ac85-466a-80e8-d2083e23915c",
-      "timestamp": "2026-12-16T02:26:06.609Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "50",
-      "episodeId": "ece82087-67e3-4d24-8856-d227ff38b46e",
-      "title": "Đội tuần tra hai mèo một chó nơi bến thuyền · Cá tẩm bột chiên giòn kiểu cảng Fish & Chips",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
