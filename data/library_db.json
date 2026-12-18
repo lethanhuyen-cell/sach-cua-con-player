@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:11:22.067Z",
+  "exportedAt": "2026-12-18T02:15:04.447Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9971,7 +9971,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:07.879Z",
       "createdAt": "2026-12-07T16:39:07.879Z",
-      "updatedAt": "2026-12-10T00:42:18.403Z",
+      "updatedAt": "2026-12-18T02:15:04.427Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14560,18 +14560,6 @@
       "updatedAt": "2026-12-10T00:42:15.791Z"
     },
     {
-      "id": "91470011-2464-4b5d-b636-6baba878f14f",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_My_Duyen_48kHz.mp3",
-      "durationSeconds": 396,
-      "fileSizeBytes": 3554212,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T00:42:18.403Z"
-    },
-    {
       "id": "094ef145-b2ce-43e8-b0b0-64dc7b4cef45",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15170,6 +15158,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:11:22.047Z"
+    },
+    {
+      "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_My_Duyen_48kHz.mp3",
+      "durationSeconds": 396,
+      "fileSizeBytes": 3554212,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:15:04.427Z"
+    },
+    {
+      "id": "890234e0-64c9-4ca5-be5e-53fd683b8152",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/21_GU_21_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 391,
+      "fileSizeBytes": 3187486,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:15:04.427Z"
     }
   ],
   "illustrations": [
@@ -16558,38 +16570,6 @@
       "createdAt": "2026-12-10T00:42:15.791Z"
     },
     {
-      "id": "221d979c-dabb-4050-aeb8-e2a3e89b9cfe",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
-      "sortOrder": 0,
-      "createdAt": "2026-12-10T00:42:18.403Z"
-    },
-    {
-      "id": "b724060b-f48a-4d1c-a810-517f53d928c2",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg",
-      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
-      "sortOrder": 1,
-      "createdAt": "2026-12-10T00:42:18.403Z"
-    },
-    {
-      "id": "65a894c6-71a7-41b1-8024-5eaf7b37b84f",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
-      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
-      "sortOrder": 2,
-      "createdAt": "2026-12-10T00:42:18.403Z"
-    },
-    {
-      "id": "b1ae960d-9f34-45cd-9bf0-5409b5ce6a48",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg",
-      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
-      "sortOrder": 3,
-      "createdAt": "2026-12-10T00:42:18.403Z"
-    },
-    {
       "id": "b972c1de-6384-4b2f-8158-8ea619f41d34",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/03/scene_01.jpg",
@@ -16748,6 +16728,38 @@
       "altText": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
       "sortOrder": 5,
       "createdAt": "2026-12-17T14:08:26.419Z"
+    },
+    {
+      "id": "da7cb5dc-87b3-462c-8f94-36b14908445c",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_01.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nam",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T02:15:04.427Z"
+    },
+    {
+      "id": "e54d95cf-0c82-4eb6-ae5c-8d7c919f3b66",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_02_e491c5b7.jpg",
+      "altText": "So sánh tỷ lệ chia đôi và tỷ lệ một phần ba trên bạn nữ",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T02:15:04.427Z"
+    },
+    {
+      "id": "bcc2f89e-f233-4d0f-937c-8793e8729386",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_03.jpg",
+      "altText": "Ba cách tạo tỷ lệ một phần ba tự nhiên không cứng nhắc",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T02:15:04.427Z"
+    },
+    {
+      "id": "359f747e-b168-45af-a6d7-dd56b2445e5c",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/21/scene_04_2859b373.jpg",
+      "altText": "Ba phút thử đổi kiểu gấu áo trước gương",
+      "sortOrder": 3,
+      "createdAt": "2026-12-18T02:15:04.427Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -18076,7 +18088,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-10T00:42:18.358Z"
+      "lastUsedAt": "2026-12-18T02:15:04.334Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -18126,6 +18138,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "7214c6dd-58f1-491f-a7a6-833b412df9d6",
+      "timestamp": "2026-12-18T02:15:04.427Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "21",
+      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
+      "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "a96b819e-3254-4674-87ce-3587a91fc008",
       "timestamp": "2026-12-18T02:11:22.047Z",
       "source": "cli",
@@ -18135,7 +18159,8 @@
       "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "bf23f2ff-249d-4f3b-8922-9f2d00ae157b",
@@ -18835,21 +18860,6 @@
       "episodeCode": "55",
       "episodeId": "7d375860-0741-4976-9001-e5317305b90e",
       "title": "Cánh buồm chở thư ghé bến chiều thu hoạch · Trứng đúc rau củ vườn Frittata",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "c8dd7fca-1ec6-4f40-a8a8-46583662051a",
-      "timestamp": "2026-12-16T02:26:38.207Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "54",
-      "episodeId": "7a228f39-e07c-4a54-ab33-5d80b3e852be",
-      "title": "Chiếc khay sạch dành riêng cho vị khách nhỏ · Bánh quy yến mạch chuối chín",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
