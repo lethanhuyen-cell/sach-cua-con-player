@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:38.906Z",
+  "exportedAt": "2026-12-18T08:03:45.245Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9277,7 +9277,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "17",
-      "title": "Vị khách mặc áo dạ trong đêm muộn · Gà áp chảo sốt mật ong bơ tỏi",
+      "title": "Khách áo dạ đêm muộn · Gà sốt mật ong",
       "summary": "Tiếng chuông đồng trên đỉnh cửa quán Chảo Đồng Nhỏ ngân lên một âm thanh sắc lạnh giữa buổi tối muộn vừa ngớt mưa, khi cả con Phố Kênh đã thưa hẳn bóng người qua lại.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/17/cover.jpg",
@@ -9288,7 +9288,7 @@
       "status": "published",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "createdAt": "2026-11-09T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:28.295Z",
+      "updatedAt": "2026-12-18T08:03:45.226Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:38.804Z"
+      "lastUsedAt": "2026-12-18T08:03:45.157Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "d2f50e7e-bfc2-4f37-8bd6-ee962ff4e5c6",
+      "timestamp": "2026-12-18T08:03:45.226Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "17",
+      "episodeId": "ep-thd-17",
+      "title": "Khách áo dạ đêm muộn · Gà sốt mật ong",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "e35cadc8-0f51-4e29-9443-924ae50043c4",
       "timestamp": "2026-12-18T08:03:38.887Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "f2c1169e-1e7f-45b5-af0d-27c9bcc6e32d",
@@ -18957,21 +18972,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "e91d6f9c-5ef2-4677-bbc6-c800daf43b0d",
-      "timestamp": "2026-12-18T07:58:10.567Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "01",
-      "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
-      "title": "Göbekli Tepe — Ngôi Đền Trước Thời Nông Nghiệp",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
