@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:45.245Z",
+  "exportedAt": "2026-12-18T08:03:51.163Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9329,7 +9329,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "18",
-      "title": "Tiếng chuông hải đăng trước đêm biển động · Gà hầm hạt sen nấm hương",
+      "title": "Chuông hải đăng báo bão · Gà hầm hạt sen",
       "summary": "Ngày cuối cùng của mùa thu khép lại dưới một bầu trời xám bạc thấp nặng mây ngoài cửa vịnh. Từng đàn hải âu không còn bay lượn ngoài khơi xa nữa mà kéo cả về nép dọc những mái vòm đá sâu trong cầu cảng.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/18/cover.jpg",
@@ -9340,7 +9340,7 @@
       "status": "published",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "createdAt": "2026-11-10T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:36.335Z",
+      "updatedAt": "2026-12-18T08:03:51.144Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:45.157Z"
+      "lastUsedAt": "2026-12-18T08:03:51.075Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "7327d882-0b4b-4b2b-97f2-4041ea58990d",
+      "timestamp": "2026-12-18T08:03:51.144Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "18",
+      "episodeId": "ep-thd-18",
+      "title": "Chuông hải đăng báo bão · Gà hầm hạt sen",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "d2f50e7e-bfc2-4f37-8bd6-ee962ff4e5c6",
       "timestamp": "2026-12-18T08:03:45.226Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "e35cadc8-0f51-4e29-9443-924ae50043c4",
@@ -18957,21 +18972,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6a10c356-14db-4bb9-b577-52682087123e",
-      "timestamp": "2026-12-18T07:58:19.178Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "02",
-      "episodeId": "d4f855ad-d826-426b-9a03-65d80fd2fad0",
-      "title": "Lưỡng Hà Và Viên Gạch Đất Sét Ghi Nợ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
