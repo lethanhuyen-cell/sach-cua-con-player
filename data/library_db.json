@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:55:36.709Z",
+  "exportedAt": "2026-12-18T03:03:30.015Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11470,7 +11470,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T17:30:37.088Z",
       "createdAt": "2026-12-09T17:30:37.088Z",
-      "updatedAt": "2026-12-09T17:30:37.088Z",
+      "updatedAt": "2026-12-18T03:03:29.995Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14392,18 +14392,6 @@
       "updatedAt": "2026-12-09T17:08:14.573Z"
     },
     {
-      "id": "654f5fbe-7308-48ae-90a0-f2319d183788",
-      "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/den-long-ke-chuyen-dat-viet/01_DLDV_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 798,
-      "fileSizeBytes": 7222402,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T17:30:37.088Z"
-    },
-    {
       "id": "8d77bb23-7aa8-43a4-b080-b486c373eb7d",
       "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15242,6 +15230,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:55:36.678Z"
+    },
+    {
+      "id": "654f5fbe-7308-48ae-90a0-f2319d183788",
+      "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/den-long-ke-chuyen-dat-viet/01_DLDV_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 798,
+      "fileSizeBytes": 7222402,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T03:03:29.995Z"
+    },
+    {
+      "id": "3ee631e1-25ab-404c-9a55-d12a5511d32e",
+      "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/den-long-ke-chuyen-dat-viet/01_DLDV_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 803,
+      "fileSizeBytes": 6677249,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T03:03:29.995Z"
     }
   ],
   "illustrations": [
@@ -17896,7 +17908,7 @@
       "tokenHash": "ca146c8d32f82e4209d7beef573c05e4f486dfcb78ebb0caed1a004827a059b9",
       "tokenPreview": "dms_den-long...c684",
       "createdAt": "2026-12-04T17:04:10.145Z",
-      "lastUsedAt": "2026-12-09T17:30:37.046Z"
+      "lastUsedAt": "2026-12-18T03:03:29.929Z"
     },
     {
       "id": "fb343118-2eb1-4508-812a-c87d95125361",
@@ -18198,6 +18210,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "6f04645d-b687-484f-91d5-033b31a69288",
+      "timestamp": "2026-12-18T03:03:29.995Z",
+      "source": "cli",
+      "bookSlug": "den-long-ke-chuyen-dat-viet",
+      "episodeCode": "01",
+      "episodeId": "2399669e-a8f1-41c4-96d9-549e211adbd1",
+      "title": "Mưa bụi tháng Giêng và chiếc búp bàng non mở mắt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "5920fc22-fbda-4cbd-beef-4b4fce3a8e04",
       "timestamp": "2026-12-18T02:55:36.678Z",
       "source": "cli",
@@ -18207,7 +18231,8 @@
       "title": "Những người đưa thư tí hon mang tên hormone",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "1bca6482-9274-4c7e-9bb0-62dd49923cd6",
@@ -18895,21 +18920,6 @@
       "episodeCode": "63",
       "episodeId": "a2d06fc1-1597-42f9-87ab-bb1fa73c32e7",
       "title": "Chiếc rây yên ắng và lời hứa người đi biển · Sinh tố sữa chua xoài thảo quả Mango Lassi",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "66e456a4-8873-45d8-bd5b-9a017864e73f",
-      "timestamp": "2026-12-16T02:27:28.252Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "62",
-      "episodeId": "a2a7c15a-dddb-4819-b7be-86d860513973",
-      "title": "Khoanh bí xanh trong giữa ngày nắng gắt · Canh bí đao nhồi thịt hầm thanh nhiệt",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
