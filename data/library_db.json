@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:23.320Z",
+  "exportedAt": "2026-12-18T07:59:30.046Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12290,7 +12290,7 @@
       "bookId": "30cb3ada-026e-48b3-8aae-2ea95604f0c4",
       "partId": "4f92d77b-e6c7-4e55-99aa-ce8eb7c3c8e1",
       "episodeCode": "02",
-      "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?",
+      "title": "Vì Sao Có Bạn Cao Trước Bạn Lớn Sau?",
       "summary": "Nhịp sinh học riêng của từng người, sụn tăng trưởng và sự tự tin về vóc dáng",
       "categoryTag": "Cuốn 1",
       "coverUrl": "",
@@ -12301,7 +12301,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:44:02.108Z",
       "createdAt": "2026-12-15T15:44:02.108Z",
-      "updatedAt": "2026-12-17T14:06:41.879Z",
+      "updatedAt": "2026-12-18T07:59:30.027Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "IV",
@@ -14656,30 +14656,6 @@
       "updatedAt": "2026-12-15T17:19:58.506Z"
     },
     {
-      "id": "6dddfda2-10de-414c-b014-c3e9a934a1a9",
-      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_My_Duyen_48kHz.mp3",
-      "durationSeconds": 929,
-      "fileSizeBytes": 8552005,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:06:41.879Z"
-    },
-    {
-      "id": "72dbaf25-dc2f-43b0-8846-65b1a3a2a309",
-      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 930,
-      "fileSizeBytes": 7878444,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-17T14:06:41.879Z"
-    },
-    {
       "id": "d8bae065-8aa9-4b8a-a838-d06b26c070e4",
       "episodeId": "ep-thd-00",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:59:23.302Z"
+    },
+    {
+      "id": "6dddfda2-10de-414c-b014-c3e9a934a1a9",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_My_Duyen_48kHz.mp3",
+      "durationSeconds": 929,
+      "fileSizeBytes": 8552005,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:30.027Z"
+    },
+    {
+      "id": "72dbaf25-dc2f-43b0-8846-65b1a3a2a309",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/mua-cay-thay-la-moi/02_MCTL_02_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 930,
+      "fileSizeBytes": 7878444,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:59:30.027Z"
     }
   ],
   "illustrations": [
@@ -17911,7 +17911,7 @@
       "tokenHash": "317bf58090921b3968147b9dcde10be05d5156fd3d714600c9f4813fcbec99fa",
       "tokenPreview": "dms_mua-cay-...1d35",
       "createdAt": "2026-12-04T17:04:10.127Z",
-      "lastUsedAt": "2026-12-18T02:55:36.604Z"
+      "lastUsedAt": "2026-12-18T07:59:29.961Z"
     },
     {
       "id": "f8ec7607-3bef-411f-b5ae-a51737403c82",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ea934643-f2da-45f0-80d8-b8aa6e6446a1",
+      "timestamp": "2026-12-18T07:59:30.027Z",
+      "source": "cli",
+      "bookSlug": "mua-cay-thay-la-moi",
+      "episodeCode": "02",
+      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
+      "title": "Vì Sao Có Bạn Cao Trước Bạn Lớn Sau?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "7335e216-d785-49ef-aaaf-81dd60863b57",
       "timestamp": "2026-12-18T07:59:23.302Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Tình Bạn Khiến Ta Nhẹ Nhõm Khi Cạnh Nhau",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "7db8af9a-3db2-47a0-b0e5-7af423d27462",
@@ -18892,21 +18905,6 @@
       "episodeCode": "32",
       "episodeId": "f286e900-fd76-4029-863b-1334448a4dd6",
       "title": "Buổi sáng sương muối trên luồng tàu mới dọn · Đậu hũ non chan nước đường gừng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "89008300-761a-4ff2-bba6-3ae361eaab97",
-      "timestamp": "2026-12-16T07:01:47.584Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "31",
-      "episodeId": "7c592f5f-2dbc-48ac-859b-ee75bf11c564",
-      "title": "Ánh củi hồng và kẻ lạ co dưới gầm hiên · Cháo gà gừng ấm bụng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
