@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:37.556Z",
+  "exportedAt": "2026-12-18T07:58:45.974Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11734,7 +11734,7 @@
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "giai-ma-cac-nen-van-minh-part-02",
       "episodeCode": "05",
-      "title": "Trống Đồng Đông Sơn & Kỹ Thuật Đúc Khuôn Sáp Mất Đất Việt",
+      "title": "Trống Đồng Đông Sơn Và Khuôn Sáp Mất",
       "summary": "Âm vang văn minh lúa nước sông Hồng qua hoa văn thuyền chiến và chim Lạc",
       "categoryTag": "Phần 2",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/05/cover.jpg",
@@ -11745,7 +11745,7 @@
       "status": "published",
       "publishedAt": "2026-12-10T00:46:52.918Z",
       "createdAt": "2026-12-10T00:46:52.918Z",
-      "updatedAt": "2026-12-10T04:09:31.027Z",
+      "updatedAt": "2026-12-18T07:58:45.954Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14440,30 +14440,6 @@
       "updatedAt": "2026-12-09T18:17:02.530Z"
     },
     {
-      "id": "b8dd0157-621a-46e9-8ab9-c7ec33239c1b",
-      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/05_GMVM_05_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 971,
-      "fileSizeBytes": 8091874,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T04:09:31.027Z"
-    },
-    {
-      "id": "9cc5c82b-8f71-4210-9fc2-4e8f712c1ee2",
-      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/05_GMVM_05_My_Duyen_48kHz.mp3",
-      "durationSeconds": 966,
-      "fileSizeBytes": 8834288,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-10T04:09:31.027Z"
-    },
-    {
       "id": "26c1bf1d-2783-4953-a64a-26b25c510f48",
       "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:58:37.536Z"
+    },
+    {
+      "id": "b8dd0157-621a-46e9-8ab9-c7ec33239c1b",
+      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/05_GMVM_05_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 971,
+      "fileSizeBytes": 8091874,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:45.954Z"
+    },
+    {
+      "id": "9cc5c82b-8f71-4210-9fc2-4e8f712c1ee2",
+      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/05_GMVM_05_My_Duyen_48kHz.mp3",
+      "durationSeconds": 966,
+      "fileSizeBytes": 8834288,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:58:45.954Z"
     }
   ],
   "illustrations": [
@@ -16582,14 +16582,6 @@
       "createdAt": "2026-12-09T18:11:23.833Z"
     },
     {
-      "id": "e2d73dc8-e2d4-401e-9bd0-16ca3e89b6dc",
-      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/05/scene_01.jpg",
-      "altText": "Dòng đồng nóng chảy đỏ vàng từ nồi đất chịu lửa rót vào khuôn đất sét đúc trống đồng đặt úp trong hố cát dưới mái lán tre tranh ven sông đêm",
-      "sortOrder": 0,
-      "createdAt": "2026-12-10T04:09:31.027Z"
-    },
-    {
       "id": "a9bc099d-4252-4c99-98f1-0dc35bd80b7a",
       "episodeId": "ep-thd-01",
       "imageUrl": "/images/episodes/tieu-hat-de-thich-an-vung/01/scene_02.jpg",
@@ -16844,6 +16836,14 @@
       "altText": "Bộ quả cân đá lửa hình lập phương nhẵn bóng đặt cạnh chiếc cân đồng hai đĩa và cuộn vải bông nhuộm đỏ thiên thảo bên khung cửa nhìn ra sông Ấn",
       "sortOrder": 1,
       "createdAt": "2026-12-18T07:58:37.536Z"
+    },
+    {
+      "id": "a083bbe4-31e3-43c0-bc31-38dbd78c68ca",
+      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/05/scene_01.jpg",
+      "altText": "Dòng đồng nóng chảy đỏ vàng từ nồi đất chịu lửa rót vào khuôn đất sét đúc trống đồng đặt úp trong hố cát dưới mái lán tre tranh ven sông đêm",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T07:58:45.954Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -17848,7 +17848,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-18T07:58:37.470Z"
+      "lastUsedAt": "2026-12-18T07:58:45.884Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -18222,6 +18222,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "c7897dbe-71ea-42cf-bb3c-8ec4d0c11929",
+      "timestamp": "2026-12-18T07:58:45.954Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "05",
+      "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
+      "title": "Trống Đồng Đông Sơn Và Khuôn Sáp Mất",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "87fe6ad4-7a0f-404e-bcd3-1ce03ccaeb98",
       "timestamp": "2026-12-18T07:58:37.536Z",
       "source": "cli",
@@ -18233,7 +18247,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "0af2c03d-cbbd-4d33-924b-9a1785556f43",
@@ -18905,21 +18920,6 @@
       "episodeCode": "20",
       "episodeId": "ep-thd-20",
       "title": "Bước chân đội mưa sang canh bếp láng giềng · Thịt kho trứng nước dừa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "54985d4e-adcb-4d64-b95e-827a33fdbc9d",
-      "timestamp": "2026-12-16T07:00:40.631Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "13",
-      "episodeId": "ep-thd-13",
-      "title": "Hương khói ấm trong con ngõ mưa phùn · Cá biển kho tộ riềng gừng",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
