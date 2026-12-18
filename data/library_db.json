@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:53.411Z",
+  "exportedAt": "2026-12-18T08:00:59.636Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12581,7 +12581,7 @@
       "bookId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
       "partId": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien-part-01",
       "episodeCode": "00",
-      "title": "Lời Mở Quyển — Arthur Conan Doyle, Bác Sĩ Joseph Bell Và Nghệ Thuật Nhìn Thấy Điều Người Khác Chỉ Lướt Qua",
+      "title": "Lời Mở Quyển — Tài Quan Sát Của Sherlock Holmes",
       "summary": "Vì sao những vụ án hấp dẫn nhất của Sherlock Holmes không cần đến máu me mà chỉ cần một vết bùn nhỏ trên gấu quần",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12592,7 +12592,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:41:22.715Z",
       "createdAt": "2026-12-15T16:41:22.715Z",
-      "updatedAt": "2026-12-15T16:41:22.715Z",
+      "updatedAt": "2026-12-18T08:00:59.618Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "e5f147ef-7f1a-4c61-83c7-20c878f96bb9",
-      "episodeId": "26dc11b3-a1cd-4237-b6b0-731f2d570d71",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/sherlock-holmes-nhung-vu-suy-luan-kinh-dien/00_SHKD_00_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 259,
-      "fileSizeBytes": 2146283,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:41:22.715Z"
-    },
-    {
       "id": "46d9ff79-c1ee-485b-b094-4fc872420e95",
       "episodeId": "73c0bc26-08f5-4a64-8bdd-90ab6d030218",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:53.393Z"
+    },
+    {
+      "id": "e5f147ef-7f1a-4c61-83c7-20c878f96bb9",
+      "episodeId": "26dc11b3-a1cd-4237-b6b0-731f2d570d71",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/sherlock-holmes-nhung-vu-suy-luan-kinh-dien/00_SHKD_00_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 259,
+      "fileSizeBytes": 2146283,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:59.618Z"
     }
   ],
   "illustrations": [
@@ -18208,7 +18208,7 @@
       "tokenHash": "9f82294b468e7f55c88f8cc225a07b905cad5c41edeef3f8c74bcb6287d2e34c",
       "tokenPreview": "dms_sherlock...7994",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-15T17:02:49.055Z"
+      "lastUsedAt": "2026-12-18T08:00:59.556Z"
     },
     {
       "id": "caf0c2e7-833c-4d6a-8a7f-3a1a9eaac340",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "839131fc-034e-4c98-9b42-f75c73641fe5",
+      "timestamp": "2026-12-18T08:00:59.618Z",
+      "source": "cli",
+      "bookSlug": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "episodeCode": "00",
+      "episodeId": "26dc11b3-a1cd-4237-b6b0-731f2d570d71",
+      "title": "Lời Mở Quyển — Tài Quan Sát Của Sherlock Holmes",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "4c3f2aa8-7528-49d8-93e2-ddbb8f7103b8",
       "timestamp": "2026-12-18T08:00:53.393Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Truyện Họ Hồng Bàng — Bình Minh Nước Văn Lang",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "caf2b96c-7984-47e8-977d-bdca4d6333c4",
@@ -18875,19 +18888,6 @@
         "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": false
-    },
-    {
-      "id": "94d6e88d-dee2-4e8c-8064-f4422f79367b",
-      "timestamp": "2026-12-17T14:06:41.879Z",
-      "source": "cli",
-      "bookSlug": "mua-cay-thay-la-moi",
-      "episodeCode": "02",
-      "episodeId": "098f47f1-88d5-4a5a-8e21-91a15318faec",
-      "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
     }
   ]
 }
