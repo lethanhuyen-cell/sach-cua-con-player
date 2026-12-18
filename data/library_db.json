@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:19:20.197Z",
+  "exportedAt": "2026-12-18T02:23:25.718Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9887,7 +9887,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:03.922Z",
       "createdAt": "2026-12-07T16:39:03.922Z",
-      "updatedAt": "2026-12-10T00:42:12.856Z",
+      "updatedAt": "2026-12-18T02:23:25.698Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14536,18 +14536,6 @@
       "updatedAt": "2026-12-09T20:11:23.356Z"
     },
     {
-      "id": "9a2e9877-1c1c-48d0-ba81-e1fe1dd1b809",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 428,
-      "fileSizeBytes": 3867280,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T00:42:12.856Z"
-    },
-    {
       "id": "094ef145-b2ce-43e8-b0b0-64dc7b4cef45",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15194,6 +15182,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:19:20.166Z"
+    },
+    {
+      "id": "a50376e9-bf61-4f32-8551-fdebf12c1f33",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 428,
+      "fileSizeBytes": 3867280,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "9f68c53f-f94d-4014-8e55-673e86f43961",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 427,
+      "fileSizeBytes": 3539905,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:23:25.698Z"
     }
   ],
   "illustrations": [
@@ -16518,38 +16530,6 @@
       "createdAt": "2026-12-09T18:31:10.779Z"
     },
     {
-      "id": "fea84241-1e9a-43a1-b671-12f3cc491b0b",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg",
-      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
-      "sortOrder": 0,
-      "createdAt": "2026-12-10T00:42:12.856Z"
-    },
-    {
-      "id": "a23cc339-3efb-46be-a177-83c44ede7689",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg",
-      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
-      "sortOrder": 1,
-      "createdAt": "2026-12-10T00:42:12.856Z"
-    },
-    {
-      "id": "515704e9-852a-4708-9105-1bdf4145a395",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg",
-      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
-      "sortOrder": 2,
-      "createdAt": "2026-12-10T00:42:12.856Z"
-    },
-    {
-      "id": "facc7300-7241-4469-8243-9587ae724071",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg",
-      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
-      "sortOrder": 3,
-      "createdAt": "2026-12-10T00:42:12.856Z"
-    },
-    {
       "id": "b972c1de-6384-4b2f-8158-8ea619f41d34",
       "episodeId": "46680bba-29a2-4db8-87c1-444cdf19a87f",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/03/scene_01.jpg",
@@ -16772,6 +16752,38 @@
       "altText": "Ba bước thử màu vải cạnh cửa sổ buổi sáng",
       "sortOrder": 3,
       "createdAt": "2026-12-18T02:19:20.166Z"
+    },
+    {
+      "id": "1b5523e2-4475-45a8-856e-405f93e32c8a",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg",
+      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "8498ff7f-203d-49c0-a1b1-2a2e069dc380",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg",
+      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "dc15e2a4-5a17-418f-a771-e015f7d86d8b",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg",
+      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T02:23:25.698Z"
+    },
+    {
+      "id": "41bdbb5a-caa2-4269-bc9f-acec3fb9ed49",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg",
+      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
+      "sortOrder": 3,
+      "createdAt": "2026-12-18T02:23:25.698Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -18100,7 +18112,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-18T02:19:20.099Z"
+      "lastUsedAt": "2026-12-18T02:23:25.605Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -18150,6 +18162,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "20d8d3d2-190c-4e8f-af1d-f5f4b97c31ff",
+      "timestamp": "2026-12-18T02:23:25.698Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "01",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "0837f53d-4626-45fd-80a3-58328e5b396f",
       "timestamp": "2026-12-18T02:19:20.166Z",
       "source": "cli",
@@ -18159,7 +18183,8 @@
       "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "7214c6dd-58f1-491f-a7a6-833b412df9d6",
@@ -18855,21 +18880,6 @@
       "episodeCode": "57",
       "episodeId": "fa2667ac-ae6d-47ce-8eab-02913ec3b55d",
       "title": "Khói nướng chiều nắng ngoài sân cầu cảng · Sườn nướng BBQ mềm mọng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "a6c7638a-ac08-438e-a406-1b644e48d8b2",
-      "timestamp": "2026-12-16T02:26:55.650Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "56",
-      "episodeId": "6e32da43-1a97-4856-b632-a7747da4b01c",
-      "title": "Lời hẹn ngày tàu quay lại giữa bữa cơm mừng · Gà xào hạt điều",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
