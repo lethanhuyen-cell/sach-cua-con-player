@@ -8,6 +8,7 @@ import { resolveBookHall } from '@/lib/halls';
 import { formatClock, formatReaderVoiceLabel } from '@/lib/presets';
 import { resolveThumbUrl } from '@/lib/coverThumbs.generated';
 import { useSwipeDownDismiss } from '@/lib/useSwipeDownDismiss';
+import { DreamHillGate } from '@/components/layout/DreamHillGate';
 import { LibraryWayfinder } from '@/components/layout/LibraryWayfinder';
 import { SearchAndSavedSheet } from '@/components/layout/SearchAndSavedSheet';
 import { TonightBasketSheet } from '@/components/layout/TonightBasketSheet';
@@ -172,7 +173,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const isAdminRoute = pathname.startsWith('/admin');
   const isEpisodeReaderRoute = pathname.startsWith('/episodes/');
-  const isAtClosedGate = pathname === '/' && !hasPassedGate;
+  const isAtClosedGate = !isAdminRoute && !hasPassedGate;
   const isReadingActivePlayingEpisode =
     isEpisodeReaderRoute && activeEpisode && pathname === `/episodes/${activeEpisode.id}`;
 
@@ -224,7 +225,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           showMiniPlayer ? 'pb-[88px]' : isAtClosedGate ? 'pb-0' : 'pb-4'
         }`}
       >
-        <div className="flex-1 flex flex-col">{children}</div>
+        <div className="flex-1 flex flex-col">
+          {isAtClosedGate ? <DreamHillGate /> : children}
+        </div>
         {!isAdminRoute && !isEpisodeReaderRoute && !isAtClosedGate && (
           <footer className="px-4 md:px-6 pt-4 pb-5 flex flex-col items-center gap-2.5 text-center">
             <BackToTopButton />
@@ -409,8 +412,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       )}
 
       {/* Utility Bottom Sheet for Search & Saved Archive + Standalone Tonight Basket */}
-      {!isAdminRoute && <SearchAndSavedSheet />}
-      {!isAdminRoute && <TonightBasketSheet />}
+      {!isAdminRoute && !isAtClosedGate && <SearchAndSavedSheet />}
+      {!isAdminRoute && !isAtClosedGate && <TonightBasketSheet />}
 
       {/* Màn hình 4: Full-screen Sleep Audio Player Drawer (Full-viewport Cotton/Night Backdrop + Balanced Desktop Spread) */}
       {isFullPlayerOpen && activeEpisode && activeBook && activeTrack && (

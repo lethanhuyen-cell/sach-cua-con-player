@@ -159,6 +159,37 @@ const STORAGE_KEYS = {
 };
 
 const NEW_EPISODE_WINDOW_MS = 14 * 24 * 3600 * 1000; // 14 days
+const PWA_REOPEN_GATE_MS = 1500; // Re-welcome at Gate when reopening standalone PWA from Home Screen (while idle)
+const READER_IDLE_GATE_MS = 15 * 60 * 1000; // Re-welcome at Gate after 15 mins away from an idle reader screen
+const WEB_IDLE_GATE_MS = 30 * 60 * 1000; // Re-welcome at Gate after 30 mins away on an idle web tab
+
+function isStandaloneDisplayMode(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    const nav = window.navigator as Navigator & { standalone?: boolean };
+    return (
+      Boolean(nav.standalone) ||
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.matchMedia('(display-mode: fullscreen)').matches
+    );
+  } catch {
+    return false;
+  }
+}
+
+function isAdminOrPreviewLocation(): boolean {
+  if (typeof window === 'undefined') return false;
+  const p = window.location.pathname || '/';
+  if (p.startsWith('/admin')) return true;
+  if (p.startsWith('/episodes/')) {
+    try {
+      return new URLSearchParams(window.location.search).get('preview') === '1';
+    } catch {
+      return false;
+    }
+  }
+  return false;
+}
 
 /**
  * Circadian Bedtime Window: 19:30 (1170 mins) -> 05:30 (330 mins)
@@ -292,7 +323,7 @@ export function LibraryPlayerProvider({
   const [preferredVoiceKey, setPreferredVoiceKey] = useState<string>('female_my_duyen');
   const [readerFontSize, setReaderFontSize] = useState<number>(18);
   const [utilitySheetTab, setUtilitySheetTab] = useState<UtilitySheetTab>(null);
-  const [hasPassedGate, setHasPassedGate] = useState<boolean>(true);
+  const [hasPassedGate, setHasPassedGate] = useState<boolean>(false);
 
   const [activeBookId, setActiveBookId] = useState<string | null>(null);
   const [activeEpisodeId, setActiveEpisodeId] = useState<string | null>(null);
@@ -326,6 +357,7 @@ export function LibraryPlayerProvider({
   const sleepDeadlineMs = useRef<number | null>(null);
   const hasManualSleepChoiceRef = useRef<boolean>(false);
   const isReturningToGateRef = useRef<boolean>(false);
+  const lastHiddenAtMsRef = useRef<number | null>(null);
   const tonightCycleKeyRef = useRef<string>(computeTonightCycleKey());
   const isTonightModeRef = useRef<boolean>(false);
   const tonightItemsRef = useRef<TonightBasketItem[]>([]);
@@ -500,6 +532,13 @@ export function LibraryPlayerProvider({
           JSON.stringify({ previousVisitMs: null, currentSessionMs: nowMs })
         );
       }
+      try {
+        sessionStorage.removeItem(STORAGE_KEYS.gateSession);
+      } catch {}
+
+      if (isAdminOrPreviewLocation()) {
+        setHasPassedGate(true);
+      }
     } catch {}
     setIsHydrated(true);
   }, []);
@@ -514,12 +553,6 @@ export function LibraryPlayerProvider({
   const enterLibraryFromGate = useCallback(() => {
     isReturningToGateRef.current = false;
     setHasPassedGate(true);
-    try {
-      sessionStorage.setItem(
-        STORAGE_KEYS.gateSession,
-        JSON.stringify({ enteredAt: Date.now() })
-      );
-    } catch {}
   }, []);
 
   const returnToGate = useCallback(() => {
@@ -529,21 +562,15 @@ export function LibraryPlayerProvider({
     } catch {}
   }, []);
 
-  // Entering an interior route directly (shared link) counts as being inside the library
+  // Keep Admin routes & Admin draft preview (?preview=1) unblocked by the public Welcome Gate
   useEffect(() => {
     if (pathname === '/') {
       isReturningToGateRef.current = false;
-      return;
     }
-    if (
-      isHydrated &&
-      !hasPassedGate &&
-      !isReturningToGateRef.current &&
-      !pathname.startsWith('/admin')
-    ) {
-      enterLibraryFromGate();
+    if (isHydrated && !hasPassedGate && pathname.startsWith('/admin')) {
+      setHasPassedGate(true);
     }
-  }, [enterLibraryFromGate, hasPassedGate, isHydrated, pathname]);
+  }, [hasPassedGate, isHydrated, pathname]);
 
   const toggleNight = useCallback(() => {
     setIsNight((prev) => {
@@ -1115,11 +1142,16 @@ export function LibraryPlayerProvider({
   useEffect(() => {
     const handleVisibility = () => {
       if (document.visibilityState === 'hidden') {
+        lastHiddenAtMsRef.current = Date.now();
         flushActiveAudioProgress();
         return;
       }
 
       if (document.visibilityState === 'visible') {
+        const hiddenAt = lastHiddenAtMsRef.current;
+        lastHiddenAtMsRef.current = null;
+        const hiddenElapsedMs = hiddenAt ? Math.max(0, Date.now() - hiddenAt) : 0;
+
         const freshKey = computeTonightCycleKey();
         if (tonightCycleKeyRef.current !== freshKey) {
           tonightCycleKeyRef.current = freshKey;
@@ -1130,6 +1162,7 @@ export function LibraryPlayerProvider({
         }
 
         const audio = audioRef.current;
+        const isAudioActive = Boolean(wantedPlayRef.current || (audio && !audio.paused));
         if (audio && activeTrackRef.current) {
           if (!isPlayingJingleRef.current) {
             if (Number.isFinite(audio.currentTime)) {
@@ -1143,6 +1176,23 @@ export function LibraryPlayerProvider({
         }
         evaluateSleepDeadline();
 
+        // Re-welcome at Dream Hill Gate when reopening the PWA app or returning to an idle web tab (never while audio plays)
+        if (!isAudioActive && !isAdminOrPreviewLocation() && hiddenElapsedMs > 0) {
+          const currentPath = window.location.pathname || '/';
+          const isReadingEpisode = currentPath.startsWith('/episodes/');
+          if (isStandaloneDisplayMode()) {
+            const thresholdMs = isReadingEpisode ? READER_IDLE_GATE_MS : PWA_REOPEN_GATE_MS;
+            if (hiddenElapsedMs >= thresholdMs) {
+              navigateToGate();
+            }
+          } else if (hiddenElapsedMs >= WEB_IDLE_GATE_MS && currentPath === '/') {
+            returnToGate();
+            closeUtilitySheet();
+            setIsBasketOpen(false);
+            setFullPlayerOpen(false);
+          }
+        }
+
         fetch(apiUrl('/api/library'), { credentials: 'include' })
           .then((r) => (r.ok ? r.json() : null))
           .then((data) => {
@@ -1153,7 +1203,14 @@ export function LibraryPlayerProvider({
     };
     document.addEventListener('visibilitychange', handleVisibility);
     return () => document.removeEventListener('visibilitychange', handleVisibility);
-  }, [evaluateSleepDeadline, flushActiveAudioProgress, persistTonightBasket]);
+  }, [
+    closeUtilitySheet,
+    evaluateSleepDeadline,
+    flushActiveAudioProgress,
+    navigateToGate,
+    persistTonightBasket,
+    returnToGate
+  ]);
 
   // Reconnect immediately if mobile Wi-Fi / 4G returns after a drop while playing in background
   useEffect(() => {
