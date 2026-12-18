@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:57.222Z",
+  "exportedAt": "2026-12-18T08:04:03.243Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9437,7 +9437,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "3b0625ef-9f3a-4ac3-88ee-6011c8254f9c",
       "episodeCode": "20",
-      "title": "Bước chân đội mưa sang canh bếp láng giềng · Thịt kho trứng nước dừa",
+      "title": "Đội mưa canh bếp bạn · Thịt kho trứng",
       "summary": "Mưa bão chiều đông quất rào rào lên những tấm chớp gỗ dọc Phố Kênh. Ngay sau lời báo tin hốt hoảng của Kẹp Nơ, Mũi Dính Bột đã khoác tấm áo vải dầu dày của bác Gầy Nhom đưa cho rồi đội mưa chạy thẳng sang Căn Bếp...",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/20/cover.jpg",
@@ -9448,7 +9448,7 @@
       "status": "published",
       "publishedAt": "2026-11-25T11:00:00.000Z",
       "createdAt": "2026-11-25T11:00:00.000Z",
-      "updatedAt": "2026-12-16T07:00:49.921Z",
+      "updatedAt": "2026-12-18T08:04:03.225Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:57.132Z"
+      "lastUsedAt": "2026-12-18T08:04:03.151Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "7ebcdedc-d7f0-463a-8f21-f8d9cd32b23f",
+      "timestamp": "2026-12-18T08:04:03.225Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "20",
+      "episodeId": "ep-thd-20",
+      "title": "Đội mưa canh bếp bạn · Thịt kho trứng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "1ef8f66a-7577-4f89-b8ff-56d1a93895d6",
       "timestamp": "2026-12-18T08:03:57.203Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "7327d882-0b4b-4b2b-97f2-4041ea58990d",
@@ -18957,21 +18972,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "87fe6ad4-7a0f-404e-bcd3-1ce03ccaeb98",
-      "timestamp": "2026-12-18T07:58:37.536Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "04",
-      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
-      "title": "Mohenjo-daro — Đô Thị Nước Sạch Thời Đồ Đồng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
