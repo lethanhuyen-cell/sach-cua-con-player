@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:32:40.520Z",
+  "exportedAt": "2026-12-18T02:41:52.598Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11561,7 +11561,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T18:00:46.260Z",
       "createdAt": "2026-12-09T18:00:46.260Z",
-      "updatedAt": "2026-12-09T18:00:46.260Z",
+      "updatedAt": "2026-12-18T02:41:52.572Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14428,18 +14428,6 @@
       "updatedAt": "2026-12-09T17:50:03.028Z"
     },
     {
-      "id": "360745e4-8c72-4ec9-84f8-bb5a366a8dcb",
-      "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/01_HGTT_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 856,
-      "fileSizeBytes": 7809323,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T18:00:46.260Z"
-    },
-    {
       "id": "a103d8e7-b0b7-44a8-8933-b19f73795e5f",
       "episodeId": "b925cf5f-0d14-4bb2-9677-22275a0565ea",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15218,6 +15206,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:32:40.488Z"
+    },
+    {
+      "id": "360745e4-8c72-4ec9-84f8-bb5a366a8dcb",
+      "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/01_HGTT_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 856,
+      "fileSizeBytes": 7809323,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:41:52.572Z"
+    },
+    {
+      "id": "a6bb05b5-ecd8-4eb6-83f2-e6db1fe97d70",
+      "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/01_HGTT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 859,
+      "fileSizeBytes": 7163366,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:41:52.572Z"
     }
   ],
   "illustrations": [
@@ -17890,7 +17902,7 @@
       "tokenHash": "a3344aa51b922dc6a1b2a066407badbe8a22b4b06f140161de6ba74040f67630",
       "tokenPreview": "dms_hat-gion...3cb1",
       "createdAt": "2026-12-04T17:04:10.181Z",
-      "lastUsedAt": "2026-12-17T14:40:17.688Z"
+      "lastUsedAt": "2026-12-18T02:41:52.449Z"
     },
     {
       "id": "1c302f66-6f05-4629-9fd2-09c95416aafa",
@@ -18174,6 +18186,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "1bca6482-9274-4c7e-9bb0-62dd49923cd6",
+      "timestamp": "2026-12-18T02:41:52.572Z",
+      "source": "cli",
+      "bookSlug": "hat-giong-trong-tung-tieng-noi",
+      "episodeCode": "01",
+      "episodeId": "5ce1e4fd-5a19-4875-af5b-29f1c0321cf5",
+      "title": "Sáu thanh điệu như sáu nốt nhạc làm nên hơi thở tiếng Việt",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "03a44da6-c869-424a-829e-773526b0dbf1",
       "timestamp": "2026-12-18T02:32:40.488Z",
       "source": "cli",
@@ -18183,7 +18207,8 @@
       "title": "Beethoven Viết Bản Giao Hưởng Ánh Trăng & Khúc Ca Niềm Vui Trong Im Lặng",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "20d8d3d2-190c-4e8f-af1d-f5f4b97c31ff",
@@ -18875,21 +18900,6 @@
       "episodeCode": "59",
       "episodeId": "bf4f3e8b-7dc9-4b34-9106-fab9509b32df",
       "title": "Làn gió mát thổi qua buổi trưa oi ả · Bún thịt nướng sả mật ong và rau sống",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "8358f134-042a-4738-8d4c-ccda71c173fa",
-      "timestamp": "2026-12-16T02:27:12.742Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "58",
-      "episodeId": "e3845f71-62fa-42df-a78a-2dcdd7021bff",
-      "title": "Những vòng tròn đỏ đánh dấu trên tờ lịch tường · Sữa chua trái cây hạt giòn",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
