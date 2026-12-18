@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:06.031Z",
+  "exportedAt": "2026-12-18T08:02:12.213Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8499,7 +8499,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "b8578378-a839-4565-a4d1-44cd77c238a2",
       "episodeCode": "02",
-      "title": "Câu nói thẳng dưới chân dốc đá · Khoai tây nghiền bơ sữa",
+      "title": "Câu nói dưới dốc đá · Khoai tây nghiền bơ",
       "summary": "Chiều hôm sau cơn mưa đầu mùa, nắng hanh mỏng đã hửng lên trên những mái đá ướt ven Phố Kênh. Thế nhưng bên trong quán Chảo Đồng Nhỏ vẫn tĩnh lặng và se lạnh, đến mức Tiểu Hạt Dẻ nghe rõ từng giọt nước rỏ từ máng...",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/02/cover.jpg",
@@ -8510,7 +8510,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:52:00.000Z",
       "createdAt": "2026-11-02T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:02.902Z",
+      "updatedAt": "2026-12-18T08:02:12.194Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:05.924Z"
+      "lastUsedAt": "2026-12-18T08:02:12.110Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "d2ef6de0-afb7-4e69-a5b3-467dcad6be79",
+      "timestamp": "2026-12-18T08:02:12.194Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "02",
+      "episodeId": "ep-thd-02",
+      "title": "Câu nói dưới dốc đá · Khoai tây nghiền bơ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "56184d93-a4a7-49ef-bf2b-5eb5d9abbe05",
       "timestamp": "2026-12-18T08:02:06.011Z",
       "source": "cli",
@@ -18290,7 +18304,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
         "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "a674531b-6654-4565-b409-1d4df3b2b27f",
@@ -18927,19 +18942,6 @@
       "episodeCode": "01",
       "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
       "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "bf23f2ff-249d-4f3b-8922-9f2d00ae157b",
-      "timestamp": "2026-12-18T02:06:01.471Z",
-      "source": "cli",
-      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
-      "episodeCode": "02",
-      "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
-      "title": "Chòm Sao Bạch Dương (Aries) — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
