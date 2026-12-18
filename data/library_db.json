@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:02:18.305Z",
+  "exportedAt": "2026-12-18T08:02:24.220Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -8603,7 +8603,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "b8578378-a839-4565-a4d1-44cd77c238a2",
       "episodeCode": "04",
-      "title": "Chiếc hũ nhỏ để lại bậc thềm khuya · Bánh trứng sữa sốt caramel",
+      "title": "Chiếc hũ nhỏ thềm khuya · Bánh trứng sữa mềm",
       "summary": "Nắng xế mùa thu rải một lớp sáng trong trẻo lên giàn hoa giấy đung đưa trước gió vịnh của Tiệm Bánh Gác Thượng, nhưng bước chân nhỏ xíu đang leo lên những bậc thang đá ngoài hiên lại nặng trịch như đeo chì.",
       "categoryTag": "Chặng 1 · Quả trứng",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/04/cover.jpg",
@@ -8614,7 +8614,7 @@
       "status": "published",
       "publishedAt": "2026-11-26T08:54:00.000Z",
       "createdAt": "2026-11-03T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:22:18.282Z",
+      "updatedAt": "2026-12-18T08:02:24.201Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:02:18.221Z"
+      "lastUsedAt": "2026-12-18T08:02:24.132Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "1cd2424e-8eb1-48c4-bd58-89bb60eed0c4",
+      "timestamp": "2026-12-18T08:02:24.201Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "04",
+      "episodeId": "ep-thd-04",
+      "title": "Chiếc hũ nhỏ thềm khuya · Bánh trứng sữa mềm",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "62c44a30-7ab2-4f97-899f-1dc07a4591b3",
       "timestamp": "2026-12-18T08:02:18.287Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "d2ef6de0-afb7-4e69-a5b3-467dcad6be79",
@@ -18931,19 +18946,6 @@
       "episodeCode": "07",
       "episodeId": "ca2433be-6a1d-4cc0-881f-88b8bb51b3dd",
       "title": "Nắng ban mai nói thật, còn đèn vàng phòng thử đồ hay nịnh mắt",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "7214c6dd-58f1-491f-a7a6-833b412df9d6",
-      "timestamp": "2026-12-18T02:15:04.427Z",
-      "source": "cli",
-      "bookSlug": "gu-thoi-trang-va-phong-cach",
-      "episodeCode": "21",
-      "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
-      "title": "Quy tắc 1/3 – 2/3: Mặc cao thoáng không cần chiều cao người mẫu",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
