@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:15.244Z",
+  "exportedAt": "2026-12-18T08:04:26.622Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9876,7 +9876,7 @@
       "bookId": "17fd4fb0-b84c-5f68-9218-500451603e1b",
       "partId": "25bfcee4-4461-4186-803c-8a0bccdd966b",
       "episodeCode": "01",
-      "title": "Gu không phải bẩm sinh mà bắt đầu từ đôi mắt biết quan sát",
+      "title": "Gu Bắt Đầu Từ Đôi Mắt Biết Quan Sát",
       "summary": "Thoát khỏi suy nghĩ phải có nhiều tiền hay đẹp sẵn mới có gu — chỉ cần mở mắt để ý độ gọn của nếp áo và ánh sáng mỗi sáng.",
       "categoryTag": "THE EYE",
       "coverUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/cover.jpg",
@@ -9887,7 +9887,7 @@
       "status": "published",
       "publishedAt": "2026-12-07T16:39:03.922Z",
       "createdAt": "2026-12-07T16:39:03.922Z",
-      "updatedAt": "2026-12-18T02:23:25.698Z",
+      "updatedAt": "2026-12-18T08:04:26.603Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14512,30 +14512,6 @@
       "updatedAt": "2026-12-18T02:19:20.166Z"
     },
     {
-      "id": "a50376e9-bf61-4f32-8551-fdebf12c1f33",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 428,
-      "fileSizeBytes": 3867280,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
-      "id": "9f68c53f-f94d-4014-8e55-673e86f43961",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 427,
-      "fileSizeBytes": 3539905,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
       "id": "e049ade0-e96b-4219-88ea-66275024ea72",
       "episodeId": "a5952788-7c3f-4020-8748-89d081a12197",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:01:51.941Z"
+    },
+    {
+      "id": "abc75535-d8f5-4b1d-b19a-410b0c527df1",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 428,
+      "fileSizeBytes": 3867280,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "f75fe1c1-5680-43b6-b4a6-05e7d4c110bd",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/gu-thoi-trang-va-phong-cach/01_GU_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 427,
+      "fileSizeBytes": 3539905,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:04:26.603Z"
     }
   ],
   "illustrations": [
@@ -16694,38 +16694,6 @@
       "createdAt": "2026-12-18T02:19:20.166Z"
     },
     {
-      "id": "1b5523e2-4475-45a8-856e-405f93e32c8a",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg",
-      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
-      "sortOrder": 0,
-      "createdAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
-      "id": "8498ff7f-203d-49c0-a1b1-2a2e069dc380",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg",
-      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
-      "sortOrder": 1,
-      "createdAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
-      "id": "dc15e2a4-5a17-418f-a771-e015f7d86d8b",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg",
-      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
-      "sortOrder": 2,
-      "createdAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
-      "id": "41bdbb5a-caa2-4269-bc9f-acec3fb9ed49",
-      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
-      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg",
-      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
-      "sortOrder": 3,
-      "createdAt": "2026-12-18T02:23:25.698Z"
-    },
-    {
       "id": "7dcc15f7-a6b1-47df-8afc-d2a68a30dcb6",
       "episodeId": "ca28648b-8a99-47eb-88a2-d741add98a19",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/01/scene_01.jpg",
@@ -16876,6 +16844,38 @@
       "altText": "Đêm mưa trong sọt hạt dẻ · Cá chẽm hấp",
       "sortOrder": 9,
       "createdAt": "2026-12-18T08:01:51.941Z"
+    },
+    {
+      "id": "54345b45-7783-4715-bef4-a6daf8e7c27f",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_01_e6945bb2.jpg",
+      "altText": "So sánh cùng một bộ đồ khác biệt ở bốn chi tiết một xăng-ti-mét: đường vai, tay áo, eo và gấu quần",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "88e82ba2-8ffa-4ba0-ba45-bb910d45fb2a",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_02_1914ef55.jpg",
+      "altText": "Ba độ ôm đường may vai áo và kỹ thuật xắn tay sơ mi hai nhịp phẳng chắc",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "cf50b319-8e08-4db9-ad8d-5d74ecb5db3e",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_03_defcccac.jpg",
+      "altText": "Ba độ gãy gấu quần chạm giày thể thao và quy tắc mở thoáng cổ, cổ tay, mắt cá",
+      "sortOrder": 2,
+      "createdAt": "2026-12-18T08:04:26.603Z"
+    },
+    {
+      "id": "38d7ff7c-b471-4a4c-91ec-14747f52ee4b",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "imageUrl": "/images/episodes/gu-thoi-trang-va-phong-cach/01/scene_04_6d79002d.jpg",
+      "altText": "Một chiếc áo sơ mi xanh da trời và áo phông trắng đổi sắc dưới phòng tối, đèn vàng 2700K và sáng cửa sổ 5500K",
+      "sortOrder": 3,
+      "createdAt": "2026-12-18T08:04:26.603Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -18228,7 +18228,7 @@
       "tokenHash": "bd86ea0d7be0717c6d82b0631966b5a8edaa8a20acf750c96c3f1875462ac867",
       "tokenPreview": "dms_gu-thoi-...da12",
       "createdAt": "2026-12-07T16:39:00.853Z",
-      "lastUsedAt": "2026-12-18T02:23:25.605Z"
+      "lastUsedAt": "2026-12-18T08:04:26.492Z"
     },
     {
       "id": "6c0d87bf-4736-438f-b7fc-372b959f07b5",
@@ -18278,6 +18278,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "de8c8527-5021-47b3-a99a-960c90beae70",
+      "timestamp": "2026-12-18T08:04:26.603Z",
+      "source": "cli",
+      "bookSlug": "gu-thoi-trang-va-phong-cach",
+      "episodeCode": "01",
+      "episodeId": "a04a8350-d65b-4c35-9f1c-aca4afeff118",
+      "title": "Gu Bắt Đầu Từ Đôi Mắt Biết Quan Sát",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "5698384d-f488-449a-b42a-579bf6860fa6",
       "timestamp": "2026-12-18T08:04:15.224Z",
       "source": "cli",
@@ -18290,7 +18302,8 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
         "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "a5f76119-8402-4612-a3cb-51eca9e7284f",
@@ -18960,19 +18973,6 @@
       "episodeCode": "01",
       "episodeId": "88199e29-3358-4640-a912-c563ea502e62",
       "title": "Đường Đi Thật Của Tin Nhắn Xuyên Biển",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "01303bc8-8b4f-4b39-8e88-259e0a40f572",
-      "timestamp": "2026-12-18T07:58:58.456Z",
-      "source": "cli",
-      "bookSlug": "nhung-con-duong-noi-the-gioi",
-      "episodeCode": "01",
-      "episodeId": "a5f6d46a-c152-4a58-88a3-971bbf1ad300",
-      "title": "Sợi Tơ Tằm Và Trạm Nghỉ Giữa Sa Mạc",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
