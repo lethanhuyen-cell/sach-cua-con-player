@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:13.297Z",
+  "exportedAt": "2026-12-18T08:03:20.159Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9065,7 +9065,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "13",
-      "title": "Hương khói ấm trong con ngõ mưa phùn · Cá biển kho tộ riềng gừng",
+      "title": "Khói ấm ngõ mưa phùn · Cá kho riềng gừng",
       "summary": "Đúng như lời các bác ngư dân ngoài cầu tàu nhắc nhau hôm qua, từ trưa nay những hạt mưa phùn nhỏ li ti bắt đầu giăng mờ khắp mặt nước Phố Kênh. Luồng hơi ẩm lạnh theo gió sông thấm sâu vào từng phiến đá vỉa hè.",
       "categoryTag": "Chặng 2 · Củ khoai tây",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/13/cover.jpg",
@@ -9076,7 +9076,7 @@
       "status": "published",
       "publishedAt": "2026-11-07T13:00:00.000Z",
       "createdAt": "2026-11-07T13:00:00.000Z",
-      "updatedAt": "2026-12-16T07:00:40.631Z",
+      "updatedAt": "2026-12-18T08:03:20.136Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:13.170Z"
+      "lastUsedAt": "2026-12-18T08:03:20.034Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "1dbdd402-4453-475b-b52c-85ef06c7e02c",
+      "timestamp": "2026-12-18T08:03:20.136Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "13",
+      "episodeId": "ep-thd-13",
+      "title": "Khói ấm ngõ mưa phùn · Cá kho riềng gừng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "b272a30a-f2d5-4144-a53a-15d15ce6ec63",
       "timestamp": "2026-12-18T08:03:13.279Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "cc9bc63b-a3f3-4ee2-9d9f-1a925c039e3d",
@@ -18949,19 +18964,6 @@
       "episodeCode": "01",
       "episodeId": "bd7acafb-aadf-4394-b4df-9f1e64bfb9fe",
       "title": "Tế Bào Đầu Tiên Nơi Miệng Phun Đáy Biển",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "3c22042c-9595-4a25-a160-da4c43e8396a",
-      "timestamp": "2026-12-18T07:33:08.548Z",
-      "source": "cli",
-      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
-      "episodeCode": "02",
-      "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
-      "title": "Bạch Dương — Cừu Lông Vàng Và Điểm Xuân Phân",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
