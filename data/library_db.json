@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:47.222Z",
+  "exportedAt": "2026-12-18T08:00:53.411Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12547,7 +12547,7 @@
       "bookId": "5ba645fa-e18c-4ca6-9044-a8fb8435b4ae",
       "partId": "linh-nam-chich-quai-part-01",
       "episodeCode": "01",
-      "title": "Đêm 01: Truyện Họ Hồng Bàng — Dòng Giống Rồng Tiên Và Buổi Bình Minh Dựng Nước Văn Lang",
+      "title": "Truyện Họ Hồng Bàng — Bình Minh Nước Văn Lang",
       "summary": "Bản dịch văn chương nguyên điển mở đầu bộ sách về Kinh Dương Vương, Lạc Long Quân và Âu Cơ",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12558,7 +12558,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:38:34.775Z",
       "createdAt": "2026-12-15T16:38:34.775Z",
-      "updatedAt": "2026-12-15T16:38:34.775Z",
+      "updatedAt": "2026-12-18T08:00:53.393Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "c355e509-cb85-4f38-98bd-15de753dfe03",
-      "episodeId": "1c3bcb87-aa56-4f98-bd96-b7f6c8d3fee6",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/linh-nam-chich-quai/01_LNCQ_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 867,
-      "fileSizeBytes": 7158478,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:38:34.775Z"
-    },
-    {
       "id": "e5f147ef-7f1a-4c61-83c7-20c878f96bb9",
       "episodeId": "26dc11b3-a1cd-4237-b6b0-731f2d570d71",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:47.200Z"
+    },
+    {
+      "id": "c355e509-cb85-4f38-98bd-15de753dfe03",
+      "episodeId": "1c3bcb87-aa56-4f98-bd96-b7f6c8d3fee6",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/linh-nam-chich-quai/01_LNCQ_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 867,
+      "fileSizeBytes": 7158478,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:53.393Z"
     }
   ],
   "illustrations": [
@@ -18190,7 +18190,7 @@
       "tokenHash": "49fa14028b55205a320008f76ab09a3c875fe8e155c8eb2c5cfbbea5b35569b1",
       "tokenPreview": "dms_linh-nam...65aa",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-18T08:00:47.112Z"
+      "lastUsedAt": "2026-12-18T08:00:53.312Z"
     },
     {
       "id": "3b800002-10a5-4c38-b230-e476119a2db6",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "4c3f2aa8-7528-49d8-93e2-ddbb8f7103b8",
+      "timestamp": "2026-12-18T08:00:53.393Z",
+      "source": "cli",
+      "bookSlug": "linh-nam-chich-quai",
+      "episodeCode": "01",
+      "episodeId": "1c3bcb87-aa56-4f98-bd96-b7f6c8d3fee6",
+      "title": "Truyện Họ Hồng Bàng — Bình Minh Nước Văn Lang",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "caf2b96c-7984-47e8-977d-bdca4d6333c4",
       "timestamp": "2026-12-18T08:00:47.200Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Lời Mở Quyển — Cuốn Sách Giữ Hồn Huyền Sử",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3f6d9964-5b03-4c76-926e-37cfa6ba36bc",
@@ -18873,19 +18886,6 @@
       "title": "Vì sao có bạn cao vọt lên trước, có bạn lại thong thả lớn sau?",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "7c52b4df-fdfb-436d-bc27-9b196b9e7759",
-      "timestamp": "2026-12-17T13:50:18.519Z",
-      "source": "cli",
-      "bookSlug": "muoi-hai-chom-sao-va-con-giap-ke-chuyen",
-      "episodeCode": "02",
-      "episodeId": "e1f99e84-4f4d-4ce5-b8ba-19a70f413f57",
-      "title": "Chòm Sao Bạch Dương (Aries) — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
-      "finalStatus": "published",
-      "actionType": "created",
       "warnings": [],
       "cloudSynced": true
     }
