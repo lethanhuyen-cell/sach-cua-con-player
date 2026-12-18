@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:01:18.007Z",
+  "exportedAt": "2026-12-18T08:01:24.540Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12196,7 +12196,7 @@
       "bookId": "76c949c8-18d1-596a-b1a4-9319d5f49e41",
       "partId": "den-khuya-doc-truyen-kinh-dien-part-02",
       "episodeCode": "07",
-      "title": "Chiếc Lá Cuối Cùng (O. Henry) — Kiệt Tác Vẽ Trong Đêm Mưa Tuyết Trên Bức Tường Gạch Cũ",
+      "title": "Chiếc Lá Cuối Cùng — O. Henry",
       "summary": "Cái kết bất ngờ lấp lánh lòng hy sinh thầm lặng của người họa sĩ già",
       "categoryTag": "Phần 2",
       "coverUrl": "",
@@ -12207,7 +12207,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T15:25:25.968Z",
       "createdAt": "2026-12-15T15:25:25.968Z",
-      "updatedAt": "2026-12-17T14:25:05.409Z",
+      "updatedAt": "2026-12-18T08:01:24.522Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14500,30 +14500,6 @@
       "updatedAt": "2026-12-17T14:08:26.419Z"
     },
     {
-      "id": "72994300-eb05-4089-9272-fc8255058bac",
-      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_My_Duyen_48kHz.mp3",
-      "durationSeconds": 1005,
-      "fileSizeBytes": 9058017,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:25:05.409Z"
-    },
-    {
-      "id": "b1ba8ef4-b514-43e8-b7eb-3e513b305fdc",
-      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 989,
-      "fileSizeBytes": 8134030,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-17T14:25:05.409Z"
-    },
-    {
       "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:01:17.988Z"
+    },
+    {
+      "id": "72994300-eb05-4089-9272-fc8255058bac",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_My_Duyen_48kHz.mp3",
+      "durationSeconds": 1005,
+      "fileSizeBytes": 9058017,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:24.522Z"
+    },
+    {
+      "id": "b1ba8ef4-b514-43e8-b7eb-3e513b305fdc",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/den-khuya-doc-truyen-kinh-dien/07_TKDKD_07_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 989,
+      "fileSizeBytes": 8134030,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:01:24.522Z"
     }
   ],
   "illustrations": [
@@ -18127,7 +18127,7 @@
       "tokenHash": "9d97718101ec69c0013d3c354f5a4b73427613a43ceec24c0e9a8fe2f955a722",
       "tokenPreview": "dms_den-khuy...ed0f",
       "createdAt": "2026-12-07T08:07:24.324Z",
-      "lastUsedAt": "2026-12-18T08:01:17.895Z"
+      "lastUsedAt": "2026-12-18T08:01:24.457Z"
     },
     {
       "id": "db5f4ab0-4590-4e43-9ba1-fd7fab7fea7d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "231e366e-6c24-48f4-9818-9fec4bb87097",
+      "timestamp": "2026-12-18T08:01:24.522Z",
+      "source": "cli",
+      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
+      "episodeCode": "07",
+      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
+      "title": "Chiếc Lá Cuối Cùng — O. Henry",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "3a74113a-39ec-4bb6-9fea-b458a3ecfc6b",
       "timestamp": "2026-12-18T08:01:17.988Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Gió Lạnh Đầu Mùa — Thạch Lam",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "be62576f-7283-4fad-8c45-0284f5c4af0d",
@@ -18865,19 +18878,6 @@
       "episodeCode": "01",
       "episodeId": "7ca7fbf0-34bf-4af6-8b20-d45756da91bc",
       "title": "Gió Lạnh Đầu Mùa (Thạch Lam) — Chiếc Áo Bông Cũ Và Hơi Ấm Tình Thương Trẻ Nhỏ Xóm Chợ",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "900bdda6-0162-4202-9afb-69003b9f7bae",
-      "timestamp": "2026-12-17T14:25:05.409Z",
-      "source": "cli",
-      "bookSlug": "den-khuya-doc-truyen-kinh-dien",
-      "episodeCode": "07",
-      "episodeId": "c09c3f09-ef43-4c19-906a-0c7263764d92",
-      "title": "Chiếc Lá Cuối Cùng (O. Henry) — Kiệt Tác Vẽ Trong Đêm Mưa Tuyết Trên Bức Tường Gạch Cũ",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
