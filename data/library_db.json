@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:26.670Z",
+  "exportedAt": "2026-12-18T08:03:32.791Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9167,7 +9167,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "15",
-      "title": "Chiếc cặp lồng bước qua ngưỡng cửa gỗ · Canh sườn non hầm củ sen và ngô ngọt",
+      "title": "Cặp lồng qua cửa gỗ · Canh sườn củ sen",
       "summary": "Nắng hanh vàng của những ngày gió heo may rọi qua vòm lá sồi xuống mặt sân gạch Căn Bếp Cửa Sổ Kính. Vệt nắng chiếu thẳng vào bó củi thông khô vẫn thơm mùi nhựa mới xếp ngay ngắn dưới mái hiên.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/15/cover.jpg",
@@ -9178,7 +9178,7 @@
       "status": "published",
       "publishedAt": "2026-11-08T13:00:00.000Z",
       "createdAt": "2026-11-08T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:12.308Z",
+      "updatedAt": "2026-12-18T08:03:32.773Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:26.561Z"
+      "lastUsedAt": "2026-12-18T08:03:32.707Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "f2c1169e-1e7f-45b5-af0d-27c9bcc6e32d",
+      "timestamp": "2026-12-18T08:03:32.773Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "15",
+      "episodeId": "ep-thd-15",
+      "title": "Cặp lồng qua cửa gỗ · Canh sườn củ sen",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "209cb40e-f7b2-499f-be5e-a6e6ada5eaf8",
       "timestamp": "2026-12-18T08:03:26.650Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "1dbdd402-4453-475b-b52c-85ef06c7e02c",
@@ -18953,19 +18968,6 @@
       "episodeCode": "00",
       "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
       "title": "Lời Mở Đầu — Tiếng Vọng Từ Tầng Đất",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "1092d199-e74c-431c-96ce-e60fd22c86c3",
-      "timestamp": "2026-12-18T07:57:53.372Z",
-      "source": "cli",
-      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
-      "episodeCode": "01",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "title": "Vì Sao Lều Tuyết Người Inuit Giữ Ấm?",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
