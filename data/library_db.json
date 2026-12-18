@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:01.083Z",
+  "exportedAt": "2026-12-18T08:00:07.800Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12679,7 +12679,7 @@
       "bookId": "62ea581b-9902-53f1-9410-538bb687b7d7",
       "partId": "nhung-con-so-ke-chuyen-dem-part-01",
       "episodeCode": "01",
-      "title": "Sự Ra Đời Muộn Màng Của Con Số 0 — Làm Sao Biểu Diễn 'Không Có Gì' Mà Thay Đổi Cả Nền Toán Học?",
+      "title": "Sự Ra Đời Của Số Không Trong Toán Học",
       "summary": "Hành trình từ nhà toán học Ấn Độ Brahmagupta đến hệ thập phân vị trí hiện đại",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12690,7 +12690,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T17:11:39.314Z",
       "createdAt": "2026-12-15T17:11:39.314Z",
-      "updatedAt": "2026-12-15T17:11:39.314Z",
+      "updatedAt": "2026-12-18T08:00:07.781Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VI",
@@ -14596,18 +14596,6 @@
       "updatedAt": "2026-12-15T17:02:49.130Z"
     },
     {
-      "id": "2e172f45-7939-4245-9ff0-e37f4616ee61",
-      "episodeId": "29012065-8dee-4dd1-92cf-add077b386db",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-con-so-ke-chuyen-dem/01_TDTH_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 972,
-      "fileSizeBytes": 8203238,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T17:11:39.314Z"
-    },
-    {
       "id": "af6a5772-ce8c-4fb4-aa47-be2f6897249f",
       "episodeId": "c975ea66-3e69-4272-814f-1f06807aaed1",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:00:01.064Z"
+    },
+    {
+      "id": "2e172f45-7939-4245-9ff0-e37f4616ee61",
+      "episodeId": "29012065-8dee-4dd1-92cf-add077b386db",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-con-so-ke-chuyen-dem/01_TDTH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 972,
+      "fileSizeBytes": 8203238,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:07.781Z"
     }
   ],
   "illustrations": [
@@ -18109,7 +18109,7 @@
       "tokenHash": "b2f6326e20f055e1e5e9fdbb94ca3ee9f8deb656cae95e92bb74920bc3a986ff",
       "tokenPreview": "dms_nhung-co...ef65",
       "createdAt": "2026-12-07T08:07:24.108Z",
-      "lastUsedAt": "2026-12-15T17:11:39.249Z"
+      "lastUsedAt": "2026-12-18T08:00:07.715Z"
     },
     {
       "id": "8297ba2b-e34c-4e20-96dc-cf6a1123480a",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "deec3f80-bc2b-4108-ae07-5eef02a0c07c",
+      "timestamp": "2026-12-18T08:00:07.781Z",
+      "source": "cli",
+      "bookSlug": "nhung-con-so-ke-chuyen-dem",
+      "episodeCode": "01",
+      "episodeId": "29012065-8dee-4dd1-92cf-add077b386db",
+      "title": "Sự Ra Đời Của Số Không Trong Toán Học",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "3a49bb55-7e42-4519-820c-49041b1f43c4",
       "timestamp": "2026-12-18T08:00:01.064Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Mặt Bàn Gọn Gàng Giúp Đầu Óc Sáng Rõ",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3b76082c-937d-4767-ac73-7924a79a000a",
@@ -18880,21 +18893,6 @@
       "episodeCode": "60",
       "episodeId": "a4a90740-7d40-448f-95ee-5981e74f5689",
       "title": "Nồi canh chua sẻ chia qua con dốc nắng · Canh chua cá biển nấu dứa chín",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "cc6d4276-11ef-41d3-9f51-2b2faefc9f07",
-      "timestamp": "2026-12-16T07:02:50.857Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "37",
-      "episodeId": "de9299ed-0a55-4aab-b699-6f14ac6ab6e2",
-      "title": "Chiếc khăn mùi quế và chú chó nhỏ bến tàu · Cá hồi áp chảo bơ chanh",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
