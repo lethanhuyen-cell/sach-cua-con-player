@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:45.974Z",
+  "exportedAt": "2026-12-18T07:58:52.268Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10186,7 +10186,7 @@
       "bookId": "0998959b-5463-5d47-9792-99f9d239bedf",
       "partId": "khi-ho-trac-tuoi-muoi-hai-part-01",
       "episodeCode": "01",
-      "title": "Cậu Bé Lê Quý Đôn & Trí Nhớ Rèn Từ Cách Ghi Chép Phân Loại Sách Vở",
+      "title": "Cậu Bé Lê Quý Đôn Ghi Chép Sách",
       "summary": "Không chỉ thông minh bẩm sinh mà là phương pháp đọc có hệ thống từ thuở thiếu thời",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -10197,7 +10197,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T14:39:00.722Z",
       "createdAt": "2026-12-09T14:39:00.722Z",
-      "updatedAt": "2026-12-09T14:39:00.722Z",
+      "updatedAt": "2026-12-18T07:58:52.249Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14332,18 +14332,6 @@
       "updatedAt": "2026-12-08T07:55:06.795Z"
     },
     {
-      "id": "402ccd81-0f43-45a8-a119-898e6cfe1ea9",
-      "episodeId": "d2511d69-af07-441e-b9d2-8ba2619e0549",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/khi-ho-trac-tuoi-muoi-hai/01_KHTT_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 966,
-      "fileSizeBytes": 8089815,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-09T14:39:00.722Z"
-    },
-    {
       "id": "53202812-55da-4d2b-b326-0c5b73b35bce",
       "episodeId": "4363555a-3372-4447-a899-52f8c8d3d709",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15254,18 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:58:45.954Z"
+    },
+    {
+      "id": "402ccd81-0f43-45a8-a119-898e6cfe1ea9",
+      "episodeId": "d2511d69-af07-441e-b9d2-8ba2619e0549",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/khi-ho-trac-tuoi-muoi-hai/01_KHTT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 966,
+      "fileSizeBytes": 8089815,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:52.249Z"
     }
   ],
   "illustrations": [
@@ -17983,7 +17983,7 @@
       "tokenHash": "20e97316fdc0f1d89363ad61b21f553c699131973d4836720ff14000079bd2f8",
       "tokenPreview": "dms_khi-ho-t...544d",
       "createdAt": "2026-12-07T08:07:22.535Z",
-      "lastUsedAt": "2026-12-09T14:39:00.563Z"
+      "lastUsedAt": "2026-12-18T07:58:52.174Z"
     },
     {
       "id": "ccbbc913-2ea6-4f61-b95e-ff3cbf526b4d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "224cebf0-0499-425f-8c29-92647bca793d",
+      "timestamp": "2026-12-18T07:58:52.249Z",
+      "source": "cli",
+      "bookSlug": "khi-ho-trac-tuoi-muoi-hai",
+      "episodeCode": "01",
+      "episodeId": "d2511d69-af07-441e-b9d2-8ba2619e0549",
+      "title": "Cậu Bé Lê Quý Đôn Ghi Chép Sách",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "c7897dbe-71ea-42cf-bb3c-8ec4d0c11929",
       "timestamp": "2026-12-18T07:58:45.954Z",
       "source": "cli",
@@ -18233,7 +18245,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 1 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "87fe6ad4-7a0f-404e-bcd3-1ce03ccaeb98",
@@ -18909,21 +18922,6 @@
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
         "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "ea4218e8-0c31-42d7-ace9-9576e272e453",
-      "timestamp": "2026-12-16T07:00:49.921Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "20",
-      "episodeId": "ep-thd-20",
-      "title": "Bước chân đội mưa sang canh bếp láng giềng · Thịt kho trứng nước dừa",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
       ],
       "cloudSynced": true
     }
