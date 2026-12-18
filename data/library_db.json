@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:52.268Z",
+  "exportedAt": "2026-12-18T07:58:58.474Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12418,7 +12418,7 @@
       "bookId": "8a532e6d-156e-5c36-b52a-e84827469d4a",
       "partId": "nhung-con-duong-noi-the-gioi-part-01",
       "episodeCode": "01",
-      "title": "Sợi Tơ Tằm Phương Đông & Những Trạm Nghỉ Caravanserai Giữa Đêm Sa Mạc",
+      "title": "Sợi Tơ Tằm Và Trạm Nghỉ Giữa Sa Mạc",
       "summary": "Cách các thương nhân vượt sa mạc Taklamakan và trao đổi hàng hóa qua hàng chục chặng tiếp sức",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12429,7 +12429,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T16:14:59.695Z",
       "createdAt": "2026-12-15T16:14:59.695Z",
-      "updatedAt": "2026-12-15T16:14:59.695Z",
+      "updatedAt": "2026-12-18T07:58:58.456Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14584,18 +14584,6 @@
       "updatedAt": "2026-12-15T16:05:21.042Z"
     },
     {
-      "id": "48291a09-d114-496d-ad7f-82d707fee5ee",
-      "episodeId": "a5f6d46a-c152-4a58-88a3-971bbf1ad300",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-con-duong-noi-the-gioi/01_CDNT_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 951,
-      "fileSizeBytes": 8048898,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T16:14:59.695Z"
-    },
-    {
       "id": "74053f27-3386-4e3d-b7ef-8c157dd2802b",
       "episodeId": "a0aa4fbb-c080-4ed6-9cb6-f948ab7777dd",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:58:52.249Z"
+    },
+    {
+      "id": "48291a09-d114-496d-ad7f-82d707fee5ee",
+      "episodeId": "a5f6d46a-c152-4a58-88a3-971bbf1ad300",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-con-duong-noi-the-gioi/01_CDNT_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 951,
+      "fileSizeBytes": 8048898,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:58.456Z"
     }
   ],
   "illustrations": [
@@ -17992,7 +17992,7 @@
       "tokenHash": "b48679e12ad2857c69401380160fee046e81ee601f209b8e2189d6a7a9dd5ed9",
       "tokenPreview": "dms_nhung-co...b0dd",
       "createdAt": "2026-12-07T08:07:22.647Z",
-      "lastUsedAt": "2026-12-15T16:14:59.645Z"
+      "lastUsedAt": "2026-12-18T07:58:58.382Z"
     },
     {
       "id": "7a52a728-bacd-400b-8567-82580522b32c",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "01303bc8-8b4f-4b39-8e88-259e0a40f572",
+      "timestamp": "2026-12-18T07:58:58.456Z",
+      "source": "cli",
+      "bookSlug": "nhung-con-duong-noi-the-gioi",
+      "episodeCode": "01",
+      "episodeId": "a5f6d46a-c152-4a58-88a3-971bbf1ad300",
+      "title": "Sợi Tơ Tằm Và Trạm Nghỉ Giữa Sa Mạc",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "224cebf0-0499-425f-8c29-92647bca793d",
       "timestamp": "2026-12-18T07:58:52.249Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Cậu Bé Lê Quý Đôn Ghi Chép Sách",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "c7897dbe-71ea-42cf-bb3c-8ec4d0c11929",
@@ -18906,22 +18919,6 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "cd4e8b45-0b1f-4267-a4de-ce919d9ea0fc",
-      "timestamp": "2026-12-16T07:00:58.601Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "22",
-      "episodeId": "ep-thd-22",
-      "title": "Phần cơm nóng chia qua hai vách tường đá · Đậu phụ nhồi thịt sốt cà chua",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
-        "Đã tự động đan 8 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
     }
