@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:59:35.925Z",
+  "exportedAt": "2026-12-18T07:59:42.013Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11985,7 +11985,7 @@
       "bookId": "74b4a8ea-89b5-573f-8be0-8ab4e219e7ec",
       "partId": "binh-tinh-xoay-xo-giua-doi-thuc-part-01",
       "episodeCode": "01",
-      "title": "Ba Phút Đầu Khi Có Khói Trong Tòa Nhà — Vì Sao Phải Cúi Thấp, Dùng Khăn Ẩm Và Đi Cầu Thang Bộ?",
+      "title": "Ba Phút Đầu Thoát Khói An Toàn Trong Nhà",
       "summary": "Hiểu quy luật khói độc bốc lên cao để thoát hiểm bình tĩnh, chính xác",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -11996,7 +11996,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T12:27:49.518Z",
       "createdAt": "2026-12-15T12:27:49.518Z",
-      "updatedAt": "2026-12-15T12:27:49.518Z",
+      "updatedAt": "2026-12-18T07:59:41.994Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "867a7b41-02df-4672-8538-272ad3f873ec",
-      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/binh-tinh-xoay-xo-giua-doi-thuc/01_BTXX_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 948,
-      "fileSizeBytes": 8012148,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T12:27:49.518Z"
-    },
-    {
       "id": "f4632504-5e28-4f78-a43a-dbb23248e973",
       "episodeId": "d2a2a1a5-d733-4150-a6b0-5db562268328",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:59:35.906Z"
+    },
+    {
+      "id": "867a7b41-02df-4672-8538-272ad3f873ec",
+      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/binh-tinh-xoay-xo-giua-doi-thuc/01_BTXX_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 948,
+      "fileSizeBytes": 8012148,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:59:41.994Z"
     }
   ],
   "illustrations": [
@@ -18073,7 +18073,7 @@
       "tokenHash": "e985904b05a0994b60514d3df012bac982ce75a3d00af706a8c0d30adbf78358",
       "tokenPreview": "dms_binh-tin...d92c",
       "createdAt": "2026-12-07T08:07:23.672Z",
-      "lastUsedAt": "2026-12-15T12:27:49.458Z"
+      "lastUsedAt": "2026-12-18T07:59:41.915Z"
     },
     {
       "id": "e8138b49-5a35-4d98-89c6-2e5f99c70933",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "ed6af414-5adb-4d09-b82a-8aa7d8f79fd8",
+      "timestamp": "2026-12-18T07:59:41.994Z",
+      "source": "cli",
+      "bookSlug": "binh-tinh-xoay-xo-giua-doi-thuc",
+      "episodeCode": "01",
+      "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
+      "title": "Ba Phút Đầu Thoát Khói An Toàn Trong Nhà",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ba157cd0-e907-462e-baf7-7b48ec637e36",
       "timestamp": "2026-12-18T07:59:35.906Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Ảo Giác Thành Thạo Khi Đọc Quen Mà Quên",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "ea934643-f2da-45f0-80d8-b8aa6e6446a1",
@@ -18888,21 +18901,6 @@
       "episodeCode": "34",
       "episodeId": "6cb55ee8-1a2f-4473-b0c3-d9825c77c42c",
       "title": "Những sợi mì đầu tay sau chuỗi ngày giông bão · Mì trứng tươi cán tay nước dùng thanh",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "af40c9c1-3a02-4207-8a5d-bf4c5afe60d7",
-      "timestamp": "2026-12-16T07:02:07.933Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "33",
-      "episodeId": "03b5649e-947c-488d-bdf4-d137fa980cd6",
-      "title": "Món quà trả ơn của đoàn thuyền mở biển · Cá chẽm hấp xì dầu gừng sợi",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
