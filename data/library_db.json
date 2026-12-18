@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:04:48.095Z",
+  "exportedAt": "2026-12-18T08:04:54.929Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -10246,7 +10246,7 @@
       "bookId": "ba-ga-cung-thuyen-1889-bilingual",
       "partId": "ba-ga-cung-thuyen-part-00",
       "episodeCode": "00",
-      "title": "Lời Mở Quyển — Ba Chàng Thị Dân, Một Chú Chó Sục Và Con Sông Thames Năm 1889",
+      "title": "Lời Mở Quyển — Ba Chàng Trai Trên Sông Thames",
       "titleEn": "Prologue — Three Londoners, a Fox-Terrier, and the River Thames in 1889",
       "summary": "Hoàn cảnh ra đời cuốn sách hài hước kinh điển nước Anh của Jerome K. Jerome và lời tựa hóm hỉnh từ ấn bản đầu tiên",
       "categoryTag": "Quyển 0",
@@ -10360,7 +10360,7 @@
       "status": "published",
       "publishedAt": "2026-12-09T16:14:11.613Z",
       "createdAt": "2026-12-09T16:14:11.613Z",
-      "updatedAt": "2026-12-10T05:08:44.110Z",
+      "updatedAt": "2026-12-18T08:04:54.911Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14392,30 +14392,6 @@
       "updatedAt": "2026-12-09T18:17:02.530Z"
     },
     {
-      "id": "26c1bf1d-2783-4953-a64a-26b25c510f48",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 248,
-      "fileSizeBytes": 2109743,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T05:08:44.110Z"
-    },
-    {
-      "id": "72280ae7-908f-4402-b6f3-2847f7fca6b9",
-      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
-      "voiceProfileId": "vp-en-british-emma",
-      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_Emma_48kHz.mp3",
-      "durationSeconds": 179,
-      "fileSizeBytes": 1667448,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-10T05:08:44.110Z"
-    },
-    {
       "id": "858041bc-d89b-4f56-ad95-4ca6e2b8f645",
       "episodeId": "379a3f04-c6fa-4b14-bb39-5b522f7af433",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T08:04:48.074Z"
+    },
+    {
+      "id": "26c1bf1d-2783-4953-a64a-26b25c510f48",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_VI_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 248,
+      "fileSizeBytes": 2109743,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:04:54.911Z"
+    },
+    {
+      "id": "72280ae7-908f-4402-b6f3-2847f7fca6b9",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "voiceProfileId": "vp-en-british-emma",
+      "audioUrl": "/audio/ba-ga-cung-thuyen/00_BGCT_EN_British_Emma_48kHz.mp3",
+      "durationSeconds": 179,
+      "fileSizeBytes": 1667448,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:04:54.911Z"
     }
   ],
   "illustrations": [
@@ -18273,10 +18273,26 @@
       "tokenHash": "1035789c0577f9f550dc14a919ad0b27b8ec5a1b6338b5d8928bd6d722ce84a0",
       "tokenPreview": "dms_ba-ga-cu...f71e",
       "createdAt": "2026-12-09T15:45:38.865Z",
-      "lastUsedAt": "2026-12-10T05:08:47.627Z"
+      "lastUsedAt": "2026-12-18T08:04:54.830Z"
     }
   ],
   "ingestLogs": [
+    {
+      "id": "7d31cbb8-25c8-4182-8170-80224e67734f",
+      "timestamp": "2026-12-18T08:04:54.911Z",
+      "source": "cli",
+      "bookSlug": "ba-ga-cung-thuyen",
+      "episodeCode": "00",
+      "episodeId": "8e2a6500-5bdc-4aae-8053-1efe52f20ed3",
+      "title": "Lời Mở Quyển — Ba Chàng Trai Trên Sông Thames",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã chuẩn hóa 8 đoạn bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa 8 đoạn story_en.md bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện.",
+        "Đã chuẩn hóa các cặp đoạn story_bilingual.json bọc nghiêng toàn bài về chữ Lora đứng chuẩn Thư viện."
+      ]
+    },
     {
       "id": "043e72d2-0a9e-47f9-8e2b-00e4d4fa3222",
       "timestamp": "2026-12-18T08:04:48.074Z",
@@ -18287,7 +18303,8 @@
       "title": "Quy Tắc Một Phần Ba Khi Phối Đồ",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "5c0d92ac-3664-4469-994a-3476056bad07",
@@ -18960,19 +18977,6 @@
       "episodeCode": "01",
       "episodeId": "c0e45712-c5c7-4b9e-a0c8-bfcdd256aa95",
       "title": "Tình Bạn Khiến Ta Nhẹ Nhõm Khi Cạnh Nhau",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
-      "cloudSynced": true
-    },
-    {
-      "id": "7db8af9a-3db2-47a0-b0e5-7af423d27462",
-      "timestamp": "2026-12-18T07:59:16.586Z",
-      "source": "cli",
-      "bookSlug": "mot-ngay-trong-the-gioi-nghe-nghiep",
-      "episodeCode": "01",
-      "episodeId": "62e0a8f1-ac35-4c93-8b78-7719559e77ec",
-      "title": "Một Ca Trực Của Bác Sĩ Nhi Khoa",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [],
