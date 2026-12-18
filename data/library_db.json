@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:14.173Z",
+  "exportedAt": "2026-12-18T08:00:21.543Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12105,7 +12105,7 @@
       "bookId": "5071ff0c-2e32-4f17-890f-1dba9caf8ce1",
       "partId": "3f9f61ab-8aaf-43fa-88bd-18c0e9a44d95",
       "episodeCode": "02",
-      "title": "Khu vườn từ láy — Vì sao \"xanh ngắt\", \"xanh rờn\", \"xanh xao\" mang ba tâm trạng khác nhau?",
+      "title": "Khu Vườn Từ Láy Gợi Sắc Xanh Tâm Trạng",
       "summary": "Sự tinh tế khi người Việt quan sát tự nhiên và lòng người",
       "categoryTag": "Cuốn 1",
       "coverUrl": "",
@@ -12116,7 +12116,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T14:59:21.545Z",
       "createdAt": "2026-12-15T14:59:21.545Z",
-      "updatedAt": "2026-12-17T14:40:17.787Z",
+      "updatedAt": "2026-12-18T08:00:21.525Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14656,30 +14656,6 @@
       "updatedAt": "2026-12-17T14:31:38.047Z"
     },
     {
-      "id": "a558eb64-e731-40b8-ae44-0e9dd6a3a24c",
-      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/02_HGTT_02_My_Duyen_48kHz.mp3",
-      "durationSeconds": 928,
-      "fileSizeBytes": 8533873,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-17T14:40:17.787Z"
-    },
-    {
-      "id": "f6a05460-9862-4c61-8e25-5bd397bcb796",
-      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/02_HGTT_02_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 925,
-      "fileSizeBytes": 7798162,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-17T14:40:17.787Z"
-    },
-    {
       "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:14.155Z"
+    },
+    {
+      "id": "a558eb64-e731-40b8-ae44-0e9dd6a3a24c",
+      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/02_HGTT_02_My_Duyen_48kHz.mp3",
+      "durationSeconds": 928,
+      "fileSizeBytes": 8533873,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:00:21.525Z"
+    },
+    {
+      "id": "f6a05460-9862-4c61-8e25-5bd397bcb796",
+      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/hat-giong-trong-tung-tieng-noi/02_HGTT_02_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 925,
+      "fileSizeBytes": 7798162,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T08:00:21.525Z"
     }
   ],
   "illustrations": [
@@ -17938,7 +17938,7 @@
       "tokenHash": "a3344aa51b922dc6a1b2a066407badbe8a22b4b06f140161de6ba74040f67630",
       "tokenPreview": "dms_hat-gion...3cb1",
       "createdAt": "2026-12-04T17:04:10.181Z",
-      "lastUsedAt": "2026-12-18T02:41:52.449Z"
+      "lastUsedAt": "2026-12-18T08:00:21.461Z"
     },
     {
       "id": "1c302f66-6f05-4629-9fd2-09c95416aafa",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "2c4a1599-5f96-40c7-bcfd-934e3a8d8f3a",
+      "timestamp": "2026-12-18T08:00:21.525Z",
+      "source": "cli",
+      "bookSlug": "hat-giong-trong-tung-tieng-noi",
+      "episodeCode": "02",
+      "episodeId": "467c81f1-eab7-4837-b00c-7b795e52d582",
+      "title": "Khu Vườn Từ Láy Gợi Sắc Xanh Tâm Trạng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ecff07d5-80dd-4ca5-a3a7-c5823d29f11b",
       "timestamp": "2026-12-18T08:00:14.155Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Câu Hỏi Từ Bi Dưới Bóng Cội Bồ Đề",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "deec3f80-bc2b-4108-ae07-5eef02a0c07c",
@@ -18876,21 +18889,6 @@
       "episodeCode": "70",
       "episodeId": "62760745-2483-4029-9230-1766ef8f62da",
       "title": "Đêm tĩnh lặng trước ngày phán quyết · Thạch kem sữa Ý Panna Cotta",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "6c86b751-2b99-465c-91b9-99ab6e1a3841",
-      "timestamp": "2026-12-16T07:03:11.251Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "61",
-      "episodeId": "fbcac13d-cd9e-4f80-ae75-84cf3ebe138b",
-      "title": "Đôi tai cụp nằm buồn nơi bậc gỗ bến thuyền · Cơm thịt băm xào lá húng quế",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
