@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:57:46.282Z",
+  "exportedAt": "2026-12-18T07:57:53.392Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11765,7 +11765,7 @@
       "bookId": "b3447552-b900-5740-a3bd-b6a5e1d57919",
       "partId": "nhung-mai-nha-duoi-cung-bau-troi-part-01",
       "episodeCode": "01",
-      "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
+      "title": "Vì Sao Lều Tuyết Người Inuit Giữ Ấm?",
       "summary": "Vật lý cách nhiệt thông minh của tuyết nén và văn hóa sẻ chia vùng vòng cực Bắc",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -11776,7 +11776,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T12:18:22.473Z",
       "createdAt": "2026-12-15T12:18:22.473Z",
-      "updatedAt": "2026-12-18T02:11:22.047Z",
+      "updatedAt": "2026-12-18T07:57:53.372Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -15016,30 +15016,6 @@
       "updatedAt": "2026-12-18T02:01:57.445Z"
     },
     {
-      "id": "192814ed-3980-4aaa-8ff3-a7c5ac61b493",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 932,
-      "fileSizeBytes": 8543853,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-18T02:11:22.047Z"
-    },
-    {
-      "id": "ade9f704-10af-4138-9692-28db14a8e9b1",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 934,
-      "fileSizeBytes": 7780658,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-18T02:11:22.047Z"
-    },
-    {
       "id": "ba05f44d-41e2-47f7-88d9-3809af68c539",
       "episodeId": "52cf8df6-f39c-443c-89ff-28633ccb0205",
       "voiceProfileId": "vp-female-my-duyen",
@@ -15266,6 +15242,30 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T07:57:46.249Z"
+    },
+    {
+      "id": "192814ed-3980-4aaa-8ff3-a7c5ac61b493",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 932,
+      "fileSizeBytes": 8543853,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:57:53.372Z"
+    },
+    {
+      "id": "ade9f704-10af-4138-9692-28db14a8e9b1",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 934,
+      "fileSizeBytes": 7780658,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:57:53.372Z"
     }
   ],
   "illustrations": [
@@ -17974,7 +17974,7 @@
       "tokenHash": "2971475920723ec78f2b2ce82733246b90b3293deac4318458ff752a9fe19e13",
       "tokenPreview": "dms_nhung-ma...5282",
       "createdAt": "2026-12-07T08:07:22.428Z",
-      "lastUsedAt": "2026-12-18T02:11:21.969Z"
+      "lastUsedAt": "2026-12-18T07:57:53.275Z"
     },
     {
       "id": "36e7c6d1-094a-4c89-91ba-9f3231bc0c9d",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "1092d199-e74c-431c-96ce-e60fd22c86c3",
+      "timestamp": "2026-12-18T07:57:53.372Z",
+      "source": "cli",
+      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
+      "episodeCode": "01",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "title": "Vì Sao Lều Tuyết Người Inuit Giữ Ấm?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "ca0d5084-6027-4d09-9ca8-2039d7161045",
       "timestamp": "2026-12-18T07:57:46.249Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Tế Bào Đầu Tiên Nơi Miệng Phun Đáy Biển",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "3c22042c-9595-4a25-a160-da4c43e8396a",
@@ -18909,21 +18922,6 @@
       "episodeCode": "68",
       "episodeId": "e398082f-a926-46e9-b773-babefa36729b",
       "title": "Buổi tổng duyệt ngọt mát khi hoàng hôn buông · Thạch dứa rim và sữa chua xoài",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "88530168-f217-489f-8e4c-5e8f9ed42078",
-      "timestamp": "2026-12-16T02:28:10.657Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "67",
-      "episodeId": "6eb9bb9d-49f5-4a2f-a5a4-3fabe8cc1da9",
-      "title": "Những cuộn bánh trong vắt chiều dựng rạp quảng trường · Gỏi cuốn tôm thịt rau vườn chấm tương đậu",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
