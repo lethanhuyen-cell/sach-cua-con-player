@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:00:59.636Z",
+  "exportedAt": "2026-12-18T08:01:05.711Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -12645,7 +12645,7 @@
       "bookId": "54084fdc-8e6e-4d3d-8d70-227d809c9473",
       "partId": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien-part-01",
       "episodeCode": "01",
-      "title": "Đêm 01 — Hội Tóc Đỏ (Đêm A): Tờ Quảng Cáo Kỳ Lạ Và Công Việc Chép Bách Khoa Toàn Thư Của Ông Jabez Wilson",
+      "title": "Hội Tóc Đỏ (Phần 1) — Tờ Quảng Cáo Lạ",
       "summary": "Bản dịch toàn văn nửa đầu The Red-Headed League: câu đố hài hước nhất phố Baker",
       "categoryTag": "Phần 1",
       "coverUrl": "",
@@ -12656,7 +12656,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T17:02:49.130Z",
       "createdAt": "2026-12-15T17:02:49.130Z",
-      "updatedAt": "2026-12-15T17:02:49.130Z",
+      "updatedAt": "2026-12-18T08:01:05.692Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "VII",
@@ -14488,18 +14488,6 @@
       "updatedAt": "2026-12-10T05:08:47.680Z"
     },
     {
-      "id": "46d9ff79-c1ee-485b-b094-4fc872420e95",
-      "episodeId": "73c0bc26-08f5-4a64-8bdd-90ab6d030218",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/sherlock-holmes-nhung-vu-suy-luan-kinh-dien/01_SHKD_01_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 1108,
-      "fileSizeBytes": 9007542,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T17:02:49.130Z"
-    },
-    {
       "id": "af6a5772-ce8c-4fb4-aa47-be2f6897249f",
       "episodeId": "c975ea66-3e69-4272-814f-1f06807aaed1",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15254,18 @@
       "isDefault": true,
       "sortOrder": 0,
       "updatedAt": "2026-12-18T08:00:59.618Z"
+    },
+    {
+      "id": "46d9ff79-c1ee-485b-b094-4fc872420e95",
+      "episodeId": "73c0bc26-08f5-4a64-8bdd-90ab6d030218",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/sherlock-holmes-nhung-vu-suy-luan-kinh-dien/01_SHKD_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 1108,
+      "fileSizeBytes": 9007542,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T08:01:05.692Z"
     }
   ],
   "illustrations": [
@@ -18208,7 +18208,7 @@
       "tokenHash": "9f82294b468e7f55c88f8cc225a07b905cad5c41edeef3f8c74bcb6287d2e34c",
       "tokenPreview": "dms_sherlock...7994",
       "createdAt": "2026-12-09T12:03:44.000Z",
-      "lastUsedAt": "2026-12-18T08:00:59.556Z"
+      "lastUsedAt": "2026-12-18T08:01:05.618Z"
     },
     {
       "id": "caf0c2e7-833c-4d6a-8a7f-3a1a9eaac340",
@@ -18222,6 +18222,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "d20c0786-5c6a-4d63-8d80-dc4aa7d55461",
+      "timestamp": "2026-12-18T08:01:05.692Z",
+      "source": "cli",
+      "bookSlug": "sherlock-holmes-nhung-vu-suy-luan-kinh-dien",
+      "episodeCode": "01",
+      "episodeId": "73c0bc26-08f5-4a64-8bdd-90ab6d030218",
+      "title": "Hội Tóc Đỏ (Phần 1) — Tờ Quảng Cáo Lạ",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "839131fc-034e-4c98-9b42-f75c73641fe5",
       "timestamp": "2026-12-18T08:00:59.618Z",
       "source": "cli",
@@ -18231,7 +18243,8 @@
       "title": "Lời Mở Quyển — Tài Quan Sát Của Sherlock Holmes",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "4c3f2aa8-7528-49d8-93e2-ddbb8f7103b8",
@@ -18872,22 +18885,6 @@
         "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
       "cloudSynced": true
-    },
-    {
-      "id": "a5ef5fff-a29b-4f94-8b74-d840e67154e0",
-      "timestamp": "2026-12-17T14:06:52.163Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "00",
-      "episodeId": "ep-thd-00",
-      "title": "Lời mở đầu. Đêm mưa trong sọt hạt dẻ · Bơ thắng hạt dẻ kiểu Pháp và cá chẽm biển hấp",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md.",
-        "Đã tự động đan 6 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ],
-      "cloudSynced": false
     }
   ]
 }
