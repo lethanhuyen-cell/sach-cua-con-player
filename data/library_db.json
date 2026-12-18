@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T08:03:32.791Z",
+  "exportedAt": "2026-12-18T08:03:38.906Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -9225,7 +9225,7 @@
       "bookId": "book-tieu-hat-de",
       "partId": "c3e99cb9-6c20-4e0e-b54e-806e22dec4d3",
       "episodeCode": "16",
-      "title": "Chuyện người ở lại bên nồi canh chiều mưa · Canh cà chua trứng vân mây",
+      "title": "Người ở lại chiều mưa · Canh trứng cà chua",
       "summary": "Một buổi chiều muộn cuối mùa lá rụng, cơn mưa thu rả rích lại kéo về phủ mờ mặt nước Phố Kênh. Ánh đèn vàng hắt ra từ các khung cửa gỗ hai bên bờ sông rung rinh như những đốm lửa nhỏ nổi trên mặt đá ướt.",
       "categoryTag": "Chặng 3 · Sữa và phô mai",
       "coverUrl": "/images/episodes/tieu-hat-de-thich-an-vung/16/cover.jpg",
@@ -9236,7 +9236,7 @@
       "status": "published",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "createdAt": "2026-11-09T13:00:00.000Z",
-      "updatedAt": "2026-12-16T02:23:20.204Z",
+      "updatedAt": "2026-12-18T08:03:38.887Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "V",
@@ -18012,7 +18012,7 @@
       "tokenHash": "d06120c794c86ab019052f200718334ae068b857a460088e5d2e1e4128548714",
       "tokenPreview": "dms_tieu-hat...89a1",
       "createdAt": "2026-12-07T08:07:22.207Z",
-      "lastUsedAt": "2026-12-18T08:03:32.707Z"
+      "lastUsedAt": "2026-12-18T08:03:38.804Z"
     },
     {
       "id": "85cbfd8c-eea0-40e4-bd85-74f71b38b390",
@@ -18278,6 +18278,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "e35cadc8-0f51-4e29-9443-924ae50043c4",
+      "timestamp": "2026-12-18T08:03:38.887Z",
+      "source": "cli",
+      "bookSlug": "tieu-hat-de-thich-an-vung",
+      "episodeCode": "16",
+      "episodeId": "ep-thd-16",
+      "title": "Người ở lại chiều mưa · Canh trứng cà chua",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
+      ]
+    },
+    {
       "id": "f2c1169e-1e7f-45b5-af0d-27c9bcc6e32d",
       "timestamp": "2026-12-18T08:03:32.773Z",
       "source": "cli",
@@ -18289,7 +18303,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "209cb40e-f7b2-499f-be5e-a6e6ada5eaf8",
@@ -18958,19 +18973,6 @@
       "warnings": [
         "Đã tự động đan 3 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
       ],
-      "cloudSynced": true
-    },
-    {
-      "id": "10da1fdc-33fa-4720-b3f9-f47871d50e2b",
-      "timestamp": "2026-12-18T07:58:01.279Z",
-      "source": "cli",
-      "bookSlug": "giai-ma-cac-nen-van-minh",
-      "episodeCode": "00",
-      "episodeId": "ae20f7c5-eb8a-4df0-9ede-5f1f5f1b9984",
-      "title": "Lời Mở Đầu — Tiếng Vọng Từ Tầng Đất",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [],
       "cloudSynced": true
     }
   ]
