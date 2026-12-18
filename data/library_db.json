@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T07:58:28.310Z",
+  "exportedAt": "2026-12-18T07:58:37.556Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11703,7 +11703,7 @@
       "bookId": "2108cb6e-57b1-465e-96f7-bf8822b29240",
       "partId": "34f38465-e524-4377-bd24-43f772fd9641",
       "episodeCode": "04",
-      "title": "Mohenjo-daro — Đô Thị Có Hệ Thống Nước Sạch Thời Đồ Đồng",
+      "title": "Mohenjo-daro — Đô Thị Nước Sạch Thời Đồ Đồng",
       "summary": "Quy hoạch ô bàn cờ và giếng gạch nung bí ẩn bên lưu vực sông Ấn",
       "categoryTag": "Phần 1",
       "coverUrl": "/images/episodes/giai-ma-cac-nen-van-minh/04/cover.jpg",
@@ -11714,7 +11714,7 @@
       "status": "published",
       "publishedAt": "2026-12-10T00:46:50.212Z",
       "createdAt": "2026-12-10T00:46:50.212Z",
-      "updatedAt": "2026-12-10T04:09:28.785Z",
+      "updatedAt": "2026-12-18T07:58:37.536Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14440,30 +14440,6 @@
       "updatedAt": "2026-12-09T18:17:02.530Z"
     },
     {
-      "id": "34a0a88a-2c7b-4d9e-a9ca-1ba9f861daa7",
-      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
-      "voiceProfileId": "vp-male-tam-duc",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/04_GMVM_04_Thien_Tam_Duc_48kHz.mp3",
-      "durationSeconds": 989,
-      "fileSizeBytes": 8256754,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-10T04:09:28.785Z"
-    },
-    {
-      "id": "55b07207-72ed-4df3-8f25-3484801168f2",
-      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/04_GMVM_04_My_Duyen_48kHz.mp3",
-      "durationSeconds": 991,
-      "fileSizeBytes": 9023912,
-      "mimeType": "audio/mpeg",
-      "isDefault": false,
-      "sortOrder": 1,
-      "updatedAt": "2026-12-10T04:09:28.785Z"
-    },
-    {
       "id": "b8dd0157-621a-46e9-8ab9-c7ec33239c1b",
       "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15266,6 +15242,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T07:58:28.290Z"
+    },
+    {
+      "id": "34a0a88a-2c7b-4d9e-a9ca-1ba9f861daa7",
+      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/04_GMVM_04_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 989,
+      "fileSizeBytes": 8256754,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T07:58:37.536Z"
+    },
+    {
+      "id": "55b07207-72ed-4df3-8f25-3484801168f2",
+      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/giai-ma-cac-nen-van-minh/04_GMVM_04_My_Duyen_48kHz.mp3",
+      "durationSeconds": 991,
+      "fileSizeBytes": 9023912,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T07:58:37.536Z"
     }
   ],
   "illustrations": [
@@ -16582,22 +16582,6 @@
       "createdAt": "2026-12-09T18:11:23.833Z"
     },
     {
-      "id": "ade34ee1-1ed3-47e0-a606-f9b42df4788f",
-      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/04/scene_01.jpg",
-      "altText": "Thành giếng tròn ghép bằng gạch nung hình thang khít mạch bên vò gốm đỏ trong sân gạch râm mát nhìn ra ngõ phố cổ Mohenjo-daro",
-      "sortOrder": 0,
-      "createdAt": "2026-12-10T04:09:28.785Z"
-    },
-    {
-      "id": "55fdf56e-785d-43d0-9d43-59ec18936810",
-      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
-      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/04/scene_02.jpg",
-      "altText": "Bộ quả cân đá lửa hình lập phương nhẵn bóng đặt cạnh chiếc cân đồng hai đĩa và cuộn vải bông nhuộm đỏ thiên thảo bên khung cửa nhìn ra sông Ấn",
-      "sortOrder": 1,
-      "createdAt": "2026-12-10T04:09:28.785Z"
-    },
-    {
       "id": "e2d73dc8-e2d4-401e-9bd0-16ca3e89b6dc",
       "episodeId": "be3fbe62-f736-4e08-887b-b8d51a00f737",
       "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/05/scene_01.jpg",
@@ -16844,6 +16828,22 @@
       "altText": "Những khuôn gốm nướng bánh hình chuông bedja xếp cạnh bếp than hồng ấm áp bên khung cửa gạch bùn nhìn ra bóng Kim tự tháp Giza trong sương sớm",
       "sortOrder": 1,
       "createdAt": "2026-12-18T07:58:28.290Z"
+    },
+    {
+      "id": "e6dea726-2494-46c8-9f7c-9bf009f686e2",
+      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/04/scene_01.jpg",
+      "altText": "Thành giếng tròn ghép bằng gạch nung hình thang khít mạch bên vò gốm đỏ trong sân gạch râm mát nhìn ra ngõ phố cổ Mohenjo-daro",
+      "sortOrder": 0,
+      "createdAt": "2026-12-18T07:58:37.536Z"
+    },
+    {
+      "id": "631d5c4f-8204-4142-b8e2-ece50650d7f0",
+      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
+      "imageUrl": "/images/episodes/giai-ma-cac-nen-van-minh/04/scene_02.jpg",
+      "altText": "Bộ quả cân đá lửa hình lập phương nhẵn bóng đặt cạnh chiếc cân đồng hai đĩa và cuộn vải bông nhuộm đỏ thiên thảo bên khung cửa nhìn ra sông Ấn",
+      "sortOrder": 1,
+      "createdAt": "2026-12-18T07:58:37.536Z"
     }
   ],
   "orphanedMediaQueue": [
@@ -17848,7 +17848,7 @@
       "tokenHash": "cc73446721e5993785607cabd1895f4ee4ff49063947c6d117e1b0fcba863fc4",
       "tokenPreview": "dms_giai-ma-...1127",
       "createdAt": "2026-12-04T11:05:05.717Z",
-      "lastUsedAt": "2026-12-18T07:58:28.224Z"
+      "lastUsedAt": "2026-12-18T07:58:37.470Z"
     },
     {
       "id": "006ee1f9-03ca-40ba-b177-a8ee3a215b18",
@@ -18222,6 +18222,20 @@
   ],
   "ingestLogs": [
     {
+      "id": "87fe6ad4-7a0f-404e-bcd3-1ce03ccaeb98",
+      "timestamp": "2026-12-18T07:58:37.536Z",
+      "source": "cli",
+      "bookSlug": "giai-ma-cac-nen-van-minh",
+      "episodeCode": "04",
+      "episodeId": "e0d8c62b-311e-449c-9b00-dffac89da36e",
+      "title": "Mohenjo-daro — Đô Thị Nước Sạch Thời Đồ Đồng",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": [
+        "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
+      ]
+    },
+    {
       "id": "0af2c03d-cbbd-4d33-924b-9a1785556f43",
       "timestamp": "2026-12-18T07:58:28.290Z",
       "source": "cli",
@@ -18233,7 +18247,8 @@
       "actionType": "updated",
       "warnings": [
         "Đã tự động đan 2 tranh minh họa 3:4 vào mạch đọc theo nhịp truyện."
-      ]
+      ],
+      "cloudSynced": true
     },
     {
       "id": "6a10c356-14db-4bb9-b577-52682087123e",
@@ -18905,21 +18920,6 @@
       "episodeCode": "13",
       "episodeId": "ep-thd-13",
       "title": "Hương khói ấm trong con ngõ mưa phùn · Cá biển kho tộ riềng gừng",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "29a718c6-9a39-4ac9-850a-1479d56b9088",
-      "timestamp": "2026-12-16T07:00:31.295Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "12",
-      "episodeId": "ep-thd-12",
-      "title": "Mẻ lưới cuối trước ngày gió chướng · Chả cá thì là áp chảo",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
