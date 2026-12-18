@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "exportedAt": "2026-12-18T02:06:01.523Z",
+  "exportedAt": "2026-12-18T02:11:22.067Z",
   "adminSessionVersion": 1,
   "voiceProfiles": [
     {
@@ -11776,7 +11776,7 @@
       "status": "published",
       "publishedAt": "2026-12-15T12:18:22.473Z",
       "createdAt": "2026-12-15T12:18:22.473Z",
-      "updatedAt": "2026-12-15T12:18:22.473Z",
+      "updatedAt": "2026-12-18T02:11:22.047Z",
       "deletedAt": null,
       "knowledgeMeta": {
         "primaryPillar": "II",
@@ -14740,18 +14740,6 @@
       "updatedAt": "2026-12-10T11:05:47.665Z"
     },
     {
-      "id": "192814ed-3980-4aaa-8ff3-a7c5ac61b493",
-      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
-      "voiceProfileId": "vp-female-my-duyen",
-      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_My_Duyen_48kHz.mp3",
-      "durationSeconds": 932,
-      "fileSizeBytes": 8543853,
-      "mimeType": "audio/mpeg",
-      "isDefault": true,
-      "sortOrder": 0,
-      "updatedAt": "2026-12-15T12:18:22.473Z"
-    },
-    {
       "id": "867a7b41-02df-4672-8538-272ad3f873ec",
       "episodeId": "2a35e3ad-d568-4410-9b75-7d50839a76f0",
       "voiceProfileId": "vp-male-tam-duc",
@@ -15158,6 +15146,30 @@
       "isDefault": false,
       "sortOrder": 1,
       "updatedAt": "2026-12-18T02:06:01.471Z"
+    },
+    {
+      "id": "192814ed-3980-4aaa-8ff3-a7c5ac61b493",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "voiceProfileId": "vp-female-my-duyen",
+      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_My_Duyen_48kHz.mp3",
+      "durationSeconds": 932,
+      "fileSizeBytes": 8543853,
+      "mimeType": "audio/mpeg",
+      "isDefault": true,
+      "sortOrder": 0,
+      "updatedAt": "2026-12-18T02:11:22.047Z"
+    },
+    {
+      "id": "ade9f704-10af-4138-9692-28db14a8e9b1",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "voiceProfileId": "vp-male-tam-duc",
+      "audioUrl": "/audio/nhung-mai-nha-duoi-cung-bau-troi/01_BDVH_01_Thien_Tam_Duc_48kHz.mp3",
+      "durationSeconds": 934,
+      "fileSizeBytes": 7780658,
+      "mimeType": "audio/mpeg",
+      "isDefault": false,
+      "sortOrder": 1,
+      "updatedAt": "2026-12-18T02:11:22.047Z"
     }
   ],
   "illustrations": [
@@ -17866,7 +17878,7 @@
       "tokenHash": "2971475920723ec78f2b2ce82733246b90b3293deac4318458ff752a9fe19e13",
       "tokenPreview": "dms_nhung-ma...5282",
       "createdAt": "2026-12-07T08:07:22.428Z",
-      "lastUsedAt": "2026-12-15T12:18:22.419Z"
+      "lastUsedAt": "2026-12-18T02:11:21.969Z"
     },
     {
       "id": "36e7c6d1-094a-4c89-91ba-9f3231bc0c9d",
@@ -18114,6 +18126,18 @@
   ],
   "ingestLogs": [
     {
+      "id": "a96b819e-3254-4674-87ce-3587a91fc008",
+      "timestamp": "2026-12-18T02:11:22.047Z",
+      "source": "cli",
+      "bookSlug": "nhung-mai-nha-duoi-cung-bau-troi",
+      "episodeCode": "01",
+      "episodeId": "01e92b2b-95bd-4cdd-9928-1719fae6ee65",
+      "title": "Lều Tuyết Igloo Của Người Inuit — Vì Sao Nhà Bằng Băng Lại Ấm Hơn Ngoài Trời Bốn Mươi Độ?",
+      "finalStatus": "published",
+      "actionType": "updated",
+      "warnings": []
+    },
+    {
       "id": "bf23f2ff-249d-4f3b-8922-9f2d00ae157b",
       "timestamp": "2026-12-18T02:06:01.471Z",
       "source": "cli",
@@ -18123,7 +18147,8 @@
       "title": "Chòm Sao Bạch Dương (Aries) — Chú Cừu Lông Vàng Và Điểm Khởi Đầu Xuân Phân Trên Bầu Trời Cổ Đại",
       "finalStatus": "published",
       "actionType": "updated",
-      "warnings": []
+      "warnings": [],
+      "cloudSynced": true
     },
     {
       "id": "aebefd94-6813-4546-9c30-9cf3a23e7060",
@@ -18825,21 +18850,6 @@
       "episodeCode": "54",
       "episodeId": "7a228f39-e07c-4a54-ab33-5d80b3e852be",
       "title": "Chiếc khay sạch dành riêng cho vị khách nhỏ · Bánh quy yến mạch chuối chín",
-      "finalStatus": "published",
-      "actionType": "updated",
-      "warnings": [
-        "Đã tự động khử trùng 1 biểu tượng emoji hệ điều hành trong văn bản theo Điều 3.2 GEMINI.md."
-      ],
-      "cloudSynced": true
-    },
-    {
-      "id": "0b33aacd-05a2-4bfd-a842-af78b8ceaf42",
-      "timestamp": "2026-12-16T02:26:29.933Z",
-      "source": "cli",
-      "bookSlug": "tieu-hat-de-thich-an-vung",
-      "episodeCode": "53",
-      "episodeId": "9a733bab-af1e-4c6d-88bb-613c93113dd6",
-      "title": "Quầy chuối chín rục cuối buổi chiều hội chợ · Bánh chuối sứ hấp nước cốt dừa vừng rang",
       "finalStatus": "published",
       "actionType": "updated",
       "warnings": [
